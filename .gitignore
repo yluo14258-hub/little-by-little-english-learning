@@ -1,0 +1,32 @@
+node_modules/
+.next/
+*.tsbuildinfo
+
+.pnpm-store/
+
+.next-build/
+
+.audio-test-build/
+data/learning-content/pilot/source-cache/
+
+.env*
+!.env.example
+
+# Local build, test and deployment output
+coverage/
+dist/
+out/
+.vercel/
+
+# Logs and local tool state
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+.DS_Store
+.idea/
+.vscode/
+*.swp
+*.swo
+*~

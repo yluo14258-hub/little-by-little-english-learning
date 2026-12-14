@@ -1,0 +1,7816 @@
+{
+  "version": "core-batch-3-editorial-v1",
+  "targetCoreWords": 1281,
+  "underlyingEntries": 1287,
+  "skeletons": 1458,
+  "formalLearningItems": 1381,
+  "averageItemsPerWord": 1.078,
+  "completedCoreWords": 1233,
+  "needsReviewCoreWords": 48,
+  "componentCounts": {
+    "unit": "coreWords",
+    "fullyComplete": 1233,
+    "sensePending": 5,
+    "chinesePending": 0,
+    "examplePending": 0,
+    "primaryIpaPending": 42,
+    "noFormalSense": 4,
+    "missingBritfoneRaw": 42,
+    "sourcePending": 0,
+    "goldenEditorialPending": 1,
+    "alternateVariantPending": 1,
+    "onlyAlternateVariantPending": 0,
+    "coreContentReadyItems": 1339
+  },
+  "withoutAnyFormalItem": 4,
+  "displayIpaEntries": 1239,
+  "pronunciationNeedsReview": 43,
+  "chineseMeanings": 1381,
+  "formalExamples": 1381,
+  "tatoebaAdopted": 34,
+  "tatoebaSelectedFromPool": 20,
+  "projectAuthoredExamples": 1347,
+  "goldenReused": {
+    "entries": 17,
+    "items": 22,
+    "examples": 9
+  },
+  "needsEditorialReviewSkeletons": 5,
+  "duplicateIds": 0,
+  "duplicateLearningItems": 0,
+  "missingRequiredFields": {
+    "count": 42,
+    "details": [
+      {
+        "itemId": "itm_good-looking-appearance",
+        "field": "entryDisplayIpa"
+      },
+      {
+        "itemId": "itm_grandchild-child-of-one-child",
+        "field": "entryDisplayIpa"
+      },
+      {
+        "itemId": "itm_granddaughter-female-grandchild",
+        "field": "entryDisplayIpa"
+      },
+      {
+        "itemId": "itm_grandparent-parent-of-parent",
+        "field": "entryDisplayIpa"
+      },
+      {
+        "itemId": "itm_grilled-cooked-on-grill",
+        "field": "entryDisplayIpa"
+      },
+      {
+        "itemId": "itm_half-price-half-the-price",
+        "field": "entryDisplayIpa"
+      },
+      {
+        "itemId": "itm_hamburger-sandwich",
+        "field": "entryDisplayIpa"
+      },
+      {
+        "itemId": "itm_headphone-ear-listening-device",
+        "field": "entryDisplayIpa"
+      },
+      {
+        "itemId": "itm_headteacher-school-leader",
+        "field": "entryDisplayIpa"
+      },
+      {
+        "itemId": "itm_id-identity-document",
+        "field": "entryDisplayIpa"
+      },
+      {
+        "itemId": "itm_kilogram-weight-unit",
+        "field": "entryDisplayIpa"
+      },
+      {
+        "itemId": "itm_mr-male-title",
+        "field": "entryDisplayIpa"
+      },
+      {
+        "itemId": "itm_mrs-married-woman-title",
+        "field": "entryDisplayIpa"
+      },
+      {
+        "itemId": "itm_ms-female-title",
+        "field": "entryDisplayIpa"
+      },
+      {
+        "itemId": "itm_napkin-cloth-or-paper-for-eating",
+        "field": "entryDisplayIpa"
+      },
+      {
+        "itemId": "itm_orphan-child-without-parents",
+        "field": "entryDisplayIpa"
+      },
+      {
+        "itemId": "itm_pm-afternoon-time",
+        "field": "entryDisplayIpa"
+      },
+      {
+        "itemId": "itm_pc-personal-computer",
+        "field": "entryDisplayIpa"
+      },
+      {
+        "itemId": "itm_playground-place-for-children-to-play",
+        "field": "entryDisplayIpa"
+      },
+      {
+        "itemId": "itm_policewoman-female-police-officer",
+        "field": "entryDisplayIpa"
+      },
+      {
+        "itemId": "itm_punctuation-writing-marks",
+        "field": "entryDisplayIpa"
+      },
+      {
+        "itemId": "itm_raincoat-coat-for-rain",
+        "field": "entryDisplayIpa"
+      },
+      {
+        "itemId": "itm_receptionist-person-at-front-desk",
+        "field": "entryDisplayIpa"
+      },
+      {
+        "itemId": "itm_recycle-use-material-again",
+        "field": "entryDisplayIpa"
+      },
+      {
+        "itemId": "itm_schoolchild-child-at-school",
+        "field": "entryDisplayIpa"
+      },
+      {
+        "itemId": "itm_schoolwork-work-for-school",
+        "field": "entryDisplayIpa"
+      },
+      {
+        "itemId": "itm_seaside-place-by-sea",
+        "field": "entryDisplayIpa"
+      },
+      {
+        "itemId": "itm_sightseeing-visiting-places",
+        "field": "entryDisplayIpa"
+      },
+      {
+        "itemId": "itm_skateboarding-riding-skateboard",
+        "field": "entryDisplayIpa"
+      },
+      {
+        "itemId": "itm_snowboarding-sport-on-snowboard",
+        "field": "entryDisplayIpa"
+      },
+      {
+        "itemId": "itm_stomachache-pain-in-stomach",
+        "field": "entryDisplayIpa"
+      },
+      {
+        "itemId": "itm_sweater-warm-upper-clothing",
+        "field": "entryDisplayIpa"
+      },
+      {
+        "itemId": "itm_swimsuit-clothing-for-swimming",
+        "field": "entryDisplayIpa"
+      },
+      {
+        "itemId": "itm_thunderstorm-storm-with-thunder",
+        "field": "entryDisplayIpa"
+      },
+      {
+        "itemId": "itm_toothache-pain-in-tooth",
+        "field": "entryDisplayIpa"
+      },
+      {
+        "itemId": "itm_toothbrush-brush-for-teeth",
+        "field": "entryDisplayIpa"
+      },
+      {
+        "itemId": "itm_tv-television",
+        "field": "entryDisplayIpa"
+      },
+      {
+        "itemId": "itm_unhealthy-bad-for-health",
+        "field": "entryDisplayIpa"
+      },
+      {
+        "itemId": "itm_waitress-female-restaurant-worker",
+        "field": "entryDisplayIpa"
+      },
+      {
+        "itemId": "itm_washing-up-washing-dishes",
+        "field": "entryDisplayIpa"
+      },
+      {
+        "itemId": "itm_weekday-day-from-monday-to-friday",
+        "field": "entryDisplayIpa"
+      },
+      {
+        "itemId": "itm_yoghurt-cultured-milk-food",
+        "field": "entryDisplayIpa"
+      }
+    ]
+  },
+  "goldenRegressions": 0,
+  "sourceConflicts": 0,
+  "sourceConflictDetails": [],
+  "displayIpaAudit": {
+    "scannedDisplayEntries": 1239,
+    "invalidDisplayEntries": 0,
+    "untraceableDisplays": 0,
+    "untraceableNotes": 0,
+    "duplicatePronunciations": 0,
+    "selectedVariants": [
+      {
+        "entryId": "ent_good",
+        "source": "britfone",
+        "recordId": "6331",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_government",
+        "source": "britfone",
+        "recordId": "6366",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_grade",
+        "source": "britfone",
+        "recordId": "6380",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_gradually",
+        "source": "britfone",
+        "recordId": "6384",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_graduate",
+        "source": "britfone",
+        "recordId": "6386",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_gram",
+        "source": "britfone",
+        "recordId": "6396",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_grammar",
+        "source": "britfone",
+        "recordId": "6397",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_granddad",
+        "source": "britfone",
+        "recordId": "6405",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_grandfather",
+        "source": "britfone",
+        "recordId": "6409",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_grandma",
+        "source": "britfone",
+        "recordId": "6411",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_grandmother",
+        "source": "britfone",
+        "recordId": "6414",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_grandpa",
+        "source": "britfone",
+        "recordId": "6416",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_grandson",
+        "source": "britfone",
+        "recordId": "6419",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_grape",
+        "source": "britfone",
+        "recordId": "6426",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_grass",
+        "source": "britfone",
+        "recordId": "6436",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_grateful",
+        "source": "britfone",
+        "recordId": "6438",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_great",
+        "source": "britfone",
+        "recordId": "6450",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_greatly",
+        "source": "britfone",
+        "recordId": "6453",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_green",
+        "source": "britfone",
+        "recordId": "6459",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_greet",
+        "source": "britfone",
+        "recordId": "6466",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_grey",
+        "source": "britfone",
+        "recordId": "6472",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_ground",
+        "source": "britfone",
+        "recordId": "6494",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_group",
+        "source": "britfone",
+        "recordId": "6497",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_grow",
+        "source": "britfone",
+        "recordId": "6502",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_guard",
+        "source": "britfone",
+        "recordId": "6521",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_guess",
+        "source": "britfone",
+        "recordId": "6528",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_guest",
+        "source": "britfone",
+        "recordId": "6529",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_guitar",
+        "source": "britfone",
+        "recordId": "6547",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_gun",
+        "source": "britfone",
+        "recordId": "6553",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_guy",
+        "source": "britfone",
+        "recordId": "6565",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_habit",
+        "source": "britfone",
+        "recordId": "6574",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_hair",
+        "source": "britfone",
+        "recordId": "6588",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_haircut",
+        "source": "britfone",
+        "recordId": "6589",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_half",
+        "source": "britfone",
+        "recordId": "6598",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_hall",
+        "source": "britfone",
+        "recordId": "6602",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_ham",
+        "source": "britfone",
+        "recordId": "6610",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_hand",
+        "source": "britfone",
+        "recordId": "6622",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_handbag",
+        "source": "britfone",
+        "recordId": "6623",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_handle",
+        "source": "britfone",
+        "recordId": "6636",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_handsome",
+        "source": "britfone",
+        "recordId": "6645",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_happen",
+        "source": "britfone",
+        "recordId": "6652",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_happy",
+        "source": "britfone",
+        "recordId": "6661",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_hard",
+        "source": "britfone",
+        "recordId": "6668",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_hardly",
+        "source": "britfone",
+        "recordId": "6673",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_harm",
+        "source": "britfone",
+        "recordId": "6684",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_harmful",
+        "source": "britfone",
+        "recordId": "6685",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_hat",
+        "source": "britfone",
+        "recordId": "6713",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_hate",
+        "source": "britfone",
+        "recordId": "6715",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_have",
+        "source": "britfone",
+        "recordId": "6723",
+        "variant": 2
+      },
+      {
+        "entryId": "ent_having",
+        "source": "britfone",
+        "recordId": "6728",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_he",
+        "source": "britfone",
+        "recordId": "6743",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_head",
+        "source": "britfone",
+        "recordId": "6744",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_headache",
+        "source": "britfone",
+        "recordId": "6745",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_health",
+        "source": "britfone",
+        "recordId": "6763",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_healthy",
+        "source": "britfone",
+        "recordId": "6765",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_hear",
+        "source": "britfone",
+        "recordId": "6767",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_heart",
+        "source": "britfone",
+        "recordId": "6773",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_heat",
+        "source": "britfone",
+        "recordId": "6776",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_heating",
+        "source": "britfone",
+        "recordId": "6781",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_heavily",
+        "source": "britfone",
+        "recordId": "6786",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_heavy",
+        "source": "britfone",
+        "recordId": "6787",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_hello",
+        "source": "britfone",
+        "recordId": "6815",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_help",
+        "source": "britfone",
+        "recordId": "6820",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_helpful",
+        "source": "britfone",
+        "recordId": "6823",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_her",
+        "source": "britfone",
+        "recordId": "6839",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_here",
+        "source": "britfone",
+        "recordId": "6846",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_hero",
+        "source": "britfone",
+        "recordId": "6852",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_hers",
+        "source": "britfone",
+        "recordId": "6858",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_herself",
+        "source": "britfone",
+        "recordId": "6860",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_hey",
+        "source": "britfone",
+        "recordId": "6872",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_hi",
+        "source": "britfone",
+        "recordId": "6873",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_hide",
+        "source": "britfone",
+        "recordId": "6879",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_high",
+        "source": "britfone",
+        "recordId": "6883",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_highway",
+        "source": "britfone",
+        "recordId": "6893",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_hike",
+        "source": "britfone",
+        "recordId": "6895",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_hiking",
+        "source": "britfone",
+        "recordId": "6896",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_hill",
+        "source": "britfone",
+        "recordId": "6899",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_him",
+        "source": "britfone",
+        "recordId": "6905",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_himself",
+        "source": "britfone",
+        "recordId": "6907",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_his",
+        "source": "britfone",
+        "recordId": "6923",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_history",
+        "source": "britfone",
+        "recordId": "6935",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_hit",
+        "source": "britfone",
+        "recordId": "6937",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_hobby",
+        "source": "britfone",
+        "recordId": "6951",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_hockey",
+        "source": "britfone",
+        "recordId": "6952",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_hold",
+        "source": "britfone",
+        "recordId": "6956",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_hole",
+        "source": "britfone",
+        "recordId": "6962",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_holiday",
+        "source": "britfone",
+        "recordId": "6964",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_home",
+        "source": "britfone",
+        "recordId": "6975",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_hometown",
+        "source": "britfone",
+        "recordId": "6980",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_homework",
+        "source": "britfone",
+        "recordId": "6981",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_honey",
+        "source": "britfone",
+        "recordId": "6998",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_honour",
+        "source": "britfone",
+        "recordId": "7008",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_hope",
+        "source": "britfone",
+        "recordId": "7022",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_horse",
+        "source": "britfone",
+        "recordId": "7041",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_hospital",
+        "source": "britfone",
+        "recordId": "7045",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_host",
+        "source": "britfone",
+        "recordId": "7048",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_hot",
+        "source": "britfone",
+        "recordId": "7057",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_hotel",
+        "source": "britfone",
+        "recordId": "7058",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_hour",
+        "source": "britfone",
+        "recordId": "7068",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_house",
+        "source": "britfone",
+        "recordId": "7071",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_how",
+        "source": "britfone",
+        "recordId": "7085",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_however",
+        "source": "britfone",
+        "recordId": "7089",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_hug",
+        "source": "britfone",
+        "recordId": "7096",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_human",
+        "source": "britfone",
+        "recordId": "7104",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_hundred",
+        "source": "britfone",
+        "recordId": "7120",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_hungry",
+        "source": "britfone",
+        "recordId": "7127",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_hunter",
+        "source": "britfone",
+        "recordId": "7131",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_hurry",
+        "source": "britfone",
+        "recordId": "7138",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_hurt",
+        "source": "britfone",
+        "recordId": "7139",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_husband",
+        "source": "britfone",
+        "recordId": "7142",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_i",
+        "source": "britfone",
+        "recordId": "7165",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_ice",
+        "source": "britfone",
+        "recordId": "7168",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_idea",
+        "source": "britfone",
+        "recordId": "7177",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_ideal",
+        "source": "britfone",
+        "recordId": "7178",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_if",
+        "source": "britfone",
+        "recordId": "7198",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_ill",
+        "source": "britfone",
+        "recordId": "7207",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_illegal",
+        "source": "britfone",
+        "recordId": "7208",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_image",
+        "source": "britfone",
+        "recordId": "7219",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_imagine",
+        "source": "britfone",
+        "recordId": "7225",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_impact",
+        "source": "britfone",
+        "recordId": "7239",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_importance",
+        "source": "britfone",
+        "recordId": "7263",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_important",
+        "source": "britfone",
+        "recordId": "7264",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_impossible",
+        "source": "britfone",
+        "recordId": "7271",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_impress",
+        "source": "britfone",
+        "recordId": "7272",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_improve",
+        "source": "britfone",
+        "recordId": "7277",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_in",
+        "source": "britfone",
+        "recordId": "7285",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_inch",
+        "source": "britfone",
+        "recordId": "7302",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_include",
+        "source": "britfone",
+        "recordId": "7311",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_increase",
+        "source": "britfone",
+        "recordId": "7327",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_indeed",
+        "source": "britfone",
+        "recordId": "7338",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_independence",
+        "source": "britfone",
+        "recordId": "7340",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_indicate",
+        "source": "britfone",
+        "recordId": "7351",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_indoor",
+        "source": "britfone",
+        "recordId": "7381",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_influence",
+        "source": "britfone",
+        "recordId": "7417",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_information",
+        "source": "britfone",
+        "recordId": "7424",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_injure",
+        "source": "britfone",
+        "recordId": "7457",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_inner",
+        "source": "britfone",
+        "recordId": "7472",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_insect",
+        "source": "britfone",
+        "recordId": "7489",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_inside",
+        "source": "britfone",
+        "recordId": "7497",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_instant",
+        "source": "britfone",
+        "recordId": "7523",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_instead",
+        "source": "britfone",
+        "recordId": "7525",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_instrument",
+        "source": "britfone",
+        "recordId": "7538",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_intelligence",
+        "source": "britfone",
+        "recordId": "7562",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_intelligent",
+        "source": "britfone",
+        "recordId": "7563",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_interest",
+        "source": "britfone",
+        "recordId": "7579",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_interested",
+        "source": "britfone",
+        "recordId": "7581",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_interesting",
+        "source": "britfone",
+        "recordId": "7583",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_international",
+        "source": "britfone",
+        "recordId": "7598",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_internet",
+        "source": "britfone",
+        "recordId": "7601",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_interview",
+        "source": "britfone",
+        "recordId": "7616",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_interviewer",
+        "source": "britfone",
+        "recordId": "7619",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_into",
+        "source": "britfone",
+        "recordId": "7627",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_introduce",
+        "source": "britfone",
+        "recordId": "7634",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_invention",
+        "source": "britfone",
+        "recordId": "7652",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_invite",
+        "source": "britfone",
+        "recordId": "7678",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_island",
+        "source": "britfone",
+        "recordId": "7719",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_issue",
+        "source": "britfone",
+        "recordId": "7733",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_it",
+        "source": "britfone",
+        "recordId": "7740",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_item",
+        "source": "britfone",
+        "recordId": "7746",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_its",
+        "source": "britfone",
+        "recordId": "7748",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_itself",
+        "source": "britfone",
+        "recordId": "7750",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_jacket",
+        "source": "britfone",
+        "recordId": "7757",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_jam",
+        "source": "britfone",
+        "recordId": "7771",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_january",
+        "source": "britfone",
+        "recordId": "7778",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_jeans",
+        "source": "britfone",
+        "recordId": "7792",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_jet",
+        "source": "britfone",
+        "recordId": "7814",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_jewellery",
+        "source": "britfone",
+        "recordId": "7819",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_job",
+        "source": "britfone",
+        "recordId": "7837",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_join",
+        "source": "britfone",
+        "recordId": "7850",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_joke",
+        "source": "britfone",
+        "recordId": "7857",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_journey",
+        "source": "britfone",
+        "recordId": "7877",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_judge",
+        "source": "britfone",
+        "recordId": "7883",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_juice",
+        "source": "britfone",
+        "recordId": "7897",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_july",
+        "source": "britfone",
+        "recordId": "7905",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_jump",
+        "source": "britfone",
+        "recordId": "7907",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_june",
+        "source": "britfone",
+        "recordId": "7914",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_junior",
+        "source": "britfone",
+        "recordId": "7916",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_junk",
+        "source": "britfone",
+        "recordId": "7917",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_just",
+        "source": "britfone",
+        "recordId": "7924",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_keep",
+        "source": "britfone",
+        "recordId": "7955",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_key",
+        "source": "britfone",
+        "recordId": "7977",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_kick",
+        "source": "britfone",
+        "recordId": "7985",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_kid",
+        "source": "britfone",
+        "recordId": "7988",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_kill",
+        "source": "britfone",
+        "recordId": "7998",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_killer",
+        "source": "britfone",
+        "recordId": "8000",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_kilometre",
+        "source": "britfone",
+        "recordId": "8010",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_kind",
+        "source": "britfone",
+        "recordId": "8018",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_king",
+        "source": "britfone",
+        "recordId": "8024",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_kingdom",
+        "source": "britfone",
+        "recordId": "8025",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_kiss",
+        "source": "britfone",
+        "recordId": "8035",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_kit",
+        "source": "britfone",
+        "recordId": "8039",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_kitchen",
+        "source": "britfone",
+        "recordId": "8040",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_kite",
+        "source": "britfone",
+        "recordId": "8041",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_knee",
+        "source": "britfone",
+        "recordId": "8049",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_knife",
+        "source": "britfone",
+        "recordId": "8057",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_knock",
+        "source": "britfone",
+        "recordId": "8065",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_know",
+        "source": "britfone",
+        "recordId": "8069",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_knowledge",
+        "source": "britfone",
+        "recordId": "8071",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_labour",
+        "source": "britfone",
+        "recordId": "8099",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_lack",
+        "source": "britfone",
+        "recordId": "8104",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_lady",
+        "source": "britfone",
+        "recordId": "8114",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_lake",
+        "source": "britfone",
+        "recordId": "8122",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_lamp",
+        "source": "britfone",
+        "recordId": "8129",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_land",
+        "source": "britfone",
+        "recordId": "8137",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_landscape",
+        "source": "britfone",
+        "recordId": "8145",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_lane",
+        "source": "britfone",
+        "recordId": "8149",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_language",
+        "source": "britfone",
+        "recordId": "8151",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_large",
+        "source": "britfone",
+        "recordId": "8165",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_last",
+        "source": "britfone",
+        "recordId": "8175",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_late",
+        "source": "britfone",
+        "recordId": "8180",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_later",
+        "source": "britfone",
+        "recordId": "8182",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_latest",
+        "source": "britfone",
+        "recordId": "8184",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_latter",
+        "source": "britfone",
+        "recordId": "8192",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_laugh",
+        "source": "britfone",
+        "recordId": "8196",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_law",
+        "source": "britfone",
+        "recordId": "8210",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_lawyer",
+        "source": "britfone",
+        "recordId": "8215",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_lazy",
+        "source": "britfone",
+        "recordId": "8225",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_lead",
+        "source": "britfone",
+        "recordId": "8227",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_leader",
+        "source": "britfone",
+        "recordId": "8229",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_leaf",
+        "source": "britfone",
+        "recordId": "8235",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_learn",
+        "source": "britfone",
+        "recordId": "8248",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_learner",
+        "source": "britfone",
+        "recordId": "8251",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_least",
+        "source": "britfone",
+        "recordId": "8258",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_leave",
+        "source": "britfone",
+        "recordId": "8260",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_left",
+        "source": "britfone",
+        "recordId": "8275",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_leg",
+        "source": "britfone",
+        "recordId": "8276",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_leisure",
+        "source": "britfone",
+        "recordId": "8295",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_lemon",
+        "source": "britfone",
+        "recordId": "8299",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_lemonade",
+        "source": "britfone",
+        "recordId": "8300",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_lend",
+        "source": "britfone",
+        "recordId": "8302",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_less",
+        "source": "britfone",
+        "recordId": "8325",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_lesson",
+        "source": "britfone",
+        "recordId": "8328",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_let",
+        "source": "britfone",
+        "recordId": "8331",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_letter",
+        "source": "britfone",
+        "recordId": "8335",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_level",
+        "source": "britfone",
+        "recordId": "8341",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_library",
+        "source": "britfone",
+        "recordId": "8370",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_lie",
+        "source": "britfone",
+        "recordId": "8382",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_life",
+        "source": "britfone",
+        "recordId": "8389",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_lifestyle",
+        "source": "britfone",
+        "recordId": "8391",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_light",
+        "source": "britfone",
+        "recordId": "8396",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_like",
+        "source": "britfone",
+        "recordId": "8404",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_likely",
+        "source": "britfone",
+        "recordId": "8408",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_lily",
+        "source": "britfone",
+        "recordId": "8413",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_line",
+        "source": "britfone",
+        "recordId": "8434",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_lion",
+        "source": "britfone",
+        "recordId": "8454",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_lip",
+        "source": "britfone",
+        "recordId": "8456",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_list",
+        "source": "britfone",
+        "recordId": "8466",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_listen",
+        "source": "britfone",
+        "recordId": "8468",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_litre",
+        "source": "britfone",
+        "recordId": "8488",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_little",
+        "source": "britfone",
+        "recordId": "8490",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_live",
+        "source": "britfone",
+        "recordId": "8491",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_living",
+        "source": "britfone",
+        "recordId": "8501",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_load",
+        "source": "britfone",
+        "recordId": "8508",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_local",
+        "source": "britfone",
+        "recordId": "8522",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_lock",
+        "source": "britfone",
+        "recordId": "8533",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_logical",
+        "source": "britfone",
+        "recordId": "8549",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_lonely",
+        "source": "britfone",
+        "recordId": "8560",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_long",
+        "source": "britfone",
+        "recordId": "8562",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_look",
+        "source": "britfone",
+        "recordId": "8571",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_loose",
+        "source": "britfone",
+        "recordId": "8580",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_lose",
+        "source": "britfone",
+        "recordId": "8591",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_lost",
+        "source": "britfone",
+        "recordId": "8597",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_lot",
+        "source": "britfone",
+        "recordId": "8599",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_love",
+        "source": "britfone",
+        "recordId": "8619",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_lovely",
+        "source": "britfone",
+        "recordId": "8621",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_lover",
+        "source": "britfone",
+        "recordId": "8622",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_low",
+        "source": "britfone",
+        "recordId": "8626",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_luck",
+        "source": "britfone",
+        "recordId": "8637",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_lucky",
+        "source": "britfone",
+        "recordId": "8639",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_lunch",
+        "source": "britfone",
+        "recordId": "8647",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_lunchtime",
+        "source": "britfone",
+        "recordId": "8648",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_machine",
+        "source": "britfone",
+        "recordId": "8678",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_mad",
+        "source": "britfone",
+        "recordId": "8687",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_magazine",
+        "source": "britfone",
+        "recordId": "8702",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_mail",
+        "source": "britfone",
+        "recordId": "8718",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_mainly",
+        "source": "britfone",
+        "recordId": "8728",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_major",
+        "source": "britfone",
+        "recordId": "8739",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_make",
+        "source": "britfone",
+        "recordId": "8741",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_make-up",
+        "source": "britfone",
+        "recordId": "8742",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_maker",
+        "source": "britfone",
+        "recordId": "8743",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_male",
+        "source": "britfone",
+        "recordId": "8754",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_mall",
+        "source": "britfone",
+        "recordId": "8759",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_man",
+        "source": "britfone",
+        "recordId": "8768",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_manage",
+        "source": "britfone",
+        "recordId": "8769",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_manager",
+        "source": "britfone",
+        "recordId": "8772",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_manner",
+        "source": "britfone",
+        "recordId": "8792",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_many",
+        "source": "britfone",
+        "recordId": "8809",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_map",
+        "source": "britfone",
+        "recordId": "8810",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_march",
+        "source": "britfone",
+        "recordId": "8818",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_mark",
+        "source": "britfone",
+        "recordId": "8842",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_market",
+        "source": "britfone",
+        "recordId": "8846",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_married",
+        "source": "britfone",
+        "recordId": "8856",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_marry",
+        "source": "britfone",
+        "recordId": "8859",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_match",
+        "source": "britfone",
+        "recordId": "8903",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_material",
+        "source": "britfone",
+        "recordId": "8908",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_maths",
+        "source": "britfone",
+        "recordId": "8917",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_matter",
+        "source": "britfone",
+        "recordId": "8925",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_may",
+        "source": "britfone",
+        "recordId": "8946",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_maybe",
+        "source": "britfone",
+        "recordId": "8947",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_me",
+        "source": "britfone",
+        "recordId": "8953",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_meal",
+        "source": "britfone",
+        "recordId": "8957",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_mean",
+        "source": "britfone",
+        "recordId": "8959",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_meaning",
+        "source": "britfone",
+        "recordId": "8960",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_meat",
+        "source": "britfone",
+        "recordId": "8973",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_medical",
+        "source": "britfone",
+        "recordId": "8987",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_medicine",
+        "source": "britfone",
+        "recordId": "8991",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_meet",
+        "source": "britfone",
+        "recordId": "9002",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_meeting",
+        "source": "britfone",
+        "recordId": "9003",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_melon",
+        "source": "britfone",
+        "recordId": "9014",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_member",
+        "source": "britfone",
+        "recordId": "9016",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_memory",
+        "source": "britfone",
+        "recordId": "9030",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_mention",
+        "source": "britfone",
+        "recordId": "9038",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_menu",
+        "source": "britfone",
+        "recordId": "9041",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_merry",
+        "source": "britfone",
+        "recordId": "9060",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_message",
+        "source": "britfone",
+        "recordId": "9066",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_metal",
+        "source": "britfone",
+        "recordId": "9078",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_method",
+        "source": "britfone",
+        "recordId": "9085",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_metre",
+        "source": "britfone",
+        "recordId": "9088",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_middle",
+        "source": "britfone",
+        "recordId": "9111",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_midnight",
+        "source": "britfone",
+        "recordId": "9121",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_might",
+        "source": "britfone",
+        "recordId": "9125",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_military",
+        "source": "britfone",
+        "recordId": "9140",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_milk",
+        "source": "britfone",
+        "recordId": "9141",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_million",
+        "source": "britfone",
+        "recordId": "9150",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_mind",
+        "source": "britfone",
+        "recordId": "9159",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_mine",
+        "source": "britfone",
+        "recordId": "9161",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_minute",
+        "source": "britfone",
+        "recordId": "9193",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_mirror",
+        "source": "britfone",
+        "recordId": "9199",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_miss",
+        "source": "britfone",
+        "recordId": "9211",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_missing",
+        "source": "britfone",
+        "recordId": "9215",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_mistake",
+        "source": "britfone",
+        "recordId": "9224",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_mix",
+        "source": "britfone",
+        "recordId": "9237",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_mobile",
+        "source": "britfone",
+        "recordId": "9248",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_model",
+        "source": "britfone",
+        "recordId": "9255",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_modern",
+        "source": "britfone",
+        "recordId": "9265",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_moment",
+        "source": "britfone",
+        "recordId": "9289",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_monday",
+        "source": "britfone",
+        "recordId": "9299",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_money",
+        "source": "britfone",
+        "recordId": "9304",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_monkey",
+        "source": "britfone",
+        "recordId": "9312",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_month",
+        "source": "britfone",
+        "recordId": "9324",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_mood",
+        "source": "britfone",
+        "recordId": "9330",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_moon",
+        "source": "britfone",
+        "recordId": "9332",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_more",
+        "source": "britfone",
+        "recordId": "9349",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_morning",
+        "source": "britfone",
+        "recordId": "9354",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_mosque",
+        "source": "britfone",
+        "recordId": "9371",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_most",
+        "source": "britfone",
+        "recordId": "9374",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_mostly",
+        "source": "britfone",
+        "recordId": "9375",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_mother",
+        "source": "britfone",
+        "recordId": "9379",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_motorway",
+        "source": "britfone",
+        "recordId": "9399",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_mountain",
+        "source": "britfone",
+        "recordId": "9404",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_mouse",
+        "source": "britfone",
+        "recordId": "9410",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_mouth",
+        "source": "britfone",
+        "recordId": "9413",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_move",
+        "source": "britfone",
+        "recordId": "9415",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_movie",
+        "source": "britfone",
+        "recordId": "9421",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_much",
+        "source": "britfone",
+        "recordId": "9436",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_mug",
+        "source": "britfone",
+        "recordId": "9445",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_mum",
+        "source": "britfone",
+        "recordId": "9454",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_murder",
+        "source": "britfone",
+        "recordId": "9464",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_museum",
+        "source": "britfone",
+        "recordId": "9476",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_mushroom",
+        "source": "britfone",
+        "recordId": "9479",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_music",
+        "source": "britfone",
+        "recordId": "9481",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_musical",
+        "source": "britfone",
+        "recordId": "9482",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_musician",
+        "source": "britfone",
+        "recordId": "9483",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_must",
+        "source": "britfone",
+        "recordId": "9491",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_my",
+        "source": "britfone",
+        "recordId": "9503",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_myself",
+        "source": "britfone",
+        "recordId": "9508",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_name",
+        "source": "britfone",
+        "recordId": "9523",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_nation",
+        "source": "britfone",
+        "recordId": "9550",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_national",
+        "source": "britfone",
+        "recordId": "9551",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_nationality",
+        "source": "britfone",
+        "recordId": "9556",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_native",
+        "source": "britfone",
+        "recordId": "9561",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_natural",
+        "source": "britfone",
+        "recordId": "9563",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_nature",
+        "source": "britfone",
+        "recordId": "9569",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_near",
+        "source": "britfone",
+        "recordId": "9582",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_nearly",
+        "source": "britfone",
+        "recordId": "9587",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_necessary",
+        "source": "britfone",
+        "recordId": "9596",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_neck",
+        "source": "britfone",
+        "recordId": "9598",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_need",
+        "source": "britfone",
+        "recordId": "9601",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_negative",
+        "source": "britfone",
+        "recordId": "9610",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_neighbour",
+        "source": "britfone",
+        "recordId": "9621",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_nervous",
+        "source": "britfone",
+        "recordId": "9639",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_net",
+        "source": "britfone",
+        "recordId": "9642",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_never",
+        "source": "britfone",
+        "recordId": "9654",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_new",
+        "source": "britfone",
+        "recordId": "9656",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_news",
+        "source": "britfone",
+        "recordId": "9669",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_newspaper",
+        "source": "britfone",
+        "recordId": "9672",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_next",
+        "source": "britfone",
+        "recordId": "9676",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_nice",
+        "source": "britfone",
+        "recordId": "9682",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_night",
+        "source": "britfone",
+        "recordId": "9707",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_nine",
+        "source": "britfone",
+        "recordId": "9716",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_nineteen",
+        "source": "britfone",
+        "recordId": "9718",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_ninety",
+        "source": "britfone",
+        "recordId": "9723",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_no",
+        "source": "britfone",
+        "recordId": "9737",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_nobody",
+        "source": "britfone",
+        "recordId": "9742",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_noise",
+        "source": "britfone",
+        "recordId": "9749",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_noisy",
+        "source": "britfone",
+        "recordId": "9751",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_noon",
+        "source": "britfone",
+        "recordId": "9768",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_normal",
+        "source": "britfone",
+        "recordId": "9777",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_north",
+        "source": "britfone",
+        "recordId": "9782",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_nose",
+        "source": "britfone",
+        "recordId": "9795",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_not",
+        "source": "britfone",
+        "recordId": "9800",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_note",
+        "source": "britfone",
+        "recordId": "9805",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_notebook",
+        "source": "britfone",
+        "recordId": "9806",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_nothing",
+        "source": "britfone",
+        "recordId": "9810",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_notice",
+        "source": "britfone",
+        "recordId": "9811",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_noun",
+        "source": "britfone",
+        "recordId": "9826",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_novel",
+        "source": "britfone",
+        "recordId": "9828",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_november",
+        "source": "britfone",
+        "recordId": "9831",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_now",
+        "source": "britfone",
+        "recordId": "9833",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_nowadays",
+        "source": "britfone",
+        "recordId": "9834",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_number",
+        "source": "britfone",
+        "recordId": "9848",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_nurse",
+        "source": "britfone",
+        "recordId": "9854",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_oclock",
+        "source": "britfone",
+        "recordId": "9867",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_occupation",
+        "source": "britfone",
+        "recordId": "9920",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_october",
+        "source": "britfone",
+        "recordId": "9933",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_of",
+        "source": "britfone",
+        "recordId": "9942",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_off",
+        "source": "britfone",
+        "recordId": "9944",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_offer",
+        "source": "britfone",
+        "recordId": "9954",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_office",
+        "source": "britfone",
+        "recordId": "9960",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_officer",
+        "source": "britfone",
+        "recordId": "9961",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_official",
+        "source": "britfone",
+        "recordId": "9964",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_often",
+        "source": "britfone",
+        "recordId": "9972",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_oil",
+        "source": "britfone",
+        "recordId": "9978",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_okay",
+        "source": "britfone",
+        "recordId": "9981",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_old",
+        "source": "britfone",
+        "recordId": "9983",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_olympics",
+        "source": "britfone",
+        "recordId": "9994",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_omelette",
+        "source": "britfone",
+        "recordId": "10000",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_on",
+        "source": "britfone",
+        "recordId": "10009",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_once",
+        "source": "britfone",
+        "recordId": "10010",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_one",
+        "source": "britfone",
+        "recordId": "10011",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_onion",
+        "source": "britfone",
+        "recordId": "10014",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_online",
+        "source": "britfone",
+        "recordId": "10016",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_only",
+        "source": "britfone",
+        "recordId": "10017",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_open",
+        "source": "britfone",
+        "recordId": "10029",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_opera",
+        "source": "britfone",
+        "recordId": "10035",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_operate",
+        "source": "britfone",
+        "recordId": "10037",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_opinion",
+        "source": "britfone",
+        "recordId": "10046",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_opportunity",
+        "source": "britfone",
+        "recordId": "10052",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_oppose",
+        "source": "britfone",
+        "recordId": "10053",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_opposite",
+        "source": "britfone",
+        "recordId": "10055",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_or",
+        "source": "britfone",
+        "recordId": "10070",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_orange",
+        "source": "britfone",
+        "recordId": "10075",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_order",
+        "source": "britfone",
+        "recordId": "10086",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_organise",
+        "source": "britfone",
+        "recordId": "10101",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_organised",
+        "source": "britfone",
+        "recordId": "10102",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_original",
+        "source": "britfone",
+        "recordId": "10126",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_other",
+        "source": "britfone",
+        "recordId": "10141",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_our",
+        "source": "britfone",
+        "recordId": "10151",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_ours",
+        "source": "britfone",
+        "recordId": "10152",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_ourselves",
+        "source": "britfone",
+        "recordId": "10153",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_out",
+        "source": "britfone",
+        "recordId": "10155",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_outside",
+        "source": "britfone",
+        "recordId": "10175",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_oven",
+        "source": "britfone",
+        "recordId": "10182",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_over",
+        "source": "britfone",
+        "recordId": "10183",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_overseas",
+        "source": "britfone",
+        "recordId": "10194",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_own",
+        "source": "britfone",
+        "recordId": "10210",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_owner",
+        "source": "britfone",
+        "recordId": "10212",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_pack",
+        "source": "britfone",
+        "recordId": "10231",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_page",
+        "source": "britfone",
+        "recordId": "10249",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_paint",
+        "source": "britfone",
+        "recordId": "10257",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_painter",
+        "source": "britfone",
+        "recordId": "10260",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_painting",
+        "source": "britfone",
+        "recordId": "10261",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_pair",
+        "source": "britfone",
+        "recordId": "10263",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_pal",
+        "source": "britfone",
+        "recordId": "10267",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_palace",
+        "source": "britfone",
+        "recordId": "10268",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_pan",
+        "source": "britfone",
+        "recordId": "10281",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_panic",
+        "source": "britfone",
+        "recordId": "10290",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_pants",
+        "source": "britfone",
+        "recordId": "10299",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_paper",
+        "source": "britfone",
+        "recordId": "10304",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_paragraph",
+        "source": "britfone",
+        "recordId": "10317",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_pardon",
+        "source": "britfone",
+        "recordId": "10329",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_parent",
+        "source": "britfone",
+        "recordId": "10333",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_park",
+        "source": "britfone",
+        "recordId": "10342",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_part",
+        "source": "britfone",
+        "recordId": "10356",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_partly",
+        "source": "britfone",
+        "recordId": "10373",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_partner",
+        "source": "britfone",
+        "recordId": "10374",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_party",
+        "source": "britfone",
+        "recordId": "10379",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_pass",
+        "source": "britfone",
+        "recordId": "10380",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_passage",
+        "source": "britfone",
+        "recordId": "10381",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_passenger",
+        "source": "britfone",
+        "recordId": "10384",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_past",
+        "source": "britfone",
+        "recordId": "10394",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_pasta",
+        "source": "britfone",
+        "recordId": "10395",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_path",
+        "source": "britfone",
+        "recordId": "10406",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_patient",
+        "source": "britfone",
+        "recordId": "10413",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_pay",
+        "source": "britfone",
+        "recordId": "10439",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_pea",
+        "source": "britfone",
+        "recordId": "10449",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_peace",
+        "source": "britfone",
+        "recordId": "10450",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_peaceful",
+        "source": "britfone",
+        "recordId": "10451",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_pear",
+        "source": "britfone",
+        "recordId": "10459",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_pen",
+        "source": "britfone",
+        "recordId": "10491",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_pence",
+        "source": "britfone",
+        "recordId": "10495",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_pencil",
+        "source": "britfone",
+        "recordId": "10496",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_people",
+        "source": "britfone",
+        "recordId": "10515",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_pepper",
+        "source": "britfone",
+        "recordId": "10517",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_perfect",
+        "source": "britfone",
+        "recordId": "10527",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_perfectly",
+        "source": "britfone",
+        "recordId": "10530",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_perform",
+        "source": "britfone",
+        "recordId": "10531",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_performance",
+        "source": "britfone",
+        "recordId": "10532",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_perfume",
+        "source": "britfone",
+        "recordId": "10538",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_perhaps",
+        "source": "britfone",
+        "recordId": "10540",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_period",
+        "source": "britfone",
+        "recordId": "10542",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_permission",
+        "source": "britfone",
+        "recordId": "10557",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_person",
+        "source": "britfone",
+        "recordId": "10570",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_personal",
+        "source": "britfone",
+        "recordId": "10571",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_personality",
+        "source": "britfone",
+        "recordId": "10573",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_pet",
+        "source": "britfone",
+        "recordId": "10596",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_petrol",
+        "source": "britfone",
+        "recordId": "10604",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_phone",
+        "source": "britfone",
+        "recordId": "10638",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_photo",
+        "source": "britfone",
+        "recordId": "10647",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_photograph",
+        "source": "britfone",
+        "recordId": "10648",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_photographer",
+        "source": "britfone",
+        "recordId": "10649",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_photography",
+        "source": "britfone",
+        "recordId": "10653",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_physical",
+        "source": "britfone",
+        "recordId": "10661",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_piano",
+        "source": "britfone",
+        "recordId": "10673",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_pick",
+        "source": "britfone",
+        "recordId": "10676",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_picnic",
+        "source": "britfone",
+        "recordId": "10682",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_picture",
+        "source": "britfone",
+        "recordId": "10684",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_piece",
+        "source": "britfone",
+        "recordId": "10687",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_pig",
+        "source": "britfone",
+        "recordId": "10695",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_pile",
+        "source": "britfone",
+        "recordId": "10702",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_pill",
+        "source": "britfone",
+        "recordId": "10706",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_pilot",
+        "source": "britfone",
+        "recordId": "10711",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_pink",
+        "source": "britfone",
+        "recordId": "10722",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_pizza",
+        "source": "britfone",
+        "recordId": "10752",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_place",
+        "source": "britfone",
+        "recordId": "10753",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_plan",
+        "source": "britfone",
+        "recordId": "10771",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_plane",
+        "source": "britfone",
+        "recordId": "10772",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_planet",
+        "source": "britfone",
+        "recordId": "10774",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_plant",
+        "source": "britfone",
+        "recordId": "10782",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_plastic",
+        "source": "britfone",
+        "recordId": "10789",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_plate",
+        "source": "britfone",
+        "recordId": "10792",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_play",
+        "source": "britfone",
+        "recordId": "10801",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_player",
+        "source": "britfone",
+        "recordId": "10805",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_pleasant",
+        "source": "britfone",
+        "recordId": "10817",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_please",
+        "source": "britfone",
+        "recordId": "10818",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_pleased",
+        "source": "britfone",
+        "recordId": "10819",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_pleasure",
+        "source": "britfone",
+        "recordId": "10821",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_plenty",
+        "source": "britfone",
+        "recordId": "10825",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_plural",
+        "source": "britfone",
+        "recordId": "10844",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_plus",
+        "source": "britfone",
+        "recordId": "10845",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_pocket",
+        "source": "britfone",
+        "recordId": "10851",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_poem",
+        "source": "britfone",
+        "recordId": "10859",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_point",
+        "source": "britfone",
+        "recordId": "10865",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_police",
+        "source": "britfone",
+        "recordId": "10881",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_policeman",
+        "source": "britfone",
+        "recordId": "10882",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_polite",
+        "source": "britfone",
+        "recordId": "10890",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_political",
+        "source": "britfone",
+        "recordId": "10892",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_pollution",
+        "source": "britfone",
+        "recordId": "10901",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_pool",
+        "source": "britfone",
+        "recordId": "10920",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_poor",
+        "source": "britfone",
+        "recordId": "10924",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_pop",
+        "source": "britfone",
+        "recordId": "10930",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_popular",
+        "source": "britfone",
+        "recordId": "10937",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_population",
+        "source": "britfone",
+        "recordId": "10939",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_portrait",
+        "source": "britfone",
+        "recordId": "10959",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_position",
+        "source": "britfone",
+        "recordId": "10974",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_possible",
+        "source": "britfone",
+        "recordId": "10986",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_possibly",
+        "source": "britfone",
+        "recordId": "10987",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_post",
+        "source": "britfone",
+        "recordId": "10988",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_poster",
+        "source": "britfone",
+        "recordId": "10997",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_potato",
+        "source": "britfone",
+        "recordId": "11008",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_pour",
+        "source": "britfone",
+        "recordId": "11022",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_power",
+        "source": "britfone",
+        "recordId": "11030",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_powerful",
+        "source": "britfone",
+        "recordId": "11032",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_practice",
+        "source": "britfone",
+        "recordId": "11039",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_pray",
+        "source": "britfone",
+        "recordId": "11056",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_predict",
+        "source": "britfone",
+        "recordId": "11078",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_prefer",
+        "source": "britfone",
+        "recordId": "11084",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_prepare",
+        "source": "britfone",
+        "recordId": "11110",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_present",
+        "source": "britfone",
+        "recordId": "11121",
+        "variant": 2
+      },
+      {
+        "entryId": "ent_pressure",
+        "source": "britfone",
+        "recordId": "11140",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_pretend",
+        "source": "britfone",
+        "recordId": "11148",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_pretty",
+        "source": "britfone",
+        "recordId": "11151",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_prevent",
+        "source": "britfone",
+        "recordId": "11154",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_price",
+        "source": "britfone",
+        "recordId": "11164",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_prince",
+        "source": "britfone",
+        "recordId": "11179",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_princess",
+        "source": "britfone",
+        "recordId": "11180",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_principal",
+        "source": "britfone",
+        "recordId": "11182",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_print",
+        "source": "britfone",
+        "recordId": "11186",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_printer",
+        "source": "britfone",
+        "recordId": "11189",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_private",
+        "source": "britfone",
+        "recordId": "11207",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_probably",
+        "source": "britfone",
+        "recordId": "11224",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_problem",
+        "source": "britfone",
+        "recordId": "11226",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_produce",
+        "source": "britfone",
+        "recordId": "11244",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_product",
+        "source": "britfone",
+        "recordId": "11251",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_production",
+        "source": "britfone",
+        "recordId": "11252",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_professional",
+        "source": "britfone",
+        "recordId": "11259",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_programme",
+        "source": "britfone",
+        "recordId": "11273",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_promise",
+        "source": "britfone",
+        "recordId": "11297",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_pronounce",
+        "source": "britfone",
+        "recordId": "11316",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_pronunciation",
+        "source": "britfone",
+        "recordId": "11318",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_proper",
+        "source": "britfone",
+        "recordId": "11327",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_provide",
+        "source": "britfone",
+        "recordId": "11377",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_psychologist",
+        "source": "britfone",
+        "recordId": "11408",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_public",
+        "source": "britfone",
+        "recordId": "11413",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_publish",
+        "source": "britfone",
+        "recordId": "11418",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_pull",
+        "source": "britfone",
+        "recordId": "11430",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_purple",
+        "source": "britfone",
+        "recordId": "11463",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_purpose",
+        "source": "britfone",
+        "recordId": "11464",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_pursue",
+        "source": "britfone",
+        "recordId": "11470",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_push",
+        "source": "britfone",
+        "recordId": "11475",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_put",
+        "source": "britfone",
+        "recordId": "11481",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_quality",
+        "source": "britfone",
+        "recordId": "11509",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_quarter",
+        "source": "britfone",
+        "recordId": "11518",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_queen",
+        "source": "britfone",
+        "recordId": "11527",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_question",
+        "source": "britfone",
+        "recordId": "11537",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_quick",
+        "source": "britfone",
+        "recordId": "11542",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_quickly",
+        "source": "britfone",
+        "recordId": "11544",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_quiet",
+        "source": "britfone",
+        "recordId": "11546",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_quit",
+        "source": "britfone",
+        "recordId": "11555",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_quite",
+        "source": "britfone",
+        "recordId": "11556",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_quiz",
+        "source": "britfone",
+        "recordId": "11557",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_rabbit",
+        "source": "britfone",
+        "recordId": "11568",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_racket",
+        "source": "britfone",
+        "recordId": "11580",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_radio",
+        "source": "britfone",
+        "recordId": "11589",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_rain",
+        "source": "britfone",
+        "recordId": "11604",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_rainy",
+        "source": "britfone",
+        "recordId": "11608",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_raise",
+        "source": "britfone",
+        "recordId": "11609",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_range",
+        "source": "britfone",
+        "recordId": "11631",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_rap",
+        "source": "britfone",
+        "recordId": "11642",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_rat",
+        "source": "britfone",
+        "recordId": "11655",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_rate",
+        "source": "britfone",
+        "recordId": "11656",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_rather",
+        "source": "britfone",
+        "recordId": "11659",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_rating",
+        "source": "britfone",
+        "recordId": "11660",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_ray",
+        "source": "britfone",
+        "recordId": "11673",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_reach",
+        "source": "britfone",
+        "recordId": "11682",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_read",
+        "source": "britfone",
+        "recordId": "11690",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_reader",
+        "source": "britfone",
+        "recordId": "11692",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_reading",
+        "source": "britfone",
+        "recordId": "11695",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_ready",
+        "source": "britfone",
+        "recordId": "11699",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_real",
+        "source": "britfone",
+        "recordId": "11700",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_realise",
+        "source": "britfone",
+        "recordId": "11701",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_really",
+        "source": "britfone",
+        "recordId": "11709",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_reason",
+        "source": "britfone",
+        "recordId": "11719",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_receipt",
+        "source": "britfone",
+        "recordId": "11746",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_receive",
+        "source": "britfone",
+        "recordId": "11747",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_recent",
+        "source": "britfone",
+        "recordId": "11753",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_recently",
+        "source": "britfone",
+        "recordId": "11754",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_record",
+        "source": "britfone",
+        "recordId": "11785",
+        "variant": 2
+      },
+      {
+        "entryId": "ent_red",
+        "source": "britfone",
+        "recordId": "11805",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_refer",
+        "source": "britfone",
+        "recordId": "11825",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_reflect",
+        "source": "britfone",
+        "recordId": "11849",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_refrigerator",
+        "source": "britfone",
+        "recordId": "11860",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_regret",
+        "source": "britfone",
+        "recordId": "11893",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_regular",
+        "source": "britfone",
+        "recordId": "11894",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_regularly",
+        "source": "britfone",
+        "recordId": "11895",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_relax",
+        "source": "britfone",
+        "recordId": "11922",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_relaxed",
+        "source": "britfone",
+        "recordId": "11924",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_release",
+        "source": "britfone",
+        "recordId": "11927",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_remain",
+        "source": "britfone",
+        "recordId": "11949",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_remember",
+        "source": "britfone",
+        "recordId": "11961",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_remind",
+        "source": "britfone",
+        "recordId": "11966",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_remote",
+        "source": "britfone",
+        "recordId": "11975",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_rent",
+        "source": "britfone",
+        "recordId": "11995",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_repair",
+        "source": "britfone",
+        "recordId": "12000",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_repeat",
+        "source": "britfone",
+        "recordId": "12005",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_replace",
+        "source": "britfone",
+        "recordId": "12011",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_reply",
+        "source": "britfone",
+        "recordId": "12021",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_report",
+        "source": "britfone",
+        "recordId": "12023",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_reporter",
+        "source": "britfone",
+        "recordId": "12026",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_represent",
+        "source": "britfone",
+        "recordId": "12031",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_request",
+        "source": "britfone",
+        "recordId": "12052",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_research",
+        "source": "britfone",
+        "recordId": "12063",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_response",
+        "source": "britfone",
+        "recordId": "12121",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_restaurant",
+        "source": "britfone",
+        "recordId": "12127",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_result",
+        "source": "britfone",
+        "recordId": "12143",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_retire",
+        "source": "britfone",
+        "recordId": "12159",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_retired",
+        "source": "britfone",
+        "recordId": "12160",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_return",
+        "source": "britfone",
+        "recordId": "12169",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_reveal",
+        "source": "britfone",
+        "recordId": "12176",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_review",
+        "source": "britfone",
+        "recordId": "12189",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_rhythm",
+        "source": "britfone",
+        "recordId": "12216",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_ribbon",
+        "source": "britfone",
+        "recordId": "12219",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_rice",
+        "source": "britfone",
+        "recordId": "12221",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_rich",
+        "source": "britfone",
+        "recordId": "12222",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_ride",
+        "source": "britfone",
+        "recordId": "12233",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_right",
+        "source": "britfone",
+        "recordId": "12246",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_ring",
+        "source": "britfone",
+        "recordId": "12253",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_river",
+        "source": "britfone",
+        "recordId": "12278",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_road",
+        "source": "britfone",
+        "recordId": "12284",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_roast",
+        "source": "britfone",
+        "recordId": "12289",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_robbery",
+        "source": "britfone",
+        "recordId": "12292",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_rock",
+        "source": "britfone",
+        "recordId": "12302",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_role",
+        "source": "britfone",
+        "recordId": "12312",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_roll",
+        "source": "britfone",
+        "recordId": "12314",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_roof",
+        "source": "britfone",
+        "recordId": "12333",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_room",
+        "source": "britfone",
+        "recordId": "12338",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_root",
+        "source": "britfone",
+        "recordId": "12343",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_rope",
+        "source": "britfone",
+        "recordId": "12345",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_rose",
+        "source": "britfone",
+        "recordId": "12346",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_roughly",
+        "source": "britfone",
+        "recordId": "12363",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_round",
+        "source": "britfone",
+        "recordId": "12365",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_roundabout",
+        "source": "britfone",
+        "recordId": "12366",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_row",
+        "source": "britfone",
+        "recordId": "12383",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_rude",
+        "source": "britfone",
+        "recordId": "12397",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_rugby",
+        "source": "britfone",
+        "recordId": "12402",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_ruin",
+        "source": "britfone",
+        "recordId": "12405",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_rule",
+        "source": "britfone",
+        "recordId": "12408",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_ruler",
+        "source": "britfone",
+        "recordId": "12410",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_run",
+        "source": "britfone",
+        "recordId": "12421",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_runner",
+        "source": "britfone",
+        "recordId": "12423",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_running",
+        "source": "britfone",
+        "recordId": "12425",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_rush",
+        "source": "britfone",
+        "recordId": "12431",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_sad",
+        "source": "britfone",
+        "recordId": "12452",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_safe",
+        "source": "britfone",
+        "recordId": "12458",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_sailing",
+        "source": "britfone",
+        "recordId": "12467",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_sailor",
+        "source": "britfone",
+        "recordId": "12468",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_salad",
+        "source": "britfone",
+        "recordId": "12474",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_sale",
+        "source": "britfone",
+        "recordId": "12477",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_salt",
+        "source": "britfone",
+        "recordId": "12485",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_same",
+        "source": "britfone",
+        "recordId": "12495",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_sample",
+        "source": "britfone",
+        "recordId": "12498",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_sandwich",
+        "source": "britfone",
+        "recordId": "12513",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_satisfy",
+        "source": "britfone",
+        "recordId": "12542",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_saturday",
+        "source": "britfone",
+        "recordId": "12543",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_sauce",
+        "source": "britfone",
+        "recordId": "12548",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_sausage",
+        "source": "britfone",
+        "recordId": "12554",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_save",
+        "source": "britfone",
+        "recordId": "12558",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_saw",
+        "source": "britfone",
+        "recordId": "12564",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_say",
+        "source": "britfone",
+        "recordId": "12567",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_scale",
+        "source": "britfone",
+        "recordId": "12573",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_scarf",
+        "source": "britfone",
+        "recordId": "12590",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_scene",
+        "source": "britfone",
+        "recordId": "12595",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_scenery",
+        "source": "britfone",
+        "recordId": "12596",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_schedule",
+        "source": "britfone",
+        "recordId": "12601",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_school",
+        "source": "britfone",
+        "recordId": "12617",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_science",
+        "source": "britfone",
+        "recordId": "12619",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_scientific",
+        "source": "britfone",
+        "recordId": "12621",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_scientist",
+        "source": "britfone",
+        "recordId": "12622",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_scissors",
+        "source": "britfone",
+        "recordId": "12624",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_scream",
+        "source": "britfone",
+        "recordId": "12654",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_screen",
+        "source": "britfone",
+        "recordId": "12659",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_script",
+        "source": "britfone",
+        "recordId": "12671",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_sea",
+        "source": "britfone",
+        "recordId": "12686",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_seafood",
+        "source": "britfone",
+        "recordId": "12687",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_search",
+        "source": "britfone",
+        "recordId": "12694",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_seat",
+        "source": "britfone",
+        "recordId": "12702",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_second",
+        "source": "britfone",
+        "recordId": "12708",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_secret",
+        "source": "britfone",
+        "recordId": "12715",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_secretary",
+        "source": "britfone",
+        "recordId": "12718",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_section",
+        "source": "britfone",
+        "recordId": "12723",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_see",
+        "source": "britfone",
+        "recordId": "12734",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_seed",
+        "source": "britfone",
+        "recordId": "12735",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_seek",
+        "source": "britfone",
+        "recordId": "12739",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_seem",
+        "source": "britfone",
+        "recordId": "12744",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_self",
+        "source": "britfone",
+        "recordId": "12767",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_sell",
+        "source": "britfone",
+        "recordId": "12769",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_semester",
+        "source": "britfone",
+        "recordId": "12777",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_send",
+        "source": "britfone",
+        "recordId": "12786",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_senior",
+        "source": "britfone",
+        "recordId": "12791",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_sense",
+        "source": "britfone",
+        "recordId": "12794",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_sentence",
+        "source": "britfone",
+        "recordId": "12805",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_separate",
+        "source": "britfone",
+        "recordId": "12811",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_september",
+        "source": "britfone",
+        "recordId": "12818",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_seriously",
+        "source": "britfone",
+        "recordId": "12830",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_serve",
+        "source": "britfone",
+        "recordId": "12835",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_set",
+        "source": "britfone",
+        "recordId": "12845",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_seven",
+        "source": "britfone",
+        "recordId": "12854",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_seventeen",
+        "source": "britfone",
+        "recordId": "12856",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_seventy",
+        "source": "britfone",
+        "recordId": "12861",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_several",
+        "source": "britfone",
+        "recordId": "12863",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_shadow",
+        "source": "britfone",
+        "recordId": "12883",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_shake",
+        "source": "britfone",
+        "recordId": "12889",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_shall",
+        "source": "britfone",
+        "recordId": "12895",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_shampoo",
+        "source": "britfone",
+        "recordId": "12900",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_shape",
+        "source": "britfone",
+        "recordId": "12903",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_share",
+        "source": "britfone",
+        "recordId": "12907",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_she",
+        "source": "britfone",
+        "recordId": "12929",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_sheep",
+        "source": "britfone",
+        "recordId": "12936",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_shelf",
+        "source": "britfone",
+        "recordId": "12943",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_ship",
+        "source": "britfone",
+        "recordId": "12963",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_shirt",
+        "source": "britfone",
+        "recordId": "12972",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_shock",
+        "source": "britfone",
+        "recordId": "12979",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_shoe",
+        "source": "britfone",
+        "recordId": "12983",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_shoot",
+        "source": "britfone",
+        "recordId": "12989",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_shop",
+        "source": "britfone",
+        "recordId": "12991",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_shopping",
+        "source": "britfone",
+        "recordId": "12994",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_short",
+        "source": "britfone",
+        "recordId": "12998",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_shorts",
+        "source": "britfone",
+        "recordId": "13005",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_shot",
+        "source": "britfone",
+        "recordId": "13006",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_should",
+        "source": "britfone",
+        "recordId": "13008",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_shoulder",
+        "source": "britfone",
+        "recordId": "13009",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_shout",
+        "source": "britfone",
+        "recordId": "13012",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_show",
+        "source": "britfone",
+        "recordId": "13018",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_shower",
+        "source": "britfone",
+        "recordId": "13021",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_shut",
+        "source": "britfone",
+        "recordId": "13044",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_shy",
+        "source": "britfone",
+        "recordId": "13047",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_sick",
+        "source": "britfone",
+        "recordId": "13049",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_side",
+        "source": "britfone",
+        "recordId": "13052",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_sight",
+        "source": "britfone",
+        "recordId": "13064",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_sign",
+        "source": "britfone",
+        "recordId": "13067",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_significant",
+        "source": "britfone",
+        "recordId": "13074",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_silence",
+        "source": "britfone",
+        "recordId": "13079",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_silver",
+        "source": "britfone",
+        "recordId": "13089",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_similar",
+        "source": "britfone",
+        "recordId": "13091",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_simple",
+        "source": "britfone",
+        "recordId": "13096",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_simply",
+        "source": "britfone",
+        "recordId": "13102",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_since",
+        "source": "britfone",
+        "recordId": "13112",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_sing",
+        "source": "britfone",
+        "recordId": "13116",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_singer",
+        "source": "britfone",
+        "recordId": "13119",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_singing",
+        "source": "britfone",
+        "recordId": "13120",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_single",
+        "source": "britfone",
+        "recordId": "13121",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_singular",
+        "source": "britfone",
+        "recordId": "13124",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_sink",
+        "source": "britfone",
+        "recordId": "13125",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_sir",
+        "source": "britfone",
+        "recordId": "13131",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_sister",
+        "source": "britfone",
+        "recordId": "13136",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_sit",
+        "source": "britfone",
+        "recordId": "13138",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_site",
+        "source": "britfone",
+        "recordId": "13139",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_situation",
+        "source": "britfone",
+        "recordId": "13145",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_six",
+        "source": "britfone",
+        "recordId": "13147",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_sixteen",
+        "source": "britfone",
+        "recordId": "13150",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_sixty",
+        "source": "britfone",
+        "recordId": "13156",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_size",
+        "source": "britfone",
+        "recordId": "13157",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_skate",
+        "source": "britfone",
+        "recordId": "13160",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_skating",
+        "source": "britfone",
+        "recordId": "13161",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_ski",
+        "source": "britfone",
+        "recordId": "13165",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_skiing",
+        "source": "britfone",
+        "recordId": "13167",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_skill",
+        "source": "britfone",
+        "recordId": "13168",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_skirt",
+        "source": "britfone",
+        "recordId": "13178",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_sky",
+        "source": "britfone",
+        "recordId": "13184",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_slave",
+        "source": "britfone",
+        "recordId": "13197",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_sleep",
+        "source": "britfone",
+        "recordId": "13205",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_sleepy",
+        "source": "britfone",
+        "recordId": "13208",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_slice",
+        "source": "britfone",
+        "recordId": "13217",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_slide",
+        "source": "britfone",
+        "recordId": "13221",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_slow",
+        "source": "britfone",
+        "recordId": "13251",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_slowly",
+        "source": "britfone",
+        "recordId": "13252",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_small",
+        "source": "britfone",
+        "recordId": "13266",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_smart",
+        "source": "britfone",
+        "recordId": "13269",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_smell",
+        "source": "britfone",
+        "recordId": "13274",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_smile",
+        "source": "britfone",
+        "recordId": "13279",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_smith",
+        "source": "britfone",
+        "recordId": "13285",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_smoke",
+        "source": "britfone",
+        "recordId": "13289",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_smoking",
+        "source": "britfone",
+        "recordId": "13291",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_smooth",
+        "source": "britfone",
+        "recordId": "13293",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_snack",
+        "source": "britfone",
+        "recordId": "13299",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_snake",
+        "source": "britfone",
+        "recordId": "13302",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_snow",
+        "source": "britfone",
+        "recordId": "13326",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_snowy",
+        "source": "britfone",
+        "recordId": "13330",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_so",
+        "source": "britfone",
+        "recordId": "13336",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_soap",
+        "source": "britfone",
+        "recordId": "13340",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_soccer",
+        "source": "britfone",
+        "recordId": "13346",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_social",
+        "source": "britfone",
+        "recordId": "13347",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_society",
+        "source": "britfone",
+        "recordId": "13354",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_sock",
+        "source": "britfone",
+        "recordId": "13357",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_soda",
+        "source": "britfone",
+        "recordId": "13361",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_sofa",
+        "source": "britfone",
+        "recordId": "13363",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_soft",
+        "source": "britfone",
+        "recordId": "13365",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_software",
+        "source": "britfone",
+        "recordId": "13369",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_soldier",
+        "source": "britfone",
+        "recordId": "13377",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_solution",
+        "source": "britfone",
+        "recordId": "13387",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_solve",
+        "source": "britfone",
+        "recordId": "13389",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_some",
+        "source": "britfone",
+        "recordId": "13395",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_somebody",
+        "source": "britfone",
+        "recordId": "13396",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_someone",
+        "source": "britfone",
+        "recordId": "13400",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_something",
+        "source": "britfone",
+        "recordId": "13404",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_somewhere",
+        "source": "britfone",
+        "recordId": "13409",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_son",
+        "source": "britfone",
+        "recordId": "13410",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_song",
+        "source": "britfone",
+        "recordId": "13412",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_soon",
+        "source": "britfone",
+        "recordId": "13417",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_sorry",
+        "source": "britfone",
+        "recordId": "13426",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_sound",
+        "source": "britfone",
+        "recordId": "13434",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_soup",
+        "source": "britfone",
+        "recordId": "13438",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_source",
+        "source": "britfone",
+        "recordId": "13440",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_south",
+        "source": "britfone",
+        "recordId": "13442",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_space",
+        "source": "britfone",
+        "recordId": "13462",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_spaghetti",
+        "source": "britfone",
+        "recordId": "13466",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_speak",
+        "source": "britfone",
+        "recordId": "13484",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_speaker",
+        "source": "britfone",
+        "recordId": "13485",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_special",
+        "source": "britfone",
+        "recordId": "13492",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_specific",
+        "source": "britfone",
+        "recordId": "13507",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_speech",
+        "source": "britfone",
+        "recordId": "13527",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_speed",
+        "source": "britfone",
+        "recordId": "13529",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_spell",
+        "source": "britfone",
+        "recordId": "13532",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_spend",
+        "source": "britfone",
+        "recordId": "13539",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_spill",
+        "source": "britfone",
+        "recordId": "13551",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_split",
+        "source": "britfone",
+        "recordId": "13571",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_spoon",
+        "source": "britfone",
+        "recordId": "13589",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_sport",
+        "source": "britfone",
+        "recordId": "13592",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_spot",
+        "source": "britfone",
+        "recordId": "13595",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_spread",
+        "source": "britfone",
+        "recordId": "13603",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_spring",
+        "source": "britfone",
+        "recordId": "13607",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_spy",
+        "source": "britfone",
+        "recordId": "13621",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_square",
+        "source": "britfone",
+        "recordId": "13627",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_stadium",
+        "source": "britfone",
+        "recordId": "13649",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_staff",
+        "source": "britfone",
+        "recordId": "13650",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_stage",
+        "source": "britfone",
+        "recordId": "13655",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_stair",
+        "source": "britfone",
+        "recordId": "13659",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_stamp",
+        "source": "britfone",
+        "recordId": "13668",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_stand",
+        "source": "britfone",
+        "recordId": "13671",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_star",
+        "source": "britfone",
+        "recordId": "13684",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_start",
+        "source": "britfone",
+        "recordId": "13691",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_state",
+        "source": "britfone",
+        "recordId": "13702",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_statement",
+        "source": "britfone",
+        "recordId": "13704",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_station",
+        "source": "britfone",
+        "recordId": "13710",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_statue",
+        "source": "britfone",
+        "recordId": "13717",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_stay",
+        "source": "britfone",
+        "recordId": "13727",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_steak",
+        "source": "britfone",
+        "recordId": "13733",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_steal",
+        "source": "britfone",
+        "recordId": "13734",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_step",
+        "source": "britfone",
+        "recordId": "13744",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_still",
+        "source": "britfone",
+        "recordId": "13773",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_stomach",
+        "source": "britfone",
+        "recordId": "13798",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_stone",
+        "source": "britfone",
+        "recordId": "13800",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_stop",
+        "source": "britfone",
+        "recordId": "13806",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_store",
+        "source": "britfone",
+        "recordId": "13811",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_storm",
+        "source": "britfone",
+        "recordId": "13816",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_story",
+        "source": "britfone",
+        "recordId": "13818",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_stove",
+        "source": "britfone",
+        "recordId": "13820",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_straight",
+        "source": "britfone",
+        "recordId": "13823",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_strange",
+        "source": "britfone",
+        "recordId": "13829",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_stranger",
+        "source": "britfone",
+        "recordId": "13831",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_strategy",
+        "source": "britfone",
+        "recordId": "13837",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_street",
+        "source": "britfone",
+        "recordId": "13848",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_strength",
+        "source": "britfone",
+        "recordId": "13850",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_strict",
+        "source": "britfone",
+        "recordId": "13865",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_strike",
+        "source": "britfone",
+        "recordId": "13870",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_string",
+        "source": "britfone",
+        "recordId": "13874",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_strong",
+        "source": "britfone",
+        "recordId": "13886",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_strongly",
+        "source": "britfone",
+        "recordId": "13889",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_structure",
+        "source": "britfone",
+        "recordId": "13893",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_student",
+        "source": "britfone",
+        "recordId": "13907",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_study",
+        "source": "britfone",
+        "recordId": "13913",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_stuff",
+        "source": "britfone",
+        "recordId": "13915",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_style",
+        "source": "britfone",
+        "recordId": "13926",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_subject",
+        "source": "britfone",
+        "recordId": "13936",
+        "variant": 2
+      },
+      {
+        "entryId": "ent_subway",
+        "source": "britfone",
+        "recordId": "13973",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_succeed",
+        "source": "britfone",
+        "recordId": "13974",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_success",
+        "source": "britfone",
+        "recordId": "13976",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_successful",
+        "source": "britfone",
+        "recordId": "13978",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_successfully",
+        "source": "britfone",
+        "recordId": "13979",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_such",
+        "source": "britfone",
+        "recordId": "13985",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_sudden",
+        "source": "britfone",
+        "recordId": "13991",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_sugar",
+        "source": "britfone",
+        "recordId": "14004",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_suggest",
+        "source": "britfone",
+        "recordId": "14005",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_suggestion",
+        "source": "britfone",
+        "recordId": "14008",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_suit",
+        "source": "britfone",
+        "recordId": "14012",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_suitable",
+        "source": "britfone",
+        "recordId": "14013",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_suitcase",
+        "source": "britfone",
+        "recordId": "14014",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_sum",
+        "source": "britfone",
+        "recordId": "14024",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_summary",
+        "source": "britfone",
+        "recordId": "14027",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_summer",
+        "source": "britfone",
+        "recordId": "14028",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_sun",
+        "source": "britfone",
+        "recordId": "14032",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_sunday",
+        "source": "britfone",
+        "recordId": "14034",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_sunglasses",
+        "source": "britfone",
+        "recordId": "14040",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_sunny",
+        "source": "britfone",
+        "recordId": "14043",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_sunshine",
+        "source": "britfone",
+        "recordId": "14046",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_super",
+        "source": "britfone",
+        "recordId": "14047",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_supermarket",
+        "source": "britfone",
+        "recordId": "14055",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_supper",
+        "source": "britfone",
+        "recordId": "14062",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_support",
+        "source": "britfone",
+        "recordId": "14073",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_sure",
+        "source": "britfone",
+        "recordId": "14087",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_surf",
+        "source": "britfone",
+        "recordId": "14089",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_surfing",
+        "source": "britfone",
+        "recordId": "14092",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_surname",
+        "source": "britfone",
+        "recordId": "14101",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_surprise",
+        "source": "britfone",
+        "recordId": "14103",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_surprised",
+        "source": "britfone",
+        "recordId": "14104",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_surprising",
+        "source": "britfone",
+        "recordId": "14106",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_survey",
+        "source": "britfone",
+        "recordId": "14116",
+        "variant": 2
+      },
+      {
+        "entryId": "ent_survive",
+        "source": "britfone",
+        "recordId": "14122",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_swallow",
+        "source": "britfone",
+        "recordId": "14152",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_sweet",
+        "source": "britfone",
+        "recordId": "14174",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_sweetheart",
+        "source": "britfone",
+        "recordId": "14175",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_swim",
+        "source": "britfone",
+        "recordId": "14185",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_swimming",
+        "source": "britfone",
+        "recordId": "14186",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_symbol",
+        "source": "britfone",
+        "recordId": "14214",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_system",
+        "source": "britfone",
+        "recordId": "14244",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_t-shirt",
+        "source": "britfone",
+        "recordId": "14248",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_table",
+        "source": "britfone",
+        "recordId": "14252",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_take",
+        "source": "britfone",
+        "recordId": "14273",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_talent",
+        "source": "britfone",
+        "recordId": "14281",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_talk",
+        "source": "britfone",
+        "recordId": "14285",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_tall",
+        "source": "britfone",
+        "recordId": "14289",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_tap",
+        "source": "britfone",
+        "recordId": "14303",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_tape",
+        "source": "britfone",
+        "recordId": "14304",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_target",
+        "source": "britfone",
+        "recordId": "14310",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_task",
+        "source": "britfone",
+        "recordId": "14317",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_taxi",
+        "source": "britfone",
+        "recordId": "14332",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_tea",
+        "source": "britfone",
+        "recordId": "14335",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_teach",
+        "source": "britfone",
+        "recordId": "14336",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_teacher",
+        "source": "britfone",
+        "recordId": "14337",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_team",
+        "source": "britfone",
+        "recordId": "14343",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_tear",
+        "source": "britfone",
+        "recordId": "14346",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_technology",
+        "source": "britfone",
+        "recordId": "14363",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_teenager",
+        "source": "britfone",
+        "recordId": "14371",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_telephone",
+        "source": "britfone",
+        "recordId": "14382",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_television",
+        "source": "britfone",
+        "recordId": "14386",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_tell",
+        "source": "britfone",
+        "recordId": "14390",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_temperature",
+        "source": "britfone",
+        "recordId": "14396",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_temple",
+        "source": "britfone",
+        "recordId": "14404",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_ten",
+        "source": "britfone",
+        "recordId": "14414",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_tennis",
+        "source": "britfone",
+        "recordId": "14426",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_terrible",
+        "source": "britfone",
+        "recordId": "14449",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_terrorist",
+        "source": "britfone",
+        "recordId": "14459",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_test",
+        "source": "britfone",
+        "recordId": "14464",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_text",
+        "source": "britfone",
+        "recordId": "14478",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_textbook",
+        "source": "britfone",
+        "recordId": "14479",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_than",
+        "source": "britfone",
+        "recordId": "14488",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_thank",
+        "source": "britfone",
+        "recordId": "14490",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_thanks",
+        "source": "britfone",
+        "recordId": "14491",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_that",
+        "source": "britfone",
+        "recordId": "14495",
+        "variant": 2
+      },
+      {
+        "entryId": "ent_the",
+        "source": "britfone",
+        "recordId": "14498",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_theatre",
+        "source": "britfone",
+        "recordId": "14503",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_their",
+        "source": "britfone",
+        "recordId": "14507",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_theirs",
+        "source": "britfone",
+        "recordId": "14508",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_them",
+        "source": "britfone",
+        "recordId": "14509",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_themselves",
+        "source": "britfone",
+        "recordId": "14513",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_then",
+        "source": "britfone",
+        "recordId": "14515",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_there",
+        "source": "britfone",
+        "recordId": "14525",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_therefore",
+        "source": "britfone",
+        "recordId": "14528",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_these",
+        "source": "britfone",
+        "recordId": "14536",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_they",
+        "source": "britfone",
+        "recordId": "14540",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_thick",
+        "source": "britfone",
+        "recordId": "14541",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_thief",
+        "source": "britfone",
+        "recordId": "14544",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_thin",
+        "source": "britfone",
+        "recordId": "14547",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_thing",
+        "source": "britfone",
+        "recordId": "14548",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_think",
+        "source": "britfone",
+        "recordId": "14551",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_third",
+        "source": "britfone",
+        "recordId": "14556",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_thirsty",
+        "source": "britfone",
+        "recordId": "14560",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_thirteen",
+        "source": "britfone",
+        "recordId": "14561",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_thirty",
+        "source": "britfone",
+        "recordId": "14566",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_this",
+        "source": "britfone",
+        "recordId": "14567",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_those",
+        "source": "britfone",
+        "recordId": "14579",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_though",
+        "source": "britfone",
+        "recordId": "14581",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_thought",
+        "source": "britfone",
+        "recordId": "14582",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_thousand",
+        "source": "britfone",
+        "recordId": "14584",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_three",
+        "source": "britfone",
+        "recordId": "14596",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_through",
+        "source": "britfone",
+        "recordId": "14609",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_throw",
+        "source": "britfone",
+        "recordId": "14611",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_thursday",
+        "source": "britfone",
+        "recordId": "14626",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_ticket",
+        "source": "britfone",
+        "recordId": "14636",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_tidy",
+        "source": "britfone",
+        "recordId": "14641",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_tie",
+        "source": "britfone",
+        "recordId": "14642",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_tiger",
+        "source": "britfone",
+        "recordId": "14647",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_tight",
+        "source": "britfone",
+        "recordId": "14649",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_tights",
+        "source": "britfone",
+        "recordId": "14652",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_till",
+        "source": "britfone",
+        "recordId": "14657",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_time",
+        "source": "britfone",
+        "recordId": "14661",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_timetable",
+        "source": "britfone",
+        "recordId": "14666",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_tip",
+        "source": "britfone",
+        "recordId": "14677",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_tired",
+        "source": "britfone",
+        "recordId": "14682",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_title",
+        "source": "britfone",
+        "recordId": "14693",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_to",
+        "source": "britfone",
+        "recordId": "14697",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_toast",
+        "source": "britfone",
+        "recordId": "14701",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_today",
+        "source": "britfone",
+        "recordId": "14706",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_toe",
+        "source": "britfone",
+        "recordId": "14710",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_together",
+        "source": "britfone",
+        "recordId": "14715",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_toilet",
+        "source": "britfone",
+        "recordId": "14718",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_tomato",
+        "source": "britfone",
+        "recordId": "14728",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_tomorrow",
+        "source": "britfone",
+        "recordId": "14733",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_tone",
+        "source": "britfone",
+        "recordId": "14735",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_tonight",
+        "source": "britfone",
+        "recordId": "14742",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_too",
+        "source": "britfone",
+        "recordId": "14747",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_tool",
+        "source": "britfone",
+        "recordId": "14749",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_tooth",
+        "source": "britfone",
+        "recordId": "14755",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_top",
+        "source": "britfone",
+        "recordId": "14756",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_topic",
+        "source": "britfone",
+        "recordId": "14757",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_touch",
+        "source": "britfone",
+        "recordId": "14785",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_tour",
+        "source": "britfone",
+        "recordId": "14789",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_tourist",
+        "source": "britfone",
+        "recordId": "14792",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_towards",
+        "source": "britfone",
+        "recordId": "14802",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_towel",
+        "source": "britfone",
+        "recordId": "14804",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_tower",
+        "source": "britfone",
+        "recordId": "14806",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_town",
+        "source": "britfone",
+        "recordId": "14808",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_toy",
+        "source": "britfone",
+        "recordId": "14813",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_track",
+        "source": "britfone",
+        "recordId": "14818",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_trade",
+        "source": "britfone",
+        "recordId": "14828",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_tradition",
+        "source": "britfone",
+        "recordId": "14836",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_traditional",
+        "source": "britfone",
+        "recordId": "14837",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_traffic",
+        "source": "britfone",
+        "recordId": "14841",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_train",
+        "source": "britfone",
+        "recordId": "14848",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_training",
+        "source": "britfone",
+        "recordId": "14853",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_tram",
+        "source": "britfone",
+        "recordId": "14858",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_trap",
+        "source": "britfone",
+        "recordId": "14906",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_travel",
+        "source": "britfone",
+        "recordId": "14910",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_traveller",
+        "source": "britfone",
+        "recordId": "14915",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_treasure",
+        "source": "britfone",
+        "recordId": "14926",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_tree",
+        "source": "britfone",
+        "recordId": "14936",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_trip",
+        "source": "britfone",
+        "recordId": "14973",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_trouble",
+        "source": "britfone",
+        "recordId": "14993",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_trousers",
+        "source": "britfone",
+        "recordId": "14996",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_truck",
+        "source": "britfone",
+        "recordId": "15000",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_true",
+        "source": "britfone",
+        "recordId": "15002",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_truly",
+        "source": "britfone",
+        "recordId": "15003",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_trust",
+        "source": "britfone",
+        "recordId": "15007",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_truth",
+        "source": "britfone",
+        "recordId": "15012",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_try",
+        "source": "britfone",
+        "recordId": "15013",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_tube",
+        "source": "britfone",
+        "recordId": "15021",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_tuesday",
+        "source": "britfone",
+        "recordId": "15027",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_tune",
+        "source": "britfone",
+        "recordId": "15040",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_turkey",
+        "source": "britfone",
+        "recordId": "15054",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_turn",
+        "source": "britfone",
+        "recordId": "15056",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_twelve",
+        "source": "britfone",
+        "recordId": "15079",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_twenty",
+        "source": "britfone",
+        "recordId": "15082",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_twice",
+        "source": "britfone",
+        "recordId": "15084",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_two",
+        "source": "britfone",
+        "recordId": "15096",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_type",
+        "source": "britfone",
+        "recordId": "15100",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_ugly",
+        "source": "britfone",
+        "recordId": "15115",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_umbrella",
+        "source": "britfone",
+        "recordId": "15125",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_uncertain",
+        "source": "britfone",
+        "recordId": "15135",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_uncle",
+        "source": "britfone",
+        "recordId": "15138",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_uncomfortable",
+        "source": "britfone",
+        "recordId": "15140",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_under",
+        "source": "britfone",
+        "recordId": "15144",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_underline",
+        "source": "britfone",
+        "recordId": "15150",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_understand",
+        "source": "britfone",
+        "recordId": "15155",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_unfair",
+        "source": "britfone",
+        "recordId": "15177",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_unfortunately",
+        "source": "britfone",
+        "recordId": "15182",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_unhappy",
+        "source": "britfone",
+        "recordId": "15183",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_uniform",
+        "source": "britfone",
+        "recordId": "15186",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_unit",
+        "source": "britfone",
+        "recordId": "15194",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_university",
+        "source": "britfone",
+        "recordId": "15202",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_unknown",
+        "source": "britfone",
+        "recordId": "15204",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_unlike",
+        "source": "britfone",
+        "recordId": "15209",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_unnecessary",
+        "source": "britfone",
+        "recordId": "15215",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_until",
+        "source": "britfone",
+        "recordId": "15230",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_unusual",
+        "source": "britfone",
+        "recordId": "15237",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_up",
+        "source": "britfone",
+        "recordId": "15243",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_upon",
+        "source": "britfone",
+        "recordId": "15260",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_upset",
+        "source": "britfone",
+        "recordId": "15264",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_upstairs",
+        "source": "britfone",
+        "recordId": "15268",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_us",
+        "source": "britfone",
+        "recordId": "15284",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_use",
+        "source": "britfone",
+        "recordId": "15287",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_used",
+        "source": "britfone",
+        "recordId": "15289",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_useful",
+        "source": "britfone",
+        "recordId": "15290",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_usual",
+        "source": "britfone",
+        "recordId": "15299",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_usually",
+        "source": "britfone",
+        "recordId": "15300",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_vacation",
+        "source": "britfone",
+        "recordId": "15319",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_valley",
+        "source": "britfone",
+        "recordId": "15340",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_value",
+        "source": "britfone",
+        "recordId": "15344",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_vase",
+        "source": "britfone",
+        "recordId": "15372",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_vegetable",
+        "source": "britfone",
+        "recordId": "15387",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_verb",
+        "source": "britfone",
+        "recordId": "15412",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_very",
+        "source": "britfone",
+        "recordId": "15433",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_video",
+        "source": "britfone",
+        "recordId": "15467",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_view",
+        "source": "britfone",
+        "recordId": "15475",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_village",
+        "source": "britfone",
+        "recordId": "15491",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_violent",
+        "source": "britfone",
+        "recordId": "15506",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_violin",
+        "source": "britfone",
+        "recordId": "15510",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_visit",
+        "source": "britfone",
+        "recordId": "15524",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_visitor",
+        "source": "britfone",
+        "recordId": "15527",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_vocabulary",
+        "source": "britfone",
+        "recordId": "15542",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_voice",
+        "source": "britfone",
+        "recordId": "15549",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_volleyball",
+        "source": "britfone",
+        "recordId": "15556",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_vote",
+        "source": "britfone",
+        "recordId": "15568",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_wait",
+        "source": "britfone",
+        "recordId": "15603",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_waiter",
+        "source": "britfone",
+        "recordId": "15605",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_wake",
+        "source": "britfone",
+        "recordId": "15609",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_walk",
+        "source": "britfone",
+        "recordId": "15615",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_walking",
+        "source": "britfone",
+        "recordId": "15618",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_wall",
+        "source": "britfone",
+        "recordId": "15622",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_wallet",
+        "source": "britfone",
+        "recordId": "15624",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_want",
+        "source": "britfone",
+        "recordId": "15645",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_war",
+        "source": "britfone",
+        "recordId": "15649",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_warm",
+        "source": "britfone",
+        "recordId": "15658",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_wash",
+        "source": "britfone",
+        "recordId": "15684",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_watch",
+        "source": "britfone",
+        "recordId": "15694",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_water",
+        "source": "britfone",
+        "recordId": "15698",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_wave",
+        "source": "britfone",
+        "recordId": "15708",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_way",
+        "source": "britfone",
+        "recordId": "15717",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_we",
+        "source": "britfone",
+        "recordId": "15720",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_weak",
+        "source": "britfone",
+        "recordId": "15721",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_wealth",
+        "source": "britfone",
+        "recordId": "15726",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_wear",
+        "source": "britfone",
+        "recordId": "15731",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_weather",
+        "source": "britfone",
+        "recordId": "15736",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_web",
+        "source": "britfone",
+        "recordId": "15739",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_website",
+        "source": "britfone",
+        "recordId": "15746",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_wedding",
+        "source": "britfone",
+        "recordId": "15750",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_wednesday",
+        "source": "britfone",
+        "recordId": "15753",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_week",
+        "source": "britfone",
+        "recordId": "15760",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_weekend",
+        "source": "britfone",
+        "recordId": "15761",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_weekly",
+        "source": "britfone",
+        "recordId": "15763",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_weigh",
+        "source": "britfone",
+        "recordId": "15766",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_weight",
+        "source": "britfone",
+        "recordId": "15767",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_welcome",
+        "source": "britfone",
+        "recordId": "15772",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_well",
+        "source": "britfone",
+        "recordId": "15777",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_well-known",
+        "source": "britfone",
+        "recordId": "15778",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_west",
+        "source": "britfone",
+        "recordId": "15792",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_wet",
+        "source": "britfone",
+        "recordId": "15795",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_what",
+        "source": "britfone",
+        "recordId": "15802",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_whatever",
+        "source": "britfone",
+        "recordId": "15803",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_wheel",
+        "source": "britfone",
+        "recordId": "15806",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_wheelchair",
+        "source": "britfone",
+        "recordId": "15808",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_when",
+        "source": "britfone",
+        "recordId": "15812",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_where",
+        "source": "britfone",
+        "recordId": "15814",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_which",
+        "source": "britfone",
+        "recordId": "15824",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_while",
+        "source": "britfone",
+        "recordId": "15827",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_white",
+        "source": "britfone",
+        "recordId": "15848",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_who",
+        "source": "britfone",
+        "recordId": "15852",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_whole",
+        "source": "britfone",
+        "recordId": "15855",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_whom",
+        "source": "britfone",
+        "recordId": "15858",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_whose",
+        "source": "britfone",
+        "recordId": "15865",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_why",
+        "source": "britfone",
+        "recordId": "15866",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_wide",
+        "source": "britfone",
+        "recordId": "15872",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_widely",
+        "source": "britfone",
+        "recordId": "15874",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_wife",
+        "source": "britfone",
+        "recordId": "15883",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_wild",
+        "source": "britfone",
+        "recordId": "15890",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_will",
+        "source": "britfone",
+        "recordId": "15896",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_win",
+        "source": "britfone",
+        "recordId": "15910",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_wind",
+        "source": "britfone",
+        "recordId": "15914",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_window",
+        "source": "britfone",
+        "recordId": "15917",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_windy",
+        "source": "britfone",
+        "recordId": "15922",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_wine",
+        "source": "britfone",
+        "recordId": "15924",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_winner",
+        "source": "britfone",
+        "recordId": "15930",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_winter",
+        "source": "britfone",
+        "recordId": "15934",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_wisdom",
+        "source": "britfone",
+        "recordId": "15944",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_wish",
+        "source": "britfone",
+        "recordId": "15946",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_with",
+        "source": "britfone",
+        "recordId": "15953",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_within",
+        "source": "britfone",
+        "recordId": "15965",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_without",
+        "source": "britfone",
+        "recordId": "15967",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_woman",
+        "source": "britfone",
+        "recordId": "15985",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_wonder",
+        "source": "britfone",
+        "recordId": "15991",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_wonderful",
+        "source": "britfone",
+        "recordId": "15993",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_wood",
+        "source": "britfone",
+        "recordId": "15997",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_wool",
+        "source": "britfone",
+        "recordId": "16002",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_word",
+        "source": "britfone",
+        "recordId": "16007",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_work",
+        "source": "britfone",
+        "recordId": "16011",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_worker",
+        "source": "britfone",
+        "recordId": "16013",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_world",
+        "source": "britfone",
+        "recordId": "16028",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_worldwide",
+        "source": "britfone",
+        "recordId": "16030",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_worried",
+        "source": "britfone",
+        "recordId": "16034",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_worry",
+        "source": "britfone",
+        "recordId": "16036",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_would",
+        "source": "britfone",
+        "recordId": "16047",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_write",
+        "source": "britfone",
+        "recordId": "16072",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_writer",
+        "source": "britfone",
+        "recordId": "16073",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_writing",
+        "source": "britfone",
+        "recordId": "16076",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_wrong",
+        "source": "britfone",
+        "recordId": "16079",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_yard",
+        "source": "britfone",
+        "recordId": "16103",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_yeah",
+        "source": "britfone",
+        "recordId": "16109",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_year",
+        "source": "britfone",
+        "recordId": "16110",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_yellow",
+        "source": "britfone",
+        "recordId": "16120",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_yes",
+        "source": "britfone",
+        "recordId": "16125",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_yesterday",
+        "source": "britfone",
+        "recordId": "16126",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_yet",
+        "source": "britfone",
+        "recordId": "16128",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_you",
+        "source": "britfone",
+        "recordId": "16145",
+        "variant": 3
+      },
+      {
+        "entryId": "ent_young",
+        "source": "britfone",
+        "recordId": "16146",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_your",
+        "source": "britfone",
+        "recordId": "16151",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_yours",
+        "source": "britfone",
+        "recordId": "16154",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_yourself",
+        "source": "britfone",
+        "recordId": "16156",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_youth",
+        "source": "britfone",
+        "recordId": "16163",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_zone",
+        "source": "britfone",
+        "recordId": "16200",
+        "variant": 1
+      },
+      {
+        "entryId": "ent_zoo",
+        "source": "britfone",
+        "recordId": "16203",
+        "variant": 1
+      }
+    ]
+  },
+  "inputSha256": {
+    "coreList": "2294cd205c166398a2cf9752e1a45094a520056d43f5e71fa21c97bade08d41b",
+    "skeletons": "bde4955eebbe9cb093d309c66989e78585587c204bcd0ab523f74cf512bec40b",
+    "sourceEvidence": "c2f5af1fbd877c8d520d543c762d3e80b6e81530dfd08e73359d81bc2e521b1e",
+    "candidatePool": "5e3772ceac895f4c1bfc40ad9bf54eccc603d30f5556b0925fb340be2771874f",
+    "golden": "8d46cd4234256f9b4d9d694badcf6bbfa7946c10bca90a050f217d58b8d55c94",
+    "editorialInput": "d6f2866b6d380b8a2a0975136830d0a3c823988c46949eefead40d017055a82b",
+    "tatoebaSelections": "869b715e802efa6e163b6cac43e567209568e4f10dd94a8b8b93bf3c9b27c467",
+    "displayIpaSupplement": "3a0cf903732dce7bb03ea20724aec45384e86fe70a31a5ded75382c62c77d1e3",
+    "goldenExampleDecisions": "992fd0237cb721a26a86e72793e4a0540f087202a2104f8210d4fb4d07589f74",
+    "senseAdjudications": "39fe02dc6be77d0f0d69037e46ac26396ea2e6f2f4777044e9e153f1e7b008a8",
+    "variantAdjudications": "8a5790c1498c8e6cec5fb77bf52682c077dcd5c69fa7bc37423a259a860e940c"
+  },
+  "duplicateEntries": 0,
+  "duplicateExamples": 0,
+  "stableIdConflicts": 0,
+  "metrics": {
+    "scopeAndContent": {
+      "targetCoreWords": {
+        "count": 1281,
+        "percent": 100.0,
+        "denominator": 1281
+      },
+      "underlyingEntries": {
+        "count": 1287,
+        "percent": 100.5,
+        "denominator": 1281
+      },
+      "skeletons": {
+        "count": 1458,
+        "percent": 113.8,
+        "denominator": 1281
+      },
+      "formalLearningItems": {
+        "count": 1381,
+        "percent": 107.8,
+        "denominator": 1281
+      },
+      "fullyComplete": {
+        "count": 1233,
+        "percent": 96.3,
+        "denominator": 1281
+      },
+      "sensePending": {
+        "count": 5,
+        "percent": 0.4,
+        "denominator": 1281
+      },
+      "chinesePending": {
+        "count": 0,
+        "percent": 0.0,
+        "denominator": 1281
+      },
+      "examplePending": {
+        "count": 0,
+        "percent": 0.0,
+        "denominator": 1281
+      },
+      "primaryIpaPending": {
+        "count": 42,
+        "percent": 3.3,
+        "denominator": 1281
+      },
+      "alternateVariantPending": {
+        "count": 1,
+        "percent": 0.1,
+        "denominator": 1281
+      },
+      "noFormalSense": {
+        "count": 4,
+        "percent": 0.3,
+        "denominator": 1281
+      },
+      "missingBritfoneRaw": {
+        "count": 42,
+        "percent": 3.3,
+        "denominator": 1281
+      },
+      "displayIpaEntries": {
+        "count": 1239,
+        "percent": 96.7,
+        "denominator": 1281
+      },
+      "chineseMeanings": {
+        "count": 1381,
+        "percent": 107.8,
+        "denominator": 1281
+      },
+      "formalExamples": {
+        "count": 1381,
+        "percent": 107.8,
+        "denominator": 1281
+      }
+    },
+    "exampleSources": {
+      "tatoebaAdopted": {
+        "count": 34,
+        "percent": 2.5,
+        "denominator": 1381
+      },
+      "projectAuthoredExamples": {
+        "count": 1347,
+        "percent": 97.5,
+        "denominator": 1381
+      }
+    },
+    "integrity": {
+      "duplicateEntries": {
+        "count": 0,
+        "percent": 0.0,
+        "denominator": 1281
+      },
+      "duplicateLearningItems": {
+        "count": 0,
+        "percent": 0.0,
+        "denominator": 1281
+      },
+      "duplicateExamples": {
+        "count": 0,
+        "percent": 0.0,
+        "denominator": 1281
+      },
+      "stableIdConflicts": {
+        "count": 0,
+        "percent": 0.0,
+        "denominator": 1281
+      },
+      "sourceConflicts": {
+        "count": 0,
+        "percent": 0.0,
+        "denominator": 1281
+      },
+      "goldenRegressions": {
+        "count": 0,
+        "percent": 0.0,
+        "denominator": 1281
+      }
+    },
+    "reviewedReuse": {
+      "entries": {
+        "count": 17,
+        "percent": 1.3,
+        "denominator": 1281
+      },
+      "items": {
+        "count": 22,
+        "percent": 1.6,
+        "denominator": 1381
+      },
+      "examples": {
+        "count": 9,
+        "percent": 0.7,
+        "denominator": 1381
+      }
+    }
+  }
+}

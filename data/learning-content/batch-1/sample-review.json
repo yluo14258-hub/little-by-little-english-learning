@@ -1,0 +1,1791 @@
+{
+  "version": "core-batch-1-editorial-v1",
+  "selection": "fixed curriculum positions",
+  "entries": [
+    {
+      "position": 1,
+      "entryId": "ent_a",
+      "english": "a",
+      "items": [
+        {
+          "learningItemId": "itm_a-indefinite-article",
+          "partOfSpeech": "determiner",
+          "cefr": "A1",
+          "chineseMeaning": "一个（用于辅音音素开头的词前）",
+          "displayIpa": "/ə/",
+          "englishExample": "I have a book.",
+          "chineseExample": "我有一本书。",
+          "exampleSource": "project",
+          "status": "draft",
+          "componentStatus": {
+            "itemId": "itm_a-indefinite-article",
+            "senseReady": true,
+            "chineseReady": true,
+            "exampleReady": true,
+            "sourceReady": true,
+            "primaryIpaReady": true,
+            "coreContentReady": true,
+            "editorialStatus": "draft"
+          },
+          "pendingComponents": []
+        }
+      ],
+      "status": "complete",
+      "reviewFlags": {
+        "sensePending": false,
+        "chinesePending": false,
+        "examplePending": false,
+        "primaryIpaPending": false,
+        "alternateVariantPending": false,
+        "noFormalSense": false,
+        "missingBritfoneRaw": false,
+        "sourcePending": false,
+        "goldenEditorialPending": false
+      },
+      "pronunciationNote": "常规弱读 /ə/；强调时强读 /eɪ/。",
+      "uncoveredPos": [],
+      "reviewReasons": []
+    },
+    {
+      "position": 3,
+      "entryId": "ent_ability",
+      "english": "ability",
+      "items": [
+        {
+          "learningItemId": "itm_ability-capacity",
+          "partOfSpeech": "noun",
+          "cefr": "A2",
+          "chineseMeaning": "能力",
+          "displayIpa": "/əˈbɪlɪti/",
+          "englishExample": "She has the ability to learn quickly.",
+          "chineseExample": "她有快速学习的能力。",
+          "exampleSource": "project",
+          "status": "draft",
+          "componentStatus": {
+            "itemId": "itm_ability-capacity",
+            "senseReady": true,
+            "chineseReady": true,
+            "exampleReady": true,
+            "sourceReady": true,
+            "primaryIpaReady": true,
+            "coreContentReady": true,
+            "editorialStatus": "draft"
+          },
+          "pendingComponents": []
+        }
+      ],
+      "status": "complete",
+      "reviewFlags": {
+        "sensePending": false,
+        "chinesePending": false,
+        "examplePending": false,
+        "primaryIpaPending": false,
+        "alternateVariantPending": false,
+        "noFormalSense": false,
+        "missingBritfoneRaw": false,
+        "sourcePending": false,
+        "goldenEditorialPending": false
+      },
+      "pronunciationNote": null,
+      "uncoveredPos": [],
+      "reviewReasons": []
+    },
+    {
+      "position": 4,
+      "entryId": "ent_about",
+      "english": "about",
+      "items": [
+        {
+          "learningItemId": "itm_about-topic",
+          "partOfSpeech": "preposition",
+          "cefr": "A1",
+          "chineseMeaning": "关于",
+          "displayIpa": "/əˈbaʊt/",
+          "englishExample": "We talked about our plans.",
+          "chineseExample": "我们谈了谈自己的计划。",
+          "exampleSource": "project",
+          "status": "draft",
+          "componentStatus": {
+            "itemId": "itm_about-topic",
+            "senseReady": true,
+            "chineseReady": true,
+            "exampleReady": true,
+            "sourceReady": true,
+            "primaryIpaReady": true,
+            "coreContentReady": true,
+            "editorialStatus": "draft"
+          },
+          "pendingComponents": []
+        },
+        {
+          "learningItemId": "itm_about-approximately",
+          "partOfSpeech": "adverb",
+          "cefr": "A1",
+          "chineseMeaning": "大约",
+          "displayIpa": "/əˈbaʊt/",
+          "englishExample": "It takes about ten minutes.",
+          "chineseExample": "大约需要十分钟。",
+          "exampleSource": "project",
+          "status": "draft",
+          "componentStatus": {
+            "itemId": "itm_about-approximately",
+            "senseReady": true,
+            "chineseReady": true,
+            "exampleReady": true,
+            "sourceReady": true,
+            "primaryIpaReady": true,
+            "coreContentReady": true,
+            "editorialStatus": "draft"
+          },
+          "pendingComponents": []
+        }
+      ],
+      "status": "complete",
+      "reviewFlags": {
+        "sensePending": false,
+        "chinesePending": false,
+        "examplePending": false,
+        "primaryIpaPending": false,
+        "alternateVariantPending": false,
+        "noFormalSense": false,
+        "missingBritfoneRaw": false,
+        "sourcePending": false,
+        "goldenEditorialPending": false
+      },
+      "pronunciationNote": null,
+      "uncoveredPos": [],
+      "reviewReasons": []
+    },
+    {
+      "position": 7,
+      "entryId": "ent_accept",
+      "english": "accept",
+      "items": [
+        {
+          "learningItemId": "itm_accept-receive",
+          "partOfSpeech": "verb",
+          "cefr": "A2",
+          "chineseMeaning": "接受",
+          "displayIpa": "/əkˈsept/",
+          "englishExample": "I accept the offer.",
+          "chineseExample": "我接受这个提议。",
+          "exampleSource": "tatoeba",
+          "status": "draft",
+          "componentStatus": {
+            "itemId": "itm_accept-receive",
+            "senseReady": true,
+            "chineseReady": true,
+            "exampleReady": true,
+            "sourceReady": true,
+            "primaryIpaReady": true,
+            "coreContentReady": true,
+            "editorialStatus": "draft"
+          },
+          "pendingComponents": []
+        }
+      ],
+      "status": "complete",
+      "reviewFlags": {
+        "sensePending": false,
+        "chinesePending": false,
+        "examplePending": false,
+        "primaryIpaPending": false,
+        "alternateVariantPending": false,
+        "noFormalSense": false,
+        "missingBritfoneRaw": false,
+        "sourcePending": false,
+        "goldenEditorialPending": false
+      },
+      "pronunciationNote": null,
+      "uncoveredPos": [],
+      "reviewReasons": []
+    },
+    {
+      "position": 9,
+      "entryId": "ent_accident",
+      "english": "accident",
+      "items": [
+        {
+          "learningItemId": "itm_accident-unexpected-event",
+          "partOfSpeech": "noun",
+          "cefr": "A2",
+          "chineseMeaning": "事故",
+          "displayIpa": "/ˈæksɪdənt/",
+          "englishExample": "He had an accident.",
+          "chineseExample": "他出了事故。",
+          "exampleSource": "tatoeba",
+          "status": "draft",
+          "componentStatus": {
+            "itemId": "itm_accident-unexpected-event",
+            "senseReady": true,
+            "chineseReady": true,
+            "exampleReady": true,
+            "sourceReady": true,
+            "primaryIpaReady": true,
+            "coreContentReady": true,
+            "editorialStatus": "draft"
+          },
+          "pendingComponents": []
+        }
+      ],
+      "status": "complete",
+      "reviewFlags": {
+        "sensePending": false,
+        "chinesePending": false,
+        "examplePending": false,
+        "primaryIpaPending": false,
+        "alternateVariantPending": false,
+        "noFormalSense": false,
+        "missingBritfoneRaw": false,
+        "sourcePending": false,
+        "goldenEditorialPending": false
+      },
+      "pronunciationNote": null,
+      "uncoveredPos": [],
+      "reviewReasons": []
+    },
+    {
+      "position": 14,
+      "entryId": "ent_action",
+      "english": "action",
+      "items": [
+        {
+          "learningItemId": "itm_action-deed",
+          "partOfSpeech": "noun",
+          "cefr": "A1",
+          "chineseMeaning": "行动",
+          "displayIpa": "/ˈækʃən/",
+          "englishExample": "Now is the time for action.",
+          "chineseExample": "现在该行动了。",
+          "exampleSource": "tatoeba",
+          "status": "draft",
+          "componentStatus": {
+            "itemId": "itm_action-deed",
+            "senseReady": true,
+            "chineseReady": true,
+            "exampleReady": true,
+            "sourceReady": true,
+            "primaryIpaReady": true,
+            "coreContentReady": true,
+            "editorialStatus": "draft"
+          },
+          "pendingComponents": []
+        }
+      ],
+      "status": "complete",
+      "reviewFlags": {
+        "sensePending": false,
+        "chinesePending": false,
+        "examplePending": false,
+        "primaryIpaPending": false,
+        "alternateVariantPending": false,
+        "noFormalSense": false,
+        "missingBritfoneRaw": false,
+        "sourcePending": false,
+        "goldenEditorialPending": false
+      },
+      "pronunciationNote": null,
+      "uncoveredPos": [],
+      "reviewReasons": []
+    },
+    {
+      "position": 26,
+      "entryId": "ent_adult",
+      "english": "adult",
+      "items": [
+        {
+          "learningItemId": "itm_adult-grown-person",
+          "partOfSpeech": "noun",
+          "cefr": "A2",
+          "chineseMeaning": "成年人",
+          "displayIpa": "/əˈdʌlt/",
+          "englishExample": "An adult must come with the child.",
+          "chineseExample": "孩子必须由一位成年人陪同。",
+          "exampleSource": "project",
+          "status": "draft",
+          "componentStatus": {
+            "itemId": "itm_adult-grown-person",
+            "senseReady": true,
+            "chineseReady": true,
+            "exampleReady": true,
+            "sourceReady": true,
+            "primaryIpaReady": true,
+            "coreContentReady": true,
+            "editorialStatus": "draft"
+          },
+          "pendingComponents": []
+        },
+        {
+          "learningItemId": "itm_adult-for-grown-people",
+          "partOfSpeech": "adjective",
+          "cefr": "A2",
+          "chineseMeaning": "成人的",
+          "displayIpa": "/əˈdʌlt/",
+          "englishExample": "This is an adult ticket.",
+          "chineseExample": "这是一张成人票。",
+          "exampleSource": "project",
+          "status": "draft",
+          "componentStatus": {
+            "itemId": "itm_adult-for-grown-people",
+            "senseReady": true,
+            "chineseReady": true,
+            "exampleReady": true,
+            "sourceReady": true,
+            "primaryIpaReady": true,
+            "coreContentReady": true,
+            "editorialStatus": "draft"
+          },
+          "pendingComponents": []
+        }
+      ],
+      "status": "complete",
+      "reviewFlags": {
+        "sensePending": false,
+        "chinesePending": false,
+        "examplePending": false,
+        "primaryIpaPending": false,
+        "alternateVariantPending": false,
+        "noFormalSense": false,
+        "missingBritfoneRaw": false,
+        "sourcePending": false,
+        "goldenEditorialPending": false
+      },
+      "pronunciationNote": "Britfone phonetic alternates retained for the same V1 teaching sense; no exclusive context asserted.",
+      "uncoveredPos": [],
+      "reviewReasons": []
+    },
+    {
+      "position": 32,
+      "entryId": "ent_advice",
+      "english": "advice",
+      "items": [
+        {
+          "learningItemId": "itm_advice-guidance",
+          "partOfSpeech": "noun",
+          "cefr": "A2",
+          "chineseMeaning": "建议",
+          "displayIpa": "/ədˈvaɪs/",
+          "englishExample": "I need advice.",
+          "chineseExample": "我需要些建议。",
+          "exampleSource": "tatoeba",
+          "status": "reviewed",
+          "componentStatus": {
+            "itemId": "itm_advice-guidance",
+            "senseReady": true,
+            "chineseReady": true,
+            "exampleReady": true,
+            "sourceReady": true,
+            "primaryIpaReady": true,
+            "coreContentReady": true,
+            "editorialStatus": "reviewed"
+          },
+          "pendingComponents": []
+        }
+      ],
+      "status": "complete",
+      "reviewFlags": {
+        "sensePending": false,
+        "chinesePending": false,
+        "examplePending": false,
+        "primaryIpaPending": false,
+        "alternateVariantPending": false,
+        "noFormalSense": false,
+        "missingBritfoneRaw": false,
+        "sourcePending": false,
+        "goldenEditorialPending": false
+      },
+      "pronunciationNote": null,
+      "uncoveredPos": [],
+      "reviewReasons": []
+    },
+    {
+      "position": 47,
+      "entryId": "ent_air",
+      "english": "air",
+      "items": [
+        {
+          "learningItemId": "itm_air-atmosphere",
+          "partOfSpeech": "noun",
+          "cefr": "A2",
+          "chineseMeaning": "空气",
+          "displayIpa": "/eə/",
+          "englishExample": "Open the window for some fresh air.",
+          "chineseExample": "打开窗户透透气。",
+          "exampleSource": "project",
+          "status": "draft",
+          "componentStatus": {
+            "itemId": "itm_air-atmosphere",
+            "senseReady": true,
+            "chineseReady": true,
+            "exampleReady": true,
+            "sourceReady": true,
+            "primaryIpaReady": true,
+            "coreContentReady": true,
+            "editorialStatus": "draft"
+          },
+          "pendingComponents": []
+        }
+      ],
+      "status": "complete",
+      "reviewFlags": {
+        "sensePending": false,
+        "chinesePending": false,
+        "examplePending": false,
+        "primaryIpaPending": false,
+        "alternateVariantPending": false,
+        "noFormalSense": false,
+        "missingBritfoneRaw": false,
+        "sourcePending": false,
+        "goldenEditorialPending": false
+      },
+      "pronunciationNote": null,
+      "uncoveredPos": [],
+      "reviewReasons": []
+    },
+    {
+      "position": 53,
+      "entryId": "ent_all",
+      "english": "all",
+      "items": [
+        {
+          "learningItemId": "itm_all-entire-amount",
+          "partOfSpeech": "determiner",
+          "cefr": "A1",
+          "chineseMeaning": "所有的",
+          "displayIpa": "/ɔːl/",
+          "englishExample": "All the seats are taken.",
+          "chineseExample": "所有座位都有人了。",
+          "exampleSource": "project",
+          "status": "draft",
+          "componentStatus": {
+            "itemId": "itm_all-entire-amount",
+            "senseReady": true,
+            "chineseReady": true,
+            "exampleReady": true,
+            "sourceReady": true,
+            "primaryIpaReady": true,
+            "coreContentReady": true,
+            "editorialStatus": "draft"
+          },
+          "pendingComponents": []
+        },
+        {
+          "learningItemId": "itm_all-everyone",
+          "partOfSpeech": "pronoun",
+          "cefr": "A1",
+          "chineseMeaning": "所有人",
+          "displayIpa": "/ɔːl/",
+          "englishExample": "All are welcome.",
+          "chineseExample": "欢迎所有人。",
+          "exampleSource": "project",
+          "status": "draft",
+          "componentStatus": {
+            "itemId": "itm_all-everyone",
+            "senseReady": true,
+            "chineseReady": true,
+            "exampleReady": true,
+            "sourceReady": true,
+            "primaryIpaReady": true,
+            "coreContentReady": true,
+            "editorialStatus": "draft"
+          },
+          "pendingComponents": []
+        },
+        {
+          "learningItemId": "itm_all-completely",
+          "partOfSpeech": "adverb",
+          "cefr": "A2",
+          "chineseMeaning": "完全",
+          "displayIpa": "/ɔːl/",
+          "englishExample": "The floor is all wet.",
+          "chineseExample": "地板全湿了。",
+          "exampleSource": "project",
+          "status": "draft",
+          "componentStatus": {
+            "itemId": "itm_all-completely",
+            "senseReady": true,
+            "chineseReady": true,
+            "exampleReady": true,
+            "sourceReady": true,
+            "primaryIpaReady": true,
+            "coreContentReady": true,
+            "editorialStatus": "draft"
+          },
+          "pendingComponents": []
+        }
+      ],
+      "status": "complete",
+      "reviewFlags": {
+        "sensePending": false,
+        "chinesePending": false,
+        "examplePending": false,
+        "primaryIpaPending": false,
+        "alternateVariantPending": false,
+        "noFormalSense": false,
+        "missingBritfoneRaw": false,
+        "sourcePending": false,
+        "goldenEditorialPending": false
+      },
+      "pronunciationNote": null,
+      "uncoveredPos": [],
+      "reviewReasons": []
+    },
+    {
+      "position": 65,
+      "entryId": "ent_an",
+      "english": "an",
+      "items": [
+        {
+          "learningItemId": "itm_an-indefinite-article",
+          "partOfSpeech": "determiner",
+          "cefr": "A1",
+          "chineseMeaning": "一个",
+          "displayIpa": "/ən/",
+          "englishExample": "She ate an orange.",
+          "chineseExample": "她吃了一个橙子。",
+          "exampleSource": "project",
+          "status": "draft",
+          "componentStatus": {
+            "itemId": "itm_an-indefinite-article",
+            "senseReady": true,
+            "chineseReady": true,
+            "exampleReady": true,
+            "sourceReady": true,
+            "primaryIpaReady": true,
+            "coreContentReady": true,
+            "editorialStatus": "draft"
+          },
+          "pendingComponents": []
+        }
+      ],
+      "status": "complete",
+      "reviewFlags": {
+        "sensePending": false,
+        "chinesePending": false,
+        "examplePending": false,
+        "primaryIpaPending": false,
+        "alternateVariantPending": false,
+        "noFormalSense": false,
+        "missingBritfoneRaw": false,
+        "sourcePending": false,
+        "goldenEditorialPending": false
+      },
+      "pronunciationNote": "常规弱读 /ən/；强调时强读 /æn/。",
+      "uncoveredPos": [],
+      "reviewReasons": []
+    },
+    {
+      "position": 77,
+      "entryId": "ent_answer",
+      "english": "answer",
+      "items": [
+        {
+          "learningItemId": "itm_answer-reply",
+          "partOfSpeech": "noun",
+          "cefr": "A1",
+          "chineseMeaning": "答案",
+          "displayIpa": "/ˈɑːnsə/",
+          "englishExample": "That is the answer.",
+          "chineseExample": "那就是答案。",
+          "exampleSource": "tatoeba",
+          "status": "draft",
+          "componentStatus": {
+            "itemId": "itm_answer-reply",
+            "senseReady": true,
+            "chineseReady": true,
+            "exampleReady": true,
+            "sourceReady": true,
+            "primaryIpaReady": true,
+            "coreContentReady": true,
+            "editorialStatus": "draft"
+          },
+          "pendingComponents": []
+        },
+        {
+          "learningItemId": "itm_answer-respond",
+          "partOfSpeech": "verb",
+          "cefr": "A1",
+          "chineseMeaning": "回答",
+          "displayIpa": "/ˈɑːnsə/",
+          "englishExample": "What did you answer?",
+          "chineseExample": "你是怎么回答的？",
+          "exampleSource": "tatoeba",
+          "status": "draft",
+          "componentStatus": {
+            "itemId": "itm_answer-respond",
+            "senseReady": true,
+            "chineseReady": true,
+            "exampleReady": true,
+            "sourceReady": true,
+            "primaryIpaReady": true,
+            "coreContentReady": true,
+            "editorialStatus": "draft"
+          },
+          "pendingComponents": []
+        }
+      ],
+      "status": "complete",
+      "reviewFlags": {
+        "sensePending": false,
+        "chinesePending": false,
+        "examplePending": false,
+        "primaryIpaPending": false,
+        "alternateVariantPending": false,
+        "noFormalSense": false,
+        "missingBritfoneRaw": false,
+        "sourcePending": false,
+        "goldenEditorialPending": false
+      },
+      "pronunciationNote": null,
+      "uncoveredPos": [],
+      "reviewReasons": []
+    },
+    {
+      "position": 92,
+      "entryId": "ent_apple",
+      "english": "apple",
+      "items": [
+        {
+          "learningItemId": "itm_apple-fruit",
+          "partOfSpeech": "noun",
+          "cefr": "A1",
+          "chineseMeaning": "苹果",
+          "displayIpa": "/ˈæpəl/",
+          "englishExample": "I eat an apple every day.",
+          "chineseExample": "我每天吃一个苹果。",
+          "exampleSource": "project",
+          "status": "reviewed",
+          "componentStatus": {
+            "itemId": "itm_apple-fruit",
+            "senseReady": true,
+            "chineseReady": true,
+            "exampleReady": true,
+            "sourceReady": true,
+            "primaryIpaReady": true,
+            "coreContentReady": true,
+            "editorialStatus": "reviewed"
+          },
+          "pendingComponents": []
+        }
+      ],
+      "status": "complete",
+      "reviewFlags": {
+        "sensePending": false,
+        "chinesePending": false,
+        "examplePending": false,
+        "primaryIpaPending": false,
+        "alternateVariantPending": false,
+        "noFormalSense": false,
+        "missingBritfoneRaw": false,
+        "sourcePending": false,
+        "goldenEditorialPending": false
+      },
+      "pronunciationNote": null,
+      "uncoveredPos": [],
+      "reviewReasons": []
+    },
+    {
+      "position": 96,
+      "entryId": "ent_appropriate",
+      "english": "appropriate",
+      "items": [
+        {
+          "learningItemId": "itm_appropriate-suitable",
+          "partOfSpeech": "adjective",
+          "cefr": "A2",
+          "chineseMeaning": "合适的",
+          "displayIpa": "/əˈprəʊprɪət/",
+          "englishExample": "Wear appropriate shoes for the walk.",
+          "chineseExample": "走路时穿合适的鞋。",
+          "exampleSource": "project",
+          "status": "draft",
+          "componentStatus": {
+            "itemId": "itm_appropriate-suitable",
+            "senseReady": true,
+            "chineseReady": true,
+            "exampleReady": true,
+            "sourceReady": true,
+            "primaryIpaReady": true,
+            "coreContentReady": true,
+            "editorialStatus": "draft"
+          },
+          "pendingComponents": []
+        }
+      ],
+      "status": "complete",
+      "reviewFlags": {
+        "sensePending": false,
+        "chinesePending": false,
+        "examplePending": false,
+        "primaryIpaPending": false,
+        "alternateVariantPending": false,
+        "noFormalSense": false,
+        "missingBritfoneRaw": false,
+        "sourcePending": false,
+        "goldenEditorialPending": false
+      },
+      "pronunciationNote": "Primary adjective; alternate ending belongs to the verb.",
+      "uncoveredPos": [],
+      "reviewReasons": []
+    },
+    {
+      "position": 105,
+      "entryId": "ent_around",
+      "english": "around",
+      "items": [
+        {
+          "learningItemId": "itm_around-surrounding",
+          "partOfSpeech": "preposition",
+          "cefr": "A1",
+          "chineseMeaning": "在……周围",
+          "displayIpa": "/əˈraʊnd/",
+          "englishExample": "There are trees around the house.",
+          "chineseExample": "房子周围有树。",
+          "exampleSource": "project",
+          "status": "draft",
+          "componentStatus": {
+            "itemId": "itm_around-surrounding",
+            "senseReady": true,
+            "chineseReady": true,
+            "exampleReady": true,
+            "sourceReady": true,
+            "primaryIpaReady": true,
+            "coreContentReady": true,
+            "editorialStatus": "draft"
+          },
+          "pendingComponents": []
+        },
+        {
+          "learningItemId": "itm_around-nearby",
+          "partOfSpeech": "adverb",
+          "cefr": "A2",
+          "chineseMeaning": "在附近",
+          "displayIpa": "/əˈraʊnd/",
+          "englishExample": "Is anyone around?",
+          "chineseExample": "附近有人吗？",
+          "exampleSource": "project",
+          "status": "draft",
+          "componentStatus": {
+            "itemId": "itm_around-nearby",
+            "senseReady": true,
+            "chineseReady": true,
+            "exampleReady": true,
+            "sourceReady": true,
+            "primaryIpaReady": true,
+            "coreContentReady": true,
+            "editorialStatus": "draft"
+          },
+          "pendingComponents": []
+        }
+      ],
+      "status": "complete",
+      "reviewFlags": {
+        "sensePending": false,
+        "chinesePending": false,
+        "examplePending": false,
+        "primaryIpaPending": false,
+        "alternateVariantPending": false,
+        "noFormalSense": false,
+        "missingBritfoneRaw": false,
+        "sourcePending": false,
+        "goldenEditorialPending": false
+      },
+      "pronunciationNote": null,
+      "uncoveredPos": [],
+      "reviewReasons": []
+    },
+    {
+      "position": 116,
+      "entryId": "ent_attack",
+      "english": "attack",
+      "items": [
+        {
+          "learningItemId": "itm_attack-violent-act",
+          "partOfSpeech": "noun",
+          "cefr": "A2",
+          "chineseMeaning": "袭击",
+          "displayIpa": "/əˈtæk/",
+          "englishExample": "The attack happened at night.",
+          "chineseExample": "袭击发生在夜间。",
+          "exampleSource": "project",
+          "status": "draft",
+          "componentStatus": {
+            "itemId": "itm_attack-violent-act",
+            "senseReady": true,
+            "chineseReady": true,
+            "exampleReady": true,
+            "sourceReady": true,
+            "primaryIpaReady": true,
+            "coreContentReady": true,
+            "editorialStatus": "draft"
+          },
+          "pendingComponents": []
+        },
+        {
+          "learningItemId": "itm_attack-strike",
+          "partOfSpeech": "verb",
+          "cefr": "A2",
+          "chineseMeaning": "攻击",
+          "displayIpa": "/əˈtæk/",
+          "englishExample": "The dog did not attack anyone.",
+          "chineseExample": "那只狗没有攻击任何人。",
+          "exampleSource": "project",
+          "status": "draft",
+          "componentStatus": {
+            "itemId": "itm_attack-strike",
+            "senseReady": true,
+            "chineseReady": true,
+            "exampleReady": true,
+            "sourceReady": true,
+            "primaryIpaReady": true,
+            "coreContentReady": true,
+            "editorialStatus": "draft"
+          },
+          "pendingComponents": []
+        }
+      ],
+      "status": "complete",
+      "reviewFlags": {
+        "sensePending": false,
+        "chinesePending": false,
+        "examplePending": false,
+        "primaryIpaPending": false,
+        "alternateVariantPending": false,
+        "noFormalSense": false,
+        "missingBritfoneRaw": false,
+        "sourcePending": false,
+        "goldenEditorialPending": false
+      },
+      "pronunciationNote": null,
+      "uncoveredPos": [],
+      "reviewReasons": []
+    },
+    {
+      "position": 128,
+      "entryId": "ent_average",
+      "english": "average",
+      "items": [
+        {
+          "learningItemId": "itm_average-typical-amount",
+          "partOfSpeech": "noun",
+          "cefr": "A2",
+          "chineseMeaning": "平均数",
+          "displayIpa": "/ˈævrɪdʒ/",
+          "englishExample": "The average is about ten.",
+          "chineseExample": "平均数大约是十。",
+          "exampleSource": "project",
+          "status": "draft",
+          "componentStatus": {
+            "itemId": "itm_average-typical-amount",
+            "senseReady": true,
+            "chineseReady": true,
+            "exampleReady": true,
+            "sourceReady": true,
+            "primaryIpaReady": true,
+            "coreContentReady": true,
+            "editorialStatus": "draft"
+          },
+          "pendingComponents": []
+        },
+        {
+          "learningItemId": "itm_average-typical",
+          "partOfSpeech": "adjective",
+          "cefr": "A2",
+          "chineseMeaning": "平均的",
+          "displayIpa": "/ˈævrɪdʒ/",
+          "englishExample": "The average price is low.",
+          "chineseExample": "平均价格不高。",
+          "exampleSource": "project",
+          "status": "draft",
+          "componentStatus": {
+            "itemId": "itm_average-typical",
+            "senseReady": true,
+            "chineseReady": true,
+            "exampleReady": true,
+            "sourceReady": true,
+            "primaryIpaReady": true,
+            "coreContentReady": true,
+            "editorialStatus": "draft"
+          },
+          "pendingComponents": []
+        }
+      ],
+      "status": "complete",
+      "reviewFlags": {
+        "sensePending": false,
+        "chinesePending": false,
+        "examplePending": false,
+        "primaryIpaPending": false,
+        "alternateVariantPending": false,
+        "noFormalSense": false,
+        "missingBritfoneRaw": false,
+        "sourcePending": false,
+        "goldenEditorialPending": false
+      },
+      "pronunciationNote": "Britfone phonetic alternates retained for the same V1 teaching sense; no exclusive context asserted.",
+      "uncoveredPos": [],
+      "reviewReasons": []
+    },
+    {
+      "position": 135,
+      "entryId": "ent_back",
+      "english": "back",
+      "items": [
+        {
+          "learningItemId": "itm_back-body-part",
+          "partOfSpeech": "noun",
+          "cefr": "A1",
+          "chineseMeaning": "背部",
+          "displayIpa": "/bæk/",
+          "englishExample": "My back hurts.",
+          "chineseExample": "我的背疼。",
+          "exampleSource": "project",
+          "status": "draft",
+          "componentStatus": {
+            "itemId": "itm_back-body-part",
+            "senseReady": true,
+            "chineseReady": true,
+            "exampleReady": true,
+            "sourceReady": true,
+            "primaryIpaReady": true,
+            "coreContentReady": true,
+            "editorialStatus": "draft"
+          },
+          "pendingComponents": []
+        },
+        {
+          "learningItemId": "itm_back-return",
+          "partOfSpeech": "adverb",
+          "cefr": "A1",
+          "chineseMeaning": "回来",
+          "displayIpa": "/bæk/",
+          "englishExample": "Please come back soon.",
+          "chineseExample": "请早点回来。",
+          "exampleSource": "project",
+          "status": "draft",
+          "componentStatus": {
+            "itemId": "itm_back-return",
+            "senseReady": true,
+            "chineseReady": true,
+            "exampleReady": true,
+            "sourceReady": true,
+            "primaryIpaReady": true,
+            "coreContentReady": true,
+            "editorialStatus": "draft"
+          },
+          "pendingComponents": []
+        },
+        {
+          "learningItemId": "itm_back-rear",
+          "partOfSpeech": "adjective",
+          "cefr": "A2",
+          "chineseMeaning": "后面的",
+          "displayIpa": "/bæk/",
+          "englishExample": "Use the back door.",
+          "chineseExample": "请走后门。",
+          "exampleSource": "project",
+          "status": "draft",
+          "componentStatus": {
+            "itemId": "itm_back-rear",
+            "senseReady": true,
+            "chineseReady": true,
+            "exampleReady": true,
+            "sourceReady": true,
+            "primaryIpaReady": true,
+            "coreContentReady": true,
+            "editorialStatus": "draft"
+          },
+          "pendingComponents": []
+        }
+      ],
+      "status": "complete",
+      "reviewFlags": {
+        "sensePending": false,
+        "chinesePending": false,
+        "examplePending": false,
+        "primaryIpaPending": false,
+        "alternateVariantPending": false,
+        "noFormalSense": false,
+        "missingBritfoneRaw": false,
+        "sourcePending": false,
+        "goldenEditorialPending": false
+      },
+      "pronunciationNote": null,
+      "uncoveredPos": [],
+      "reviewReasons": []
+    },
+    {
+      "position": 147,
+      "entryId": "ent_bank",
+      "english": "bank",
+      "items": [
+        {
+          "learningItemId": "itm_bank-institution",
+          "partOfSpeech": "noun",
+          "cefr": "A1",
+          "chineseMeaning": "银行",
+          "displayIpa": "/bæŋk/",
+          "englishExample": "I work in a bank.",
+          "chineseExample": "我在银行工作。",
+          "exampleSource": "tatoeba",
+          "status": "reviewed",
+          "componentStatus": {
+            "itemId": "itm_bank-institution",
+            "senseReady": true,
+            "chineseReady": true,
+            "exampleReady": true,
+            "sourceReady": true,
+            "primaryIpaReady": true,
+            "coreContentReady": true,
+            "editorialStatus": "reviewed"
+          },
+          "pendingComponents": []
+        },
+        {
+          "learningItemId": "itm_bank-deposit",
+          "partOfSpeech": "verb",
+          "cefr": "A2",
+          "chineseMeaning": "把钱存入银行",
+          "displayIpa": "/bæŋk/",
+          "englishExample": "Please bank this money today.",
+          "chineseExample": "请今天把这笔钱存入银行。",
+          "exampleSource": "project",
+          "status": "draft",
+          "componentStatus": {
+            "itemId": "itm_bank-deposit",
+            "senseReady": true,
+            "chineseReady": true,
+            "exampleReady": true,
+            "sourceReady": true,
+            "primaryIpaReady": true,
+            "coreContentReady": true,
+            "editorialStatus": "draft"
+          },
+          "pendingComponents": [
+            "goldenEditorialPending"
+          ]
+        }
+      ],
+      "status": "componentReview",
+      "reviewFlags": {
+        "sensePending": false,
+        "chinesePending": false,
+        "examplePending": false,
+        "primaryIpaPending": false,
+        "alternateVariantPending": false,
+        "noFormalSense": false,
+        "missingBritfoneRaw": false,
+        "sourcePending": false,
+        "goldenEditorialPending": true
+      },
+      "pronunciationNote": null,
+      "uncoveredPos": [],
+      "reviewReasons": []
+    },
+    {
+      "position": 165,
+      "entryId": "ent_be",
+      "english": "be",
+      "items": [
+        {
+          "learningItemId": "itm_be-exist-or-be",
+          "partOfSpeech": "verb",
+          "cefr": "A1",
+          "chineseMeaning": "是；在",
+          "displayIpa": "/biː/",
+          "englishExample": "I will be at home tonight.",
+          "chineseExample": "今晚我会在家。",
+          "exampleSource": "project",
+          "status": "draft",
+          "componentStatus": {
+            "itemId": "itm_be-exist-or-be",
+            "senseReady": true,
+            "chineseReady": true,
+            "exampleReady": true,
+            "sourceReady": true,
+            "primaryIpaReady": true,
+            "coreContentReady": true,
+            "editorialStatus": "draft"
+          },
+          "pendingComponents": []
+        }
+      ],
+      "status": "complete",
+      "reviewFlags": {
+        "sensePending": false,
+        "chinesePending": false,
+        "examplePending": false,
+        "primaryIpaPending": false,
+        "alternateVariantPending": false,
+        "noFormalSense": false,
+        "missingBritfoneRaw": false,
+        "sourcePending": false,
+        "goldenEditorialPending": false
+      },
+      "pronunciationNote": "基础形式主展示 /biː/，弱读 /bɪ/；am、is、are、was、were、been 为关联词形，本批不作独立课程。",
+      "uncoveredPos": [],
+      "reviewReasons": []
+    },
+    {
+      "position": 168,
+      "entryId": "ent_bear",
+      "english": "bear",
+      "items": [
+        {
+          "learningItemId": "itm_bear-animal",
+          "partOfSpeech": "noun",
+          "cefr": "A1",
+          "chineseMeaning": "熊",
+          "displayIpa": "/beə/",
+          "englishExample": "We saw a bear at the zoo.",
+          "chineseExample": "我们在动物园看见了一只熊。",
+          "exampleSource": "project",
+          "status": "draft",
+          "componentStatus": {
+            "itemId": "itm_bear-animal",
+            "senseReady": true,
+            "chineseReady": true,
+            "exampleReady": true,
+            "sourceReady": true,
+            "primaryIpaReady": true,
+            "coreContentReady": true,
+            "editorialStatus": "draft"
+          },
+          "pendingComponents": []
+        },
+        {
+          "learningItemId": "itm_bear-tolerate",
+          "partOfSpeech": "verb",
+          "cefr": "A2",
+          "chineseMeaning": "忍受",
+          "displayIpa": "/beə/",
+          "englishExample": "I can't bear the noise.",
+          "chineseExample": "我受不了这种噪声。",
+          "exampleSource": "project",
+          "status": "draft",
+          "componentStatus": {
+            "itemId": "itm_bear-tolerate",
+            "senseReady": true,
+            "chineseReady": true,
+            "exampleReady": true,
+            "sourceReady": true,
+            "primaryIpaReady": true,
+            "coreContentReady": true,
+            "editorialStatus": "draft"
+          },
+          "pendingComponents": []
+        }
+      ],
+      "status": "complete",
+      "reviewFlags": {
+        "sensePending": false,
+        "chinesePending": false,
+        "examplePending": false,
+        "primaryIpaPending": false,
+        "alternateVariantPending": false,
+        "noFormalSense": false,
+        "missingBritfoneRaw": false,
+        "sourcePending": false,
+        "goldenEditorialPending": false
+      },
+      "pronunciationNote": null,
+      "uncoveredPos": [],
+      "reviewReasons": []
+    },
+    {
+      "position": 178,
+      "entryId": "ent_before",
+      "english": "before",
+      "items": [
+        {
+          "learningItemId": "itm_before-earlier-than",
+          "partOfSpeech": "preposition",
+          "cefr": "A1",
+          "chineseMeaning": "在……之前",
+          "displayIpa": "/bɪˈfɔː/",
+          "englishExample": "Call me before dinner.",
+          "chineseExample": "晚饭前给我打电话。",
+          "exampleSource": "project",
+          "status": "draft",
+          "componentStatus": {
+            "itemId": "itm_before-earlier-than",
+            "senseReady": true,
+            "chineseReady": true,
+            "exampleReady": true,
+            "sourceReady": true,
+            "primaryIpaReady": true,
+            "coreContentReady": true,
+            "editorialStatus": "draft"
+          },
+          "pendingComponents": []
+        },
+        {
+          "learningItemId": "itm_before-earlier-event",
+          "partOfSpeech": "conjunction",
+          "cefr": "A2",
+          "chineseMeaning": "在……之前",
+          "displayIpa": "/bɪˈfɔː/",
+          "englishExample": "Wash your hands before you eat.",
+          "chineseExample": "吃饭前洗手。",
+          "exampleSource": "project",
+          "status": "draft",
+          "componentStatus": {
+            "itemId": "itm_before-earlier-event",
+            "senseReady": true,
+            "chineseReady": true,
+            "exampleReady": true,
+            "sourceReady": true,
+            "primaryIpaReady": true,
+            "coreContentReady": true,
+            "editorialStatus": "draft"
+          },
+          "pendingComponents": []
+        },
+        {
+          "learningItemId": "itm_before-earlier",
+          "partOfSpeech": "adverb",
+          "cefr": "A1",
+          "chineseMeaning": "以前",
+          "displayIpa": "/bɪˈfɔː/",
+          "englishExample": "I have seen this film before.",
+          "chineseExample": "我以前看过这部电影。",
+          "exampleSource": "project",
+          "status": "draft",
+          "componentStatus": {
+            "itemId": "itm_before-earlier",
+            "senseReady": true,
+            "chineseReady": true,
+            "exampleReady": true,
+            "sourceReady": true,
+            "primaryIpaReady": true,
+            "coreContentReady": true,
+            "editorialStatus": "draft"
+          },
+          "pendingComponents": []
+        }
+      ],
+      "status": "complete",
+      "reviewFlags": {
+        "sensePending": false,
+        "chinesePending": false,
+        "examplePending": false,
+        "primaryIpaPending": false,
+        "alternateVariantPending": false,
+        "noFormalSense": false,
+        "missingBritfoneRaw": false,
+        "sourcePending": false,
+        "goldenEditorialPending": false
+      },
+      "pronunciationNote": null,
+      "uncoveredPos": [],
+      "reviewReasons": []
+    },
+    {
+      "position": 199,
+      "entryId": "ent_bill",
+      "english": "bill",
+      "items": [
+        {
+          "learningItemId": "itm_bill-amount-to-pay",
+          "partOfSpeech": "noun",
+          "cefr": "A2",
+          "chineseMeaning": "账单",
+          "displayIpa": "/bɪl/",
+          "englishExample": "Could we have the bill, please?",
+          "chineseExample": "请给我们账单好吗？",
+          "exampleSource": "project",
+          "status": "draft",
+          "componentStatus": {
+            "itemId": "itm_bill-amount-to-pay",
+            "senseReady": true,
+            "chineseReady": true,
+            "exampleReady": true,
+            "sourceReady": true,
+            "primaryIpaReady": true,
+            "coreContentReady": true,
+            "editorialStatus": "draft"
+          },
+          "pendingComponents": []
+        }
+      ],
+      "status": "complete",
+      "reviewFlags": {
+        "sensePending": false,
+        "chinesePending": false,
+        "examplePending": false,
+        "primaryIpaPending": false,
+        "alternateVariantPending": false,
+        "noFormalSense": false,
+        "missingBritfoneRaw": false,
+        "sourcePending": false,
+        "goldenEditorialPending": false
+      },
+      "pronunciationNote": null,
+      "uncoveredPos": [],
+      "reviewReasons": []
+    },
+    {
+      "position": 206,
+      "entryId": "ent_black",
+      "english": "black",
+      "items": [
+        {
+          "learningItemId": "itm_black-colour",
+          "partOfSpeech": "adjective",
+          "cefr": "A1",
+          "chineseMeaning": "黑色的",
+          "displayIpa": "/blæk/",
+          "englishExample": "The cat is black.",
+          "chineseExample": "那只猫是黑色的。",
+          "exampleSource": "tatoeba",
+          "status": "draft",
+          "componentStatus": {
+            "itemId": "itm_black-colour",
+            "senseReady": true,
+            "chineseReady": true,
+            "exampleReady": true,
+            "sourceReady": true,
+            "primaryIpaReady": true,
+            "coreContentReady": true,
+            "editorialStatus": "draft"
+          },
+          "pendingComponents": []
+        },
+        {
+          "learningItemId": "itm_black-colour-name",
+          "partOfSpeech": "noun",
+          "cefr": "A1",
+          "chineseMeaning": "黑色",
+          "displayIpa": "/blæk/",
+          "englishExample": "Black goes well with white.",
+          "chineseExample": "黑色和白色很搭。",
+          "exampleSource": "project",
+          "status": "draft",
+          "componentStatus": {
+            "itemId": "itm_black-colour-name",
+            "senseReady": true,
+            "chineseReady": true,
+            "exampleReady": true,
+            "sourceReady": true,
+            "primaryIpaReady": true,
+            "coreContentReady": true,
+            "editorialStatus": "draft"
+          },
+          "pendingComponents": []
+        }
+      ],
+      "status": "complete",
+      "reviewFlags": {
+        "sensePending": false,
+        "chinesePending": false,
+        "examplePending": false,
+        "primaryIpaPending": false,
+        "alternateVariantPending": false,
+        "noFormalSense": false,
+        "missingBritfoneRaw": false,
+        "sourcePending": false,
+        "goldenEditorialPending": false
+      },
+      "pronunciationNote": null,
+      "uncoveredPos": [],
+      "reviewReasons": []
+    },
+    {
+      "position": 214,
+      "entryId": "ent_blow",
+      "english": "blow",
+      "items": [
+        {
+          "learningItemId": "itm_blow-hit",
+          "partOfSpeech": "noun",
+          "cefr": "A2",
+          "chineseMeaning": "一击",
+          "displayIpa": "/bləʊ/",
+          "englishExample": "He took a blow to the head.",
+          "chineseExample": "他头部挨了一击。",
+          "exampleSource": "project",
+          "status": "draft",
+          "componentStatus": {
+            "itemId": "itm_blow-hit",
+            "senseReady": true,
+            "chineseReady": true,
+            "exampleReady": true,
+            "sourceReady": true,
+            "primaryIpaReady": true,
+            "coreContentReady": true,
+            "editorialStatus": "draft"
+          },
+          "pendingComponents": []
+        },
+        {
+          "learningItemId": "itm_blow-move-air",
+          "partOfSpeech": "verb",
+          "cefr": "A1",
+          "chineseMeaning": "吹",
+          "displayIpa": "/bləʊ/",
+          "englishExample": "The wind blows from the north.",
+          "chineseExample": "风从北边吹来。",
+          "exampleSource": "project",
+          "status": "draft",
+          "componentStatus": {
+            "itemId": "itm_blow-move-air",
+            "senseReady": true,
+            "chineseReady": true,
+            "exampleReady": true,
+            "sourceReady": true,
+            "primaryIpaReady": true,
+            "coreContentReady": true,
+            "editorialStatus": "draft"
+          },
+          "pendingComponents": []
+        }
+      ],
+      "status": "complete",
+      "reviewFlags": {
+        "sensePending": false,
+        "chinesePending": false,
+        "examplePending": false,
+        "primaryIpaPending": false,
+        "alternateVariantPending": false,
+        "noFormalSense": false,
+        "missingBritfoneRaw": false,
+        "sourcePending": false,
+        "goldenEditorialPending": false
+      },
+      "pronunciationNote": null,
+      "uncoveredPos": [],
+      "reviewReasons": []
+    },
+    {
+      "position": 231,
+      "entryId": "ent_both",
+      "english": "both",
+      "items": [
+        {
+          "learningItemId": "itm_both-two-together",
+          "partOfSpeech": "determiner",
+          "cefr": "A1",
+          "chineseMeaning": "两个都",
+          "displayIpa": "/bəʊθ/",
+          "englishExample": "Both children are asleep.",
+          "chineseExample": "两个孩子都睡着了。",
+          "exampleSource": "project",
+          "status": "draft",
+          "componentStatus": {
+            "itemId": "itm_both-two-together",
+            "senseReady": true,
+            "chineseReady": true,
+            "exampleReady": true,
+            "sourceReady": true,
+            "primaryIpaReady": true,
+            "coreContentReady": true,
+            "editorialStatus": "draft"
+          },
+          "pendingComponents": []
+        },
+        {
+          "learningItemId": "itm_both-the-two",
+          "partOfSpeech": "pronoun",
+          "cefr": "A1",
+          "chineseMeaning": "两者都",
+          "displayIpa": "/bəʊθ/",
+          "englishExample": "Both are ready.",
+          "chineseExample": "两个人都准备好了。",
+          "exampleSource": "project",
+          "status": "draft",
+          "componentStatus": {
+            "itemId": "itm_both-the-two",
+            "senseReady": true,
+            "chineseReady": true,
+            "exampleReady": true,
+            "sourceReady": true,
+            "primaryIpaReady": true,
+            "coreContentReady": true,
+            "editorialStatus": "draft"
+          },
+          "pendingComponents": []
+        },
+        {
+          "learningItemId": "itm_both-two-alike",
+          "partOfSpeech": "adverb",
+          "cefr": "A1",
+          "chineseMeaning": "两者都",
+          "displayIpa": "/bəʊθ/",
+          "englishExample": "They are both students.",
+          "chineseExample": "他们俩都是学生。",
+          "exampleSource": "project",
+          "status": "draft",
+          "componentStatus": {
+            "itemId": "itm_both-two-alike",
+            "senseReady": true,
+            "chineseReady": true,
+            "exampleReady": true,
+            "sourceReady": true,
+            "primaryIpaReady": true,
+            "coreContentReady": true,
+            "editorialStatus": "draft"
+          },
+          "pendingComponents": []
+        }
+      ],
+      "status": "complete",
+      "reviewFlags": {
+        "sensePending": false,
+        "chinesePending": false,
+        "examplePending": false,
+        "primaryIpaPending": false,
+        "alternateVariantPending": false,
+        "noFormalSense": false,
+        "missingBritfoneRaw": false,
+        "sourcePending": false,
+        "goldenEditorialPending": false
+      },
+      "pronunciationNote": null,
+      "uncoveredPos": [],
+      "reviewReasons": []
+    },
+    {
+      "position": 245,
+      "entryId": "ent_break",
+      "english": "break",
+      "items": [
+        {
+          "learningItemId": "itm_break-rest-period",
+          "partOfSpeech": "noun",
+          "cefr": "A2",
+          "chineseMeaning": "休息",
+          "displayIpa": "/breɪk/",
+          "englishExample": "Let's take a short break.",
+          "chineseExample": "我们休息一会儿吧。",
+          "exampleSource": "project",
+          "status": "draft",
+          "componentStatus": {
+            "itemId": "itm_break-rest-period",
+            "senseReady": true,
+            "chineseReady": true,
+            "exampleReady": true,
+            "sourceReady": true,
+            "primaryIpaReady": true,
+            "coreContentReady": true,
+            "editorialStatus": "draft"
+          },
+          "pendingComponents": []
+        },
+        {
+          "learningItemId": "itm_break-damage",
+          "partOfSpeech": "verb",
+          "cefr": "A1",
+          "chineseMeaning": "打破",
+          "displayIpa": "/breɪk/",
+          "englishExample": "Be careful not to break the glass.",
+          "chineseExample": "小心别把杯子打破。",
+          "exampleSource": "project",
+          "status": "draft",
+          "componentStatus": {
+            "itemId": "itm_break-damage",
+            "senseReady": true,
+            "chineseReady": true,
+            "exampleReady": true,
+            "sourceReady": true,
+            "primaryIpaReady": true,
+            "coreContentReady": true,
+            "editorialStatus": "draft"
+          },
+          "pendingComponents": []
+        }
+      ],
+      "status": "complete",
+      "reviewFlags": {
+        "sensePending": false,
+        "chinesePending": false,
+        "examplePending": false,
+        "primaryIpaPending": false,
+        "alternateVariantPending": false,
+        "noFormalSense": false,
+        "missingBritfoneRaw": false,
+        "sourcePending": false,
+        "goldenEditorialPending": false
+      },
+      "pronunciationNote": null,
+      "uncoveredPos": [],
+      "reviewReasons": []
+    },
+    {
+      "position": 256,
+      "entryId": "ent_brown",
+      "english": "brown",
+      "items": [
+        {
+          "learningItemId": "itm_brown-colour",
+          "partOfSpeech": "adjective",
+          "cefr": "A1",
+          "chineseMeaning": "棕色的",
+          "displayIpa": "/braʊn/",
+          "englishExample": "She has a brown bag.",
+          "chineseExample": "她有一个棕色的包。",
+          "exampleSource": "project",
+          "status": "draft",
+          "componentStatus": {
+            "itemId": "itm_brown-colour",
+            "senseReady": true,
+            "chineseReady": true,
+            "exampleReady": true,
+            "sourceReady": true,
+            "primaryIpaReady": true,
+            "coreContentReady": true,
+            "editorialStatus": "draft"
+          },
+          "pendingComponents": []
+        },
+        {
+          "learningItemId": "itm_brown-colour-name",
+          "partOfSpeech": "noun",
+          "cefr": "A2",
+          "chineseMeaning": "棕色",
+          "displayIpa": "/braʊn/",
+          "englishExample": "Brown is a warm colour.",
+          "chineseExample": "棕色是一种暖色。",
+          "exampleSource": "project",
+          "status": "draft",
+          "componentStatus": {
+            "itemId": "itm_brown-colour-name",
+            "senseReady": true,
+            "chineseReady": true,
+            "exampleReady": true,
+            "sourceReady": true,
+            "primaryIpaReady": true,
+            "coreContentReady": true,
+            "editorialStatus": "draft"
+          },
+          "pendingComponents": []
+        }
+      ],
+      "status": "complete",
+      "reviewFlags": {
+        "sensePending": false,
+        "chinesePending": false,
+        "examplePending": false,
+        "primaryIpaPending": false,
+        "alternateVariantPending": false,
+        "noFormalSense": false,
+        "missingBritfoneRaw": false,
+        "sourcePending": false,
+        "goldenEditorialPending": false
+      },
+      "pronunciationNote": null,
+      "uncoveredPos": [],
+      "reviewReasons": []
+    },
+    {
+      "position": 290,
+      "entryId": "ent_can",
+      "english": "can",
+      "items": [
+        {
+          "learningItemId": "itm_can-able",
+          "partOfSpeech": "auxiliary",
+          "cefr": "A1",
+          "chineseMeaning": "能；会",
+          "displayIpa": "/kæn/",
+          "englishExample": "Can we do it?",
+          "chineseExample": "我们能做到吗？",
+          "exampleSource": "tatoeba",
+          "status": "reviewed",
+          "componentStatus": {
+            "itemId": "itm_can-able",
+            "senseReady": true,
+            "chineseReady": true,
+            "exampleReady": true,
+            "sourceReady": true,
+            "primaryIpaReady": true,
+            "coreContentReady": true,
+            "editorialStatus": "reviewed"
+          },
+          "pendingComponents": []
+        },
+        {
+          "learningItemId": "itm_can-container",
+          "partOfSpeech": "noun",
+          "cefr": "A2",
+          "chineseMeaning": "罐；罐子",
+          "displayIpa": "/kæn/",
+          "englishExample": "There is a can of soup in the cupboard.",
+          "chineseExample": "橱柜里有一罐汤。",
+          "exampleSource": "project",
+          "status": "reviewed",
+          "componentStatus": {
+            "itemId": "itm_can-container",
+            "senseReady": true,
+            "chineseReady": true,
+            "exampleReady": true,
+            "sourceReady": true,
+            "primaryIpaReady": true,
+            "coreContentReady": true,
+            "editorialStatus": "reviewed"
+          },
+          "pendingComponents": []
+        }
+      ],
+      "status": "complete",
+      "reviewFlags": {
+        "sensePending": false,
+        "chinesePending": false,
+        "examplePending": false,
+        "primaryIpaPending": false,
+        "alternateVariantPending": false,
+        "noFormalSense": false,
+        "missingBritfoneRaw": false,
+        "sourcePending": false,
+        "goldenEditorialPending": false
+      },
+      "pronunciationNote": "情态动词非重读时 /kən/、强调时 /kæn/；容器名词只用 /kæn/。",
+      "uncoveredPos": [],
+      "reviewReasons": []
+    },
+    {
+      "position": 300,
+      "entryId": "ent_carrot",
+      "english": "carrot",
+      "items": [
+        {
+          "learningItemId": "itm_carrot-vegetable",
+          "partOfSpeech": "noun",
+          "cefr": "A2",
+          "chineseMeaning": "胡萝卜",
+          "displayIpa": "/ˈkærət/",
+          "englishExample": "I put a carrot in the soup.",
+          "chineseExample": "我在汤里放了一根胡萝卜。",
+          "exampleSource": "project",
+          "status": "draft",
+          "componentStatus": {
+            "itemId": "itm_carrot-vegetable",
+            "senseReady": true,
+            "chineseReady": true,
+            "exampleReady": true,
+            "sourceReady": true,
+            "primaryIpaReady": true,
+            "coreContentReady": true,
+            "editorialStatus": "draft"
+          },
+          "pendingComponents": []
+        }
+      ],
+      "status": "complete",
+      "reviewFlags": {
+        "sensePending": false,
+        "chinesePending": false,
+        "examplePending": false,
+        "primaryIpaPending": false,
+        "alternateVariantPending": false,
+        "noFormalSense": false,
+        "missingBritfoneRaw": false,
+        "sourcePending": false,
+        "goldenEditorialPending": false
+      },
+      "pronunciationNote": null,
+      "uncoveredPos": [],
+      "reviewReasons": []
+    }
+  ],
+  "automaticCheckPassed": true
+}

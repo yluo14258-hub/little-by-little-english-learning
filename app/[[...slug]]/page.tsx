@@ -1,0 +1,9 @@
+import Studio from '@/components/studio';
+import {pages} from '@/lib/data';
+import {notFound} from 'next/navigation';
+import {getVerticalSliceRecords} from '@/lib/content/vertical-slice';
+import {vocabularyDataRepository} from '@/lib/vocabulary/repository';
+import {ipaLearningRepository} from '@/lib/pronunciation/ipa-learning-repository';
+import {listeningRepository} from '@/lib/listening/repository';
+import {speakingRepository} from '@/lib/speaking/repository';
+export default async function Page({params,searchParams}:{params:Promise<{slug?:string[]}>;searchParams:Promise<{flow?:string;mode?:string;difficulty?:string;item?:string;session?:string}>}) { const {slug}=await params; const query=await searchParams; const route=(slug||[]).join('/'); if(!pages.some(p=>p.slug===route)) notFound(); const records=route==='vocabulary'?await vocabularyDataRepository.listAvailable():route==='pronunciation'?await getVerticalSliceRecords():undefined; const reviewRecords=route==='review'?await vocabularyDataRepository.listAvailable():undefined; const ipaUnits=route==='ipa'?await ipaLearningRepository.listPreviewUnits():undefined; const listeningQuestions=route==='listening'?await listeningRepository.listQuestions():undefined; const speakingItems=route==='speaking'?await speakingRepository.listItems():undefined; const initialIndex=/^\d+$/.test(query.item??'')?Number(query.item):0; const initialSessionId=/^[\w-]{1,80}$/.test(query.session??'')?query.session:undefined; return <Studio route={route} records={records} reviewRecords={reviewRecords} ipaUnits={ipaUnits} listeningQuestions={listeningQuestions} speakingItems={speakingItems} dailyFlow={query.flow==='1'} initialMode={query.mode} initialDifficulty={query.difficulty} initialIndex={initialIndex} initialSessionId={initialSessionId}/>; }

@@ -1,0 +1,895 @@
+{
+  "version": "core-words-v1-final-exceptions",
+  "counts": {
+    "sourceLimitation": 61,
+    "editorialUnresolved": 10,
+    "editoriallyExcludedFromV1": 1
+  },
+  "sourceLimitation": [
+    {
+      "position": 2,
+      "word": "a.m.",
+      "entryId": "ent_am-time",
+      "component": "displayIpa",
+      "reason": "No canonical-form Britfone record in the frozen source snapshot",
+      "sourceLimitation": "Britfone 3.0.1 does not cover this spelling"
+    },
+    {
+      "position": 104,
+      "word": "armchair",
+      "entryId": "ent_armchair",
+      "component": "displayIpa",
+      "reason": "No canonical-form Britfone record in the frozen source snapshot",
+      "sourceLimitation": "Britfone 3.0.1 does not cover this spelling"
+    },
+    {
+      "position": 207,
+      "word": "blackboard",
+      "entryId": "ent_blackboard",
+      "component": "displayIpa",
+      "reason": "No canonical-form Britfone record in the frozen source snapshot",
+      "sourceLimitation": "Britfone 3.0.1 does not cover this spelling"
+    },
+    {
+      "position": 223,
+      "word": "bookcase",
+      "entryId": "ent_bookcase",
+      "component": "displayIpa",
+      "reason": "No canonical-form Britfone record in the frozen source snapshot",
+      "sourceLimitation": "Britfone 3.0.1 does not cover this spelling"
+    },
+    {
+      "position": 224,
+      "word": "bookshelf",
+      "entryId": "ent_bookshelf",
+      "component": "displayIpa",
+      "reason": "No canonical-form Britfone record in the frozen source snapshot",
+      "sourceLimitation": "Britfone 3.0.1 does not cover this spelling"
+    },
+    {
+      "position": 225,
+      "word": "bookshop",
+      "entryId": "ent_bookshop",
+      "component": "displayIpa",
+      "reason": "No canonical-form Britfone record in the frozen source snapshot",
+      "sourceLimitation": "Britfone 3.0.1 does not cover this spelling"
+    },
+    {
+      "position": 264,
+      "word": "burger",
+      "entryId": "ent_burger",
+      "component": "displayIpa",
+      "reason": "No canonical-form Britfone record in the frozen source snapshot",
+      "sourceLimitation": "Britfone 3.0.1 does not cover this spelling"
+    },
+    {
+      "position": 271,
+      "word": "businesswoman",
+      "entryId": "ent_businesswoman",
+      "component": "displayIpa",
+      "reason": "No canonical-form Britfone record in the frozen source snapshot",
+      "sourceLimitation": "Britfone 3.0.1 does not cover this spelling"
+    },
+    {
+      "position": 282,
+      "word": "cafeteria",
+      "entryId": "ent_cafeteria",
+      "component": "displayIpa",
+      "reason": "No canonical-form Britfone record in the frozen source snapshot",
+      "sourceLimitation": "Britfone 3.0.1 does not cover this spelling"
+    },
+    {
+      "position": 310,
+      "word": "CD",
+      "entryId": "ent_cd",
+      "component": "displayIpa",
+      "reason": "No canonical-form Britfone record in the frozen source snapshot",
+      "sourceLimitation": "Britfone 3.0.1 does not cover this spelling"
+    },
+    {
+      "position": 314,
+      "word": "centimetre",
+      "entryId": "ent_centimetre",
+      "component": "displayIpa",
+      "reason": "No canonical-form Britfone record in the frozen source snapshot",
+      "sourceLimitation": "Britfone 3.0.1 does not cover this spelling"
+    },
+    {
+      "position": 343,
+      "word": "chilli",
+      "entryId": "ent_chilli",
+      "component": "displayIpa",
+      "reason": "No canonical-form Britfone record in the frozen source snapshot",
+      "sourceLimitation": "Britfone 3.0.1 does not cover this spelling"
+    },
+    {
+      "position": 357,
+      "word": "classmate",
+      "entryId": "ent_classmate",
+      "component": "displayIpa",
+      "reason": "No canonical-form Britfone record in the frozen source snapshot",
+      "sourceLimitation": "Britfone 3.0.1 does not cover this spelling"
+    },
+    {
+      "position": 384,
+      "word": "cola",
+      "entryId": "ent_cola",
+      "component": "displayIpa",
+      "reason": "No canonical-form Britfone record in the frozen source snapshot",
+      "sourceLimitation": "Britfone 3.0.1 does not cover this spelling"
+    },
+    {
+      "position": 567,
+      "word": "drugstore",
+      "entryId": "ent_drugstore",
+      "component": "displayIpa",
+      "reason": "No canonical-form Britfone record in the frozen source snapshot",
+      "sourceLimitation": "Britfone 3.0.1 does not cover this spelling"
+    },
+    {
+      "position": 574,
+      "word": "DVD",
+      "entryId": "ent_dvd",
+      "component": "displayIpa",
+      "reason": "No canonical-form Britfone record in the frozen source snapshot",
+      "sourceLimitation": "Britfone 3.0.1 does not cover this spelling"
+    },
+    {
+      "position": 579,
+      "word": "earring",
+      "entryId": "ent_earring",
+      "component": "displayIpa",
+      "reason": "No canonical-form Britfone record in the frozen source snapshot",
+      "sourceLimitation": "Britfone 3.0.1 does not cover this spelling"
+    },
+    {
+      "position": 619,
+      "word": "escalator",
+      "entryId": "ent_escalator",
+      "component": "displayIpa",
+      "reason": "No canonical-form Britfone record in the frozen source snapshot",
+      "sourceLimitation": "Britfone 3.0.1 does not cover this spelling"
+    },
+    {
+      "position": 737,
+      "word": "footballer",
+      "entryId": "ent_footballer",
+      "component": "displayIpa",
+      "reason": "No canonical-form Britfone record in the frozen source snapshot",
+      "sourceLimitation": "Britfone 3.0.1 does not cover this spelling"
+    },
+    {
+      "position": 802,
+      "word": "good-looking",
+      "entryId": "ent_good-looking",
+      "component": "displayIpa",
+      "reason": "No canonical-form Britfone record in the frozen source snapshot",
+      "sourceLimitation": "Britfone 3.0.1 does not cover this spelling"
+    },
+    {
+      "position": 809,
+      "word": "grandchild",
+      "entryId": "ent_grandchild",
+      "component": "displayIpa",
+      "reason": "No canonical-form Britfone record in the frozen source snapshot",
+      "sourceLimitation": "Britfone 3.0.1 does not cover this spelling"
+    },
+    {
+      "position": 811,
+      "word": "granddaughter",
+      "entryId": "ent_granddaughter",
+      "component": "displayIpa",
+      "reason": "No canonical-form Britfone record in the frozen source snapshot",
+      "sourceLimitation": "Britfone 3.0.1 does not cover this spelling"
+    },
+    {
+      "position": 816,
+      "word": "grandparent",
+      "entryId": "ent_grandparent",
+      "component": "displayIpa",
+      "reason": "No canonical-form Britfone record in the frozen source snapshot",
+      "sourceLimitation": "Britfone 3.0.1 does not cover this spelling"
+    },
+    {
+      "position": 826,
+      "word": "grilled",
+      "entryId": "ent_grilled",
+      "component": "displayIpa",
+      "reason": "No canonical-form Britfone record in the frozen source snapshot",
+      "sourceLimitation": "Britfone 3.0.1 does not cover this spelling"
+    },
+    {
+      "position": 840,
+      "word": "half-price",
+      "entryId": "ent_half-price",
+      "component": "displayIpa",
+      "reason": "No canonical-form Britfone record in the frozen source snapshot",
+      "sourceLimitation": "Britfone 3.0.1 does not cover this spelling"
+    },
+    {
+      "position": 843,
+      "word": "hamburger",
+      "entryId": "ent_hamburger",
+      "component": "displayIpa",
+      "reason": "No canonical-form Britfone record in the frozen source snapshot",
+      "sourceLimitation": "Britfone 3.0.1 does not cover this spelling"
+    },
+    {
+      "position": 861,
+      "word": "headphone",
+      "entryId": "ent_headphone",
+      "component": "displayIpa",
+      "reason": "No canonical-form Britfone record in the frozen source snapshot",
+      "sourceLimitation": "Britfone 3.0.1 does not cover this spelling"
+    },
+    {
+      "position": 862,
+      "word": "headteacher",
+      "entryId": "ent_headteacher",
+      "component": "displayIpa",
+      "reason": "No canonical-form Britfone record in the frozen source snapshot",
+      "sourceLimitation": "Britfone 3.0.1 does not cover this spelling"
+    },
+    {
+      "position": 922,
+      "word": "ID",
+      "entryId": "ent_id",
+      "component": "displayIpa",
+      "reason": "No canonical-form Britfone record in the frozen source snapshot",
+      "sourceLimitation": "Britfone 3.0.1 does not cover this spelling"
+    },
+    {
+      "position": 996,
+      "word": "kilogram",
+      "entryId": "ent_kilogram",
+      "component": "displayIpa",
+      "reason": "No canonical-form Britfone record in the frozen source snapshot",
+      "sourceLimitation": "Britfone 3.0.1 does not cover this spelling"
+    },
+    {
+      "position": 1166,
+      "word": "Mr.",
+      "entryId": "ent_mr",
+      "component": "displayIpa",
+      "reason": "No canonical-form Britfone record in the frozen source snapshot",
+      "sourceLimitation": "Britfone 3.0.1 does not cover this spelling"
+    },
+    {
+      "position": 1167,
+      "word": "Mrs.",
+      "entryId": "ent_mrs",
+      "component": "displayIpa",
+      "reason": "No canonical-form Britfone record in the frozen source snapshot",
+      "sourceLimitation": "Britfone 3.0.1 does not cover this spelling"
+    },
+    {
+      "position": 1168,
+      "word": "Ms.",
+      "entryId": "ent_ms",
+      "component": "displayIpa",
+      "reason": "No canonical-form Britfone record in the frozen source snapshot",
+      "sourceLimitation": "Britfone 3.0.1 does not cover this spelling"
+    },
+    {
+      "position": 1182,
+      "word": "napkin",
+      "entryId": "ent_napkin",
+      "component": "displayIpa",
+      "reason": "No canonical-form Britfone record in the frozen source snapshot",
+      "sourceLimitation": "Britfone 3.0.1 does not cover this spelling"
+    },
+    {
+      "position": 1262,
+      "word": "orphan",
+      "entryId": "ent_orphan",
+      "component": "displayIpa",
+      "reason": "No canonical-form Britfone record in the frozen source snapshot",
+      "sourceLimitation": "Britfone 3.0.1 does not cover this spelling"
+    },
+    {
+      "position": 1274,
+      "word": "p.m.",
+      "entryId": "ent_pm",
+      "component": "displayIpa",
+      "reason": "No canonical-form Britfone record in the frozen source snapshot",
+      "sourceLimitation": "Britfone 3.0.1 does not cover this spelling"
+    },
+    {
+      "position": 1303,
+      "word": "PC",
+      "entryId": "ent_pc",
+      "component": "displayIpa",
+      "reason": "No canonical-form Britfone record in the frozen source snapshot",
+      "sourceLimitation": "Britfone 3.0.1 does not cover this spelling"
+    },
+    {
+      "position": 1352,
+      "word": "playground",
+      "entryId": "ent_playground",
+      "component": "displayIpa",
+      "reason": "No canonical-form Britfone record in the frozen source snapshot",
+      "sourceLimitation": "Britfone 3.0.1 does not cover this spelling"
+    },
+    {
+      "position": 1365,
+      "word": "policewoman",
+      "entryId": "ent_policewoman",
+      "component": "displayIpa",
+      "reason": "No canonical-form Britfone record in the frozen source snapshot",
+      "sourceLimitation": "Britfone 3.0.1 does not cover this spelling"
+    },
+    {
+      "position": 1417,
+      "word": "punctuation",
+      "entryId": "ent_punctuation",
+      "component": "displayIpa",
+      "reason": "No canonical-form Britfone record in the frozen source snapshot",
+      "sourceLimitation": "Britfone 3.0.1 does not cover this spelling"
+    },
+    {
+      "position": 1437,
+      "word": "raincoat",
+      "entryId": "ent_raincoat",
+      "component": "displayIpa",
+      "reason": "No canonical-form Britfone record in the frozen source snapshot",
+      "sourceLimitation": "Britfone 3.0.1 does not cover this spelling"
+    },
+    {
+      "position": 1460,
+      "word": "receptionist",
+      "entryId": "ent_receptionist",
+      "component": "displayIpa",
+      "reason": "No canonical-form Britfone record in the frozen source snapshot",
+      "sourceLimitation": "Britfone 3.0.1 does not cover this spelling"
+    },
+    {
+      "position": 1462,
+      "word": "recycle",
+      "entryId": "ent_recycle",
+      "component": "displayIpa",
+      "reason": "No canonical-form Britfone record in the frozen source snapshot",
+      "sourceLimitation": "Britfone 3.0.1 does not cover this spelling"
+    },
+    {
+      "position": 1550,
+      "word": "schoolchild",
+      "entryId": "ent_schoolchild",
+      "component": "displayIpa",
+      "reason": "No canonical-form Britfone record in the frozen source snapshot",
+      "sourceLimitation": "Britfone 3.0.1 does not cover this spelling"
+    },
+    {
+      "position": 1551,
+      "word": "schoolwork",
+      "entryId": "ent_schoolwork",
+      "component": "displayIpa",
+      "reason": "No canonical-form Britfone record in the frozen source snapshot",
+      "sourceLimitation": "Britfone 3.0.1 does not cover this spelling"
+    },
+    {
+      "position": 1562,
+      "word": "seaside",
+      "entryId": "ent_seaside",
+      "component": "displayIpa",
+      "reason": "No canonical-form Britfone record in the frozen source snapshot",
+      "sourceLimitation": "Britfone 3.0.1 does not cover this spelling"
+    },
+    {
+      "position": 1617,
+      "word": "sightseeing",
+      "entryId": "ent_sightseeing",
+      "component": "displayIpa",
+      "reason": "No canonical-form Britfone record in the frozen source snapshot",
+      "sourceLimitation": "Britfone 3.0.1 does not cover this spelling"
+    },
+    {
+      "position": 1642,
+      "word": "skateboarding",
+      "entryId": "ent_skateboarding",
+      "component": "displayIpa",
+      "reason": "No canonical-form Britfone record in the frozen source snapshot",
+      "sourceLimitation": "Britfone 3.0.1 does not cover this spelling"
+    },
+    {
+      "position": 1667,
+      "word": "snowboarding",
+      "entryId": "ent_snowboarding",
+      "component": "displayIpa",
+      "reason": "No canonical-form Britfone record in the frozen source snapshot",
+      "sourceLimitation": "Britfone 3.0.1 does not cover this spelling"
+    },
+    {
+      "position": 1732,
+      "word": "stomachache",
+      "entryId": "ent_stomachache",
+      "component": "displayIpa",
+      "reason": "No canonical-form Britfone record in the frozen source snapshot",
+      "sourceLimitation": "Britfone 3.0.1 does not cover this spelling"
+    },
+    {
+      "position": 1791,
+      "word": "sweater",
+      "entryId": "ent_sweater",
+      "component": "displayIpa",
+      "reason": "No canonical-form Britfone record in the frozen source snapshot",
+      "sourceLimitation": "Britfone 3.0.1 does not cover this spelling"
+    },
+    {
+      "position": 1796,
+      "word": "swimsuit",
+      "entryId": "ent_swimsuit",
+      "component": "displayIpa",
+      "reason": "No canonical-form Britfone record in the frozen source snapshot",
+      "sourceLimitation": "Britfone 3.0.1 does not cover this spelling"
+    },
+    {
+      "position": 1861,
+      "word": "thunderstorm",
+      "entryId": "ent_thunderstorm",
+      "component": "displayIpa",
+      "reason": "No canonical-form Britfone record in the frozen source snapshot",
+      "sourceLimitation": "Britfone 3.0.1 does not cover this spelling"
+    },
+    {
+      "position": 1888,
+      "word": "toothache",
+      "entryId": "ent_toothache",
+      "component": "displayIpa",
+      "reason": "No canonical-form Britfone record in the frozen source snapshot",
+      "sourceLimitation": "Britfone 3.0.1 does not cover this spelling"
+    },
+    {
+      "position": 1889,
+      "word": "toothbrush",
+      "entryId": "ent_toothbrush",
+      "component": "displayIpa",
+      "reason": "No canonical-form Britfone record in the frozen source snapshot",
+      "sourceLimitation": "Britfone 3.0.1 does not cover this spelling"
+    },
+    {
+      "position": 1927,
+      "word": "TV",
+      "entryId": "ent_tv",
+      "component": "displayIpa",
+      "reason": "No canonical-form Britfone record in the frozen source snapshot",
+      "sourceLimitation": "Britfone 3.0.1 does not cover this spelling"
+    },
+    {
+      "position": 1944,
+      "word": "unhealthy",
+      "entryId": "ent_unhealthy",
+      "component": "displayIpa",
+      "reason": "No canonical-form Britfone record in the frozen source snapshot",
+      "sourceLimitation": "Britfone 3.0.1 does not cover this spelling"
+    },
+    {
+      "position": 1983,
+      "word": "waitress",
+      "entryId": "ent_waitress",
+      "component": "displayIpa",
+      "reason": "No canonical-form Britfone record in the frozen source snapshot",
+      "sourceLimitation": "Britfone 3.0.1 does not cover this spelling"
+    },
+    {
+      "position": 1993,
+      "word": "washing-up",
+      "entryId": "ent_washing-up",
+      "component": "displayIpa",
+      "reason": "No canonical-form Britfone record in the frozen source snapshot",
+      "sourceLimitation": "Britfone 3.0.1 does not cover this spelling"
+    },
+    {
+      "position": 2008,
+      "word": "weekday",
+      "entryId": "ent_weekday",
+      "component": "displayIpa",
+      "reason": "No canonical-form Britfone record in the frozen source snapshot",
+      "sourceLimitation": "Britfone 3.0.1 does not cover this spelling"
+    },
+    {
+      "position": 2073,
+      "word": "yoghurt",
+      "entryId": "ent_yoghurt",
+      "component": "displayIpa",
+      "reason": "No canonical-form Britfone record in the frozen source snapshot",
+      "sourceLimitation": "Britfone 3.0.1 does not cover this spelling"
+    }
+  ],
+  "editorialUnresolved": [
+    {
+      "position": 147,
+      "word": "bank",
+      "entryId": "ent_bank",
+      "partOfSpeech": [
+        "noun",
+        "verb"
+      ],
+      "learningItemIds": [
+        "itm_bank-institution",
+        "itm_bank-deposit"
+      ],
+      "remainingIssues": [
+        "goldenEditorialPending"
+      ],
+      "existingEvidence": {
+        "cefrJRecordIds": [
+          "535",
+          "536"
+        ],
+        "britfone": [
+          {
+            "recordId": "1228",
+            "rawIpa": "b ˈæ ŋ k"
+          }
+        ],
+        "skeletonReview": [],
+        "pronunciationReview": []
+      },
+      "whyNotSafelyResolved": "Golden 的存钱动词义项仍是 draft；本次补例句不等于人工批准该义项。"
+    },
+    {
+      "position": 369,
+      "word": "close",
+      "entryId": "ent_close",
+      "partOfSpeech": [
+        "adjective",
+        "verb"
+      ],
+      "learningItemIds": [
+        "itm_close-near"
+      ],
+      "remainingIssues": [
+        "sensePending",
+        "alternateVariantPending"
+      ],
+      "existingEvidence": {
+        "cefrJRecordIds": [
+          "1213",
+          "1214"
+        ],
+        "britfone": [
+          {
+            "recordId": "2712",
+            "rawIpa": "k l ˈəʊ s"
+          },
+          {
+            "recordId": "2713",
+            "rawIpa": "k l ˈəʊ z"
+          }
+        ],
+        "skeletonReview": [
+          {
+            "entryId": "ent_close",
+            "word": "close",
+            "skeletonId": "skel_close_verb",
+            "partOfSpeech": "verb",
+            "reason": "Source POS alone cannot confirm a specific A1–A2 teaching sense"
+          }
+        ],
+        "pronunciationReview": [
+          "Additional Britfone variants need usage review"
+        ]
+      },
+      "whyNotSafelyResolved": "形容词 /s/ 与动词 /z/ 分属不同义项；现有 Entry 级主展示尚未确认动词义项读音关联。"
+    },
+    {
+      "position": 419,
+      "word": "contact",
+      "entryId": "ent_contact",
+      "partOfSpeech": [
+        "noun",
+        "verb"
+      ],
+      "learningItemIds": [
+        "itm_contact-communication",
+        "itm_contact-get-in-touch"
+      ],
+      "remainingIssues": [
+        "alternateVariantPending"
+      ],
+      "existingEvidence": {
+        "cefrJRecordIds": [
+          "1428",
+          "1429"
+        ],
+        "britfone": [
+          {
+            "recordId": "3205",
+            "rawIpa": "k ə n t ˈæ k t"
+          },
+          {
+            "recordId": "3206",
+            "rawIpa": "k ˈɒ n t ˌæ k t"
+          }
+        ],
+        "skeletonReview": [],
+        "pronunciationReview": [
+          "Additional Britfone variants need usage review"
+        ]
+      },
+      "whyNotSafelyResolved": "名词、动词已建项，但两种重音尚未与各 LearningItem 明确关联。"
+    },
+    {
+      "position": 522,
+      "word": "dig",
+      "entryId": "ent_dig",
+      "partOfSpeech": [
+        "noun"
+      ],
+      "learningItemIds": [],
+      "remainingIssues": [
+        "sensePending",
+        "noFormalSense"
+      ],
+      "existingEvidence": {
+        "cefrJRecordIds": [
+          "1871"
+        ],
+        "britfone": [
+          {
+            "recordId": "4176",
+            "rawIpa": "d ˈɪ g"
+          }
+        ],
+        "skeletonReview": [
+          {
+            "entryId": "ent_dig",
+            "word": "dig",
+            "skeletonId": "skel_dig_noun",
+            "partOfSpeech": "noun",
+            "reason": "Source POS alone cannot confirm a specific A1–A2 teaching sense"
+          }
+        ],
+        "pronunciationReview": []
+      },
+      "whyNotSafelyResolved": "CEFR-J 仅给出 noun 词性，无法证明 A1 首版应教考古挖掘还是其它名词用法。"
+    },
+    {
+      "position": 723,
+      "word": "float",
+      "entryId": "ent_float",
+      "partOfSpeech": [
+        "noun"
+      ],
+      "learningItemIds": [],
+      "remainingIssues": [
+        "sensePending",
+        "noFormalSense"
+      ],
+      "existingEvidence": {
+        "cefrJRecordIds": [
+          "2678"
+        ],
+        "britfone": [
+          {
+            "recordId": "5719",
+            "rawIpa": "f l ˈəʊ t"
+          }
+        ],
+        "skeletonReview": [
+          {
+            "entryId": "ent_float",
+            "word": "float",
+            "skeletonId": "skel_float_noun",
+            "partOfSpeech": "noun",
+            "reason": "Source POS alone cannot confirm a specific A1–A2 teaching sense"
+          }
+        ],
+        "pronunciationReview": []
+      },
+      "whyNotSafelyResolved": "CEFR-J 仅给出 noun 词性，无法在花车、饮品等不同名词义项间可靠选择。"
+    },
+    {
+      "position": 1288,
+      "word": "pardon",
+      "entryId": "ent_pardon",
+      "partOfSpeech": [
+        "noun"
+      ],
+      "learningItemIds": [],
+      "remainingIssues": [
+        "sensePending",
+        "noFormalSense"
+      ],
+      "existingEvidence": {
+        "cefrJRecordIds": [
+          "4848"
+        ],
+        "britfone": [
+          {
+            "recordId": "10329",
+            "rawIpa": "p ˈɑː d ə n"
+          }
+        ],
+        "skeletonReview": [
+          {
+            "entryId": "ent_pardon",
+            "word": "pardon",
+            "skeletonId": "skel_pardon_noun",
+            "partOfSpeech": "noun",
+            "reason": "Source POS alone cannot confirm a specific A1–A2 teaching sense"
+          }
+        ],
+        "pronunciationReview": []
+      },
+      "whyNotSafelyResolved": "来源 noun 标注无法区分日常 Pardon? 用法与正式的‘宽恕’名词义；不强建 A1 义项。"
+    },
+    {
+      "position": 1500,
+      "word": "right",
+      "entryId": "ent_right",
+      "partOfSpeech": [
+        "adjective",
+        "adverb",
+        "noun"
+      ],
+      "learningItemIds": [
+        "itm_right-correct",
+        "itm_right-direction"
+      ],
+      "remainingIssues": [
+        "sensePending",
+        "goldenEditorialPending"
+      ],
+      "existingEvidence": {
+        "cefrJRecordIds": [
+          "5778",
+          "5779",
+          "5780"
+        ],
+        "britfone": [
+          {
+            "recordId": "12246",
+            "rawIpa": "ɹ ˈaɪ t"
+          }
+        ],
+        "skeletonReview": [
+          {
+            "entryId": "ent_right",
+            "word": "right",
+            "skeletonId": "skel_right_noun",
+            "partOfSpeech": "noun",
+            "reason": "Golden sense is draft or has no reviewed teaching example"
+          }
+        ],
+        "pronunciationReview": []
+      },
+      "whyNotSafelyResolved": "Golden 的方向副词仍是 draft；noun 候选又可能是方向或权利，现有证据不足以选择。"
+    },
+    {
+      "position": 1710,
+      "word": "spread",
+      "entryId": "ent_spread",
+      "partOfSpeech": [
+        "noun"
+      ],
+      "learningItemIds": [],
+      "remainingIssues": [
+        "sensePending",
+        "noFormalSense"
+      ],
+      "existingEvidence": {
+        "cefrJRecordIds": [
+          "6462"
+        ],
+        "britfone": [
+          {
+            "recordId": "13603",
+            "rawIpa": "s p ɹ ˈɛ d"
+          }
+        ],
+        "skeletonReview": [
+          {
+            "entryId": "ent_spread",
+            "word": "spread",
+            "skeletonId": "skel_spread_noun",
+            "partOfSpeech": "noun",
+            "reason": "Source POS alone cannot confirm a specific A1–A2 teaching sense"
+          }
+        ],
+        "pronunciationReview": []
+      },
+      "whyNotSafelyResolved": "来源 noun 标注不足以在传播、范围、涂抹物等义项间可靠选择。"
+    },
+    {
+      "position": 1939,
+      "word": "underline",
+      "entryId": "ent_underline",
+      "partOfSpeech": [
+        "noun"
+      ],
+      "learningItemIds": [],
+      "remainingIssues": [
+        "sensePending",
+        "noFormalSense"
+      ],
+      "existingEvidence": {
+        "cefrJRecordIds": [
+          "7257"
+        ],
+        "britfone": [
+          {
+            "recordId": "15150",
+            "rawIpa": "ˌɐ n d ə l ˈaɪ n"
+          },
+          {
+            "recordId": "15151",
+            "rawIpa": "ˈɐ n d ə l ˌaɪ n"
+          }
+        ],
+        "skeletonReview": [
+          {
+            "entryId": "ent_underline",
+            "word": "underline",
+            "skeletonId": "skel_underline_noun",
+            "partOfSpeech": "noun",
+            "reason": "Source POS alone cannot confirm a specific A1–A2 teaching sense"
+          }
+        ],
+        "pronunciationReview": []
+      },
+      "whyNotSafelyResolved": "来源 noun 标注不足以确认 A1 首版独立名词用法；常见的动词用法不能借此代替。"
+    },
+    {
+      "position": 1958,
+      "word": "use",
+      "entryId": "ent_use",
+      "partOfSpeech": [
+        "noun",
+        "verb"
+      ],
+      "learningItemIds": [
+        "itm_use-purpose-or-act-of-using"
+      ],
+      "remainingIssues": [
+        "sensePending",
+        "alternateVariantPending"
+      ],
+      "existingEvidence": {
+        "cefrJRecordIds": [
+          "7396",
+          "7397"
+        ],
+        "britfone": [
+          {
+            "recordId": "15287",
+            "rawIpa": "j ˈuː s"
+          },
+          {
+            "recordId": "15288",
+            "rawIpa": "j ˈuː z"
+          }
+        ],
+        "skeletonReview": [
+          {
+            "entryId": "ent_use",
+            "word": "use",
+            "skeletonId": "skel_use_verb",
+            "partOfSpeech": "verb",
+            "reason": "Source POS alone cannot confirm a specific A1–A2 teaching sense"
+          }
+        ],
+        "pronunciationReview": [
+          "Additional Britfone variants need usage review"
+        ]
+      },
+      "whyNotSafelyResolved": "名词 /s/ 与动词 /z/ 分属不同义项；现有 Entry 级主展示尚未确认动词义项读音关联。"
+    }
+  ],
+  "editoriallyExcludedFromV1": [
+    {
+      "position": 1984,
+      "word": "wake",
+      "entryId": "ent_wake",
+      "reason": [
+        {
+          "entryId": "ent_wake",
+          "word": "wake",
+          "skeletonId": "skel_wake_noun",
+          "partOfSpeech": "noun",
+          "reason": "该词性的候选属于口语化、非常用或超出 A1–A2 首版单词教学范围；保留来源 skeleton，不另建义项。"
+        }
+      ]
+    }
+  ]
+}

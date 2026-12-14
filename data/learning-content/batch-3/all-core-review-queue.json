@@ -1,0 +1,1553 @@
+{
+  "version": "core-content-full-review-v1",
+  "curriculumPositions": [
+    1,
+    2081
+  ],
+  "counts": {
+    "noFormalSense": 6,
+    "sensePending": 8,
+    "chinesePending": 0,
+    "examplePending": 0,
+    "primaryIpaPending": 61,
+    "alternateVariantPending": 3,
+    "missingBritfoneRaw": 61,
+    "sourcePending": 0,
+    "goldenEditorialPending": 2
+  },
+  "issues": {
+    "noFormalSense": [
+      {
+        "position": 522,
+        "word": "dig",
+        "entryId": "ent_dig",
+        "batch": 2,
+        "partOfSpeech": [
+          "noun"
+        ],
+        "reason": [
+          "Source POS alone cannot confirm a specific A1–A2 teaching sense"
+        ]
+      },
+      {
+        "position": 723,
+        "word": "float",
+        "entryId": "ent_float",
+        "batch": 2,
+        "partOfSpeech": [
+          "noun"
+        ],
+        "reason": [
+          "Source POS alone cannot confirm a specific A1–A2 teaching sense"
+        ]
+      },
+      {
+        "position": 1288,
+        "word": "pardon",
+        "entryId": "ent_pardon",
+        "batch": 3,
+        "partOfSpeech": [
+          "noun"
+        ],
+        "reason": [
+          "Source POS alone cannot confirm a specific A1–A2 teaching sense"
+        ]
+      },
+      {
+        "position": 1710,
+        "word": "spread",
+        "entryId": "ent_spread",
+        "batch": 3,
+        "partOfSpeech": [
+          "noun"
+        ],
+        "reason": [
+          "Source POS alone cannot confirm a specific A1–A2 teaching sense"
+        ]
+      },
+      {
+        "position": 1939,
+        "word": "underline",
+        "entryId": "ent_underline",
+        "batch": 3,
+        "partOfSpeech": [
+          "noun"
+        ],
+        "reason": [
+          "Source POS alone cannot confirm a specific A1–A2 teaching sense"
+        ]
+      },
+      {
+        "position": 1984,
+        "word": "wake",
+        "entryId": "ent_wake",
+        "batch": 3,
+        "partOfSpeech": [],
+        "reason": []
+      }
+    ],
+    "sensePending": [
+      {
+        "position": 369,
+        "word": "close",
+        "entryId": "ent_close",
+        "batch": 2,
+        "unresolved": [
+          {
+            "partOfSpeech": "verb",
+            "skeletonId": "skel_close_verb",
+            "cefrLevels": [
+              "A1"
+            ],
+            "cefrRecordIds": [
+              "1214"
+            ],
+            "reason": "Source POS alone cannot confirm a specific A1–A2 teaching sense"
+          }
+        ]
+      },
+      {
+        "position": 522,
+        "word": "dig",
+        "entryId": "ent_dig",
+        "batch": 2,
+        "unresolved": [
+          {
+            "partOfSpeech": "noun",
+            "skeletonId": "skel_dig_noun",
+            "cefrLevels": [
+              "A1"
+            ],
+            "cefrRecordIds": [
+              "1871"
+            ],
+            "reason": "Source POS alone cannot confirm a specific A1–A2 teaching sense"
+          }
+        ]
+      },
+      {
+        "position": 723,
+        "word": "float",
+        "entryId": "ent_float",
+        "batch": 2,
+        "unresolved": [
+          {
+            "partOfSpeech": "noun",
+            "skeletonId": "skel_float_noun",
+            "cefrLevels": [
+              "A2"
+            ],
+            "cefrRecordIds": [
+              "2678"
+            ],
+            "reason": "Source POS alone cannot confirm a specific A1–A2 teaching sense"
+          }
+        ]
+      },
+      {
+        "position": 1288,
+        "word": "pardon",
+        "entryId": "ent_pardon",
+        "batch": 3,
+        "unresolved": [
+          {
+            "partOfSpeech": "noun",
+            "skeletonId": "skel_pardon_noun",
+            "cefrLevels": [
+              "A1"
+            ],
+            "cefrRecordIds": [
+              "4848"
+            ],
+            "reason": "Source POS alone cannot confirm a specific A1–A2 teaching sense"
+          }
+        ]
+      },
+      {
+        "position": 1500,
+        "word": "right",
+        "entryId": "ent_right",
+        "batch": 3,
+        "unresolved": [
+          {
+            "partOfSpeech": "noun",
+            "skeletonId": "skel_right_noun",
+            "cefrLevels": [
+              "A2"
+            ],
+            "cefrRecordIds": [
+              "5780"
+            ],
+            "reason": "Golden sense is draft or has no reviewed teaching example"
+          }
+        ]
+      },
+      {
+        "position": 1710,
+        "word": "spread",
+        "entryId": "ent_spread",
+        "batch": 3,
+        "unresolved": [
+          {
+            "partOfSpeech": "noun",
+            "skeletonId": "skel_spread_noun",
+            "cefrLevels": [
+              "A2"
+            ],
+            "cefrRecordIds": [
+              "6462"
+            ],
+            "reason": "Source POS alone cannot confirm a specific A1–A2 teaching sense"
+          }
+        ]
+      },
+      {
+        "position": 1939,
+        "word": "underline",
+        "entryId": "ent_underline",
+        "batch": 3,
+        "unresolved": [
+          {
+            "partOfSpeech": "noun",
+            "skeletonId": "skel_underline_noun",
+            "cefrLevels": [
+              "A1"
+            ],
+            "cefrRecordIds": [
+              "7257"
+            ],
+            "reason": "Source POS alone cannot confirm a specific A1–A2 teaching sense"
+          }
+        ]
+      },
+      {
+        "position": 1958,
+        "word": "use",
+        "entryId": "ent_use",
+        "batch": 3,
+        "unresolved": [
+          {
+            "partOfSpeech": "verb",
+            "skeletonId": "skel_use_verb",
+            "cefrLevels": [
+              "A1"
+            ],
+            "cefrRecordIds": [
+              "7397"
+            ],
+            "reason": "Source POS alone cannot confirm a specific A1–A2 teaching sense"
+          }
+        ]
+      }
+    ],
+    "chinesePending": [],
+    "examplePending": [],
+    "primaryIpaPending": [
+      {
+        "position": 2,
+        "word": "a.m.",
+        "entryId": "ent_am-time",
+        "batch": 1,
+        "britfoneMissing": true,
+        "existingBritfone": [],
+        "reason": [
+          "Canonical Britfone pronunciation unavailable"
+        ]
+      },
+      {
+        "position": 104,
+        "word": "armchair",
+        "entryId": "ent_armchair",
+        "batch": 1,
+        "britfoneMissing": true,
+        "existingBritfone": [],
+        "reason": [
+          "Canonical Britfone pronunciation unavailable"
+        ]
+      },
+      {
+        "position": 207,
+        "word": "blackboard",
+        "entryId": "ent_blackboard",
+        "batch": 1,
+        "britfoneMissing": true,
+        "existingBritfone": [],
+        "reason": [
+          "Canonical Britfone pronunciation unavailable"
+        ]
+      },
+      {
+        "position": 223,
+        "word": "bookcase",
+        "entryId": "ent_bookcase",
+        "batch": 1,
+        "britfoneMissing": true,
+        "existingBritfone": [],
+        "reason": [
+          "Canonical Britfone pronunciation unavailable"
+        ]
+      },
+      {
+        "position": 224,
+        "word": "bookshelf",
+        "entryId": "ent_bookshelf",
+        "batch": 1,
+        "britfoneMissing": true,
+        "existingBritfone": [],
+        "reason": [
+          "Canonical Britfone pronunciation unavailable"
+        ]
+      },
+      {
+        "position": 225,
+        "word": "bookshop",
+        "entryId": "ent_bookshop",
+        "batch": 1,
+        "britfoneMissing": true,
+        "existingBritfone": [],
+        "reason": [
+          "Canonical Britfone pronunciation unavailable"
+        ]
+      },
+      {
+        "position": 264,
+        "word": "burger",
+        "entryId": "ent_burger",
+        "batch": 1,
+        "britfoneMissing": true,
+        "existingBritfone": [],
+        "reason": [
+          "Canonical Britfone pronunciation unavailable"
+        ]
+      },
+      {
+        "position": 271,
+        "word": "businesswoman",
+        "entryId": "ent_businesswoman",
+        "batch": 1,
+        "britfoneMissing": true,
+        "existingBritfone": [],
+        "reason": [
+          "Canonical Britfone pronunciation unavailable"
+        ]
+      },
+      {
+        "position": 282,
+        "word": "cafeteria",
+        "entryId": "ent_cafeteria",
+        "batch": 1,
+        "britfoneMissing": true,
+        "existingBritfone": [],
+        "reason": [
+          "Canonical Britfone pronunciation unavailable"
+        ]
+      },
+      {
+        "position": 310,
+        "word": "CD",
+        "entryId": "ent_cd",
+        "batch": 2,
+        "britfoneMissing": true,
+        "existingBritfone": [],
+        "reason": [
+          "Canonical Britfone pronunciation unavailable"
+        ]
+      },
+      {
+        "position": 314,
+        "word": "centimetre",
+        "entryId": "ent_centimetre",
+        "batch": 2,
+        "britfoneMissing": true,
+        "existingBritfone": [],
+        "reason": [
+          "Canonical Britfone pronunciation unavailable"
+        ]
+      },
+      {
+        "position": 343,
+        "word": "chilli",
+        "entryId": "ent_chilli",
+        "batch": 2,
+        "britfoneMissing": true,
+        "existingBritfone": [],
+        "reason": [
+          "Canonical Britfone pronunciation unavailable"
+        ]
+      },
+      {
+        "position": 357,
+        "word": "classmate",
+        "entryId": "ent_classmate",
+        "batch": 2,
+        "britfoneMissing": true,
+        "existingBritfone": [],
+        "reason": [
+          "Canonical Britfone pronunciation unavailable"
+        ]
+      },
+      {
+        "position": 384,
+        "word": "cola",
+        "entryId": "ent_cola",
+        "batch": 2,
+        "britfoneMissing": true,
+        "existingBritfone": [],
+        "reason": [
+          "Canonical Britfone pronunciation unavailable"
+        ]
+      },
+      {
+        "position": 567,
+        "word": "drugstore",
+        "entryId": "ent_drugstore",
+        "batch": 2,
+        "britfoneMissing": true,
+        "existingBritfone": [],
+        "reason": [
+          "Canonical Britfone pronunciation unavailable"
+        ]
+      },
+      {
+        "position": 574,
+        "word": "DVD",
+        "entryId": "ent_dvd",
+        "batch": 2,
+        "britfoneMissing": true,
+        "existingBritfone": [],
+        "reason": [
+          "Canonical Britfone pronunciation unavailable"
+        ]
+      },
+      {
+        "position": 579,
+        "word": "earring",
+        "entryId": "ent_earring",
+        "batch": 2,
+        "britfoneMissing": true,
+        "existingBritfone": [],
+        "reason": [
+          "Canonical Britfone pronunciation unavailable"
+        ]
+      },
+      {
+        "position": 619,
+        "word": "escalator",
+        "entryId": "ent_escalator",
+        "batch": 2,
+        "britfoneMissing": true,
+        "existingBritfone": [],
+        "reason": [
+          "Canonical Britfone pronunciation unavailable"
+        ]
+      },
+      {
+        "position": 737,
+        "word": "footballer",
+        "entryId": "ent_footballer",
+        "batch": 2,
+        "britfoneMissing": true,
+        "existingBritfone": [],
+        "reason": [
+          "Canonical Britfone pronunciation unavailable"
+        ]
+      },
+      {
+        "position": 802,
+        "word": "good-looking",
+        "entryId": "ent_good-looking",
+        "batch": 3,
+        "britfoneMissing": true,
+        "existingBritfone": [],
+        "reason": [
+          "Golden pronunciation needs learner display IPA"
+        ]
+      },
+      {
+        "position": 809,
+        "word": "grandchild",
+        "entryId": "ent_grandchild",
+        "batch": 3,
+        "britfoneMissing": true,
+        "existingBritfone": [],
+        "reason": [
+          "Canonical Britfone pronunciation unavailable"
+        ]
+      },
+      {
+        "position": 811,
+        "word": "granddaughter",
+        "entryId": "ent_granddaughter",
+        "batch": 3,
+        "britfoneMissing": true,
+        "existingBritfone": [],
+        "reason": [
+          "Canonical Britfone pronunciation unavailable"
+        ]
+      },
+      {
+        "position": 816,
+        "word": "grandparent",
+        "entryId": "ent_grandparent",
+        "batch": 3,
+        "britfoneMissing": true,
+        "existingBritfone": [],
+        "reason": [
+          "Canonical Britfone pronunciation unavailable"
+        ]
+      },
+      {
+        "position": 826,
+        "word": "grilled",
+        "entryId": "ent_grilled",
+        "batch": 3,
+        "britfoneMissing": true,
+        "existingBritfone": [],
+        "reason": [
+          "Canonical Britfone pronunciation unavailable"
+        ]
+      },
+      {
+        "position": 840,
+        "word": "half-price",
+        "entryId": "ent_half-price",
+        "batch": 3,
+        "britfoneMissing": true,
+        "existingBritfone": [],
+        "reason": [
+          "Canonical Britfone pronunciation unavailable"
+        ]
+      },
+      {
+        "position": 843,
+        "word": "hamburger",
+        "entryId": "ent_hamburger",
+        "batch": 3,
+        "britfoneMissing": true,
+        "existingBritfone": [],
+        "reason": [
+          "Canonical Britfone pronunciation unavailable"
+        ]
+      },
+      {
+        "position": 861,
+        "word": "headphone",
+        "entryId": "ent_headphone",
+        "batch": 3,
+        "britfoneMissing": true,
+        "existingBritfone": [],
+        "reason": [
+          "Canonical Britfone pronunciation unavailable"
+        ]
+      },
+      {
+        "position": 862,
+        "word": "headteacher",
+        "entryId": "ent_headteacher",
+        "batch": 3,
+        "britfoneMissing": true,
+        "existingBritfone": [],
+        "reason": [
+          "Canonical Britfone pronunciation unavailable"
+        ]
+      },
+      {
+        "position": 922,
+        "word": "ID",
+        "entryId": "ent_id",
+        "batch": 3,
+        "britfoneMissing": true,
+        "existingBritfone": [],
+        "reason": [
+          "Canonical Britfone pronunciation unavailable"
+        ]
+      },
+      {
+        "position": 996,
+        "word": "kilogram",
+        "entryId": "ent_kilogram",
+        "batch": 3,
+        "britfoneMissing": true,
+        "existingBritfone": [],
+        "reason": [
+          "Canonical Britfone pronunciation unavailable"
+        ]
+      },
+      {
+        "position": 1166,
+        "word": "Mr.",
+        "entryId": "ent_mr",
+        "batch": 3,
+        "britfoneMissing": true,
+        "existingBritfone": [],
+        "reason": [
+          "Canonical Britfone pronunciation unavailable"
+        ]
+      },
+      {
+        "position": 1167,
+        "word": "Mrs.",
+        "entryId": "ent_mrs",
+        "batch": 3,
+        "britfoneMissing": true,
+        "existingBritfone": [],
+        "reason": [
+          "Canonical Britfone pronunciation unavailable"
+        ]
+      },
+      {
+        "position": 1168,
+        "word": "Ms.",
+        "entryId": "ent_ms",
+        "batch": 3,
+        "britfoneMissing": true,
+        "existingBritfone": [],
+        "reason": [
+          "Canonical Britfone pronunciation unavailable"
+        ]
+      },
+      {
+        "position": 1182,
+        "word": "napkin",
+        "entryId": "ent_napkin",
+        "batch": 3,
+        "britfoneMissing": true,
+        "existingBritfone": [],
+        "reason": [
+          "Canonical Britfone pronunciation unavailable"
+        ]
+      },
+      {
+        "position": 1262,
+        "word": "orphan",
+        "entryId": "ent_orphan",
+        "batch": 3,
+        "britfoneMissing": true,
+        "existingBritfone": [],
+        "reason": [
+          "Canonical Britfone pronunciation unavailable"
+        ]
+      },
+      {
+        "position": 1274,
+        "word": "p.m.",
+        "entryId": "ent_pm",
+        "batch": 3,
+        "britfoneMissing": true,
+        "existingBritfone": [],
+        "reason": [
+          "Canonical Britfone pronunciation unavailable"
+        ]
+      },
+      {
+        "position": 1303,
+        "word": "PC",
+        "entryId": "ent_pc",
+        "batch": 3,
+        "britfoneMissing": true,
+        "existingBritfone": [],
+        "reason": [
+          "Canonical Britfone pronunciation unavailable"
+        ]
+      },
+      {
+        "position": 1352,
+        "word": "playground",
+        "entryId": "ent_playground",
+        "batch": 3,
+        "britfoneMissing": true,
+        "existingBritfone": [],
+        "reason": [
+          "Canonical Britfone pronunciation unavailable"
+        ]
+      },
+      {
+        "position": 1365,
+        "word": "policewoman",
+        "entryId": "ent_policewoman",
+        "batch": 3,
+        "britfoneMissing": true,
+        "existingBritfone": [],
+        "reason": [
+          "Canonical Britfone pronunciation unavailable"
+        ]
+      },
+      {
+        "position": 1417,
+        "word": "punctuation",
+        "entryId": "ent_punctuation",
+        "batch": 3,
+        "britfoneMissing": true,
+        "existingBritfone": [],
+        "reason": [
+          "Canonical Britfone pronunciation unavailable"
+        ]
+      },
+      {
+        "position": 1437,
+        "word": "raincoat",
+        "entryId": "ent_raincoat",
+        "batch": 3,
+        "britfoneMissing": true,
+        "existingBritfone": [],
+        "reason": [
+          "Canonical Britfone pronunciation unavailable"
+        ]
+      },
+      {
+        "position": 1460,
+        "word": "receptionist",
+        "entryId": "ent_receptionist",
+        "batch": 3,
+        "britfoneMissing": true,
+        "existingBritfone": [],
+        "reason": [
+          "Canonical Britfone pronunciation unavailable"
+        ]
+      },
+      {
+        "position": 1462,
+        "word": "recycle",
+        "entryId": "ent_recycle",
+        "batch": 3,
+        "britfoneMissing": true,
+        "existingBritfone": [],
+        "reason": [
+          "Canonical Britfone pronunciation unavailable"
+        ]
+      },
+      {
+        "position": 1550,
+        "word": "schoolchild",
+        "entryId": "ent_schoolchild",
+        "batch": 3,
+        "britfoneMissing": true,
+        "existingBritfone": [],
+        "reason": [
+          "Canonical Britfone pronunciation unavailable"
+        ]
+      },
+      {
+        "position": 1551,
+        "word": "schoolwork",
+        "entryId": "ent_schoolwork",
+        "batch": 3,
+        "britfoneMissing": true,
+        "existingBritfone": [],
+        "reason": [
+          "Canonical Britfone pronunciation unavailable"
+        ]
+      },
+      {
+        "position": 1562,
+        "word": "seaside",
+        "entryId": "ent_seaside",
+        "batch": 3,
+        "britfoneMissing": true,
+        "existingBritfone": [],
+        "reason": [
+          "Canonical Britfone pronunciation unavailable"
+        ]
+      },
+      {
+        "position": 1617,
+        "word": "sightseeing",
+        "entryId": "ent_sightseeing",
+        "batch": 3,
+        "britfoneMissing": true,
+        "existingBritfone": [],
+        "reason": [
+          "Canonical Britfone pronunciation unavailable"
+        ]
+      },
+      {
+        "position": 1642,
+        "word": "skateboarding",
+        "entryId": "ent_skateboarding",
+        "batch": 3,
+        "britfoneMissing": true,
+        "existingBritfone": [],
+        "reason": [
+          "Canonical Britfone pronunciation unavailable"
+        ]
+      },
+      {
+        "position": 1667,
+        "word": "snowboarding",
+        "entryId": "ent_snowboarding",
+        "batch": 3,
+        "britfoneMissing": true,
+        "existingBritfone": [],
+        "reason": [
+          "Canonical Britfone pronunciation unavailable"
+        ]
+      },
+      {
+        "position": 1732,
+        "word": "stomachache",
+        "entryId": "ent_stomachache",
+        "batch": 3,
+        "britfoneMissing": true,
+        "existingBritfone": [],
+        "reason": [
+          "Canonical Britfone pronunciation unavailable"
+        ]
+      },
+      {
+        "position": 1791,
+        "word": "sweater",
+        "entryId": "ent_sweater",
+        "batch": 3,
+        "britfoneMissing": true,
+        "existingBritfone": [],
+        "reason": [
+          "Canonical Britfone pronunciation unavailable"
+        ]
+      },
+      {
+        "position": 1796,
+        "word": "swimsuit",
+        "entryId": "ent_swimsuit",
+        "batch": 3,
+        "britfoneMissing": true,
+        "existingBritfone": [],
+        "reason": [
+          "Canonical Britfone pronunciation unavailable"
+        ]
+      },
+      {
+        "position": 1861,
+        "word": "thunderstorm",
+        "entryId": "ent_thunderstorm",
+        "batch": 3,
+        "britfoneMissing": true,
+        "existingBritfone": [],
+        "reason": [
+          "Canonical Britfone pronunciation unavailable"
+        ]
+      },
+      {
+        "position": 1888,
+        "word": "toothache",
+        "entryId": "ent_toothache",
+        "batch": 3,
+        "britfoneMissing": true,
+        "existingBritfone": [],
+        "reason": [
+          "Canonical Britfone pronunciation unavailable"
+        ]
+      },
+      {
+        "position": 1889,
+        "word": "toothbrush",
+        "entryId": "ent_toothbrush",
+        "batch": 3,
+        "britfoneMissing": true,
+        "existingBritfone": [],
+        "reason": [
+          "Canonical Britfone pronunciation unavailable"
+        ]
+      },
+      {
+        "position": 1927,
+        "word": "TV",
+        "entryId": "ent_tv",
+        "batch": 3,
+        "britfoneMissing": true,
+        "existingBritfone": [],
+        "reason": [
+          "Canonical Britfone pronunciation unavailable"
+        ]
+      },
+      {
+        "position": 1944,
+        "word": "unhealthy",
+        "entryId": "ent_unhealthy",
+        "batch": 3,
+        "britfoneMissing": true,
+        "existingBritfone": [],
+        "reason": [
+          "Canonical Britfone pronunciation unavailable"
+        ]
+      },
+      {
+        "position": 1983,
+        "word": "waitress",
+        "entryId": "ent_waitress",
+        "batch": 3,
+        "britfoneMissing": true,
+        "existingBritfone": [],
+        "reason": [
+          "Canonical Britfone pronunciation unavailable"
+        ]
+      },
+      {
+        "position": 1993,
+        "word": "washing-up",
+        "entryId": "ent_washing-up",
+        "batch": 3,
+        "britfoneMissing": true,
+        "existingBritfone": [],
+        "reason": [
+          "Canonical Britfone pronunciation unavailable"
+        ]
+      },
+      {
+        "position": 2008,
+        "word": "weekday",
+        "entryId": "ent_weekday",
+        "batch": 3,
+        "britfoneMissing": true,
+        "existingBritfone": [],
+        "reason": [
+          "Canonical Britfone pronunciation unavailable"
+        ]
+      },
+      {
+        "position": 2073,
+        "word": "yoghurt",
+        "entryId": "ent_yoghurt",
+        "batch": 3,
+        "britfoneMissing": true,
+        "existingBritfone": [],
+        "reason": [
+          "Canonical Britfone pronunciation unavailable"
+        ]
+      }
+    ],
+    "alternateVariantPending": [
+      {
+        "position": 369,
+        "word": "close",
+        "entryId": "ent_close",
+        "batch": 2,
+        "primaryDisplayIpa": "/kləʊs/",
+        "rawVariants": [
+          {
+            "variant": 1,
+            "ipa": "k l ˈəʊ s"
+          },
+          {
+            "variant": 2,
+            "ipa": "k l ˈəʊ z"
+          }
+        ],
+        "reason": [
+          "Additional Britfone variants need usage review"
+        ]
+      },
+      {
+        "position": 419,
+        "word": "contact",
+        "entryId": "ent_contact",
+        "batch": 2,
+        "primaryDisplayIpa": "/ˈkɒnˌtækt/",
+        "rawVariants": [
+          {
+            "variant": 1,
+            "ipa": "k ə n t ˈæ k t"
+          },
+          {
+            "variant": 2,
+            "ipa": "k ˈɒ n t ˌæ k t"
+          }
+        ],
+        "reason": [
+          "Additional Britfone variants need usage review"
+        ]
+      },
+      {
+        "position": 1958,
+        "word": "use",
+        "entryId": "ent_use",
+        "batch": 3,
+        "primaryDisplayIpa": "/juːs/",
+        "rawVariants": [
+          {
+            "variant": 1,
+            "ipa": "j ˈuː s"
+          },
+          {
+            "variant": 2,
+            "ipa": "j ˈuː z"
+          }
+        ],
+        "reason": [
+          "Additional Britfone variants need usage review"
+        ]
+      }
+    ],
+    "missingBritfoneRaw": [
+      {
+        "position": 2,
+        "word": "a.m.",
+        "entryId": "ent_am-time",
+        "batch": 1,
+        "reason": [
+          "Canonical Britfone pronunciation unavailable"
+        ]
+      },
+      {
+        "position": 104,
+        "word": "armchair",
+        "entryId": "ent_armchair",
+        "batch": 1,
+        "reason": [
+          "Canonical Britfone pronunciation unavailable"
+        ]
+      },
+      {
+        "position": 207,
+        "word": "blackboard",
+        "entryId": "ent_blackboard",
+        "batch": 1,
+        "reason": [
+          "Canonical Britfone pronunciation unavailable"
+        ]
+      },
+      {
+        "position": 223,
+        "word": "bookcase",
+        "entryId": "ent_bookcase",
+        "batch": 1,
+        "reason": [
+          "Canonical Britfone pronunciation unavailable"
+        ]
+      },
+      {
+        "position": 224,
+        "word": "bookshelf",
+        "entryId": "ent_bookshelf",
+        "batch": 1,
+        "reason": [
+          "Canonical Britfone pronunciation unavailable"
+        ]
+      },
+      {
+        "position": 225,
+        "word": "bookshop",
+        "entryId": "ent_bookshop",
+        "batch": 1,
+        "reason": [
+          "Canonical Britfone pronunciation unavailable"
+        ]
+      },
+      {
+        "position": 264,
+        "word": "burger",
+        "entryId": "ent_burger",
+        "batch": 1,
+        "reason": [
+          "Canonical Britfone pronunciation unavailable"
+        ]
+      },
+      {
+        "position": 271,
+        "word": "businesswoman",
+        "entryId": "ent_businesswoman",
+        "batch": 1,
+        "reason": [
+          "Canonical Britfone pronunciation unavailable"
+        ]
+      },
+      {
+        "position": 282,
+        "word": "cafeteria",
+        "entryId": "ent_cafeteria",
+        "batch": 1,
+        "reason": [
+          "Canonical Britfone pronunciation unavailable"
+        ]
+      },
+      {
+        "position": 310,
+        "word": "CD",
+        "entryId": "ent_cd",
+        "batch": 2,
+        "reason": [
+          "Canonical Britfone pronunciation unavailable"
+        ]
+      },
+      {
+        "position": 314,
+        "word": "centimetre",
+        "entryId": "ent_centimetre",
+        "batch": 2,
+        "reason": [
+          "Canonical Britfone pronunciation unavailable"
+        ]
+      },
+      {
+        "position": 343,
+        "word": "chilli",
+        "entryId": "ent_chilli",
+        "batch": 2,
+        "reason": [
+          "Canonical Britfone pronunciation unavailable"
+        ]
+      },
+      {
+        "position": 357,
+        "word": "classmate",
+        "entryId": "ent_classmate",
+        "batch": 2,
+        "reason": [
+          "Canonical Britfone pronunciation unavailable"
+        ]
+      },
+      {
+        "position": 384,
+        "word": "cola",
+        "entryId": "ent_cola",
+        "batch": 2,
+        "reason": [
+          "Canonical Britfone pronunciation unavailable"
+        ]
+      },
+      {
+        "position": 567,
+        "word": "drugstore",
+        "entryId": "ent_drugstore",
+        "batch": 2,
+        "reason": [
+          "Canonical Britfone pronunciation unavailable"
+        ]
+      },
+      {
+        "position": 574,
+        "word": "DVD",
+        "entryId": "ent_dvd",
+        "batch": 2,
+        "reason": [
+          "Canonical Britfone pronunciation unavailable"
+        ]
+      },
+      {
+        "position": 579,
+        "word": "earring",
+        "entryId": "ent_earring",
+        "batch": 2,
+        "reason": [
+          "Canonical Britfone pronunciation unavailable"
+        ]
+      },
+      {
+        "position": 619,
+        "word": "escalator",
+        "entryId": "ent_escalator",
+        "batch": 2,
+        "reason": [
+          "Canonical Britfone pronunciation unavailable"
+        ]
+      },
+      {
+        "position": 737,
+        "word": "footballer",
+        "entryId": "ent_footballer",
+        "batch": 2,
+        "reason": [
+          "Canonical Britfone pronunciation unavailable"
+        ]
+      },
+      {
+        "position": 802,
+        "word": "good-looking",
+        "entryId": "ent_good-looking",
+        "batch": 3,
+        "reason": [
+          "Golden pronunciation needs learner display IPA"
+        ]
+      },
+      {
+        "position": 809,
+        "word": "grandchild",
+        "entryId": "ent_grandchild",
+        "batch": 3,
+        "reason": [
+          "Canonical Britfone pronunciation unavailable"
+        ]
+      },
+      {
+        "position": 811,
+        "word": "granddaughter",
+        "entryId": "ent_granddaughter",
+        "batch": 3,
+        "reason": [
+          "Canonical Britfone pronunciation unavailable"
+        ]
+      },
+      {
+        "position": 816,
+        "word": "grandparent",
+        "entryId": "ent_grandparent",
+        "batch": 3,
+        "reason": [
+          "Canonical Britfone pronunciation unavailable"
+        ]
+      },
+      {
+        "position": 826,
+        "word": "grilled",
+        "entryId": "ent_grilled",
+        "batch": 3,
+        "reason": [
+          "Canonical Britfone pronunciation unavailable"
+        ]
+      },
+      {
+        "position": 840,
+        "word": "half-price",
+        "entryId": "ent_half-price",
+        "batch": 3,
+        "reason": [
+          "Canonical Britfone pronunciation unavailable"
+        ]
+      },
+      {
+        "position": 843,
+        "word": "hamburger",
+        "entryId": "ent_hamburger",
+        "batch": 3,
+        "reason": [
+          "Canonical Britfone pronunciation unavailable"
+        ]
+      },
+      {
+        "position": 861,
+        "word": "headphone",
+        "entryId": "ent_headphone",
+        "batch": 3,
+        "reason": [
+          "Canonical Britfone pronunciation unavailable"
+        ]
+      },
+      {
+        "position": 862,
+        "word": "headteacher",
+        "entryId": "ent_headteacher",
+        "batch": 3,
+        "reason": [
+          "Canonical Britfone pronunciation unavailable"
+        ]
+      },
+      {
+        "position": 922,
+        "word": "ID",
+        "entryId": "ent_id",
+        "batch": 3,
+        "reason": [
+          "Canonical Britfone pronunciation unavailable"
+        ]
+      },
+      {
+        "position": 996,
+        "word": "kilogram",
+        "entryId": "ent_kilogram",
+        "batch": 3,
+        "reason": [
+          "Canonical Britfone pronunciation unavailable"
+        ]
+      },
+      {
+        "position": 1166,
+        "word": "Mr.",
+        "entryId": "ent_mr",
+        "batch": 3,
+        "reason": [
+          "Canonical Britfone pronunciation unavailable"
+        ]
+      },
+      {
+        "position": 1167,
+        "word": "Mrs.",
+        "entryId": "ent_mrs",
+        "batch": 3,
+        "reason": [
+          "Canonical Britfone pronunciation unavailable"
+        ]
+      },
+      {
+        "position": 1168,
+        "word": "Ms.",
+        "entryId": "ent_ms",
+        "batch": 3,
+        "reason": [
+          "Canonical Britfone pronunciation unavailable"
+        ]
+      },
+      {
+        "position": 1182,
+        "word": "napkin",
+        "entryId": "ent_napkin",
+        "batch": 3,
+        "reason": [
+          "Canonical Britfone pronunciation unavailable"
+        ]
+      },
+      {
+        "position": 1262,
+        "word": "orphan",
+        "entryId": "ent_orphan",
+        "batch": 3,
+        "reason": [
+          "Canonical Britfone pronunciation unavailable"
+        ]
+      },
+      {
+        "position": 1274,
+        "word": "p.m.",
+        "entryId": "ent_pm",
+        "batch": 3,
+        "reason": [
+          "Canonical Britfone pronunciation unavailable"
+        ]
+      },
+      {
+        "position": 1303,
+        "word": "PC",
+        "entryId": "ent_pc",
+        "batch": 3,
+        "reason": [
+          "Canonical Britfone pronunciation unavailable"
+        ]
+      },
+      {
+        "position": 1352,
+        "word": "playground",
+        "entryId": "ent_playground",
+        "batch": 3,
+        "reason": [
+          "Canonical Britfone pronunciation unavailable"
+        ]
+      },
+      {
+        "position": 1365,
+        "word": "policewoman",
+        "entryId": "ent_policewoman",
+        "batch": 3,
+        "reason": [
+          "Canonical Britfone pronunciation unavailable"
+        ]
+      },
+      {
+        "position": 1417,
+        "word": "punctuation",
+        "entryId": "ent_punctuation",
+        "batch": 3,
+        "reason": [
+          "Canonical Britfone pronunciation unavailable"
+        ]
+      },
+      {
+        "position": 1437,
+        "word": "raincoat",
+        "entryId": "ent_raincoat",
+        "batch": 3,
+        "reason": [
+          "Canonical Britfone pronunciation unavailable"
+        ]
+      },
+      {
+        "position": 1460,
+        "word": "receptionist",
+        "entryId": "ent_receptionist",
+        "batch": 3,
+        "reason": [
+          "Canonical Britfone pronunciation unavailable"
+        ]
+      },
+      {
+        "position": 1462,
+        "word": "recycle",
+        "entryId": "ent_recycle",
+        "batch": 3,
+        "reason": [
+          "Canonical Britfone pronunciation unavailable"
+        ]
+      },
+      {
+        "position": 1550,
+        "word": "schoolchild",
+        "entryId": "ent_schoolchild",
+        "batch": 3,
+        "reason": [
+          "Canonical Britfone pronunciation unavailable"
+        ]
+      },
+      {
+        "position": 1551,
+        "word": "schoolwork",
+        "entryId": "ent_schoolwork",
+        "batch": 3,
+        "reason": [
+          "Canonical Britfone pronunciation unavailable"
+        ]
+      },
+      {
+        "position": 1562,
+        "word": "seaside",
+        "entryId": "ent_seaside",
+        "batch": 3,
+        "reason": [
+          "Canonical Britfone pronunciation unavailable"
+        ]
+      },
+      {
+        "position": 1617,
+        "word": "sightseeing",
+        "entryId": "ent_sightseeing",
+        "batch": 3,
+        "reason": [
+          "Canonical Britfone pronunciation unavailable"
+        ]
+      },
+      {
+        "position": 1642,
+        "word": "skateboarding",
+        "entryId": "ent_skateboarding",
+        "batch": 3,
+        "reason": [
+          "Canonical Britfone pronunciation unavailable"
+        ]
+      },
+      {
+        "position": 1667,
+        "word": "snowboarding",
+        "entryId": "ent_snowboarding",
+        "batch": 3,
+        "reason": [
+          "Canonical Britfone pronunciation unavailable"
+        ]
+      },
+      {
+        "position": 1732,
+        "word": "stomachache",
+        "entryId": "ent_stomachache",
+        "batch": 3,
+        "reason": [
+          "Canonical Britfone pronunciation unavailable"
+        ]
+      },
+      {
+        "position": 1791,
+        "word": "sweater",
+        "entryId": "ent_sweater",
+        "batch": 3,
+        "reason": [
+          "Canonical Britfone pronunciation unavailable"
+        ]
+      },
+      {
+        "position": 1796,
+        "word": "swimsuit",
+        "entryId": "ent_swimsuit",
+        "batch": 3,
+        "reason": [
+          "Canonical Britfone pronunciation unavailable"
+        ]
+      },
+      {
+        "position": 1861,
+        "word": "thunderstorm",
+        "entryId": "ent_thunderstorm",
+        "batch": 3,
+        "reason": [
+          "Canonical Britfone pronunciation unavailable"
+        ]
+      },
+      {
+        "position": 1888,
+        "word": "toothache",
+        "entryId": "ent_toothache",
+        "batch": 3,
+        "reason": [
+          "Canonical Britfone pronunciation unavailable"
+        ]
+      },
+      {
+        "position": 1889,
+        "word": "toothbrush",
+        "entryId": "ent_toothbrush",
+        "batch": 3,
+        "reason": [
+          "Canonical Britfone pronunciation unavailable"
+        ]
+      },
+      {
+        "position": 1927,
+        "word": "TV",
+        "entryId": "ent_tv",
+        "batch": 3,
+        "reason": [
+          "Canonical Britfone pronunciation unavailable"
+        ]
+      },
+      {
+        "position": 1944,
+        "word": "unhealthy",
+        "entryId": "ent_unhealthy",
+        "batch": 3,
+        "reason": [
+          "Canonical Britfone pronunciation unavailable"
+        ]
+      },
+      {
+        "position": 1983,
+        "word": "waitress",
+        "entryId": "ent_waitress",
+        "batch": 3,
+        "reason": [
+          "Canonical Britfone pronunciation unavailable"
+        ]
+      },
+      {
+        "position": 1993,
+        "word": "washing-up",
+        "entryId": "ent_washing-up",
+        "batch": 3,
+        "reason": [
+          "Canonical Britfone pronunciation unavailable"
+        ]
+      },
+      {
+        "position": 2008,
+        "word": "weekday",
+        "entryId": "ent_weekday",
+        "batch": 3,
+        "reason": [
+          "Canonical Britfone pronunciation unavailable"
+        ]
+      },
+      {
+        "position": 2073,
+        "word": "yoghurt",
+        "entryId": "ent_yoghurt",
+        "batch": 3,
+        "reason": [
+          "Canonical Britfone pronunciation unavailable"
+        ]
+      }
+    ],
+    "sourcePending": [],
+    "goldenEditorialPending": [
+      {
+        "position": 147,
+        "word": "bank",
+        "entryId": "ent_bank",
+        "batch": 1,
+        "reason": [
+          "Editorial component needs review"
+        ]
+      },
+      {
+        "position": 1500,
+        "word": "right",
+        "entryId": "ent_right",
+        "batch": 3,
+        "reason": [
+          "Editorial component needs review"
+        ]
+      }
+    ]
+  }
+}

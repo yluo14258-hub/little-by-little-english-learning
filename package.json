@@ -1,0 +1,29 @@
+{
+  "name": "little-by-little",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev --hostname 0.0.0.0",
+    "build": "next build",
+    "start": "next start",
+    "typecheck": "tsc --noEmit",
+    "test:audio": "tsc -p tsconfig.audio-tests.json && node --test .audio-test-build/tests/*.test.js && node scripts/check-audio-boundary.mjs",
+    "check:audio-boundary": "node scripts/check-audio-boundary.mjs"
+  },
+  "dependencies": {
+    "@fontsource/dm-sans": "^5.2.0",
+    "edge-tts.js": "2.0.4",
+    "lucide-react": "^0.468.0",
+    "next": "^15.5.0",
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0",
+    "ws": "8.18.3"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "@types/ws": "8.18.1",
+    "typescript": "^5.7.0"
+  }
+}

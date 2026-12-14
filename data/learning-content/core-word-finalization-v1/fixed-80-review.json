@@ -1,0 +1,2142 @@
+{
+  "version": "core-words-v1-fixed-80",
+  "entries": [
+    {
+      "position": 1,
+      "english": "a",
+      "entryId": "ent_a",
+      "displayIpa": "/ə/",
+      "pronunciationNote": "常规弱读 /ə/；强调时强读 /eɪ/。",
+      "items": [
+        {
+          "learningItemId": "itm_a-indefinite-article",
+          "partOfSpeech": "determiner",
+          "cefr": "A1",
+          "chinese": "一个（用于辅音音素开头的词前）",
+          "englishExample": "I have a book.",
+          "chineseExample": "我有一本书。",
+          "source": "project"
+        }
+      ],
+      "contentStatus": "complete",
+      "finalIssueOrLimitation": null
+    },
+    {
+      "position": 3,
+      "english": "ability",
+      "entryId": "ent_ability",
+      "displayIpa": "/əˈbɪlɪti/",
+      "pronunciationNote": null,
+      "items": [
+        {
+          "learningItemId": "itm_ability-capacity",
+          "partOfSpeech": "noun",
+          "cefr": "A2",
+          "chinese": "能力",
+          "englishExample": "She has the ability to learn quickly.",
+          "chineseExample": "她有快速学习的能力。",
+          "source": "project"
+        }
+      ],
+      "contentStatus": "complete",
+      "finalIssueOrLimitation": null
+    },
+    {
+      "position": 4,
+      "english": "about",
+      "entryId": "ent_about",
+      "displayIpa": "/əˈbaʊt/",
+      "pronunciationNote": null,
+      "items": [
+        {
+          "learningItemId": "itm_about-topic",
+          "partOfSpeech": "preposition",
+          "cefr": "A1",
+          "chinese": "关于",
+          "englishExample": "We talked about our plans.",
+          "chineseExample": "我们谈了谈自己的计划。",
+          "source": "project"
+        },
+        {
+          "learningItemId": "itm_about-approximately",
+          "partOfSpeech": "adverb",
+          "cefr": "A1",
+          "chinese": "大约",
+          "englishExample": "It takes about ten minutes.",
+          "chineseExample": "大约需要十分钟。",
+          "source": "project"
+        }
+      ],
+      "contentStatus": "complete",
+      "finalIssueOrLimitation": null
+    },
+    {
+      "position": 10,
+      "english": "account",
+      "entryId": "ent_account",
+      "displayIpa": "/əˈkaʊnt/",
+      "pronunciationNote": null,
+      "items": [
+        {
+          "learningItemId": "itm_account-bank-account",
+          "partOfSpeech": "noun",
+          "cefr": "A2",
+          "chinese": "账户",
+          "englishExample": "I opened a new bank account.",
+          "chineseExample": "我开了一个新的银行账户。",
+          "source": "project"
+        }
+      ],
+      "contentStatus": "complete",
+      "finalIssueOrLimitation": null
+    },
+    {
+      "position": 26,
+      "english": "adult",
+      "entryId": "ent_adult",
+      "displayIpa": "/əˈdʌlt/",
+      "pronunciationNote": "Britfone phonetic alternates retained for the same V1 teaching sense; no exclusive context asserted.",
+      "items": [
+        {
+          "learningItemId": "itm_adult-grown-person",
+          "partOfSpeech": "noun",
+          "cefr": "A2",
+          "chinese": "成年人",
+          "englishExample": "An adult must come with the child.",
+          "chineseExample": "孩子必须由一位成年人陪同。",
+          "source": "project"
+        },
+        {
+          "learningItemId": "itm_adult-for-grown-people",
+          "partOfSpeech": "adjective",
+          "cefr": "A2",
+          "chinese": "成人的",
+          "englishExample": "This is an adult ticket.",
+          "chineseExample": "这是一张成人票。",
+          "source": "project"
+        }
+      ],
+      "contentStatus": "complete",
+      "finalIssueOrLimitation": null
+    },
+    {
+      "position": 27,
+      "english": "advanced",
+      "entryId": "ent_advanced",
+      "displayIpa": "/ədˈvɑːnst/",
+      "pronunciationNote": null,
+      "items": [
+        {
+          "learningItemId": "itm_advanced-high-level",
+          "partOfSpeech": "adjective",
+          "cefr": "A2",
+          "chinese": "高级的",
+          "englishExample": "This book is for advanced students.",
+          "chineseExample": "这本书适合高阶学生。",
+          "source": "project"
+        }
+      ],
+      "contentStatus": "complete",
+      "finalIssueOrLimitation": null
+    },
+    {
+      "position": 34,
+      "english": "aeroplane",
+      "entryId": "ent_aeroplane",
+      "displayIpa": "/ˌeərəˈpleɪn/",
+      "pronunciationNote": null,
+      "items": [
+        {
+          "learningItemId": "itm_aeroplane-aircraft",
+          "partOfSpeech": "noun",
+          "cefr": "A1",
+          "chinese": "飞机",
+          "englishExample": "The aeroplane landed safely.",
+          "chineseExample": "飞机安全降落了。",
+          "source": "project"
+        }
+      ],
+      "contentStatus": "complete",
+      "finalIssueOrLimitation": null
+    },
+    {
+      "position": 35,
+      "english": "affair",
+      "entryId": "ent_affair",
+      "displayIpa": "/əˈfeə/",
+      "pronunciationNote": null,
+      "items": [
+        {
+          "learningItemId": "itm_affair-matter",
+          "partOfSpeech": "noun",
+          "cefr": "A2",
+          "chinese": "事情",
+          "englishExample": "This is a private affair.",
+          "chineseExample": "这是私事。",
+          "source": "project"
+        }
+      ],
+      "contentStatus": "complete",
+      "finalIssueOrLimitation": null
+    },
+    {
+      "position": 54,
+      "english": "allow",
+      "entryId": "ent_allow",
+      "displayIpa": "/əˈlaʊ/",
+      "pronunciationNote": null,
+      "items": [
+        {
+          "learningItemId": "itm_allow-permit",
+          "partOfSpeech": "verb",
+          "cefr": "A2",
+          "chinese": "允许",
+          "englishExample": "My parents allow me to stay out late.",
+          "chineseExample": "我父母允许我晚点回家。",
+          "source": "project"
+        }
+      ],
+      "contentStatus": "complete",
+      "finalIssueOrLimitation": null
+    },
+    {
+      "position": 80,
+      "english": "anybody",
+      "entryId": "ent_anybody",
+      "displayIpa": "/ˈenɪˌbɒdi/",
+      "pronunciationNote": null,
+      "items": [
+        {
+          "learningItemId": "itm_anybody-any-person",
+          "partOfSpeech": "pronoun",
+          "cefr": "A1",
+          "chinese": "任何人",
+          "englishExample": "Does anybody know the answer?",
+          "chineseExample": "有人知道答案吗？",
+          "source": "project"
+        }
+      ],
+      "contentStatus": "complete",
+      "finalIssueOrLimitation": null
+    },
+    {
+      "position": 104,
+      "english": "armchair",
+      "entryId": "ent_armchair",
+      "displayIpa": null,
+      "pronunciationNote": null,
+      "items": [
+        {
+          "learningItemId": "itm_armchair-chair-with-arms",
+          "partOfSpeech": "noun",
+          "cefr": "A2",
+          "chinese": "扶手椅",
+          "englishExample": "My grandfather is sitting in the armchair.",
+          "chineseExample": "我爷爷坐在扶手椅上。",
+          "source": "project"
+        }
+      ],
+      "contentStatus": "completeWithSourceLimitation",
+      "finalIssueOrLimitation": {
+        "position": 104,
+        "word": "armchair",
+        "entryId": "ent_armchair",
+        "component": "displayIpa",
+        "reason": "No canonical-form Britfone record in the frozen source snapshot",
+        "sourceLimitation": "Britfone 3.0.1 does not cover this spelling"
+      }
+    },
+    {
+      "position": 106,
+      "english": "arrive",
+      "entryId": "ent_arrive",
+      "displayIpa": "/əˈraɪv/",
+      "pronunciationNote": null,
+      "items": [
+        {
+          "learningItemId": "itm_arrive-reach-place",
+          "partOfSpeech": "verb",
+          "cefr": "A1",
+          "chinese": "到达",
+          "englishExample": "We arrived at the station early.",
+          "chineseExample": "我们早早到了车站。",
+          "source": "project"
+        }
+      ],
+      "contentStatus": "complete",
+      "finalIssueOrLimitation": null
+    },
+    {
+      "position": 133,
+      "english": "awful",
+      "entryId": "ent_awful",
+      "displayIpa": "/ˈɔːfəl/",
+      "pronunciationNote": null,
+      "items": [
+        {
+          "learningItemId": "itm_awful-very-bad",
+          "partOfSpeech": "adjective",
+          "cefr": "A2",
+          "chinese": "糟糕的",
+          "englishExample": "The weather was awful yesterday.",
+          "chineseExample": "昨天天气很糟。",
+          "source": "project"
+        }
+      ],
+      "contentStatus": "complete",
+      "finalIssueOrLimitation": null
+    },
+    {
+      "position": 147,
+      "english": "bank",
+      "entryId": "ent_bank",
+      "displayIpa": "/bæŋk/",
+      "pronunciationNote": null,
+      "items": [
+        {
+          "learningItemId": "itm_bank-institution",
+          "partOfSpeech": "noun",
+          "cefr": "A1",
+          "chinese": "银行",
+          "englishExample": "I work in a bank.",
+          "chineseExample": "我在银行工作。",
+          "source": "tatoeba"
+        },
+        {
+          "learningItemId": "itm_bank-deposit",
+          "partOfSpeech": "verb",
+          "cefr": "A2",
+          "chinese": "把钱存入银行",
+          "englishExample": "Please bank this money today.",
+          "chineseExample": "请今天把这笔钱存入银行。",
+          "source": "project"
+        }
+      ],
+      "contentStatus": "unresolvedEditorial",
+      "finalIssueOrLimitation": {
+        "position": 147,
+        "word": "bank",
+        "entryId": "ent_bank",
+        "partOfSpeech": [
+          "noun",
+          "verb"
+        ],
+        "learningItemIds": [
+          "itm_bank-institution",
+          "itm_bank-deposit"
+        ],
+        "remainingIssues": [
+          "goldenEditorialPending"
+        ],
+        "existingEvidence": {
+          "cefrJRecordIds": [
+            "535",
+            "536"
+          ],
+          "britfone": [
+            {
+              "recordId": "1228",
+              "rawIpa": "b ˈæ ŋ k"
+            }
+          ],
+          "skeletonReview": [],
+          "pronunciationReview": []
+        },
+        "whyNotSafelyResolved": "Golden 的存钱动词义项仍是 draft；本次补例句不等于人工批准该义项。"
+      }
+    },
+    {
+      "position": 159,
+      "english": "bat",
+      "entryId": "ent_bat",
+      "displayIpa": "/bæt/",
+      "pronunciationNote": null,
+      "items": [
+        {
+          "learningItemId": "itm_bat-sports-equipment",
+          "partOfSpeech": "noun",
+          "cefr": "A1",
+          "chinese": "球棒",
+          "englishExample": "He bought a new baseball bat.",
+          "chineseExample": "他买了一根新的棒球棒。",
+          "source": "project"
+        }
+      ],
+      "contentStatus": "complete",
+      "finalIssueOrLimitation": null
+    },
+    {
+      "position": 168,
+      "english": "bear",
+      "entryId": "ent_bear",
+      "displayIpa": "/beə/",
+      "pronunciationNote": null,
+      "items": [
+        {
+          "learningItemId": "itm_bear-animal",
+          "partOfSpeech": "noun",
+          "cefr": "A1",
+          "chinese": "熊",
+          "englishExample": "We saw a bear at the zoo.",
+          "chineseExample": "我们在动物园看见了一只熊。",
+          "source": "project"
+        },
+        {
+          "learningItemId": "itm_bear-tolerate",
+          "partOfSpeech": "verb",
+          "cefr": "A2",
+          "chinese": "忍受",
+          "englishExample": "I can't bear the noise.",
+          "chineseExample": "我受不了这种噪声。",
+          "source": "project"
+        }
+      ],
+      "contentStatus": "complete",
+      "finalIssueOrLimitation": null
+    },
+    {
+      "position": 184,
+      "english": "being",
+      "entryId": "ent_being",
+      "displayIpa": "/ˈbiːɪŋ/",
+      "pronunciationNote": null,
+      "items": [
+        {
+          "learningItemId": "itm_being-person",
+          "partOfSpeech": "noun",
+          "cefr": "A2",
+          "chinese": "人",
+          "englishExample": "Every human being needs water.",
+          "chineseExample": "每个人都需要水。",
+          "source": "project"
+        }
+      ],
+      "contentStatus": "complete",
+      "finalIssueOrLimitation": [
+        "候选是另一词形、大小写形式或词性标注问题，不应在当前拼写的 Entry 下另建独立义项。"
+      ]
+    },
+    {
+      "position": 185,
+      "english": "believe",
+      "entryId": "ent_believe",
+      "displayIpa": "/bɪˈliːv/",
+      "pronunciationNote": null,
+      "items": [
+        {
+          "learningItemId": "itm_believe-think-true",
+          "partOfSpeech": "verb",
+          "cefr": "A1",
+          "chinese": "相信",
+          "englishExample": "I believe your story.",
+          "chineseExample": "我相信你的话。",
+          "source": "project"
+        }
+      ],
+      "contentStatus": "complete",
+      "finalIssueOrLimitation": null
+    },
+    {
+      "position": 212,
+      "english": "blood",
+      "entryId": "ent_blood",
+      "displayIpa": "/blʌd/",
+      "pronunciationNote": null,
+      "items": [
+        {
+          "learningItemId": "itm_blood-body-fluid",
+          "partOfSpeech": "noun",
+          "cefr": "A2",
+          "chinese": "血",
+          "englishExample": "There was blood on his hand.",
+          "chineseExample": "他手上有血。",
+          "source": "project"
+        }
+      ],
+      "contentStatus": "complete",
+      "finalIssueOrLimitation": null
+    },
+    {
+      "position": 223,
+      "english": "bookcase",
+      "entryId": "ent_bookcase",
+      "displayIpa": null,
+      "pronunciationNote": null,
+      "items": [
+        {
+          "learningItemId": "itm_bookcase-book-furniture",
+          "partOfSpeech": "noun",
+          "cefr": "A2",
+          "chinese": "书柜",
+          "englishExample": "The books are in the bookcase.",
+          "chineseExample": "书在书柜里。",
+          "source": "project"
+        }
+      ],
+      "contentStatus": "completeWithSourceLimitation",
+      "finalIssueOrLimitation": {
+        "position": 223,
+        "word": "bookcase",
+        "entryId": "ent_bookcase",
+        "component": "displayIpa",
+        "reason": "No canonical-form Britfone record in the frozen source snapshot",
+        "sourceLimitation": "Britfone 3.0.1 does not cover this spelling"
+      }
+    },
+    {
+      "position": 238,
+      "english": "boyfriend",
+      "entryId": "ent_boyfriend",
+      "displayIpa": "/ˈbɔɪˌfrend/",
+      "pronunciationNote": null,
+      "items": [
+        {
+          "learningItemId": "itm_boyfriend-male-partner",
+          "partOfSpeech": "noun",
+          "cefr": "A1",
+          "chinese": "男朋友",
+          "englishExample": "Her boyfriend likes cooking.",
+          "chineseExample": "她的男朋友喜欢做饭。",
+          "source": "project"
+        }
+      ],
+      "contentStatus": "complete",
+      "finalIssueOrLimitation": null
+    },
+    {
+      "position": 264,
+      "english": "burger",
+      "entryId": "ent_burger",
+      "displayIpa": null,
+      "pronunciationNote": null,
+      "items": [
+        {
+          "learningItemId": "itm_burger-sandwich",
+          "partOfSpeech": "noun",
+          "cefr": "A1",
+          "chinese": "汉堡包",
+          "englishExample": "I had a burger for lunch.",
+          "chineseExample": "我午饭吃了一个汉堡包。",
+          "source": "project"
+        }
+      ],
+      "contentStatus": "completeWithSourceLimitation",
+      "finalIssueOrLimitation": {
+        "position": 264,
+        "word": "burger",
+        "entryId": "ent_burger",
+        "component": "displayIpa",
+        "reason": "No canonical-form Britfone record in the frozen source snapshot",
+        "sourceLimitation": "Britfone 3.0.1 does not cover this spelling"
+      }
+    },
+    {
+      "position": 290,
+      "english": "can",
+      "entryId": "ent_can",
+      "displayIpa": "/kæn/",
+      "pronunciationNote": "情态动词非重读时 /kən/、强调时 /kæn/；容器名词只用 /kæn/。",
+      "items": [
+        {
+          "learningItemId": "itm_can-able",
+          "partOfSpeech": "auxiliary",
+          "cefr": "A1",
+          "chinese": "能；会",
+          "englishExample": "Can we do it?",
+          "chineseExample": "我们能做到吗？",
+          "source": "tatoeba"
+        },
+        {
+          "learningItemId": "itm_can-container",
+          "partOfSpeech": "noun",
+          "cefr": "A2",
+          "chinese": "罐；罐子",
+          "englishExample": "There is a can of soup in the cupboard.",
+          "chineseExample": "橱柜里有一罐汤。",
+          "source": "project"
+        }
+      ],
+      "contentStatus": "complete",
+      "finalIssueOrLimitation": null
+    },
+    {
+      "position": 291,
+      "english": "candy",
+      "entryId": "ent_candy",
+      "displayIpa": "/ˈkændi/",
+      "pronunciationNote": null,
+      "items": [
+        {
+          "learningItemId": "itm_candy-sweet",
+          "partOfSpeech": "noun",
+          "cefr": "A1",
+          "chinese": "糖果",
+          "englishExample": "The child bought some candy.",
+          "chineseExample": "那个孩子买了一些糖果。",
+          "source": "project"
+        }
+      ],
+      "contentStatus": "complete",
+      "finalIssueOrLimitation": null
+    },
+    {
+      "position": 310,
+      "english": "CD",
+      "entryId": "ent_cd",
+      "displayIpa": null,
+      "pronunciationNote": null,
+      "items": [
+        {
+          "learningItemId": "itm_cd-disc",
+          "partOfSpeech": "noun",
+          "cefr": "A1",
+          "chinese": "光盘",
+          "englishExample": "I found an old CD in the drawer.",
+          "chineseExample": "我在抽屉里找到一张旧光盘。",
+          "source": "project"
+        }
+      ],
+      "contentStatus": "completeWithSourceLimitation",
+      "finalIssueOrLimitation": {
+        "position": 310,
+        "word": "CD",
+        "entryId": "ent_cd",
+        "component": "displayIpa",
+        "reason": "No canonical-form Britfone record in the frozen source snapshot",
+        "sourceLimitation": "Britfone 3.0.1 does not cover this spelling"
+      }
+    },
+    {
+      "position": 317,
+      "english": "cereal",
+      "entryId": "ent_cereal",
+      "displayIpa": "/ˈsɪərɪəl/",
+      "pronunciationNote": null,
+      "items": [
+        {
+          "learningItemId": "itm_cereal-breakfast-food",
+          "partOfSpeech": "noun",
+          "cefr": "A2",
+          "chinese": "早餐谷物",
+          "englishExample": "I eat cereal for breakfast.",
+          "chineseExample": "我早餐吃谷物麦片。",
+          "source": "project"
+        }
+      ],
+      "contentStatus": "complete",
+      "finalIssueOrLimitation": null
+    },
+    {
+      "position": 343,
+      "english": "chilli",
+      "entryId": "ent_chilli",
+      "displayIpa": null,
+      "pronunciationNote": null,
+      "items": [
+        {
+          "learningItemId": "itm_chilli-hot-pepper",
+          "partOfSpeech": "noun",
+          "cefr": "A2",
+          "chinese": "辣椒",
+          "englishExample": "Please add a little chilli to the soup.",
+          "chineseExample": "请在汤里加一点辣椒。",
+          "source": "project"
+        }
+      ],
+      "contentStatus": "completeWithSourceLimitation",
+      "finalIssueOrLimitation": {
+        "position": 343,
+        "word": "chilli",
+        "entryId": "ent_chilli",
+        "component": "displayIpa",
+        "reason": "No canonical-form Britfone record in the frozen source snapshot",
+        "sourceLimitation": "Britfone 3.0.1 does not cover this spelling"
+      }
+    },
+    {
+      "position": 369,
+      "english": "close",
+      "entryId": "ent_close",
+      "displayIpa": "/kləʊs/",
+      "pronunciationNote": "形容词采用 /kləʊs/；动词候选 /kləʊz/，动词义项待审核。",
+      "items": [
+        {
+          "learningItemId": "itm_close-near",
+          "partOfSpeech": "adjective",
+          "cefr": "A1",
+          "chinese": "近的",
+          "englishExample": "The station is close to my home.",
+          "chineseExample": "车站离我家很近。",
+          "source": "project"
+        }
+      ],
+      "contentStatus": "unresolvedEditorial",
+      "finalIssueOrLimitation": {
+        "position": 369,
+        "word": "close",
+        "entryId": "ent_close",
+        "partOfSpeech": [
+          "adjective",
+          "verb"
+        ],
+        "learningItemIds": [
+          "itm_close-near"
+        ],
+        "remainingIssues": [
+          "sensePending",
+          "alternateVariantPending"
+        ],
+        "existingEvidence": {
+          "cefrJRecordIds": [
+            "1213",
+            "1214"
+          ],
+          "britfone": [
+            {
+              "recordId": "2712",
+              "rawIpa": "k l ˈəʊ s"
+            },
+            {
+              "recordId": "2713",
+              "rawIpa": "k l ˈəʊ z"
+            }
+          ],
+          "skeletonReview": [
+            {
+              "entryId": "ent_close",
+              "word": "close",
+              "skeletonId": "skel_close_verb",
+              "partOfSpeech": "verb",
+              "reason": "Source POS alone cannot confirm a specific A1–A2 teaching sense"
+            }
+          ],
+          "pronunciationReview": [
+            "Additional Britfone variants need usage review"
+          ]
+        },
+        "whyNotSafelyResolved": "形容词 /s/ 与动词 /z/ 分属不同义项；现有 Entry 级主展示尚未确认动词义项读音关联。"
+      }
+    },
+    {
+      "position": 370,
+      "english": "closed",
+      "entryId": "ent_closed",
+      "displayIpa": "/kləʊzd/",
+      "pronunciationNote": null,
+      "items": [
+        {
+          "learningItemId": "itm_closed-not-open",
+          "partOfSpeech": "adjective",
+          "cefr": "A1",
+          "chinese": "关闭的",
+          "englishExample": "The shop is closed today.",
+          "chineseExample": "这家店今天不营业。",
+          "source": "project"
+        }
+      ],
+      "contentStatus": "complete",
+      "finalIssueOrLimitation": null
+    },
+    {
+      "position": 389,
+      "english": "colour",
+      "entryId": "ent_colour",
+      "displayIpa": "/ˈkʌlə/",
+      "pronunciationNote": null,
+      "items": [
+        {
+          "learningItemId": "itm_colour-appearance",
+          "partOfSpeech": "noun",
+          "cefr": "A1",
+          "chinese": "颜色",
+          "englishExample": "What colour is your car?",
+          "chineseExample": "你的车什么颜色？",
+          "source": "tatoeba"
+        },
+        {
+          "learningItemId": "itm_colour-add-colour",
+          "partOfSpeech": "verb",
+          "cefr": "A1",
+          "chinese": "给……涂色",
+          "englishExample": "Please colour the picture.",
+          "chineseExample": "请给这幅画涂色。",
+          "source": "project"
+        }
+      ],
+      "contentStatus": "complete",
+      "finalIssueOrLimitation": null
+    },
+    {
+      "position": 394,
+      "english": "comfortable",
+      "entryId": "ent_comfortable",
+      "displayIpa": "/ˈkʌmftəbəl/",
+      "pronunciationNote": null,
+      "items": [
+        {
+          "learningItemId": "itm_comfortable-at-ease",
+          "partOfSpeech": "adjective",
+          "cefr": "A2",
+          "chinese": "舒适的",
+          "englishExample": "This is a comfortable chair.",
+          "chineseExample": "这是张舒服的椅子。",
+          "source": "tatoeba"
+        }
+      ],
+      "contentStatus": "complete",
+      "finalIssueOrLimitation": null
+    },
+    {
+      "position": 396,
+      "english": "commitment",
+      "entryId": "ent_commitment",
+      "displayIpa": "/kəˈmɪtmənt/",
+      "pronunciationNote": null,
+      "items": [
+        {
+          "learningItemId": "itm_commitment-promise",
+          "partOfSpeech": "noun",
+          "cefr": "A2",
+          "chinese": "承诺",
+          "englishExample": "She made a commitment to help.",
+          "chineseExample": "她承诺提供帮助。",
+          "source": "project"
+        }
+      ],
+      "contentStatus": "complete",
+      "finalIssueOrLimitation": null
+    },
+    {
+      "position": 419,
+      "english": "contact",
+      "entryId": "ent_contact",
+      "displayIpa": "/ˈkɒnˌtækt/",
+      "pronunciationNote": "名词采用首音节重读变体；动词候选为末音节重读，义项发音关联待审核。",
+      "items": [
+        {
+          "learningItemId": "itm_contact-communication",
+          "partOfSpeech": "noun",
+          "cefr": "A2",
+          "chinese": "联系",
+          "englishExample": "Keep in contact with your family.",
+          "chineseExample": "和家人保持联系。",
+          "source": "project"
+        },
+        {
+          "learningItemId": "itm_contact-get-in-touch",
+          "partOfSpeech": "verb",
+          "cefr": "A2",
+          "chinese": "联系",
+          "englishExample": "Please contact me tomorrow.",
+          "chineseExample": "请明天联系我。",
+          "source": "project"
+        }
+      ],
+      "contentStatus": "unresolvedEditorial",
+      "finalIssueOrLimitation": {
+        "position": 419,
+        "word": "contact",
+        "entryId": "ent_contact",
+        "partOfSpeech": [
+          "noun",
+          "verb"
+        ],
+        "learningItemIds": [
+          "itm_contact-communication",
+          "itm_contact-get-in-touch"
+        ],
+        "remainingIssues": [
+          "alternateVariantPending"
+        ],
+        "existingEvidence": {
+          "cefrJRecordIds": [
+            "1428",
+            "1429"
+          ],
+          "britfone": [
+            {
+              "recordId": "3205",
+              "rawIpa": "k ə n t ˈæ k t"
+            },
+            {
+              "recordId": "3206",
+              "rawIpa": "k ˈɒ n t ˌæ k t"
+            }
+          ],
+          "skeletonReview": [],
+          "pronunciationReview": [
+            "Additional Britfone variants need usage review"
+          ]
+        },
+        "whyNotSafelyResolved": "名词、动词已建项，但两种重音尚未与各 LearningItem 明确关联。"
+      }
+    },
+    {
+      "position": 422,
+      "english": "context",
+      "entryId": "ent_context",
+      "displayIpa": "/ˈkɒntekst/",
+      "pronunciationNote": null,
+      "items": [
+        {
+          "learningItemId": "itm_context-surrounding-information",
+          "partOfSpeech": "noun",
+          "cefr": "A2",
+          "chinese": "上下文；语境",
+          "englishExample": "The meaning is clear from the context.",
+          "chineseExample": "这个意思根据上下文就能看明白。",
+          "source": "project"
+        }
+      ],
+      "contentStatus": "complete",
+      "finalIssueOrLimitation": null
+    },
+    {
+      "position": 449,
+      "english": "cousin",
+      "entryId": "ent_cousin",
+      "displayIpa": "/ˈkʌzən/",
+      "pronunciationNote": null,
+      "items": [
+        {
+          "learningItemId": "itm_cousin-family-member",
+          "partOfSpeech": "noun",
+          "cefr": "A1",
+          "chinese": "堂表兄弟姐妹",
+          "englishExample": "My cousin lives in Beijing.",
+          "chineseExample": "我的表弟住在北京。",
+          "source": "project"
+        }
+      ],
+      "contentStatus": "complete",
+      "finalIssueOrLimitation": null
+    },
+    {
+      "position": 475,
+      "english": "cute",
+      "entryId": "ent_cute",
+      "displayIpa": "/kjuːt/",
+      "pronunciationNote": null,
+      "items": [
+        {
+          "learningItemId": "itm_cute-attractive-in-a-sweet-way",
+          "partOfSpeech": "adjective",
+          "cefr": "A1",
+          "chinese": "可爱的",
+          "englishExample": "That is a cute puppy.",
+          "chineseExample": "那只小狗真可爱。",
+          "source": "project"
+        }
+      ],
+      "contentStatus": "complete",
+      "finalIssueOrLimitation": null
+    },
+    {
+      "position": 501,
+      "english": "delicious",
+      "entryId": "ent_delicious",
+      "displayIpa": "/dɪˈlɪʃəs/",
+      "pronunciationNote": null,
+      "items": [
+        {
+          "learningItemId": "itm_delicious-tasty",
+          "partOfSpeech": "adjective",
+          "cefr": "A1",
+          "chinese": "美味的",
+          "englishExample": "This soup is delicious.",
+          "chineseExample": "这汤很美味。",
+          "source": "project"
+        }
+      ],
+      "contentStatus": "complete",
+      "finalIssueOrLimitation": null
+    },
+    {
+      "position": 522,
+      "english": "dig",
+      "entryId": "ent_dig",
+      "displayIpa": "/dɪg/",
+      "pronunciationNote": null,
+      "items": [],
+      "contentStatus": "unresolvedEditorial",
+      "finalIssueOrLimitation": {
+        "position": 522,
+        "word": "dig",
+        "entryId": "ent_dig",
+        "partOfSpeech": [
+          "noun"
+        ],
+        "learningItemIds": [],
+        "remainingIssues": [
+          "sensePending",
+          "noFormalSense"
+        ],
+        "existingEvidence": {
+          "cefrJRecordIds": [
+            "1871"
+          ],
+          "britfone": [
+            {
+              "recordId": "4176",
+              "rawIpa": "d ˈɪ g"
+            }
+          ],
+          "skeletonReview": [
+            {
+              "entryId": "ent_dig",
+              "word": "dig",
+              "skeletonId": "skel_dig_noun",
+              "partOfSpeech": "noun",
+              "reason": "Source POS alone cannot confirm a specific A1–A2 teaching sense"
+            }
+          ],
+          "pronunciationReview": []
+        },
+        "whyNotSafelyResolved": "CEFR-J 仅给出 noun 词性，无法证明 A1 首版应教考古挖掘还是其它名词用法。"
+      }
+    },
+    {
+      "position": 528,
+      "english": "disadvantage",
+      "entryId": "ent_disadvantage",
+      "displayIpa": "/ˌdɪsədˈvɑːntɪdʒ/",
+      "pronunciationNote": null,
+      "items": [
+        {
+          "learningItemId": "itm_disadvantage-unfavourable-point",
+          "partOfSpeech": "noun",
+          "cefr": "A2",
+          "chinese": "缺点；不利之处",
+          "englishExample": "One disadvantage is the high cost.",
+          "chineseExample": "一个缺点是费用高。",
+          "source": "project"
+        }
+      ],
+      "contentStatus": "complete",
+      "finalIssueOrLimitation": null
+    },
+    {
+      "position": 554,
+      "english": "drama",
+      "entryId": "ent_drama",
+      "displayIpa": "/ˈdrɑːmə/",
+      "pronunciationNote": null,
+      "items": [
+        {
+          "learningItemId": "itm_drama-play-or-serious-story",
+          "partOfSpeech": "noun",
+          "cefr": "A1",
+          "chinese": "戏剧",
+          "englishExample": "We watched a short drama at school.",
+          "chineseExample": "我们在学校看了一部短剧。",
+          "source": "project"
+        }
+      ],
+      "contentStatus": "complete",
+      "finalIssueOrLimitation": null
+    },
+    {
+      "position": 574,
+      "english": "DVD",
+      "entryId": "ent_dvd",
+      "displayIpa": null,
+      "pronunciationNote": null,
+      "items": [
+        {
+          "learningItemId": "itm_dvd-video-disc",
+          "partOfSpeech": "noun",
+          "cefr": "A1",
+          "chinese": "DVD 光盘",
+          "englishExample": "I found a DVD in the cupboard.",
+          "chineseExample": "我在柜子里找到一张 DVD 光盘。",
+          "source": "project"
+        }
+      ],
+      "contentStatus": "completeWithSourceLimitation",
+      "finalIssueOrLimitation": {
+        "position": 574,
+        "word": "DVD",
+        "entryId": "ent_dvd",
+        "component": "displayIpa",
+        "reason": "No canonical-form Britfone record in the frozen source snapshot",
+        "sourceLimitation": "Britfone 3.0.1 does not cover this spelling"
+      }
+    },
+    {
+      "position": 580,
+      "english": "earth",
+      "entryId": "ent_earth",
+      "displayIpa": "/ɜːθ/",
+      "pronunciationNote": null,
+      "items": [
+        {
+          "learningItemId": "itm_earth-planet",
+          "partOfSpeech": "noun",
+          "cefr": "A2",
+          "chinese": "地球",
+          "englishExample": "The earth moves around the sun.",
+          "chineseExample": "地球绕着太阳转。",
+          "source": "project"
+        }
+      ],
+      "contentStatus": "complete",
+      "finalIssueOrLimitation": null
+    },
+    {
+      "position": 603,
+      "english": "email",
+      "entryId": "ent_email",
+      "displayIpa": "/ˈiːmeɪl/",
+      "pronunciationNote": null,
+      "items": [
+        {
+          "learningItemId": "itm_email-message",
+          "partOfSpeech": "noun",
+          "cefr": "A1",
+          "chinese": "电子邮件",
+          "englishExample": "I sent you an email.",
+          "chineseExample": "我给你发了一封电子邮件。",
+          "source": "tatoeba"
+        },
+        {
+          "learningItemId": "itm_email-send-email",
+          "partOfSpeech": "verb",
+          "cefr": "A2",
+          "chinese": "给……发电子邮件",
+          "englishExample": "Please email me the details.",
+          "chineseExample": "请把详情通过电子邮件发给我。",
+          "source": "project"
+        }
+      ],
+      "contentStatus": "complete",
+      "finalIssueOrLimitation": null
+    },
+    {
+      "position": 607,
+      "english": "encourage",
+      "entryId": "ent_encourage",
+      "displayIpa": "/enˈkʌrɪdʒ/",
+      "pronunciationNote": null,
+      "items": [
+        {
+          "learningItemId": "itm_encourage-give-confidence",
+          "partOfSpeech": "verb",
+          "cefr": "A2",
+          "chinese": "鼓励",
+          "englishExample": "My teacher encourages me to speak English.",
+          "chineseExample": "老师鼓励我说英语。",
+          "source": "project"
+        }
+      ],
+      "contentStatus": "complete",
+      "finalIssueOrLimitation": null
+    },
+    {
+      "position": 652,
+      "english": "explain",
+      "entryId": "ent_explain",
+      "displayIpa": "/ɪkˈspleɪn/",
+      "pronunciationNote": null,
+      "items": [
+        {
+          "learningItemId": "itm_explain-make-clear",
+          "partOfSpeech": "verb",
+          "cefr": "A2",
+          "chinese": "解释",
+          "englishExample": "Allow me to explain.",
+          "chineseExample": "让我解释一下。",
+          "source": "tatoeba"
+        }
+      ],
+      "contentStatus": "complete",
+      "finalIssueOrLimitation": null
+    },
+    {
+      "position": 723,
+      "english": "float",
+      "entryId": "ent_float",
+      "displayIpa": "/fləʊt/",
+      "pronunciationNote": null,
+      "items": [],
+      "contentStatus": "unresolvedEditorial",
+      "finalIssueOrLimitation": {
+        "position": 723,
+        "word": "float",
+        "entryId": "ent_float",
+        "partOfSpeech": [
+          "noun"
+        ],
+        "learningItemIds": [],
+        "remainingIssues": [
+          "sensePending",
+          "noFormalSense"
+        ],
+        "existingEvidence": {
+          "cefrJRecordIds": [
+            "2678"
+          ],
+          "britfone": [
+            {
+              "recordId": "5719",
+              "rawIpa": "f l ˈəʊ t"
+            }
+          ],
+          "skeletonReview": [
+            {
+              "entryId": "ent_float",
+              "word": "float",
+              "skeletonId": "skel_float_noun",
+              "partOfSpeech": "noun",
+              "reason": "Source POS alone cannot confirm a specific A1–A2 teaching sense"
+            }
+          ],
+          "pronunciationReview": []
+        },
+        "whyNotSafelyResolved": "CEFR-J 仅给出 noun 词性，无法在花车、饮品等不同名词义项间可靠选择。"
+      }
+    },
+    {
+      "position": 801,
+      "english": "good",
+      "entryId": "ent_good",
+      "displayIpa": "/gʊd/",
+      "pronunciationNote": null,
+      "items": [
+        {
+          "learningItemId": "itm_good-positive-quality",
+          "partOfSpeech": "adjective",
+          "cefr": "A1",
+          "chinese": "好的",
+          "englishExample": "This book is good.",
+          "chineseExample": "这本书很好。",
+          "source": "project"
+        }
+      ],
+      "contentStatus": "complete",
+      "finalIssueOrLimitation": [
+        "该词性的候选属于口语化、非常用或超出 A1–A2 首版单词教学范围；保留来源 skeleton，不另建义项。"
+      ]
+    },
+    {
+      "position": 802,
+      "english": "good-looking",
+      "entryId": "ent_good-looking",
+      "displayIpa": null,
+      "pronunciationNote": null,
+      "items": [
+        {
+          "learningItemId": "itm_good-looking-appearance",
+          "partOfSpeech": "adjective",
+          "cefr": "A2",
+          "chinese": "好看的",
+          "englishExample": "He's very good-looking.",
+          "chineseExample": "他长得很好看。",
+          "source": "project"
+        }
+      ],
+      "contentStatus": "completeWithSourceLimitation",
+      "finalIssueOrLimitation": {
+        "position": 802,
+        "word": "good-looking",
+        "entryId": "ent_good-looking",
+        "component": "displayIpa",
+        "reason": "No canonical-form Britfone record in the frozen source snapshot",
+        "sourceLimitation": "Britfone 3.0.1 does not cover this spelling"
+      }
+    },
+    {
+      "position": 849,
+      "english": "happy",
+      "entryId": "ent_happy",
+      "displayIpa": "/ˈhæpi/",
+      "pronunciationNote": null,
+      "items": [
+        {
+          "learningItemId": "itm_happy-pleased",
+          "partOfSpeech": "adjective",
+          "cefr": "A1",
+          "chinese": "高兴的",
+          "englishExample": "I am not happy.",
+          "chineseExample": "我不高兴。",
+          "source": "tatoeba"
+        }
+      ],
+      "contentStatus": "complete",
+      "finalIssueOrLimitation": null
+    },
+    {
+      "position": 922,
+      "english": "ID",
+      "entryId": "ent_id",
+      "displayIpa": null,
+      "pronunciationNote": null,
+      "items": [
+        {
+          "learningItemId": "itm_id-identity-document",
+          "partOfSpeech": "noun",
+          "cefr": "A2",
+          "chinese": "身份证件",
+          "englishExample": "Please show me your ID.",
+          "chineseExample": "请出示你的身份证件。",
+          "source": "project"
+        }
+      ],
+      "contentStatus": "completeWithSourceLimitation",
+      "finalIssueOrLimitation": {
+        "position": 922,
+        "word": "ID",
+        "entryId": "ent_id",
+        "component": "displayIpa",
+        "reason": "No canonical-form Britfone record in the frozen source snapshot",
+        "sourceLimitation": "Britfone 3.0.1 does not cover this spelling"
+      }
+    },
+    {
+      "position": 935,
+      "english": "improve",
+      "entryId": "ent_improve",
+      "displayIpa": "/ɪmˈpruːv/",
+      "pronunciationNote": null,
+      "items": [
+        {
+          "learningItemId": "itm_improve-get-better",
+          "partOfSpeech": "verb",
+          "cefr": "A2",
+          "chinese": "改善；提高",
+          "englishExample": "I want to improve my English.",
+          "chineseExample": "我想提高英语水平。",
+          "source": "project"
+        }
+      ],
+      "contentStatus": "complete",
+      "finalIssueOrLimitation": null
+    },
+    {
+      "position": 981,
+      "english": "journey",
+      "entryId": "ent_journey",
+      "displayIpa": "/ˈdʒɜːni/",
+      "pronunciationNote": null,
+      "items": [
+        {
+          "learningItemId": "itm_journey-trip",
+          "partOfSpeech": "noun",
+          "cefr": "A2",
+          "chinese": "旅程",
+          "englishExample": "Have a pleasant journey.",
+          "chineseExample": "旅途愉快！",
+          "source": "tatoeba"
+        }
+      ],
+      "contentStatus": "complete",
+      "finalIssueOrLimitation": null
+    },
+    {
+      "position": 1029,
+      "english": "lead",
+      "entryId": "ent_lead",
+      "displayIpa": "/liːd/",
+      "pronunciationNote": null,
+      "items": [
+        {
+          "learningItemId": "itm_lead-first-position",
+          "partOfSpeech": "noun",
+          "cefr": "A2",
+          "chinese": "领先地位",
+          "englishExample": "Our team took the lead.",
+          "chineseExample": "我们队取得了领先。",
+          "source": "project"
+        }
+      ],
+      "contentStatus": "complete",
+      "finalIssueOrLimitation": null
+    },
+    {
+      "position": 1051,
+      "english": "light",
+      "entryId": "ent_light",
+      "displayIpa": "/laɪt/",
+      "pronunciationNote": null,
+      "items": [
+        {
+          "learningItemId": "itm_light-not-heavy",
+          "partOfSpeech": "adjective",
+          "cefr": "A1",
+          "chinese": "轻的",
+          "englishExample": "This bag is very light.",
+          "chineseExample": "这个包很轻。",
+          "source": "project"
+        },
+        {
+          "learningItemId": "itm_light-illumination",
+          "partOfSpeech": "noun",
+          "cefr": "A1",
+          "chinese": "光；灯光",
+          "englishExample": "The light is on.",
+          "chineseExample": "灯亮着。",
+          "source": "tatoeba"
+        }
+      ],
+      "contentStatus": "complete",
+      "finalIssueOrLimitation": null
+    },
+    {
+      "position": 1101,
+      "english": "mark",
+      "entryId": "ent_mark",
+      "displayIpa": "/mɑːk/",
+      "pronunciationNote": null,
+      "items": [
+        {
+          "learningItemId": "itm_mark-score-or-sign",
+          "partOfSpeech": "noun",
+          "cefr": "A2",
+          "chinese": "分数；记号",
+          "englishExample": "She got a good mark in English.",
+          "chineseExample": "她英语得了高分。",
+          "source": "project"
+        },
+        {
+          "learningItemId": "itm_mark-put-sign-on",
+          "partOfSpeech": "verb",
+          "cefr": "A2",
+          "chinese": "标记",
+          "englishExample": "Please mark the correct answer.",
+          "chineseExample": "请标出正确答案。",
+          "source": "project"
+        }
+      ],
+      "contentStatus": "complete",
+      "finalIssueOrLimitation": null
+    },
+    {
+      "position": 1169,
+      "english": "much",
+      "entryId": "ent_much",
+      "displayIpa": "/mʌtʃ/",
+      "pronunciationNote": null,
+      "items": [
+        {
+          "learningItemId": "itm_much-large-amount",
+          "partOfSpeech": "determiner",
+          "cefr": "A1",
+          "chinese": "许多",
+          "englishExample": "We do not have much time.",
+          "chineseExample": "我们没有多少时间。",
+          "source": "project"
+        }
+      ],
+      "contentStatus": "complete",
+      "finalIssueOrLimitation": [
+        "与已建立的基础义项共用同一核心含义；首版单词卡不为这个语法词性另造一条近重复 LearningItem。"
+      ]
+    },
+    {
+      "position": 1228,
+      "english": "o'clock",
+      "entryId": "ent_oclock",
+      "displayIpa": "/əˈklɒk/",
+      "pronunciationNote": null,
+      "items": [
+        {
+          "learningItemId": "itm_oclock-time",
+          "partOfSpeech": "adverb",
+          "cefr": "A1",
+          "chinese": "……点钟",
+          "englishExample": "It's eight o'clock.",
+          "chineseExample": "现在八点钟。",
+          "source": "tatoeba"
+        }
+      ],
+      "contentStatus": "complete",
+      "finalIssueOrLimitation": null
+    },
+    {
+      "position": 1288,
+      "english": "pardon",
+      "entryId": "ent_pardon",
+      "displayIpa": "/ˈpɑːdən/",
+      "pronunciationNote": null,
+      "items": [],
+      "contentStatus": "unresolvedEditorial",
+      "finalIssueOrLimitation": {
+        "position": 1288,
+        "word": "pardon",
+        "entryId": "ent_pardon",
+        "partOfSpeech": [
+          "noun"
+        ],
+        "learningItemIds": [],
+        "remainingIssues": [
+          "sensePending",
+          "noFormalSense"
+        ],
+        "existingEvidence": {
+          "cefrJRecordIds": [
+            "4848"
+          ],
+          "britfone": [
+            {
+              "recordId": "10329",
+              "rawIpa": "p ˈɑː d ə n"
+            }
+          ],
+          "skeletonReview": [
+            {
+              "entryId": "ent_pardon",
+              "word": "pardon",
+              "skeletonId": "skel_pardon_noun",
+              "partOfSpeech": "noun",
+              "reason": "Source POS alone cannot confirm a specific A1–A2 teaching sense"
+            }
+          ],
+          "pronunciationReview": []
+        },
+        "whyNotSafelyResolved": "来源 noun 标注无法区分日常 Pardon? 用法与正式的‘宽恕’名词义；不强建 A1 义项。"
+      }
+    },
+    {
+      "position": 1350,
+      "english": "play",
+      "entryId": "ent_play",
+      "displayIpa": "/pleɪ/",
+      "pronunciationNote": null,
+      "items": [
+        {
+          "learningItemId": "itm_play-activity",
+          "partOfSpeech": "verb",
+          "cefr": "A1",
+          "chinese": "玩；参加游戏",
+          "englishExample": "I want to play.",
+          "chineseExample": "我想玩。",
+          "source": "tatoeba"
+        },
+        {
+          "learningItemId": "itm_play-stage-drama",
+          "partOfSpeech": "noun",
+          "cefr": "A1",
+          "chinese": "戏剧；话剧",
+          "englishExample": "We watched a play at school.",
+          "chineseExample": "我们在学校看了一场话剧。",
+          "source": "project"
+        }
+      ],
+      "contentStatus": "complete",
+      "finalIssueOrLimitation": null
+    },
+    {
+      "position": 1376,
+      "english": "possible",
+      "entryId": "ent_possible",
+      "displayIpa": "/ˈpɒsɪbəl/",
+      "pronunciationNote": null,
+      "items": [
+        {
+          "learningItemId": "itm_possible-can-happen",
+          "partOfSpeech": "adjective",
+          "cefr": "A2",
+          "chinese": "可能的",
+          "englishExample": "Is it possible to leave early?",
+          "chineseExample": "可以早点离开吗？",
+          "source": "project"
+        }
+      ],
+      "contentStatus": "complete",
+      "finalIssueOrLimitation": null
+    },
+    {
+      "position": 1428,
+      "english": "quickly",
+      "entryId": "ent_quickly",
+      "displayIpa": "/ˈkwɪkli/",
+      "pronunciationNote": null,
+      "items": [
+        {
+          "learningItemId": "itm_quickly-fast",
+          "partOfSpeech": "adverb",
+          "cefr": "A1",
+          "chinese": "很快地",
+          "englishExample": "The boy runs quickly.",
+          "chineseExample": "那个男孩跑得很快。",
+          "source": "tatoeba"
+        }
+      ],
+      "contentStatus": "complete",
+      "finalIssueOrLimitation": null
+    },
+    {
+      "position": 1448,
+      "english": "read",
+      "entryId": "ent_read",
+      "displayIpa": "/riːd/",
+      "pronunciationNote": null,
+      "items": [
+        {
+          "learningItemId": "itm_read-text",
+          "partOfSpeech": "verb",
+          "cefr": "A1",
+          "chinese": "阅读",
+          "englishExample": "Please read this.",
+          "chineseExample": "请读一下这个。",
+          "source": "project"
+        }
+      ],
+      "contentStatus": "complete",
+      "finalIssueOrLimitation": null
+    },
+    {
+      "position": 1500,
+      "english": "right",
+      "entryId": "ent_right",
+      "displayIpa": "/raɪt/",
+      "pronunciationNote": null,
+      "items": [
+        {
+          "learningItemId": "itm_right-correct",
+          "partOfSpeech": "adjective",
+          "cefr": "A1",
+          "chinese": "正确的",
+          "englishExample": "You may be right.",
+          "chineseExample": "你可能是对的。",
+          "source": "tatoeba"
+        },
+        {
+          "learningItemId": "itm_right-direction",
+          "partOfSpeech": "adverb",
+          "cefr": "A1",
+          "chinese": "向右",
+          "englishExample": "Turn right at the corner.",
+          "chineseExample": "在拐角处向右转。",
+          "source": "project"
+        }
+      ],
+      "contentStatus": "unresolvedEditorial",
+      "finalIssueOrLimitation": {
+        "position": 1500,
+        "word": "right",
+        "entryId": "ent_right",
+        "partOfSpeech": [
+          "adjective",
+          "adverb",
+          "noun"
+        ],
+        "learningItemIds": [
+          "itm_right-correct",
+          "itm_right-direction"
+        ],
+        "remainingIssues": [
+          "sensePending",
+          "goldenEditorialPending"
+        ],
+        "existingEvidence": {
+          "cefrJRecordIds": [
+            "5778",
+            "5779",
+            "5780"
+          ],
+          "britfone": [
+            {
+              "recordId": "12246",
+              "rawIpa": "ɹ ˈaɪ t"
+            }
+          ],
+          "skeletonReview": [
+            {
+              "entryId": "ent_right",
+              "word": "right",
+              "skeletonId": "skel_right_noun",
+              "partOfSpeech": "noun",
+              "reason": "Golden sense is draft or has no reviewed teaching example"
+            }
+          ],
+          "pronunciationReview": []
+        },
+        "whyNotSafelyResolved": "Golden 的方向副词仍是 draft；noun 候选又可能是方向或权利，现有证据不足以选择。"
+      }
+    },
+    {
+      "position": 1548,
+      "english": "schedule",
+      "entryId": "ent_schedule",
+      "displayIpa": "/ˈʃedʒuːl/",
+      "pronunciationNote": null,
+      "items": [
+        {
+          "learningItemId": "itm_schedule-plan",
+          "partOfSpeech": "noun",
+          "cefr": "A2",
+          "chinese": "日程安排",
+          "englishExample": "Please show me the schedule.",
+          "chineseExample": "请给我看一下日程安排。",
+          "source": "tatoeba"
+        }
+      ],
+      "contentStatus": "complete",
+      "finalIssueOrLimitation": null
+    },
+    {
+      "position": 1564,
+      "english": "second",
+      "entryId": "ent_second",
+      "displayIpa": "/ˈsekənd/",
+      "pronunciationNote": null,
+      "items": [
+        {
+          "learningItemId": "itm_second-number-two-in-order",
+          "partOfSpeech": "adjective",
+          "cefr": "A1",
+          "chinese": "第二的",
+          "englishExample": "This is my second visit.",
+          "chineseExample": "这是我第二次来。",
+          "source": "project"
+        },
+        {
+          "learningItemId": "itm_second-unit-of-time",
+          "partOfSpeech": "noun",
+          "cefr": "A2",
+          "chinese": "秒",
+          "englishExample": "Wait a second, please.",
+          "chineseExample": "请等一秒。",
+          "source": "project"
+        }
+      ],
+      "contentStatus": "complete",
+      "finalIssueOrLimitation": [
+        "与已建立的基础义项共用同一核心含义；首版单词卡不为这个语法词性另造一条近重复 LearningItem。"
+      ]
+    },
+    {
+      "position": 1630,
+      "english": "singular",
+      "entryId": "ent_singular",
+      "displayIpa": "/ˈsɪŋgjʊlə/",
+      "pronunciationNote": null,
+      "items": [
+        {
+          "learningItemId": "itm_singular-one-form-of-word",
+          "partOfSpeech": "noun",
+          "cefr": "A2",
+          "chinese": "单数",
+          "englishExample": "What is the singular of children?",
+          "chineseExample": "Children 的单数是什么？",
+          "source": "project"
+        },
+        {
+          "learningItemId": "itm_singular-one-form",
+          "partOfSpeech": "adjective",
+          "cefr": "A2",
+          "chinese": "单数的",
+          "englishExample": "This verb is in the singular form.",
+          "chineseExample": "这个动词是单数形式。",
+          "source": "project"
+        }
+      ],
+      "contentStatus": "complete",
+      "finalIssueOrLimitation": null
+    },
+    {
+      "position": 1660,
+      "english": "smith",
+      "entryId": "ent_smith",
+      "displayIpa": "/smɪθ/",
+      "pronunciationNote": null,
+      "items": [
+        {
+          "learningItemId": "itm_smith-metal-worker",
+          "partOfSpeech": "noun",
+          "cefr": "A1",
+          "chinese": "铁匠",
+          "englishExample": "The smith made a metal gate.",
+          "chineseExample": "铁匠做了一扇金属门。",
+          "source": "project"
+        }
+      ],
+      "contentStatus": "complete",
+      "finalIssueOrLimitation": null
+    },
+    {
+      "position": 1706,
+      "english": "split",
+      "entryId": "ent_split",
+      "displayIpa": "/splɪt/",
+      "pronunciationNote": null,
+      "items": [
+        {
+          "learningItemId": "itm_split-divided",
+          "partOfSpeech": "adjective",
+          "cefr": "A2",
+          "chinese": "分开的",
+          "englishExample": "The class is split into two groups.",
+          "chineseExample": "这个班分成了两组。",
+          "source": "project"
+        }
+      ],
+      "contentStatus": "complete",
+      "finalIssueOrLimitation": null
+    },
+    {
+      "position": 1710,
+      "english": "spread",
+      "entryId": "ent_spread",
+      "displayIpa": "/spred/",
+      "pronunciationNote": null,
+      "items": [],
+      "contentStatus": "unresolvedEditorial",
+      "finalIssueOrLimitation": {
+        "position": 1710,
+        "word": "spread",
+        "entryId": "ent_spread",
+        "partOfSpeech": [
+          "noun"
+        ],
+        "learningItemIds": [],
+        "remainingIssues": [
+          "sensePending",
+          "noFormalSense"
+        ],
+        "existingEvidence": {
+          "cefrJRecordIds": [
+            "6462"
+          ],
+          "britfone": [
+            {
+              "recordId": "13603",
+              "rawIpa": "s p ɹ ˈɛ d"
+            }
+          ],
+          "skeletonReview": [
+            {
+              "entryId": "ent_spread",
+              "word": "spread",
+              "skeletonId": "skel_spread_noun",
+              "partOfSpeech": "noun",
+              "reason": "Source POS alone cannot confirm a specific A1–A2 teaching sense"
+            }
+          ],
+          "pronunciationReview": []
+        },
+        "whyNotSafelyResolved": "来源 noun 标注不足以在传播、范围、涂抹物等义项间可靠选择。"
+      }
+    },
+    {
+      "position": 1826,
+      "english": "test",
+      "entryId": "ent_test",
+      "displayIpa": "/test/",
+      "pronunciationNote": null,
+      "items": [
+        {
+          "learningItemId": "itm_test-exam",
+          "partOfSpeech": "noun",
+          "cefr": "A1",
+          "chinese": "测试；考试",
+          "englishExample": "We have a test tomorrow.",
+          "chineseExample": "我们明天要测验。",
+          "source": "project"
+        }
+      ],
+      "contentStatus": "complete",
+      "finalIssueOrLimitation": null
+    },
+    {
+      "position": 1829,
+      "english": "than",
+      "entryId": "ent_than",
+      "displayIpa": "/ðən/",
+      "pronunciationNote": null,
+      "items": [
+        {
+          "learningItemId": "itm_than-comparison",
+          "partOfSpeech": "preposition",
+          "cefr": "A1",
+          "chinese": "比",
+          "englishExample": "She is taller than me.",
+          "chineseExample": "她比我高。",
+          "source": "project"
+        }
+      ],
+      "contentStatus": "complete",
+      "finalIssueOrLimitation": [
+        "与已建立的基础义项共用同一核心含义；首版单词卡不为这个语法词性另造一条近重复 LearningItem。"
+      ]
+    },
+    {
+      "position": 1875,
+      "english": "to",
+      "entryId": "ent_to",
+      "displayIpa": "/tə/",
+      "pronunciationNote": "常规弱读 /tə/；Britfone 另收 /tʊ/ 与重读 /tuː/，具体语境未逐项绑定。",
+      "items": [
+        {
+          "learningItemId": "itm_to-towards-place",
+          "partOfSpeech": "preposition",
+          "cefr": "A1",
+          "chinese": "到；向",
+          "englishExample": "We went to the station.",
+          "chineseExample": "我们去了车站。",
+          "source": "project"
+        },
+        {
+          "learningItemId": "itm_to-before-verb",
+          "partOfSpeech": "infinitive-marker",
+          "cefr": "A1",
+          "chinese": "用于动词原形前",
+          "englishExample": "I want to go home.",
+          "chineseExample": "我想回家。",
+          "source": "project"
+        }
+      ],
+      "contentStatus": "complete",
+      "finalIssueOrLimitation": null
+    },
+    {
+      "position": 1909,
+      "english": "travel",
+      "entryId": "ent_travel",
+      "displayIpa": "/ˈtrævəl/",
+      "pronunciationNote": null,
+      "items": [
+        {
+          "learningItemId": "itm_travel-trip",
+          "partOfSpeech": "noun",
+          "cefr": "A2",
+          "chinese": "旅行",
+          "englishExample": "Air travel is expensive.",
+          "chineseExample": "乘飞机旅行很贵。",
+          "source": "project"
+        },
+        {
+          "learningItemId": "itm_travel-go",
+          "partOfSpeech": "verb",
+          "cefr": "A1",
+          "chinese": "旅行",
+          "englishExample": "I travel by plane.",
+          "chineseExample": "我坐飞机旅行。",
+          "source": "tatoeba"
+        }
+      ],
+      "contentStatus": "complete",
+      "finalIssueOrLimitation": null
+    },
+    {
+      "position": 1927,
+      "english": "TV",
+      "entryId": "ent_tv",
+      "displayIpa": null,
+      "pronunciationNote": null,
+      "items": [
+        {
+          "learningItemId": "itm_tv-television",
+          "partOfSpeech": "noun",
+          "cefr": "A1",
+          "chinese": "电视",
+          "englishExample": "We watched TV after dinner.",
+          "chineseExample": "我们晚饭后看了电视。",
+          "source": "project"
+        }
+      ],
+      "contentStatus": "completeWithSourceLimitation",
+      "finalIssueOrLimitation": {
+        "position": 1927,
+        "word": "TV",
+        "entryId": "ent_tv",
+        "component": "displayIpa",
+        "reason": "No canonical-form Britfone record in the frozen source snapshot",
+        "sourceLimitation": "Britfone 3.0.1 does not cover this spelling"
+      }
+    },
+    {
+      "position": 1939,
+      "english": "underline",
+      "entryId": "ent_underline",
+      "displayIpa": "/ˌʌndəˈlaɪn/",
+      "pronunciationNote": null,
+      "items": [],
+      "contentStatus": "unresolvedEditorial",
+      "finalIssueOrLimitation": {
+        "position": 1939,
+        "word": "underline",
+        "entryId": "ent_underline",
+        "partOfSpeech": [
+          "noun"
+        ],
+        "learningItemIds": [],
+        "remainingIssues": [
+          "sensePending",
+          "noFormalSense"
+        ],
+        "existingEvidence": {
+          "cefrJRecordIds": [
+            "7257"
+          ],
+          "britfone": [
+            {
+              "recordId": "15150",
+              "rawIpa": "ˌɐ n d ə l ˈaɪ n"
+            },
+            {
+              "recordId": "15151",
+              "rawIpa": "ˈɐ n d ə l ˌaɪ n"
+            }
+          ],
+          "skeletonReview": [
+            {
+              "entryId": "ent_underline",
+              "word": "underline",
+              "skeletonId": "skel_underline_noun",
+              "partOfSpeech": "noun",
+              "reason": "Source POS alone cannot confirm a specific A1–A2 teaching sense"
+            }
+          ],
+          "pronunciationReview": []
+        },
+        "whyNotSafelyResolved": "来源 noun 标注不足以确认 A1 首版独立名词用法；常见的动词用法不能借此代替。"
+      }
+    },
+    {
+      "position": 1958,
+      "english": "use",
+      "entryId": "ent_use",
+      "displayIpa": "/juːs/",
+      "pronunciationNote": "Noun /s/ and verb /z/ need item-level pronunciation linkage.",
+      "items": [
+        {
+          "learningItemId": "itm_use-purpose-or-act-of-using",
+          "partOfSpeech": "noun",
+          "cefr": "A2",
+          "chinese": "用途；使用",
+          "englishExample": "What is the use of this tool?",
+          "chineseExample": "这个工具有什么用？",
+          "source": "project"
+        }
+      ],
+      "contentStatus": "unresolvedEditorial",
+      "finalIssueOrLimitation": {
+        "position": 1958,
+        "word": "use",
+        "entryId": "ent_use",
+        "partOfSpeech": [
+          "noun",
+          "verb"
+        ],
+        "learningItemIds": [
+          "itm_use-purpose-or-act-of-using"
+        ],
+        "remainingIssues": [
+          "sensePending",
+          "alternateVariantPending"
+        ],
+        "existingEvidence": {
+          "cefrJRecordIds": [
+            "7396",
+            "7397"
+          ],
+          "britfone": [
+            {
+              "recordId": "15287",
+              "rawIpa": "j ˈuː s"
+            },
+            {
+              "recordId": "15288",
+              "rawIpa": "j ˈuː z"
+            }
+          ],
+          "skeletonReview": [
+            {
+              "entryId": "ent_use",
+              "word": "use",
+              "skeletonId": "skel_use_verb",
+              "partOfSpeech": "verb",
+              "reason": "Source POS alone cannot confirm a specific A1–A2 teaching sense"
+            }
+          ],
+          "pronunciationReview": [
+            "Additional Britfone variants need usage review"
+          ]
+        },
+        "whyNotSafelyResolved": "名词 /s/ 与动词 /z/ 分属不同义项；现有 Entry 级主展示尚未确认动词义项读音关联。"
+      }
+    },
+    {
+      "position": 1967,
+      "english": "vegetable",
+      "entryId": "ent_vegetable",
+      "displayIpa": "/ˈvedʒtəbəl/",
+      "pronunciationNote": null,
+      "items": [
+        {
+          "learningItemId": "itm_vegetable-food",
+          "partOfSpeech": "noun",
+          "cefr": "A1",
+          "chinese": "蔬菜",
+          "englishExample": "I eat vegetables with every meal.",
+          "chineseExample": "我每顿饭都吃蔬菜。",
+          "source": "project"
+        }
+      ],
+      "contentStatus": "complete",
+      "finalIssueOrLimitation": null
+    },
+    {
+      "position": 1984,
+      "english": "wake",
+      "entryId": "ent_wake",
+      "displayIpa": "/weɪk/",
+      "pronunciationNote": null,
+      "items": [],
+      "contentStatus": "editoriallyExcludedFromV1",
+      "finalIssueOrLimitation": [
+        "该词性的候选属于口语化、非常用或超出 A1–A2 首版单词教学范围；保留来源 skeleton，不另建义项。"
+      ]
+    },
+    {
+      "position": 2055,
+      "english": "work",
+      "entryId": "ent_work",
+      "displayIpa": "/wɜːk/",
+      "pronunciationNote": null,
+      "items": [
+        {
+          "learningItemId": "itm_work-job",
+          "partOfSpeech": "noun",
+          "cefr": "A1",
+          "chinese": "工作",
+          "englishExample": "She is at work.",
+          "chineseExample": "她在工作。",
+          "source": "tatoeba"
+        },
+        {
+          "learningItemId": "itm_work-do-job",
+          "partOfSpeech": "verb",
+          "cefr": "A1",
+          "chinese": "工作",
+          "englishExample": "I work for you.",
+          "chineseExample": "我为你工作。",
+          "source": "tatoeba"
+        }
+      ],
+      "contentStatus": "complete",
+      "finalIssueOrLimitation": null
+    },
+    {
+      "position": 2081,
+      "english": "zoo",
+      "entryId": "ent_zoo",
+      "displayIpa": "/zuː/",
+      "pronunciationNote": null,
+      "items": [
+        {
+          "learningItemId": "itm_zoo-place-with-animals",
+          "partOfSpeech": "noun",
+          "cefr": "A1",
+          "chinese": "动物园",
+          "englishExample": "I went to the zoo.",
+          "chineseExample": "我去了动物园。",
+          "source": "tatoeba"
+        }
+      ],
+      "contentStatus": "complete",
+      "finalIssueOrLimitation": null
+    }
+  ]
+}

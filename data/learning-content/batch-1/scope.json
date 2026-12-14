@@ -1,0 +1,2449 @@
+{
+  "version": "core-batch-1-editorial-v1",
+  "source": "core-word-list-v1.json",
+  "curriculumPositions": [
+    1,
+    300
+  ],
+  "coreListSha256": "2294cd205c166398a2cf9752e1a45094a520056d43f5e71fa21c97bade08d41b",
+  "entries": [
+    {
+      "position": 1,
+      "entryId": "ent_a",
+      "word": "a",
+      "skeletonIds": [
+        "skel_a_determiner"
+      ]
+    },
+    {
+      "position": 2,
+      "entryId": "ent_am-time",
+      "word": "a.m.",
+      "skeletonIds": [
+        "skel_am-time_adverb"
+      ]
+    },
+    {
+      "position": 3,
+      "entryId": "ent_ability",
+      "word": "ability",
+      "skeletonIds": [
+        "skel_ability_noun"
+      ]
+    },
+    {
+      "position": 4,
+      "entryId": "ent_about",
+      "word": "about",
+      "skeletonIds": [
+        "skel_about_adverb",
+        "skel_about_preposition"
+      ]
+    },
+    {
+      "position": 5,
+      "entryId": "ent_above",
+      "word": "above",
+      "skeletonIds": [
+        "skel_above_adverb",
+        "skel_above_preposition"
+      ]
+    },
+    {
+      "position": 6,
+      "entryId": "ent_abroad",
+      "word": "abroad",
+      "skeletonIds": [
+        "skel_abroad_adverb"
+      ]
+    },
+    {
+      "position": 7,
+      "entryId": "ent_accept",
+      "word": "accept",
+      "skeletonIds": [
+        "skel_accept_verb"
+      ]
+    },
+    {
+      "position": 8,
+      "entryId": "ent_acceptable",
+      "word": "acceptable",
+      "skeletonIds": [
+        "skel_acceptable_adjective"
+      ]
+    },
+    {
+      "position": 9,
+      "entryId": "ent_accident",
+      "word": "accident",
+      "skeletonIds": [
+        "skel_accident_noun"
+      ]
+    },
+    {
+      "position": 10,
+      "entryId": "ent_account",
+      "word": "account",
+      "skeletonIds": [
+        "skel_account_noun"
+      ]
+    },
+    {
+      "position": 11,
+      "entryId": "ent_achieve",
+      "word": "achieve",
+      "skeletonIds": [
+        "skel_achieve_verb"
+      ]
+    },
+    {
+      "position": 12,
+      "entryId": "ent_across",
+      "word": "across",
+      "skeletonIds": [
+        "skel_across_adverb",
+        "skel_across_preposition"
+      ]
+    },
+    {
+      "position": 13,
+      "entryId": "ent_act",
+      "word": "act",
+      "skeletonIds": [
+        "skel_act_noun"
+      ]
+    },
+    {
+      "position": 14,
+      "entryId": "ent_action",
+      "word": "action",
+      "skeletonIds": [
+        "skel_action_noun"
+      ]
+    },
+    {
+      "position": 15,
+      "entryId": "ent_activity",
+      "word": "activity",
+      "skeletonIds": [
+        "skel_activity_noun"
+      ]
+    },
+    {
+      "position": 16,
+      "entryId": "ent_actor",
+      "word": "actor",
+      "skeletonIds": [
+        "skel_actor_noun"
+      ]
+    },
+    {
+      "position": 17,
+      "entryId": "ent_actually",
+      "word": "actually",
+      "skeletonIds": [
+        "skel_actually_adverb"
+      ]
+    },
+    {
+      "position": 18,
+      "entryId": "ent_add",
+      "word": "add",
+      "skeletonIds": [
+        "skel_add_verb"
+      ]
+    },
+    {
+      "position": 19,
+      "entryId": "ent_addition",
+      "word": "addition",
+      "skeletonIds": [
+        "skel_addition_noun"
+      ]
+    },
+    {
+      "position": 20,
+      "entryId": "ent_additional",
+      "word": "additional",
+      "skeletonIds": [
+        "skel_additional_adjective"
+      ]
+    },
+    {
+      "position": 21,
+      "entryId": "ent_address",
+      "word": "address",
+      "skeletonIds": [
+        "skel_address_noun"
+      ]
+    },
+    {
+      "position": 22,
+      "entryId": "ent_adjective",
+      "word": "adjective",
+      "skeletonIds": [
+        "skel_adjective_noun"
+      ]
+    },
+    {
+      "position": 23,
+      "entryId": "ent_adjust",
+      "word": "adjust",
+      "skeletonIds": [
+        "skel_adjust_verb"
+      ]
+    },
+    {
+      "position": 24,
+      "entryId": "ent_admire",
+      "word": "admire",
+      "skeletonIds": [
+        "skel_admire_verb"
+      ]
+    },
+    {
+      "position": 25,
+      "entryId": "ent_admit",
+      "word": "admit",
+      "skeletonIds": [
+        "skel_admit_verb"
+      ]
+    },
+    {
+      "position": 26,
+      "entryId": "ent_adult",
+      "word": "adult",
+      "skeletonIds": [
+        "skel_adult_adjective",
+        "skel_adult_noun"
+      ]
+    },
+    {
+      "position": 27,
+      "entryId": "ent_advanced",
+      "word": "advanced",
+      "skeletonIds": [
+        "skel_advanced_adjective"
+      ]
+    },
+    {
+      "position": 28,
+      "entryId": "ent_advantage",
+      "word": "advantage",
+      "skeletonIds": [
+        "skel_advantage_noun"
+      ]
+    },
+    {
+      "position": 29,
+      "entryId": "ent_adventure",
+      "word": "adventure",
+      "skeletonIds": [
+        "skel_adventure_noun"
+      ]
+    },
+    {
+      "position": 30,
+      "entryId": "ent_advertisement",
+      "word": "advertisement",
+      "skeletonIds": [
+        "skel_advertisement_noun"
+      ]
+    },
+    {
+      "position": 31,
+      "entryId": "ent_advertising",
+      "word": "advertising",
+      "skeletonIds": [
+        "skel_advertising_noun"
+      ]
+    },
+    {
+      "position": 32,
+      "entryId": "ent_advice",
+      "word": "advice",
+      "skeletonIds": [
+        "skel_advice_noun"
+      ]
+    },
+    {
+      "position": 33,
+      "entryId": "ent_advise",
+      "word": "advise",
+      "skeletonIds": [
+        "skel_advise_verb"
+      ]
+    },
+    {
+      "position": 34,
+      "entryId": "ent_aeroplane",
+      "word": "aeroplane",
+      "skeletonIds": [
+        "skel_aeroplane_noun"
+      ]
+    },
+    {
+      "position": 35,
+      "entryId": "ent_affair",
+      "word": "affair",
+      "skeletonIds": [
+        "skel_affair_noun"
+      ]
+    },
+    {
+      "position": 36,
+      "entryId": "ent_afraid",
+      "word": "afraid",
+      "skeletonIds": [
+        "skel_afraid_adjective"
+      ]
+    },
+    {
+      "position": 37,
+      "entryId": "ent_after",
+      "word": "after",
+      "skeletonIds": [
+        "skel_after_adverb",
+        "skel_after_preposition"
+      ]
+    },
+    {
+      "position": 38,
+      "entryId": "ent_afternoon",
+      "word": "afternoon",
+      "skeletonIds": [
+        "skel_afternoon_noun"
+      ]
+    },
+    {
+      "position": 39,
+      "entryId": "ent_again",
+      "word": "again",
+      "skeletonIds": [
+        "skel_again_adverb"
+      ]
+    },
+    {
+      "position": 40,
+      "entryId": "ent_against",
+      "word": "against",
+      "skeletonIds": [
+        "skel_against_preposition"
+      ]
+    },
+    {
+      "position": 41,
+      "entryId": "ent_age",
+      "word": "age",
+      "skeletonIds": [
+        "skel_age_noun"
+      ]
+    },
+    {
+      "position": 42,
+      "entryId": "ent_agency",
+      "word": "agency",
+      "skeletonIds": [
+        "skel_agency_noun"
+      ]
+    },
+    {
+      "position": 43,
+      "entryId": "ent_agent",
+      "word": "agent",
+      "skeletonIds": [
+        "skel_agent_noun"
+      ]
+    },
+    {
+      "position": 44,
+      "entryId": "ent_ago",
+      "word": "ago",
+      "skeletonIds": [
+        "skel_ago_adverb"
+      ]
+    },
+    {
+      "position": 45,
+      "entryId": "ent_agree",
+      "word": "agree",
+      "skeletonIds": [
+        "skel_agree_verb"
+      ]
+    },
+    {
+      "position": 46,
+      "entryId": "ent_ahead",
+      "word": "ahead",
+      "skeletonIds": [
+        "skel_ahead_adverb"
+      ]
+    },
+    {
+      "position": 47,
+      "entryId": "ent_air",
+      "word": "air",
+      "skeletonIds": [
+        "skel_air_noun"
+      ]
+    },
+    {
+      "position": 48,
+      "entryId": "ent_airport",
+      "word": "airport",
+      "skeletonIds": [
+        "skel_airport_noun"
+      ]
+    },
+    {
+      "position": 49,
+      "entryId": "ent_aisle",
+      "word": "aisle",
+      "skeletonIds": [
+        "skel_aisle_noun"
+      ]
+    },
+    {
+      "position": 50,
+      "entryId": "ent_alarm",
+      "word": "alarm",
+      "skeletonIds": [
+        "skel_alarm_noun"
+      ]
+    },
+    {
+      "position": 51,
+      "entryId": "ent_album",
+      "word": "album",
+      "skeletonIds": [
+        "skel_album_noun"
+      ]
+    },
+    {
+      "position": 52,
+      "entryId": "ent_alive",
+      "word": "alive",
+      "skeletonIds": [
+        "skel_alive_adjective"
+      ]
+    },
+    {
+      "position": 53,
+      "entryId": "ent_all",
+      "word": "all",
+      "skeletonIds": [
+        "skel_all_adverb",
+        "skel_all_determiner",
+        "skel_all_pronoun"
+      ]
+    },
+    {
+      "position": 54,
+      "entryId": "ent_allow",
+      "word": "allow",
+      "skeletonIds": [
+        "skel_allow_verb"
+      ]
+    },
+    {
+      "position": 55,
+      "entryId": "ent_almost",
+      "word": "almost",
+      "skeletonIds": [
+        "skel_almost_adverb"
+      ]
+    },
+    {
+      "position": 56,
+      "entryId": "ent_alone",
+      "word": "alone",
+      "skeletonIds": [
+        "skel_alone_adjective",
+        "skel_alone_adverb"
+      ]
+    },
+    {
+      "position": 57,
+      "entryId": "ent_along",
+      "word": "along",
+      "skeletonIds": [
+        "skel_along_adverb",
+        "skel_along_preposition"
+      ]
+    },
+    {
+      "position": 58,
+      "entryId": "ent_already",
+      "word": "already",
+      "skeletonIds": [
+        "skel_already_adverb"
+      ]
+    },
+    {
+      "position": 59,
+      "entryId": "ent_alright",
+      "word": "alright",
+      "skeletonIds": [
+        "skel_alright_adjective",
+        "skel_alright_adverb"
+      ]
+    },
+    {
+      "position": 60,
+      "entryId": "ent_also",
+      "word": "also",
+      "skeletonIds": [
+        "skel_also_adverb"
+      ]
+    },
+    {
+      "position": 61,
+      "entryId": "ent_although",
+      "word": "although",
+      "skeletonIds": [
+        "skel_although_conjunction"
+      ]
+    },
+    {
+      "position": 62,
+      "entryId": "ent_always",
+      "word": "always",
+      "skeletonIds": [
+        "skel_always_adverb"
+      ]
+    },
+    {
+      "position": 63,
+      "entryId": "ent_among",
+      "word": "among",
+      "skeletonIds": [
+        "skel_among_preposition"
+      ]
+    },
+    {
+      "position": 64,
+      "entryId": "ent_amusement",
+      "word": "amusement",
+      "skeletonIds": [
+        "skel_amusement_noun"
+      ]
+    },
+    {
+      "position": 65,
+      "entryId": "ent_an",
+      "word": "an",
+      "skeletonIds": [
+        "skel_an_determiner"
+      ]
+    },
+    {
+      "position": 66,
+      "entryId": "ent_ancestor",
+      "word": "ancestor",
+      "skeletonIds": [
+        "skel_ancestor_noun"
+      ]
+    },
+    {
+      "position": 67,
+      "entryId": "ent_ancient",
+      "word": "ancient",
+      "skeletonIds": [
+        "skel_ancient_adjective"
+      ]
+    },
+    {
+      "position": 68,
+      "entryId": "ent_and",
+      "word": "and",
+      "skeletonIds": [
+        "skel_and_conjunction"
+      ]
+    },
+    {
+      "position": 69,
+      "entryId": "ent_angel",
+      "word": "angel",
+      "skeletonIds": [
+        "skel_angel_noun"
+      ]
+    },
+    {
+      "position": 70,
+      "entryId": "ent_angry",
+      "word": "angry",
+      "skeletonIds": [
+        "skel_angry_adjective"
+      ]
+    },
+    {
+      "position": 71,
+      "entryId": "ent_animal",
+      "word": "animal",
+      "skeletonIds": [
+        "skel_animal_noun"
+      ]
+    },
+    {
+      "position": 72,
+      "entryId": "ent_ankle",
+      "word": "ankle",
+      "skeletonIds": [
+        "skel_ankle_noun"
+      ]
+    },
+    {
+      "position": 73,
+      "entryId": "ent_anniversary",
+      "word": "anniversary",
+      "skeletonIds": [
+        "skel_anniversary_noun"
+      ]
+    },
+    {
+      "position": 74,
+      "entryId": "ent_annoy",
+      "word": "annoy",
+      "skeletonIds": [
+        "skel_annoy_verb"
+      ]
+    },
+    {
+      "position": 75,
+      "entryId": "ent_annoying",
+      "word": "annoying",
+      "skeletonIds": [
+        "skel_annoying_adjective"
+      ]
+    },
+    {
+      "position": 76,
+      "entryId": "ent_another",
+      "word": "another",
+      "skeletonIds": [
+        "skel_another_determiner",
+        "skel_another_pronoun"
+      ]
+    },
+    {
+      "position": 77,
+      "entryId": "ent_answer",
+      "word": "answer",
+      "skeletonIds": [
+        "skel_answer_noun",
+        "skel_answer_verb"
+      ]
+    },
+    {
+      "position": 78,
+      "entryId": "ent_anxious",
+      "word": "anxious",
+      "skeletonIds": [
+        "skel_anxious_adjective"
+      ]
+    },
+    {
+      "position": 79,
+      "entryId": "ent_any",
+      "word": "any",
+      "skeletonIds": [
+        "skel_any_determiner",
+        "skel_any_pronoun"
+      ]
+    },
+    {
+      "position": 80,
+      "entryId": "ent_anybody",
+      "word": "anybody",
+      "skeletonIds": [
+        "skel_anybody_pronoun"
+      ]
+    },
+    {
+      "position": 81,
+      "entryId": "ent_anymore",
+      "word": "anymore",
+      "skeletonIds": [
+        "skel_anymore_adverb"
+      ]
+    },
+    {
+      "position": 82,
+      "entryId": "ent_anyone",
+      "word": "anyone",
+      "skeletonIds": [
+        "skel_anyone_pronoun"
+      ]
+    },
+    {
+      "position": 83,
+      "entryId": "ent_anything",
+      "word": "anything",
+      "skeletonIds": [
+        "skel_anything_pronoun"
+      ]
+    },
+    {
+      "position": 84,
+      "entryId": "ent_anyway",
+      "word": "anyway",
+      "skeletonIds": [
+        "skel_anyway_adverb"
+      ]
+    },
+    {
+      "position": 85,
+      "entryId": "ent_anywhere",
+      "word": "anywhere",
+      "skeletonIds": [
+        "skel_anywhere_adverb"
+      ]
+    },
+    {
+      "position": 86,
+      "entryId": "ent_apart",
+      "word": "apart",
+      "skeletonIds": [
+        "skel_apart_adverb"
+      ]
+    },
+    {
+      "position": 87,
+      "entryId": "ent_apartment",
+      "word": "apartment",
+      "skeletonIds": [
+        "skel_apartment_noun"
+      ]
+    },
+    {
+      "position": 88,
+      "entryId": "ent_apologise",
+      "word": "apologise",
+      "skeletonIds": [
+        "skel_apologise_verb"
+      ]
+    },
+    {
+      "position": 89,
+      "entryId": "ent_apparently",
+      "word": "apparently",
+      "skeletonIds": [
+        "skel_apparently_adverb"
+      ]
+    },
+    {
+      "position": 90,
+      "entryId": "ent_appear",
+      "word": "appear",
+      "skeletonIds": [
+        "skel_appear_verb"
+      ]
+    },
+    {
+      "position": 91,
+      "entryId": "ent_appearance",
+      "word": "appearance",
+      "skeletonIds": [
+        "skel_appearance_noun"
+      ]
+    },
+    {
+      "position": 92,
+      "entryId": "ent_apple",
+      "word": "apple",
+      "skeletonIds": [
+        "skel_apple_noun"
+      ]
+    },
+    {
+      "position": 93,
+      "entryId": "ent_apply",
+      "word": "apply",
+      "skeletonIds": [
+        "skel_apply_verb"
+      ]
+    },
+    {
+      "position": 94,
+      "entryId": "ent_appointment",
+      "word": "appointment",
+      "skeletonIds": [
+        "skel_appointment_noun"
+      ]
+    },
+    {
+      "position": 95,
+      "entryId": "ent_appreciate",
+      "word": "appreciate",
+      "skeletonIds": [
+        "skel_appreciate_verb"
+      ]
+    },
+    {
+      "position": 96,
+      "entryId": "ent_appropriate",
+      "word": "appropriate",
+      "skeletonIds": [
+        "skel_appropriate_adjective"
+      ]
+    },
+    {
+      "position": 97,
+      "entryId": "ent_april",
+      "word": "April",
+      "skeletonIds": [
+        "skel_april_noun"
+      ]
+    },
+    {
+      "position": 98,
+      "entryId": "ent_apron",
+      "word": "apron",
+      "skeletonIds": [
+        "skel_apron_noun"
+      ]
+    },
+    {
+      "position": 99,
+      "entryId": "ent_architecture",
+      "word": "architecture",
+      "skeletonIds": [
+        "skel_architecture_noun"
+      ]
+    },
+    {
+      "position": 100,
+      "entryId": "ent_area",
+      "word": "area",
+      "skeletonIds": [
+        "skel_area_noun"
+      ]
+    },
+    {
+      "position": 101,
+      "entryId": "ent_argue",
+      "word": "argue",
+      "skeletonIds": [
+        "skel_argue_verb"
+      ]
+    },
+    {
+      "position": 102,
+      "entryId": "ent_argument",
+      "word": "argument",
+      "skeletonIds": [
+        "skel_argument_noun"
+      ]
+    },
+    {
+      "position": 103,
+      "entryId": "ent_arm",
+      "word": "arm",
+      "skeletonIds": [
+        "skel_arm_noun"
+      ]
+    },
+    {
+      "position": 104,
+      "entryId": "ent_armchair",
+      "word": "armchair",
+      "skeletonIds": [
+        "skel_armchair_noun"
+      ]
+    },
+    {
+      "position": 105,
+      "entryId": "ent_around",
+      "word": "around",
+      "skeletonIds": [
+        "skel_around_adverb",
+        "skel_around_preposition"
+      ]
+    },
+    {
+      "position": 106,
+      "entryId": "ent_arrive",
+      "word": "arrive",
+      "skeletonIds": [
+        "skel_arrive_verb"
+      ]
+    },
+    {
+      "position": 107,
+      "entryId": "ent_art",
+      "word": "art",
+      "skeletonIds": [
+        "skel_art_noun"
+      ]
+    },
+    {
+      "position": 108,
+      "entryId": "ent_article",
+      "word": "article",
+      "skeletonIds": [
+        "skel_article_noun"
+      ]
+    },
+    {
+      "position": 109,
+      "entryId": "ent_as",
+      "word": "as",
+      "skeletonIds": [
+        "skel_as_conjunction",
+        "skel_as_preposition"
+      ]
+    },
+    {
+      "position": 110,
+      "entryId": "ent_ask",
+      "word": "ask",
+      "skeletonIds": [
+        "skel_ask_verb"
+      ]
+    },
+    {
+      "position": 111,
+      "entryId": "ent_asleep",
+      "word": "asleep",
+      "skeletonIds": [
+        "skel_asleep_adjective"
+      ]
+    },
+    {
+      "position": 112,
+      "entryId": "ent_assistant",
+      "word": "assistant",
+      "skeletonIds": [
+        "skel_assistant_adjective"
+      ]
+    },
+    {
+      "position": 113,
+      "entryId": "ent_association",
+      "word": "association",
+      "skeletonIds": [
+        "skel_association_noun"
+      ]
+    },
+    {
+      "position": 114,
+      "entryId": "ent_at",
+      "word": "at",
+      "skeletonIds": [
+        "skel_at_preposition"
+      ]
+    },
+    {
+      "position": 115,
+      "entryId": "ent_athlete",
+      "word": "athlete",
+      "skeletonIds": [
+        "skel_athlete_noun"
+      ]
+    },
+    {
+      "position": 116,
+      "entryId": "ent_attack",
+      "word": "attack",
+      "skeletonIds": [
+        "skel_attack_noun",
+        "skel_attack_verb"
+      ]
+    },
+    {
+      "position": 117,
+      "entryId": "ent_attempt",
+      "word": "attempt",
+      "skeletonIds": [
+        "skel_attempt_noun"
+      ]
+    },
+    {
+      "position": 118,
+      "entryId": "ent_attention",
+      "word": "attention",
+      "skeletonIds": [
+        "skel_attention_noun"
+      ]
+    },
+    {
+      "position": 119,
+      "entryId": "ent_attitude",
+      "word": "attitude",
+      "skeletonIds": [
+        "skel_attitude_noun"
+      ]
+    },
+    {
+      "position": 120,
+      "entryId": "ent_attractive",
+      "word": "attractive",
+      "skeletonIds": [
+        "skel_attractive_adjective"
+      ]
+    },
+    {
+      "position": 121,
+      "entryId": "ent_audience",
+      "word": "audience",
+      "skeletonIds": [
+        "skel_audience_noun"
+      ]
+    },
+    {
+      "position": 122,
+      "entryId": "ent_audio",
+      "word": "audio",
+      "skeletonIds": [
+        "skel_audio_adjective"
+      ]
+    },
+    {
+      "position": 123,
+      "entryId": "ent_august",
+      "word": "August",
+      "skeletonIds": [
+        "skel_august_noun"
+      ]
+    },
+    {
+      "position": 124,
+      "entryId": "ent_aunt",
+      "word": "aunt",
+      "skeletonIds": [
+        "skel_aunt_noun"
+      ]
+    },
+    {
+      "position": 125,
+      "entryId": "ent_author",
+      "word": "author",
+      "skeletonIds": [
+        "skel_author_noun"
+      ]
+    },
+    {
+      "position": 126,
+      "entryId": "ent_automatic",
+      "word": "automatic",
+      "skeletonIds": [
+        "skel_automatic_adjective"
+      ]
+    },
+    {
+      "position": 127,
+      "entryId": "ent_autumn",
+      "word": "autumn",
+      "skeletonIds": [
+        "skel_autumn_noun"
+      ]
+    },
+    {
+      "position": 128,
+      "entryId": "ent_average",
+      "word": "average",
+      "skeletonIds": [
+        "skel_average_adjective",
+        "skel_average_noun"
+      ]
+    },
+    {
+      "position": 129,
+      "entryId": "ent_avoid",
+      "word": "avoid",
+      "skeletonIds": [
+        "skel_avoid_verb"
+      ]
+    },
+    {
+      "position": 130,
+      "entryId": "ent_awake",
+      "word": "awake",
+      "skeletonIds": [
+        "skel_awake_adjective"
+      ]
+    },
+    {
+      "position": 131,
+      "entryId": "ent_award",
+      "word": "award",
+      "skeletonIds": [
+        "skel_award_noun"
+      ]
+    },
+    {
+      "position": 132,
+      "entryId": "ent_away",
+      "word": "away",
+      "skeletonIds": [
+        "skel_away_adverb"
+      ]
+    },
+    {
+      "position": 133,
+      "entryId": "ent_awful",
+      "word": "awful",
+      "skeletonIds": [
+        "skel_awful_adjective"
+      ]
+    },
+    {
+      "position": 134,
+      "entryId": "ent_baby",
+      "word": "baby",
+      "skeletonIds": [
+        "skel_baby_noun"
+      ]
+    },
+    {
+      "position": 135,
+      "entryId": "ent_back",
+      "word": "back",
+      "skeletonIds": [
+        "skel_back_adjective",
+        "skel_back_adverb",
+        "skel_back_noun"
+      ]
+    },
+    {
+      "position": 136,
+      "entryId": "ent_background",
+      "word": "background",
+      "skeletonIds": [
+        "skel_background_noun"
+      ]
+    },
+    {
+      "position": 137,
+      "entryId": "ent_bad",
+      "word": "bad",
+      "skeletonIds": [
+        "skel_bad_adjective",
+        "skel_bad_adverb"
+      ]
+    },
+    {
+      "position": 138,
+      "entryId": "ent_badly",
+      "word": "badly",
+      "skeletonIds": [
+        "skel_badly_adverb"
+      ]
+    },
+    {
+      "position": 139,
+      "entryId": "ent_badminton",
+      "word": "badminton",
+      "skeletonIds": [
+        "skel_badminton_noun"
+      ]
+    },
+    {
+      "position": 140,
+      "entryId": "ent_bag",
+      "word": "bag",
+      "skeletonIds": [
+        "skel_bag_noun"
+      ]
+    },
+    {
+      "position": 141,
+      "entryId": "ent_bake",
+      "word": "bake",
+      "skeletonIds": [
+        "skel_bake_verb"
+      ]
+    },
+    {
+      "position": 142,
+      "entryId": "ent_balcony",
+      "word": "balcony",
+      "skeletonIds": [
+        "skel_balcony_noun"
+      ]
+    },
+    {
+      "position": 143,
+      "entryId": "ent_ball",
+      "word": "ball",
+      "skeletonIds": [
+        "skel_ball_noun"
+      ]
+    },
+    {
+      "position": 144,
+      "entryId": "ent_balloon",
+      "word": "balloon",
+      "skeletonIds": [
+        "skel_balloon_noun"
+      ]
+    },
+    {
+      "position": 145,
+      "entryId": "ent_banana",
+      "word": "banana",
+      "skeletonIds": [
+        "skel_banana_noun"
+      ]
+    },
+    {
+      "position": 146,
+      "entryId": "ent_band",
+      "word": "band",
+      "skeletonIds": [
+        "skel_band_noun"
+      ]
+    },
+    {
+      "position": 147,
+      "entryId": "ent_bank",
+      "word": "bank",
+      "skeletonIds": [
+        "skel_bank_noun",
+        "skel_bank_verb"
+      ]
+    },
+    {
+      "position": 148,
+      "entryId": "ent_banking",
+      "word": "banking",
+      "skeletonIds": [
+        "skel_banking_noun"
+      ]
+    },
+    {
+      "position": 149,
+      "entryId": "ent_bar",
+      "word": "bar",
+      "skeletonIds": [
+        "skel_bar_noun"
+      ]
+    },
+    {
+      "position": 150,
+      "entryId": "ent_barbecue",
+      "word": "barbecue",
+      "skeletonIds": [
+        "skel_barbecue_noun"
+      ]
+    },
+    {
+      "position": 151,
+      "entryId": "ent_barber",
+      "word": "barber",
+      "skeletonIds": [
+        "skel_barber_noun"
+      ]
+    },
+    {
+      "position": 152,
+      "entryId": "ent_bargain",
+      "word": "bargain",
+      "skeletonIds": [
+        "skel_bargain_noun"
+      ]
+    },
+    {
+      "position": 153,
+      "entryId": "ent_base",
+      "word": "base",
+      "skeletonIds": [
+        "skel_base_noun"
+      ]
+    },
+    {
+      "position": 154,
+      "entryId": "ent_baseball",
+      "word": "baseball",
+      "skeletonIds": [
+        "skel_baseball_noun"
+      ]
+    },
+    {
+      "position": 155,
+      "entryId": "ent_basic",
+      "word": "basic",
+      "skeletonIds": [
+        "skel_basic_adjective"
+      ]
+    },
+    {
+      "position": 156,
+      "entryId": "ent_basically",
+      "word": "basically",
+      "skeletonIds": [
+        "skel_basically_adverb"
+      ]
+    },
+    {
+      "position": 157,
+      "entryId": "ent_basket",
+      "word": "basket",
+      "skeletonIds": [
+        "skel_basket_noun"
+      ]
+    },
+    {
+      "position": 158,
+      "entryId": "ent_basketball",
+      "word": "basketball",
+      "skeletonIds": [
+        "skel_basketball_noun"
+      ]
+    },
+    {
+      "position": 159,
+      "entryId": "ent_bat",
+      "word": "bat",
+      "skeletonIds": [
+        "skel_bat_noun"
+      ]
+    },
+    {
+      "position": 160,
+      "entryId": "ent_batch",
+      "word": "batch",
+      "skeletonIds": [
+        "skel_batch_noun"
+      ]
+    },
+    {
+      "position": 161,
+      "entryId": "ent_bath",
+      "word": "bath",
+      "skeletonIds": [
+        "skel_bath_noun"
+      ]
+    },
+    {
+      "position": 162,
+      "entryId": "ent_bathroom",
+      "word": "bathroom",
+      "skeletonIds": [
+        "skel_bathroom_noun"
+      ]
+    },
+    {
+      "position": 163,
+      "entryId": "ent_battery",
+      "word": "battery",
+      "skeletonIds": [
+        "skel_battery_noun"
+      ]
+    },
+    {
+      "position": 164,
+      "entryId": "ent_bay",
+      "word": "bay",
+      "skeletonIds": [
+        "skel_bay_noun"
+      ]
+    },
+    {
+      "position": 165,
+      "entryId": "ent_be",
+      "word": "be",
+      "skeletonIds": [
+        "skel_be_verb"
+      ]
+    },
+    {
+      "position": 166,
+      "entryId": "ent_beach",
+      "word": "beach",
+      "skeletonIds": [
+        "skel_beach_noun"
+      ]
+    },
+    {
+      "position": 167,
+      "entryId": "ent_bean",
+      "word": "bean",
+      "skeletonIds": [
+        "skel_bean_noun"
+      ]
+    },
+    {
+      "position": 168,
+      "entryId": "ent_bear",
+      "word": "bear",
+      "skeletonIds": [
+        "skel_bear_noun",
+        "skel_bear_verb"
+      ]
+    },
+    {
+      "position": 169,
+      "entryId": "ent_beautiful",
+      "word": "beautiful",
+      "skeletonIds": [
+        "skel_beautiful_adjective"
+      ]
+    },
+    {
+      "position": 170,
+      "entryId": "ent_beauty",
+      "word": "beauty",
+      "skeletonIds": [
+        "skel_beauty_noun"
+      ]
+    },
+    {
+      "position": 171,
+      "entryId": "ent_because",
+      "word": "because",
+      "skeletonIds": [
+        "skel_because_conjunction"
+      ]
+    },
+    {
+      "position": 172,
+      "entryId": "ent_become",
+      "word": "become",
+      "skeletonIds": [
+        "skel_become_verb"
+      ]
+    },
+    {
+      "position": 173,
+      "entryId": "ent_bed",
+      "word": "bed",
+      "skeletonIds": [
+        "skel_bed_noun"
+      ]
+    },
+    {
+      "position": 174,
+      "entryId": "ent_bedroom",
+      "word": "bedroom",
+      "skeletonIds": [
+        "skel_bedroom_noun"
+      ]
+    },
+    {
+      "position": 175,
+      "entryId": "ent_bee",
+      "word": "bee",
+      "skeletonIds": [
+        "skel_bee_noun"
+      ]
+    },
+    {
+      "position": 176,
+      "entryId": "ent_beef",
+      "word": "beef",
+      "skeletonIds": [
+        "skel_beef_noun"
+      ]
+    },
+    {
+      "position": 177,
+      "entryId": "ent_beer",
+      "word": "beer",
+      "skeletonIds": [
+        "skel_beer_noun"
+      ]
+    },
+    {
+      "position": 178,
+      "entryId": "ent_before",
+      "word": "before",
+      "skeletonIds": [
+        "skel_before_adverb",
+        "skel_before_conjunction",
+        "skel_before_preposition"
+      ]
+    },
+    {
+      "position": 179,
+      "entryId": "ent_begin",
+      "word": "begin",
+      "skeletonIds": [
+        "skel_begin_verb"
+      ]
+    },
+    {
+      "position": 180,
+      "entryId": "ent_beginner",
+      "word": "beginner",
+      "skeletonIds": [
+        "skel_beginner_noun"
+      ]
+    },
+    {
+      "position": 181,
+      "entryId": "ent_beginning",
+      "word": "beginning",
+      "skeletonIds": [
+        "skel_beginning_noun"
+      ]
+    },
+    {
+      "position": 182,
+      "entryId": "ent_behaviour",
+      "word": "behaviour",
+      "skeletonIds": [
+        "skel_behaviour_noun"
+      ]
+    },
+    {
+      "position": 183,
+      "entryId": "ent_behind",
+      "word": "behind",
+      "skeletonIds": [
+        "skel_behind_adverb",
+        "skel_behind_preposition"
+      ]
+    },
+    {
+      "position": 184,
+      "entryId": "ent_being",
+      "word": "being",
+      "skeletonIds": [
+        "skel_being_noun",
+        "skel_being_verb"
+      ]
+    },
+    {
+      "position": 185,
+      "entryId": "ent_believe",
+      "word": "believe",
+      "skeletonIds": [
+        "skel_believe_verb"
+      ]
+    },
+    {
+      "position": 186,
+      "entryId": "ent_bell",
+      "word": "bell",
+      "skeletonIds": [
+        "skel_bell_noun"
+      ]
+    },
+    {
+      "position": 187,
+      "entryId": "ent_belong",
+      "word": "belong",
+      "skeletonIds": [
+        "skel_belong_verb"
+      ]
+    },
+    {
+      "position": 188,
+      "entryId": "ent_below",
+      "word": "below",
+      "skeletonIds": [
+        "skel_below_adverb",
+        "skel_below_preposition"
+      ]
+    },
+    {
+      "position": 189,
+      "entryId": "ent_belt",
+      "word": "belt",
+      "skeletonIds": [
+        "skel_belt_noun"
+      ]
+    },
+    {
+      "position": 190,
+      "entryId": "ent_bench",
+      "word": "bench",
+      "skeletonIds": [
+        "skel_bench_noun"
+      ]
+    },
+    {
+      "position": 191,
+      "entryId": "ent_bend",
+      "word": "bend",
+      "skeletonIds": [
+        "skel_bend_verb"
+      ]
+    },
+    {
+      "position": 192,
+      "entryId": "ent_beside",
+      "word": "beside",
+      "skeletonIds": [
+        "skel_beside_preposition"
+      ]
+    },
+    {
+      "position": 193,
+      "entryId": "ent_besides",
+      "word": "besides",
+      "skeletonIds": [
+        "skel_besides_adverb"
+      ]
+    },
+    {
+      "position": 194,
+      "entryId": "ent_between",
+      "word": "between",
+      "skeletonIds": [
+        "skel_between_preposition"
+      ]
+    },
+    {
+      "position": 195,
+      "entryId": "ent_beyond",
+      "word": "beyond",
+      "skeletonIds": [
+        "skel_beyond_preposition"
+      ]
+    },
+    {
+      "position": 196,
+      "entryId": "ent_bicycle",
+      "word": "bicycle",
+      "skeletonIds": [
+        "skel_bicycle_noun"
+      ]
+    },
+    {
+      "position": 197,
+      "entryId": "ent_big",
+      "word": "big",
+      "skeletonIds": [
+        "skel_big_adjective"
+      ]
+    },
+    {
+      "position": 198,
+      "entryId": "ent_bike",
+      "word": "bike",
+      "skeletonIds": [
+        "skel_bike_noun"
+      ]
+    },
+    {
+      "position": 199,
+      "entryId": "ent_bill",
+      "word": "bill",
+      "skeletonIds": [
+        "skel_bill_noun"
+      ]
+    },
+    {
+      "position": 200,
+      "entryId": "ent_bird",
+      "word": "bird",
+      "skeletonIds": [
+        "skel_bird_noun"
+      ]
+    },
+    {
+      "position": 201,
+      "entryId": "ent_birth",
+      "word": "birth",
+      "skeletonIds": [
+        "skel_birth_noun"
+      ]
+    },
+    {
+      "position": 202,
+      "entryId": "ent_birthday",
+      "word": "birthday",
+      "skeletonIds": [
+        "skel_birthday_noun"
+      ]
+    },
+    {
+      "position": 203,
+      "entryId": "ent_biscuit",
+      "word": "biscuit",
+      "skeletonIds": [
+        "skel_biscuit_noun"
+      ]
+    },
+    {
+      "position": 204,
+      "entryId": "ent_bit",
+      "word": "bit",
+      "skeletonIds": [
+        "skel_bit_noun"
+      ]
+    },
+    {
+      "position": 205,
+      "entryId": "ent_bite",
+      "word": "bite",
+      "skeletonIds": [
+        "skel_bite_noun"
+      ]
+    },
+    {
+      "position": 206,
+      "entryId": "ent_black",
+      "word": "black",
+      "skeletonIds": [
+        "skel_black_adjective",
+        "skel_black_noun"
+      ]
+    },
+    {
+      "position": 207,
+      "entryId": "ent_blackboard",
+      "word": "blackboard",
+      "skeletonIds": [
+        "skel_blackboard_noun"
+      ]
+    },
+    {
+      "position": 208,
+      "entryId": "ent_blame",
+      "word": "blame",
+      "skeletonIds": [
+        "skel_blame_verb"
+      ]
+    },
+    {
+      "position": 209,
+      "entryId": "ent_blank",
+      "word": "blank",
+      "skeletonIds": [
+        "skel_blank_adjective"
+      ]
+    },
+    {
+      "position": 210,
+      "entryId": "ent_blanket",
+      "word": "blanket",
+      "skeletonIds": [
+        "skel_blanket_noun"
+      ]
+    },
+    {
+      "position": 211,
+      "entryId": "ent_block",
+      "word": "block",
+      "skeletonIds": [
+        "skel_block_noun"
+      ]
+    },
+    {
+      "position": 212,
+      "entryId": "ent_blood",
+      "word": "blood",
+      "skeletonIds": [
+        "skel_blood_noun"
+      ]
+    },
+    {
+      "position": 213,
+      "entryId": "ent_bloom",
+      "word": "bloom",
+      "skeletonIds": [
+        "skel_bloom_noun"
+      ]
+    },
+    {
+      "position": 214,
+      "entryId": "ent_blow",
+      "word": "blow",
+      "skeletonIds": [
+        "skel_blow_noun",
+        "skel_blow_verb"
+      ]
+    },
+    {
+      "position": 215,
+      "entryId": "ent_blue",
+      "word": "blue",
+      "skeletonIds": [
+        "skel_blue_adjective",
+        "skel_blue_noun"
+      ]
+    },
+    {
+      "position": 216,
+      "entryId": "ent_board",
+      "word": "board",
+      "skeletonIds": [
+        "skel_board_noun"
+      ]
+    },
+    {
+      "position": 217,
+      "entryId": "ent_boat",
+      "word": "boat",
+      "skeletonIds": [
+        "skel_boat_noun"
+      ]
+    },
+    {
+      "position": 218,
+      "entryId": "ent_body",
+      "word": "body",
+      "skeletonIds": [
+        "skel_body_noun"
+      ]
+    },
+    {
+      "position": 219,
+      "entryId": "ent_boil",
+      "word": "boil",
+      "skeletonIds": [
+        "skel_boil_verb"
+      ]
+    },
+    {
+      "position": 220,
+      "entryId": "ent_bone",
+      "word": "bone",
+      "skeletonIds": [
+        "skel_bone_noun"
+      ]
+    },
+    {
+      "position": 221,
+      "entryId": "ent_bonus",
+      "word": "bonus",
+      "skeletonIds": [
+        "skel_bonus_noun"
+      ]
+    },
+    {
+      "position": 222,
+      "entryId": "ent_book",
+      "word": "book",
+      "skeletonIds": [
+        "skel_book_noun"
+      ]
+    },
+    {
+      "position": 223,
+      "entryId": "ent_bookcase",
+      "word": "bookcase",
+      "skeletonIds": [
+        "skel_bookcase_noun"
+      ]
+    },
+    {
+      "position": 224,
+      "entryId": "ent_bookshelf",
+      "word": "bookshelf",
+      "skeletonIds": [
+        "skel_bookshelf_noun"
+      ]
+    },
+    {
+      "position": 225,
+      "entryId": "ent_bookshop",
+      "word": "bookshop",
+      "skeletonIds": [
+        "skel_bookshop_noun"
+      ]
+    },
+    {
+      "position": 226,
+      "entryId": "ent_bookstore",
+      "word": "bookstore",
+      "skeletonIds": [
+        "skel_bookstore_noun"
+      ]
+    },
+    {
+      "position": 227,
+      "entryId": "ent_bored",
+      "word": "bored",
+      "skeletonIds": [
+        "skel_bored_adjective"
+      ]
+    },
+    {
+      "position": 228,
+      "entryId": "ent_boring",
+      "word": "boring",
+      "skeletonIds": [
+        "skel_boring_adjective"
+      ]
+    },
+    {
+      "position": 229,
+      "entryId": "ent_borrow",
+      "word": "borrow",
+      "skeletonIds": [
+        "skel_borrow_verb"
+      ]
+    },
+    {
+      "position": 230,
+      "entryId": "ent_boss",
+      "word": "boss",
+      "skeletonIds": [
+        "skel_boss_noun"
+      ]
+    },
+    {
+      "position": 231,
+      "entryId": "ent_both",
+      "word": "both",
+      "skeletonIds": [
+        "skel_both_adverb",
+        "skel_both_determiner",
+        "skel_both_pronoun"
+      ]
+    },
+    {
+      "position": 232,
+      "entryId": "ent_bother",
+      "word": "bother",
+      "skeletonIds": [
+        "skel_bother_verb"
+      ]
+    },
+    {
+      "position": 233,
+      "entryId": "ent_bottle",
+      "word": "bottle",
+      "skeletonIds": [
+        "skel_bottle_noun"
+      ]
+    },
+    {
+      "position": 234,
+      "entryId": "ent_bottom",
+      "word": "bottom",
+      "skeletonIds": [
+        "skel_bottom_noun"
+      ]
+    },
+    {
+      "position": 235,
+      "entryId": "ent_bowl",
+      "word": "bowl",
+      "skeletonIds": [
+        "skel_bowl_noun"
+      ]
+    },
+    {
+      "position": 236,
+      "entryId": "ent_box",
+      "word": "box",
+      "skeletonIds": [
+        "skel_box_noun"
+      ]
+    },
+    {
+      "position": 237,
+      "entryId": "ent_boy",
+      "word": "boy",
+      "skeletonIds": [
+        "skel_boy_noun"
+      ]
+    },
+    {
+      "position": 238,
+      "entryId": "ent_boyfriend",
+      "word": "boyfriend",
+      "skeletonIds": [
+        "skel_boyfriend_noun"
+      ]
+    },
+    {
+      "position": 239,
+      "entryId": "ent_bra",
+      "word": "bra",
+      "skeletonIds": [
+        "skel_bra_noun"
+      ]
+    },
+    {
+      "position": 240,
+      "entryId": "ent_brain",
+      "word": "brain",
+      "skeletonIds": [
+        "skel_brain_noun"
+      ]
+    },
+    {
+      "position": 241,
+      "entryId": "ent_brake",
+      "word": "brake",
+      "skeletonIds": [
+        "skel_brake_noun"
+      ]
+    },
+    {
+      "position": 242,
+      "entryId": "ent_branch",
+      "word": "branch",
+      "skeletonIds": [
+        "skel_branch_noun"
+      ]
+    },
+    {
+      "position": 243,
+      "entryId": "ent_brand",
+      "word": "brand",
+      "skeletonIds": [
+        "skel_brand_noun"
+      ]
+    },
+    {
+      "position": 244,
+      "entryId": "ent_bread",
+      "word": "bread",
+      "skeletonIds": [
+        "skel_bread_noun"
+      ]
+    },
+    {
+      "position": 245,
+      "entryId": "ent_break",
+      "word": "break",
+      "skeletonIds": [
+        "skel_break_noun",
+        "skel_break_verb"
+      ]
+    },
+    {
+      "position": 246,
+      "entryId": "ent_breakfast",
+      "word": "breakfast",
+      "skeletonIds": [
+        "skel_breakfast_noun"
+      ]
+    },
+    {
+      "position": 247,
+      "entryId": "ent_breathe",
+      "word": "breathe",
+      "skeletonIds": [
+        "skel_breathe_verb"
+      ]
+    },
+    {
+      "position": 248,
+      "entryId": "ent_breeze",
+      "word": "breeze",
+      "skeletonIds": [
+        "skel_breeze_noun"
+      ]
+    },
+    {
+      "position": 249,
+      "entryId": "ent_bride",
+      "word": "bride",
+      "skeletonIds": [
+        "skel_bride_noun"
+      ]
+    },
+    {
+      "position": 250,
+      "entryId": "ent_bridge",
+      "word": "bridge",
+      "skeletonIds": [
+        "skel_bridge_noun"
+      ]
+    },
+    {
+      "position": 251,
+      "entryId": "ent_bright",
+      "word": "bright",
+      "skeletonIds": [
+        "skel_bright_adjective"
+      ]
+    },
+    {
+      "position": 252,
+      "entryId": "ent_brilliant",
+      "word": "brilliant",
+      "skeletonIds": [
+        "skel_brilliant_adjective"
+      ]
+    },
+    {
+      "position": 253,
+      "entryId": "ent_bring",
+      "word": "bring",
+      "skeletonIds": [
+        "skel_bring_verb"
+      ]
+    },
+    {
+      "position": 254,
+      "entryId": "ent_broken",
+      "word": "broken",
+      "skeletonIds": [
+        "skel_broken_adjective"
+      ]
+    },
+    {
+      "position": 255,
+      "entryId": "ent_brother",
+      "word": "brother",
+      "skeletonIds": [
+        "skel_brother_noun"
+      ]
+    },
+    {
+      "position": 256,
+      "entryId": "ent_brown",
+      "word": "brown",
+      "skeletonIds": [
+        "skel_brown_adjective",
+        "skel_brown_noun"
+      ]
+    },
+    {
+      "position": 257,
+      "entryId": "ent_brush",
+      "word": "brush",
+      "skeletonIds": [
+        "skel_brush_noun",
+        "skel_brush_verb"
+      ]
+    },
+    {
+      "position": 258,
+      "entryId": "ent_bucket",
+      "word": "bucket",
+      "skeletonIds": [
+        "skel_bucket_noun"
+      ]
+    },
+    {
+      "position": 259,
+      "entryId": "ent_budget",
+      "word": "budget",
+      "skeletonIds": [
+        "skel_budget_noun"
+      ]
+    },
+    {
+      "position": 260,
+      "entryId": "ent_bug",
+      "word": "bug",
+      "skeletonIds": [
+        "skel_bug_noun"
+      ]
+    },
+    {
+      "position": 261,
+      "entryId": "ent_build",
+      "word": "build",
+      "skeletonIds": [
+        "skel_build_verb"
+      ]
+    },
+    {
+      "position": 262,
+      "entryId": "ent_building",
+      "word": "building",
+      "skeletonIds": [
+        "skel_building_noun"
+      ]
+    },
+    {
+      "position": 263,
+      "entryId": "ent_bulb",
+      "word": "bulb",
+      "skeletonIds": [
+        "skel_bulb_noun"
+      ]
+    },
+    {
+      "position": 264,
+      "entryId": "ent_burger",
+      "word": "burger",
+      "skeletonIds": [
+        "skel_burger_noun"
+      ]
+    },
+    {
+      "position": 265,
+      "entryId": "ent_burn",
+      "word": "burn",
+      "skeletonIds": [
+        "skel_burn_noun"
+      ]
+    },
+    {
+      "position": 266,
+      "entryId": "ent_bury",
+      "word": "bury",
+      "skeletonIds": [
+        "skel_bury_verb"
+      ]
+    },
+    {
+      "position": 267,
+      "entryId": "ent_bus",
+      "word": "bus",
+      "skeletonIds": [
+        "skel_bus_noun"
+      ]
+    },
+    {
+      "position": 268,
+      "entryId": "ent_bush",
+      "word": "bush",
+      "skeletonIds": [
+        "skel_bush_noun"
+      ]
+    },
+    {
+      "position": 269,
+      "entryId": "ent_business",
+      "word": "business",
+      "skeletonIds": [
+        "skel_business_noun"
+      ]
+    },
+    {
+      "position": 270,
+      "entryId": "ent_businessman",
+      "word": "businessman",
+      "skeletonIds": [
+        "skel_businessman_noun"
+      ]
+    },
+    {
+      "position": 271,
+      "entryId": "ent_businesswoman",
+      "word": "businesswoman",
+      "skeletonIds": [
+        "skel_businesswoman_noun"
+      ]
+    },
+    {
+      "position": 272,
+      "entryId": "ent_busy",
+      "word": "busy",
+      "skeletonIds": [
+        "skel_busy_adjective"
+      ]
+    },
+    {
+      "position": 273,
+      "entryId": "ent_but",
+      "word": "but",
+      "skeletonIds": [
+        "skel_but_conjunction"
+      ]
+    },
+    {
+      "position": 274,
+      "entryId": "ent_butter",
+      "word": "butter",
+      "skeletonIds": [
+        "skel_butter_noun"
+      ]
+    },
+    {
+      "position": 275,
+      "entryId": "ent_butterfly",
+      "word": "butterfly",
+      "skeletonIds": [
+        "skel_butterfly_noun"
+      ]
+    },
+    {
+      "position": 276,
+      "entryId": "ent_button",
+      "word": "button",
+      "skeletonIds": [
+        "skel_button_noun"
+      ]
+    },
+    {
+      "position": 277,
+      "entryId": "ent_buy",
+      "word": "buy",
+      "skeletonIds": [
+        "skel_buy_verb"
+      ]
+    },
+    {
+      "position": 278,
+      "entryId": "ent_by",
+      "word": "by",
+      "skeletonIds": [
+        "skel_by_preposition"
+      ]
+    },
+    {
+      "position": 279,
+      "entryId": "ent_bye",
+      "word": "bye",
+      "skeletonIds": [
+        "skel_bye_noun"
+      ]
+    },
+    {
+      "position": 280,
+      "entryId": "ent_cab",
+      "word": "cab",
+      "skeletonIds": [
+        "skel_cab_noun"
+      ]
+    },
+    {
+      "position": 281,
+      "entryId": "ent_cafe",
+      "word": "cafe",
+      "skeletonIds": [
+        "skel_cafe_noun"
+      ]
+    },
+    {
+      "position": 282,
+      "entryId": "ent_cafeteria",
+      "word": "cafeteria",
+      "skeletonIds": [
+        "skel_cafeteria_noun"
+      ]
+    },
+    {
+      "position": 283,
+      "entryId": "ent_cake",
+      "word": "cake",
+      "skeletonIds": [
+        "skel_cake_noun"
+      ]
+    },
+    {
+      "position": 284,
+      "entryId": "ent_calendar",
+      "word": "calendar",
+      "skeletonIds": [
+        "skel_calendar_noun"
+      ]
+    },
+    {
+      "position": 285,
+      "entryId": "ent_call",
+      "word": "call",
+      "skeletonIds": [
+        "skel_call_noun",
+        "skel_call_verb"
+      ]
+    },
+    {
+      "position": 286,
+      "entryId": "ent_camera",
+      "word": "camera",
+      "skeletonIds": [
+        "skel_camera_noun"
+      ]
+    },
+    {
+      "position": 287,
+      "entryId": "ent_camp",
+      "word": "camp",
+      "skeletonIds": [
+        "skel_camp_noun",
+        "skel_camp_verb"
+      ]
+    },
+    {
+      "position": 288,
+      "entryId": "ent_camping",
+      "word": "camping",
+      "skeletonIds": [
+        "skel_camping_noun"
+      ]
+    },
+    {
+      "position": 289,
+      "entryId": "ent_campus",
+      "word": "campus",
+      "skeletonIds": [
+        "skel_campus_noun"
+      ]
+    },
+    {
+      "position": 290,
+      "entryId": "ent_can",
+      "word": "can",
+      "skeletonIds": [
+        "skel_can_auxiliary",
+        "skel_can_noun"
+      ]
+    },
+    {
+      "position": 291,
+      "entryId": "ent_candy",
+      "word": "candy",
+      "skeletonIds": [
+        "skel_candy_noun"
+      ]
+    },
+    {
+      "position": 292,
+      "entryId": "ent_cap",
+      "word": "cap",
+      "skeletonIds": [
+        "skel_cap_noun"
+      ]
+    },
+    {
+      "position": 293,
+      "entryId": "ent_capital",
+      "word": "capital",
+      "skeletonIds": [
+        "skel_capital_noun"
+      ]
+    },
+    {
+      "position": 294,
+      "entryId": "ent_captain",
+      "word": "captain",
+      "skeletonIds": [
+        "skel_captain_noun"
+      ]
+    },
+    {
+      "position": 295,
+      "entryId": "ent_car",
+      "word": "car",
+      "skeletonIds": [
+        "skel_car_noun"
+      ]
+    },
+    {
+      "position": 296,
+      "entryId": "ent_card",
+      "word": "card",
+      "skeletonIds": [
+        "skel_card_noun"
+      ]
+    },
+    {
+      "position": 297,
+      "entryId": "ent_care",
+      "word": "care",
+      "skeletonIds": [
+        "skel_care_noun"
+      ]
+    },
+    {
+      "position": 298,
+      "entryId": "ent_careful",
+      "word": "careful",
+      "skeletonIds": [
+        "skel_careful_adjective"
+      ]
+    },
+    {
+      "position": 299,
+      "entryId": "ent_carefully",
+      "word": "carefully",
+      "skeletonIds": [
+        "skel_carefully_adverb"
+      ]
+    },
+    {
+      "position": 300,
+      "entryId": "ent_carrot",
+      "word": "carrot",
+      "skeletonIds": [
+        "skel_carrot_noun"
+      ]
+    }
+  ]
+}

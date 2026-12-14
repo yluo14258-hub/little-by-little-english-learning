@@ -1,0 +1,24 @@
+{
+  "coreWords": {
+    "britfoneSourceLimitations": 61,
+    "unresolvedEditorialItems": 10,
+    "editoriallyExcludedFromV1": 1,
+    "slotsWithoutFormalLearningItem": 6,
+    "noFormalSenseReported": 6,
+    "detail": "Five no-item Entry are existing unresolved noun candidates; wake is explicitly excluded from V1. Do not synthesize senses or IPA."
+  },
+  "phrases": {
+    "humanReviewPendingEntries": 244,
+    "projectEditorialCEFREntries": 244,
+    "noVerifiedWholePhraseIPA": 244,
+    "unadoptedTatoebaPointers": 132,
+    "detail": "Word-source ranks are not phrase-frequency evidence; IPA is optional and no word-level IPA was concatenated."
+  },
+  "expressions": {
+    "humanReviewPendingEntries": 149,
+    "projectEditorialCEFREntries": 149,
+    "noVerifiedWholeUtteranceIPA": 149,
+    "unadoptedTatoebaPointers": 7,
+    "detail": "No independent expression frequency ranking; Tatoeba exact occurrence pointers are not example approval or CEFR evidence."
+  }
+}

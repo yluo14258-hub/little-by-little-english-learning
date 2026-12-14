@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "contentVersion": "v1-pilot",
+  "entries": [
+    { "id": "ent_apple", "kind": "word", "text": "apple", "normalizedText": "apple", "status": "published" }
+  ],
+  "items": [
+    { "id": "itm_apple-fruit", "entryId": "ent_apple", "senseKey": "fruit", "cefrLevel": "A1", "partOfSpeech": "noun", "meaning": { "primaryZh": "苹果" }, "priorityScore": 70, "status": "published" }
+  ],
+  "examples": [
+    { "id": "ex_apple-basic", "learningItemId": "itm_apple-fruit", "english": "I eat an apple every day.", "chinese": "我每天吃一个苹果。", "origin": { "source": "project" }, "status": "published" }
+  ],
+  "evidence": [
+    { "id": "ev_apple-entry", "target": { "kind": "entry", "id": "ent_apple" }, "source": "project", "sourceVersion": "v1-pilot", "recordId": "ent_apple" },
+    { "id": "ev_apple-item", "target": { "kind": "item", "id": "itm_apple-fruit" }, "source": "project", "sourceVersion": "v1-pilot", "recordId": "itm_apple-fruit" },
+    { "id": "ev_apple-example", "target": { "kind": "example", "id": "ex_apple-basic" }, "source": "project", "sourceVersion": "v1-pilot", "recordId": "ex_apple-basic" }
+  ]
+}

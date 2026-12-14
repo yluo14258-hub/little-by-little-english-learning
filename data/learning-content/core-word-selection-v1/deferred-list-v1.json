@@ -1,0 +1,1816 @@
+{
+  "version": "core-word-finalization-v1",
+  "entries": [
+    {
+      "entryId": "ent_aged",
+      "word": "aged",
+      "originalTier": "boundary",
+      "reasonCodes": [
+        "missing-ngsl-evidence",
+        "missing-spoken-evidence",
+        "no-topic-evidence",
+        "a2-entry"
+      ],
+      "reviewReasonZh": "年龄可先用 age 和 years old；该形容词的具体搭配可后置。"
+    },
+    {
+      "entryId": "ent_ambition",
+      "word": "ambition",
+      "originalTier": "boundary",
+      "reasonCodes": [
+        "missing-ngsl-evidence",
+        "missing-spoken-evidence",
+        "no-topic-evidence",
+        "a2-entry"
+      ],
+      "reviewReasonZh": "人生抱负有价值，但首版可优先用 goal、want 表达。"
+    },
+    {
+      "entryId": "ent_amused",
+      "word": "amused",
+      "originalTier": "boundary",
+      "reasonCodes": [
+        "missing-ngsl-evidence",
+        "missing-spoken-evidence",
+        "no-topic-evidence",
+        "a2-entry"
+      ],
+      "reviewReasonZh": "细分愉悦反应可后置，先覆盖 happy、funny 等基本表达。"
+    },
+    {
+      "entryId": "ent_angrily",
+      "word": "angrily",
+      "originalTier": "boundary",
+      "reasonCodes": [
+        "missing-ngsl-evidence",
+        "missing-spoken-evidence",
+        "no-topic-evidence",
+        "a2-entry"
+      ],
+      "reviewReasonZh": "规则派生副词可随 angry 教，不优先占独立课程名额；不是拼写变体。"
+    },
+    {
+      "entryId": "ent_armed",
+      "word": "armed",
+      "originalTier": "boundary",
+      "reasonCodes": [
+        "missing-ngsl-evidence",
+        "missing-spoken-evidence",
+        "no-topic-evidence",
+        "a2-entry"
+      ],
+      "reviewReasonZh": "主要用于犯罪和新闻武装语境，首版后置。"
+    },
+    {
+      "entryId": "ent_artificial",
+      "word": "artificial",
+      "originalTier": "boundary",
+      "reasonCodes": [
+        "missing-ngsl-evidence",
+        "missing-spoken-evidence",
+        "no-topic-evidence",
+        "a2-entry"
+      ],
+      "reviewReasonZh": "人造物和 AI 内容有用，但对基础口语的增量低于具体生活词。"
+    },
+    {
+      "entryId": "ent_astronaut",
+      "word": "astronaut",
+      "originalTier": "boundary",
+      "reasonCodes": [
+        "missing-ngsl-evidence",
+        "missing-spoken-evidence",
+        "a2-entry",
+        "low-daily-utility-review"
+      ],
+      "reviewReasonZh": "航天职业词适合兴趣扩展，成人旅行和工作交流覆盖面有限。"
+    },
+    {
+      "entryId": "ent_atom",
+      "word": "atom",
+      "originalTier": "boundary",
+      "reasonCodes": [
+        "missing-ngsl-evidence",
+        "missing-spoken-evidence",
+        "a2-entry",
+        "low-daily-utility-review"
+      ],
+      "reviewReasonZh": "原子属科学主题，首版日常沟通可后置。"
+    },
+    {
+      "entryId": "ent_automatically",
+      "word": "automatically",
+      "originalTier": "deferred",
+      "reasonCodes": [
+        "missing-spoken-evidence",
+        "no-topic-evidence",
+        "lower-general-frequency",
+        "a2-entry"
+      ]
+    },
+    {
+      "entryId": "ent_beg",
+      "word": "beg",
+      "originalTier": "boundary",
+      "reasonCodes": [
+        "missing-ngsl-evidence",
+        "missing-spoken-evidence",
+        "no-topic-evidence",
+        "a2-entry"
+      ],
+      "reviewReasonZh": "恳求、乞讨场景较窄，可先用 ask。"
+    },
+    {
+      "entryId": "ent_belly",
+      "word": "belly",
+      "originalTier": "boundary",
+      "reasonCodes": [
+        "missing-ngsl-evidence",
+        "missing-spoken-evidence",
+        "no-topic-evidence",
+        "a2-entry"
+      ],
+      "reviewReasonZh": "口语身体词有用，但首版优先 stomach/tummy 等既有覆盖，后续补充。"
+    },
+    {
+      "entryId": "ent_blonde",
+      "word": "blonde",
+      "originalTier": "boundary",
+      "reasonCodes": [
+        "missing-ngsl-evidence",
+        "missing-spoken-evidence",
+        "no-topic-evidence",
+        "a2-entry"
+      ],
+      "reviewReasonZh": "具体发色描述可后置；blond/blonde 的形式处理不应新增重复名额。"
+    },
+    {
+      "entryId": "ent_boiled",
+      "word": "boiled",
+      "originalTier": "boundary",
+      "reasonCodes": [
+        "missing-ngsl-evidence",
+        "missing-spoken-evidence",
+        "no-topic-evidence",
+        "a2-entry"
+      ],
+      "reviewReasonZh": "先在 boil 的食物搭配中覆盖，首版不另设核心条目；不能直接称为拼写变体。"
+    },
+    {
+      "entryId": "ent_brainstorm",
+      "word": "brainstorm",
+      "originalTier": "boundary",
+      "reasonCodes": [
+        "missing-ngsl-evidence",
+        "missing-spoken-evidence",
+        "no-topic-evidence",
+        "a2-entry"
+      ],
+      "reviewReasonZh": "源只有名词，不能借用 brainstorm 动词的职场价值；会议主题后补。"
+    },
+    {
+      "entryId": "ent_brave",
+      "word": "brave",
+      "originalTier": "boundary",
+      "reasonCodes": [
+        "missing-ngsl-evidence",
+        "missing-spoken-evidence",
+        "no-topic-evidence",
+        "a2-entry"
+      ],
+      "reviewReasonZh": "性格评价有用，但首版优先更广泛的情绪及日常状态词。"
+    },
+    {
+      "entryId": "ent_championship",
+      "word": "championship",
+      "originalTier": "deferred",
+      "reasonCodes": [
+        "missing-spoken-evidence",
+        "no-topic-evidence",
+        "lower-general-frequency",
+        "a2-entry"
+      ]
+    },
+    {
+      "entryId": "ent_cheer",
+      "word": "cheer",
+      "originalTier": "boundary",
+      "reasonCodes": [
+        "missing-ngsl-evidence",
+        "missing-spoken-evidence",
+        "no-topic-evidence",
+        "a2-entry"
+      ],
+      "reviewReasonZh": "加油欢呼场景较窄，cheer up 另属词组教学。"
+    },
+    {
+      "entryId": "ent_chimpanzee",
+      "word": "chimpanzee",
+      "originalTier": "boundary",
+      "reasonCodes": [
+        "missing-ngsl-evidence",
+        "missing-spoken-evidence",
+        "a2-entry",
+        "low-daily-utility-review"
+      ],
+      "reviewReasonZh": "具体动物种类优先级低，先掌握通用动物词。"
+    },
+    {
+      "entryId": "ent_chirp",
+      "word": "chirp",
+      "originalTier": "boundary",
+      "reasonCodes": [
+        "missing-ngsl-evidence",
+        "missing-spoken-evidence",
+        "no-topic-evidence",
+        "a2-entry"
+      ],
+      "reviewReasonZh": "鸟鸣名词属自然描写细节，后置。"
+    },
+    {
+      "entryId": "ent_clone",
+      "word": "clone",
+      "originalTier": "boundary",
+      "reasonCodes": [
+        "missing-ngsl-evidence",
+        "missing-spoken-evidence",
+        "no-topic-evidence",
+        "a2-entry"
+      ],
+      "reviewReasonZh": "克隆动词偏科技专业话题，后置。"
+    },
+    {
+      "entryId": "ent_clown",
+      "word": "clown",
+      "originalTier": "boundary",
+      "reasonCodes": [
+        "missing-ngsl-evidence",
+        "missing-spoken-evidence",
+        "no-topic-evidence",
+        "a2-entry"
+      ],
+      "reviewReasonZh": "马戏及娱乐人物词，对成人核心目标较窄。"
+    },
+    {
+      "entryId": "ent_comparative",
+      "word": "comparative",
+      "originalTier": "boundary",
+      "reasonCodes": [
+        "missing-ngsl-evidence",
+        "missing-spoken-evidence",
+        "no-topic-evidence",
+        "a2-entry"
+      ],
+      "reviewReasonZh": "比较级这个语法术语可在语法说明中教，不优先占核心词名额。"
+    },
+    {
+      "entryId": "ent_convenience",
+      "word": "convenience",
+      "originalTier": "boundary",
+      "reasonCodes": [
+        "missing-ngsl-evidence",
+        "missing-spoken-evidence",
+        "no-topic-evidence",
+        "a2-entry"
+      ],
+      "reviewReasonZh": "先保留 convenient 表达便利；convenience store 可在词组阶段处理。"
+    },
+    {
+      "entryId": "ent_cooler",
+      "word": "cooler",
+      "originalTier": "boundary",
+      "reasonCodes": [
+        "missing-ngsl-evidence",
+        "missing-spoken-evidence",
+        "no-topic-evidence",
+        "a2-entry"
+      ],
+      "reviewReasonZh": "冷藏箱等具体物件场景有限；不能借 cool 比较级的价值录取名词。"
+    },
+    {
+      "entryId": "ent_creativity",
+      "word": "creativity",
+      "originalTier": "boundary",
+      "reasonCodes": [
+        "missing-ngsl-evidence",
+        "missing-spoken-evidence",
+        "no-topic-evidence",
+        "a2-entry"
+      ],
+      "reviewReasonZh": "创造力属较抽象能力讨论，首版后置。"
+    },
+    {
+      "entryId": "ent_crown",
+      "word": "crown",
+      "originalTier": "boundary",
+      "reasonCodes": [
+        "missing-ngsl-evidence",
+        "missing-spoken-evidence",
+        "no-topic-evidence",
+        "a2-entry"
+      ],
+      "reviewReasonZh": "王冠与王室文化细节可后置。"
+    },
+    {
+      "entryId": "ent_daylight",
+      "word": "daylight",
+      "originalTier": "boundary",
+      "reasonCodes": [
+        "missing-ngsl-evidence",
+        "missing-spoken-evidence",
+        "no-topic-evidence",
+        "a2-entry"
+      ],
+      "reviewReasonZh": "日光与白昼表达可先用 day/light，首版优先时间和天气基本词。"
+    },
+    {
+      "entryId": "ent_developed",
+      "word": "developed",
+      "originalTier": "boundary",
+      "reasonCodes": [
+        "missing-ngsl-evidence",
+        "missing-spoken-evidence",
+        "no-topic-evidence",
+        "a2-entry"
+      ],
+      "reviewReasonZh": "发达的等形容词义偏社会主题，不用 develop 动词频率代替证据。"
+    },
+    {
+      "entryId": "ent_differently",
+      "word": "differently",
+      "originalTier": "deferred",
+      "reasonCodes": [
+        "missing-spoken-evidence",
+        "no-topic-evidence",
+        "lower-general-frequency",
+        "a2-entry"
+      ]
+    },
+    {
+      "entryId": "ent_dinosaur",
+      "word": "dinosaur",
+      "originalTier": "boundary",
+      "reasonCodes": [
+        "missing-ngsl-evidence",
+        "missing-spoken-evidence",
+        "no-topic-evidence",
+        "a2-entry"
+      ],
+      "reviewReasonZh": "恐龙为兴趣及儿童主题词，成人通用课程后置。"
+    },
+    {
+      "entryId": "ent_disappointing",
+      "word": "disappointing",
+      "originalTier": "boundary",
+      "reasonCodes": [
+        "missing-ngsl-evidence",
+        "missing-spoken-evidence",
+        "no-topic-evidence",
+        "a2-entry"
+      ],
+      "reviewReasonZh": "先覆盖 disappointed，评价事物的派生形容词可在扩展阶段补充。"
+    },
+    {
+      "entryId": "ent_dishonest",
+      "word": "dishonest",
+      "originalTier": "boundary",
+      "reasonCodes": [
+        "missing-ngsl-evidence",
+        "missing-spoken-evidence",
+        "no-topic-evidence",
+        "a2-entry"
+      ],
+      "reviewReasonZh": "性格与道德评价可先用 not honest，首版后置。"
+    },
+    {
+      "entryId": "ent_downtown",
+      "word": "downtown",
+      "originalTier": "boundary",
+      "reasonCodes": [
+        "missing-ngsl-evidence",
+        "missing-spoken-evidence",
+        "no-topic-evidence",
+        "a2-entry"
+      ],
+      "reviewReasonZh": "主要美式表达，英式课程先用 city/town centre；保留识别价值供扩展。"
+    },
+    {
+      "entryId": "ent_elephant",
+      "word": "elephant",
+      "originalTier": "boundary",
+      "reasonCodes": [
+        "missing-ngsl-evidence",
+        "missing-spoken-evidence",
+        "no-topic-evidence",
+        "a2-entry"
+      ],
+      "reviewReasonZh": "具体大型动物对成人工作、旅行任务增量有限，可在动物专题补。"
+    },
+    {
+      "entryId": "ent_endangered",
+      "word": "endangered",
+      "originalTier": "boundary",
+      "reasonCodes": [
+        "missing-ngsl-evidence",
+        "missing-spoken-evidence",
+        "no-topic-evidence",
+        "a2-entry"
+      ],
+      "reviewReasonZh": "濒危动物属环境主题细分词，后置。"
+    },
+    {
+      "entryId": "ent_ending",
+      "word": "ending",
+      "originalTier": "boundary",
+      "reasonCodes": [
+        "missing-ngsl-evidence",
+        "missing-spoken-evidence",
+        "no-topic-evidence",
+        "a2-entry"
+      ],
+      "reviewReasonZh": "故事结局有用但可先用 end；独立派生名词后置。"
+    },
+    {
+      "entryId": "ent_energetic",
+      "word": "energetic",
+      "originalTier": "boundary",
+      "reasonCodes": [
+        "missing-ngsl-evidence",
+        "missing-spoken-evidence",
+        "no-topic-evidence",
+        "a2-entry"
+      ],
+      "reviewReasonZh": "精力充沛的人物评价可后补，首版先用 energy/full of energy。"
+    },
+    {
+      "entryId": "ent_envelope",
+      "word": "envelope",
+      "originalTier": "boundary",
+      "reasonCodes": [
+        "missing-spoken-evidence",
+        "no-topic-evidence",
+        "lower-general-frequency",
+        "a2-entry",
+        "daily-use-review"
+      ],
+      "reviewReasonZh": "实体邮寄有用但场景频度有限，首版优先数字沟通及旅行任务。"
+    },
+    {
+      "entryId": "ent_fancy",
+      "word": "fancy",
+      "originalTier": "deferred",
+      "reasonCodes": [
+        "missing-spoken-evidence",
+        "no-topic-evidence",
+        "lower-general-frequency",
+        "a2-entry"
+      ]
+    },
+    {
+      "entryId": "ent_fascinating",
+      "word": "fascinating",
+      "originalTier": "boundary",
+      "reasonCodes": [
+        "missing-ngsl-evidence",
+        "missing-spoken-evidence",
+        "no-topic-evidence",
+        "a2-entry"
+      ],
+      "reviewReasonZh": "强烈兴趣的评价可先用 interesting，首版后置。"
+    },
+    {
+      "entryId": "ent_feather",
+      "word": "feather",
+      "originalTier": "boundary",
+      "reasonCodes": [
+        "missing-ngsl-evidence",
+        "missing-spoken-evidence",
+        "no-topic-evidence",
+        "a2-entry"
+      ],
+      "reviewReasonZh": "羽毛是物体细节词，对当前目标较窄。"
+    },
+    {
+      "entryId": "ent_flea",
+      "word": "flea",
+      "originalTier": "boundary",
+      "reasonCodes": [
+        "missing-ngsl-evidence",
+        "missing-spoken-evidence",
+        "no-topic-evidence",
+        "a2-entry"
+      ],
+      "reviewReasonZh": "跳蚤为具体虫种，flea market 不能反向证明单词核心价值。"
+    },
+    {
+      "entryId": "ent_fool",
+      "word": "fool",
+      "originalTier": "deferred",
+      "reasonCodes": [
+        "missing-spoken-evidence",
+        "no-topic-evidence",
+        "lower-general-frequency",
+        "a2-entry"
+      ]
+    },
+    {
+      "entryId": "ent_forbid",
+      "word": "forbid",
+      "originalTier": "boundary",
+      "reasonCodes": [
+        "missing-ngsl-evidence",
+        "missing-spoken-evidence",
+        "no-topic-evidence",
+        "a2-entry"
+      ],
+      "reviewReasonZh": "禁令表达可先用 not allowed；较正式动词后置。"
+    },
+    {
+      "entryId": "ent_forever",
+      "word": "forever",
+      "originalTier": "deferred",
+      "reasonCodes": [
+        "missing-spoken-evidence",
+        "no-topic-evidence",
+        "lower-general-frequency",
+        "a2-entry"
+      ]
+    },
+    {
+      "entryId": "ent_frank",
+      "word": "frank",
+      "originalTier": "boundary",
+      "reasonCodes": [
+        "missing-ngsl-evidence",
+        "missing-spoken-evidence",
+        "no-topic-evidence",
+        "a2-entry"
+      ],
+      "reviewReasonZh": "坦率的偏较正式评价，先用 honest；to be frank 留给词组。"
+    },
+    {
+      "entryId": "ent_frightening",
+      "word": "frightening",
+      "originalTier": "boundary",
+      "reasonCodes": [
+        "missing-ngsl-evidence",
+        "missing-spoken-evidence",
+        "no-topic-evidence",
+        "a2-entry"
+      ],
+      "reviewReasonZh": "先覆盖 frightened/scary 等表达，成对派生词不必都在首版入选。"
+    },
+    {
+      "entryId": "ent_fry",
+      "word": "fry",
+      "originalTier": "boundary",
+      "reasonCodes": [
+        "missing-ngsl-evidence",
+        "missing-spoken-evidence",
+        "no-topic-evidence",
+        "a2-entry"
+      ],
+      "reviewReasonZh": "源只有名词，不能直接改成烹饪动词；先核查是否鱼苗或薯条义。煎炸动词值得另核来源，本轮不自动新增。"
+    },
+    {
+      "entryId": "ent_gentle",
+      "word": "gentle",
+      "originalTier": "boundary",
+      "reasonCodes": [
+        "missing-spoken-evidence",
+        "no-topic-evidence",
+        "lower-general-frequency",
+        "a2-entry",
+        "daily-use-review"
+      ],
+      "reviewReasonZh": "温和或轻柔的细分描述可后补，NGSL 命中不自动保证入选。"
+    },
+    {
+      "entryId": "ent_given",
+      "word": "given",
+      "originalTier": "boundary",
+      "reasonCodes": [
+        "missing-ngsl-evidence",
+        "missing-spoken-evidence",
+        "no-topic-evidence",
+        "a2-entry"
+      ],
+      "reviewReasonZh": "源为给定的形容词，抽象用途可后置；give 的过去分词应在 give 下教，不借用其频率录取本条。"
+    },
+    {
+      "entryId": "ent_globe",
+      "word": "globe",
+      "originalTier": "boundary",
+      "reasonCodes": [
+        "missing-ngsl-evidence",
+        "missing-spoken-evidence",
+        "no-topic-evidence",
+        "a2-entry"
+      ],
+      "reviewReasonZh": "地球仪及全球概念可先用 world，后置。"
+    },
+    {
+      "entryId": "ent_golden",
+      "word": "golden",
+      "originalTier": "deferred",
+      "reasonCodes": [
+        "missing-spoken-evidence",
+        "no-topic-evidence",
+        "lower-general-frequency",
+        "a2-entry"
+      ]
+    },
+    {
+      "entryId": "ent_grace",
+      "word": "grace",
+      "originalTier": "boundary",
+      "reasonCodes": [
+        "missing-ngsl-evidence",
+        "missing-spoken-evidence",
+        "no-topic-evidence",
+        "a2-entry"
+      ],
+      "reviewReasonZh": "优雅、恩典等义较抽象，首版覆盖面有限。"
+    },
+    {
+      "entryId": "ent_granny",
+      "word": "granny",
+      "originalTier": "boundary",
+      "reasonCodes": [
+        "missing-ngsl-evidence",
+        "missing-spoken-evidence",
+        "no-topic-evidence",
+        "a2-entry"
+      ],
+      "reviewReasonZh": "亲属昵称可随 grandmother 介绍，成人首版不另占名额。"
+    },
+    {
+      "entryId": "ent_greedy",
+      "word": "greedy",
+      "originalTier": "boundary",
+      "reasonCodes": [
+        "missing-ngsl-evidence",
+        "missing-spoken-evidence",
+        "no-topic-evidence",
+        "a2-entry"
+      ],
+      "reviewReasonZh": "贪婪的道德或人物评价，较基本需求表达次要。"
+    },
+    {
+      "entryId": "ent_guidebook",
+      "word": "guidebook",
+      "originalTier": "boundary",
+      "reasonCodes": [
+        "missing-ngsl-evidence",
+        "missing-spoken-evidence",
+        "no-topic-evidence",
+        "a2-entry"
+      ],
+      "reviewReasonZh": "具体旅行物件可后补，先用 guide/map 和数字信息表达。"
+    },
+    {
+      "entryId": "ent_handicapped",
+      "word": "handicapped",
+      "originalTier": "boundary",
+      "reasonCodes": [
+        "missing-ngsl-evidence",
+        "missing-spoken-evidence",
+        "no-topic-evidence",
+        "a2-entry"
+      ],
+      "reviewReasonZh": "用于人的标签有过时或冒犯风险，不作为首版主动表达；保留原证据，后续用 disabled 等现代用法另核来源。"
+    },
+    {
+      "entryId": "ent_happily",
+      "word": "happily",
+      "originalTier": "boundary",
+      "reasonCodes": [
+        "missing-ngsl-evidence",
+        "missing-spoken-evidence",
+        "no-topic-evidence",
+        "a2-entry"
+      ],
+      "reviewReasonZh": "规则派生副词随 happy 教，首版独立名额后置。"
+    },
+    {
+      "entryId": "ent_happiness",
+      "word": "happiness",
+      "originalTier": "deferred",
+      "reasonCodes": [
+        "missing-spoken-evidence",
+        "no-topic-evidence",
+        "lower-general-frequency",
+        "a2-entry"
+      ]
+    },
+    {
+      "entryId": "ent_harmony",
+      "word": "harmony",
+      "originalTier": "boundary",
+      "reasonCodes": [
+        "missing-ngsl-evidence",
+        "missing-spoken-evidence",
+        "no-topic-evidence",
+        "a2-entry"
+      ],
+      "reviewReasonZh": "和谐及和声偏抽象或音乐领域，后置。"
+    },
+    {
+      "entryId": "ent_harvest",
+      "word": "harvest",
+      "originalTier": "boundary",
+      "reasonCodes": [
+        "missing-ngsl-evidence",
+        "missing-spoken-evidence",
+        "no-topic-evidence",
+        "a2-entry"
+      ],
+      "reviewReasonZh": "收获名词主要农业语境，后置。"
+    },
+    {
+      "entryId": "ent_hip-hop",
+      "word": "hip-hop",
+      "originalTier": "boundary",
+      "reasonCodes": [
+        "missing-ngsl-evidence",
+        "missing-spoken-evidence",
+        "a2-entry",
+        "variant-review:mixed-word-phrase"
+      ],
+      "reviewReasonZh": "音乐风格可在兴趣主题补充；保留原 word 分类，hip hop 形式不另计名额。"
+    },
+    {
+      "entryId": "ent_horror",
+      "word": "horror",
+      "originalTier": "boundary",
+      "reasonCodes": [
+        "missing-ngsl-evidence",
+        "missing-spoken-evidence",
+        "no-topic-evidence",
+        "a2-entry"
+      ],
+      "reviewReasonZh": "恐怖片和强烈恐惧主题可后补，首版先覆盖更基本的感受词。"
+    },
+    {
+      "entryId": "ent_imagination",
+      "word": "imagination",
+      "originalTier": "deferred",
+      "reasonCodes": [
+        "missing-spoken-evidence",
+        "no-topic-evidence",
+        "lower-general-frequency",
+        "a2-entry"
+      ]
+    },
+    {
+      "entryId": "ent_impatient",
+      "word": "impatient",
+      "originalTier": "boundary",
+      "reasonCodes": [
+        "missing-ngsl-evidence",
+        "missing-spoken-evidence",
+        "no-topic-evidence",
+        "a2-entry"
+      ],
+      "reviewReasonZh": "细分性格和情绪可用 not patient 表达，首版后置。"
+    },
+    {
+      "entryId": "ent_importantly",
+      "word": "importantly",
+      "originalTier": "boundary",
+      "reasonCodes": [
+        "missing-ngsl-evidence",
+        "missing-spoken-evidence",
+        "no-topic-evidence",
+        "a2-entry"
+      ],
+      "reviewReasonZh": "篇章连接副词可后补，先掌握 important。"
+    },
+    {
+      "entryId": "ent_inexpensive",
+      "word": "inexpensive",
+      "originalTier": "boundary",
+      "reasonCodes": [
+        "missing-ngsl-evidence",
+        "missing-spoken-evidence",
+        "no-topic-evidence",
+        "a2-entry"
+      ],
+      "reviewReasonZh": "价格评价先用 cheap/not expensive，近义表达后置。"
+    },
+    {
+      "entryId": "ent_inspiration",
+      "word": "inspiration",
+      "originalTier": "boundary",
+      "reasonCodes": [
+        "missing-ngsl-evidence",
+        "missing-spoken-evidence",
+        "no-topic-evidence",
+        "a2-entry"
+      ],
+      "reviewReasonZh": "灵感与动机较抽象，首版日常任务优先。"
+    },
+    {
+      "entryId": "ent_invade",
+      "word": "invade",
+      "originalTier": "boundary",
+      "reasonCodes": [
+        "missing-ngsl-evidence",
+        "missing-spoken-evidence",
+        "no-topic-evidence",
+        "a2-entry"
+      ],
+      "reviewReasonZh": "入侵主要新闻和历史语境，后置。"
+    },
+    {
+      "entryId": "ent_invent",
+      "word": "invent",
+      "originalTier": "deferred",
+      "reasonCodes": [
+        "missing-spoken-evidence",
+        "no-topic-evidence",
+        "lower-general-frequency",
+        "a2-entry"
+      ]
+    },
+    {
+      "entryId": "ent_jelly",
+      "word": "jelly",
+      "originalTier": "boundary",
+      "reasonCodes": [
+        "missing-ngsl-evidence",
+        "missing-spoken-evidence",
+        "no-topic-evidence",
+        "a2-entry"
+      ],
+      "reviewReasonZh": "具体甜点或食物词后置；英美词义差异应另注，不与 jam 全局合并。"
+    },
+    {
+      "entryId": "ent_joy",
+      "word": "joy",
+      "originalTier": "deferred",
+      "reasonCodes": [
+        "missing-spoken-evidence",
+        "no-topic-evidence",
+        "lower-general-frequency",
+        "a2-entry"
+      ]
+    },
+    {
+      "entryId": "ent_kindly",
+      "word": "kindly",
+      "originalTier": "boundary",
+      "reasonCodes": [
+        "missing-ngsl-evidence",
+        "missing-spoken-evidence",
+        "no-topic-evidence",
+        "a2-entry"
+      ],
+      "reviewReasonZh": "源为和善的形容词，不能借邮件中 kindly 副词的用途录取；先用 kind。"
+    },
+    {
+      "entryId": "ent_laziness",
+      "word": "laziness",
+      "originalTier": "boundary",
+      "reasonCodes": [
+        "missing-ngsl-evidence",
+        "missing-spoken-evidence",
+        "no-topic-evidence",
+        "a2-entry"
+      ],
+      "reviewReasonZh": "懒惰的抽象名词可后置，先用 lazy。"
+    },
+    {
+      "entryId": "ent_leather",
+      "word": "leather",
+      "originalTier": "deferred",
+      "reasonCodes": [
+        "missing-spoken-evidence",
+        "no-topic-evidence",
+        "lower-general-frequency",
+        "a2-entry"
+      ]
+    },
+    {
+      "entryId": "ent_left-hand",
+      "word": "left-hand",
+      "originalTier": "boundary",
+      "reasonCodes": [
+        "missing-ngsl-evidence",
+        "missing-spoken-evidence",
+        "no-topic-evidence",
+        "a2-entry"
+      ],
+      "reviewReasonZh": "左侧的可在 left 搭配中教，不优先独立录取；不等于 left-handed。"
+    },
+    {
+      "entryId": "ent_liberty",
+      "word": "liberty",
+      "originalTier": "boundary",
+      "reasonCodes": [
+        "missing-ngsl-evidence",
+        "missing-spoken-evidence",
+        "no-topic-evidence",
+        "a2-entry"
+      ],
+      "reviewReasonZh": "自由的政治或抽象义可先用 freedom，首版后置。"
+    },
+    {
+      "entryId": "ent_license",
+      "word": "license",
+      "originalTier": "boundary",
+      "reasonCodes": [
+        "missing-spoken-evidence",
+        "no-topic-evidence",
+        "a2-entry",
+        "variant-review:pos-dependent-spelling"
+      ],
+      "reviewReasonZh": "源记录只有动词“许可”，优先级低于证件名词；不能以 driving licence 的价值录取本条。保留 license 动词拼写，名词 licence 需另有证据。"
+    },
+    {
+      "entryId": "ent_lively",
+      "word": "lively",
+      "originalTier": "boundary",
+      "reasonCodes": [
+        "missing-ngsl-evidence",
+        "missing-spoken-evidence",
+        "no-topic-evidence",
+        "a2-entry"
+      ],
+      "reviewReasonZh": "活泼或热闹的细分描述可后补，先覆盖基本评价词。"
+    },
+    {
+      "entryId": "ent_loudly",
+      "word": "loudly",
+      "originalTier": "boundary",
+      "reasonCodes": [
+        "missing-ngsl-evidence",
+        "missing-spoken-evidence",
+        "no-topic-evidence",
+        "a2-entry"
+      ],
+      "reviewReasonZh": "规则方式副词随 loud 覆盖，首版后置。"
+    },
+    {
+      "entryId": "ent_luckily",
+      "word": "luckily",
+      "originalTier": "boundary",
+      "reasonCodes": [
+        "missing-ngsl-evidence",
+        "missing-spoken-evidence",
+        "no-topic-evidence",
+        "a2-entry"
+      ],
+      "reviewReasonZh": "本轮优先 fortunately，保留为后续自然口语近义扩展，不合并两个词。"
+    },
+    {
+      "entryId": "ent_lyric",
+      "word": "lyric",
+      "originalTier": "boundary",
+      "reasonCodes": [
+        "missing-ngsl-evidence",
+        "missing-spoken-evidence",
+        "no-topic-evidence",
+        "a2-entry"
+      ],
+      "reviewReasonZh": "源为形容词，不能按歌词名词 lyrics 的价值直接入选；核实 CEFR-J 原义和 POS 后再决定。"
+    },
+    {
+      "entryId": "ent_magic",
+      "word": "magic",
+      "originalTier": "boundary",
+      "reasonCodes": [
+        "missing-spoken-evidence",
+        "no-topic-evidence",
+        "lower-general-frequency",
+        "a2-entry",
+        "multiple-pos-records"
+      ],
+      "reviewReasonZh": "魔法及神奇主题对日常任务次要，虽有 NGSL 2592 支持仍后置。"
+    },
+    {
+      "entryId": "ent_marvellous",
+      "word": "marvellous",
+      "originalTier": "boundary",
+      "reasonCodes": [
+        "missing-ngsl-evidence",
+        "missing-spoken-evidence",
+        "no-topic-evidence",
+        "a2-entry"
+      ],
+      "reviewReasonZh": "英式评价词可后补，首版先用 great/wonderful，英式偏好不等于必须入选。"
+    },
+    {
+      "entryId": "ent_max",
+      "word": "max",
+      "originalTier": "boundary",
+      "reasonCodes": [
+        "missing-ngsl-evidence",
+        "missing-spoken-evidence",
+        "no-topic-evidence",
+        "a2-entry"
+      ],
+      "reviewReasonZh": "标签中的缩略形式可随 maximum 教，不优先新增独立名额。"
+    },
+    {
+      "entryId": "ent_medal",
+      "word": "medal",
+      "originalTier": "boundary",
+      "reasonCodes": [
+        "missing-ngsl-evidence",
+        "missing-spoken-evidence",
+        "no-topic-evidence",
+        "a2-entry"
+      ],
+      "reviewReasonZh": "奖牌主要赛事主题，首版后置。"
+    },
+    {
+      "entryId": "ent_midday",
+      "word": "midday",
+      "originalTier": "boundary",
+      "reasonCodes": [
+        "missing-ngsl-evidence",
+        "missing-spoken-evidence",
+        "no-topic-evidence",
+        "a2-entry"
+      ],
+      "reviewReasonZh": "本轮先保留 noon，避免同时新增两个正午近义词；不是合并。"
+    },
+    {
+      "entryId": "ent_mommy",
+      "word": "mommy",
+      "originalTier": "boundary",
+      "reasonCodes": [
+        "missing-ngsl-evidence",
+        "missing-spoken-evidence",
+        "no-topic-evidence",
+        "variant-review:british-form-not-in-source"
+      ],
+      "reviewReasonZh": "幼儿称呼对成人首版增量有限；英式 mummy 不在本条来源中，不能伪造来源。暂缓本条，另核查 core 的 mom/mum 重复。"
+    },
+    {
+      "entryId": "ent_mysterious",
+      "word": "mysterious",
+      "originalTier": "boundary",
+      "reasonCodes": [
+        "missing-ngsl-evidence",
+        "missing-spoken-evidence",
+        "no-topic-evidence",
+        "a2-entry"
+      ],
+      "reviewReasonZh": "神秘的偏叙事评价，首版后置。"
+    },
+    {
+      "entryId": "ent_mystery",
+      "word": "mystery",
+      "originalTier": "deferred",
+      "reasonCodes": [
+        "missing-spoken-evidence",
+        "no-topic-evidence",
+        "lower-general-frequency",
+        "a2-entry"
+      ]
+    },
+    {
+      "entryId": "ent_oak",
+      "word": "oak",
+      "originalTier": "boundary",
+      "reasonCodes": [
+        "missing-ngsl-evidence",
+        "missing-spoken-evidence",
+        "no-topic-evidence",
+        "a2-entry"
+      ],
+      "reviewReasonZh": "特定树种对首版目标较窄。"
+    },
+    {
+      "entryId": "ent_olympic",
+      "word": "Olympic",
+      "originalTier": "boundary",
+      "reasonCodes": [
+        "missing-ngsl-evidence",
+        "missing-spoken-evidence",
+        "no-topic-evidence",
+        "a2-entry"
+      ],
+      "reviewReasonZh": "奥运相关形容词属赛事专题，保留大写信息后续再教。"
+    },
+    {
+      "entryId": "ent_overweight",
+      "word": "overweight",
+      "originalTier": "boundary",
+      "reasonCodes": [
+        "missing-ngsl-evidence",
+        "missing-spoken-evidence",
+        "no-topic-evidence",
+        "a2-entry"
+      ],
+      "reviewReasonZh": "体重描述可后置，日常健康需求先覆盖基本身体状态；避免把评价人的体型作为核心练习。"
+    },
+    {
+      "entryId": "ent_pacific",
+      "word": "pacific",
+      "originalTier": "boundary",
+      "reasonCodes": [
+        "missing-ngsl-evidence",
+        "missing-spoken-evidence",
+        "no-topic-evidence",
+        "a2-entry"
+      ],
+      "reviewReasonZh": "源为小写形容词，需核查和平的或 Pacific 地理义；不能擅自改成太平洋名词后录取。"
+    },
+    {
+      "entryId": "ent_penfriend",
+      "word": "penfriend",
+      "originalTier": "boundary",
+      "reasonCodes": [
+        "missing-ngsl-evidence",
+        "missing-spoken-evidence",
+        "a2-entry",
+        "variant-review:mixed-word-phrase"
+      ],
+      "reviewReasonZh": "笔友场景对当前成人交流目标较窄；pen pal 不作为本轮新增单词。"
+    },
+    {
+      "entryId": "ent_physically",
+      "word": "physically",
+      "originalTier": "boundary",
+      "reasonCodes": [
+        "missing-ngsl-evidence",
+        "missing-spoken-evidence",
+        "no-topic-evidence",
+        "a2-entry"
+      ],
+      "reviewReasonZh": "身体方面的抽象副词可后置。"
+    },
+    {
+      "entryId": "ent_pilgrim",
+      "word": "pilgrim",
+      "originalTier": "boundary",
+      "reasonCodes": [
+        "missing-ngsl-evidence",
+        "missing-spoken-evidence",
+        "no-topic-evidence",
+        "a2-entry"
+      ],
+      "reviewReasonZh": "朝圣者属宗教旅行细分词，后置。"
+    },
+    {
+      "entryId": "ent_pity",
+      "word": "pity",
+      "originalTier": "boundary",
+      "reasonCodes": [
+        "missing-ngsl-evidence",
+        "missing-spoken-evidence",
+        "no-topic-evidence",
+        "a2-entry"
+      ],
+      "reviewReasonZh": "常见价值集中在 what a pity 等表达，可在表达课程再处理。"
+    },
+    {
+      "entryId": "ent_playful",
+      "word": "playful",
+      "originalTier": "boundary",
+      "reasonCodes": [
+        "missing-ngsl-evidence",
+        "missing-spoken-evidence",
+        "no-topic-evidence",
+        "a2-entry"
+      ],
+      "reviewReasonZh": "嬉戏和性格细节描写，首版后置。"
+    },
+    {
+      "entryId": "ent_pleasing",
+      "word": "pleasing",
+      "originalTier": "boundary",
+      "reasonCodes": [
+        "missing-ngsl-evidence",
+        "missing-spoken-evidence",
+        "no-topic-evidence",
+        "a2-entry"
+      ],
+      "reviewReasonZh": "令人满意的评价较次要，先保留 pleased，不能混用两者。"
+    },
+    {
+      "entryId": "ent_pollute",
+      "word": "pollute",
+      "originalTier": "boundary",
+      "reasonCodes": [
+        "missing-ngsl-evidence",
+        "missing-spoken-evidence",
+        "no-topic-evidence",
+        "a2-entry"
+      ],
+      "reviewReasonZh": "环境主题动词可后补，首版日常沟通优先。"
+    },
+    {
+      "entryId": "ent_precise",
+      "word": "precise",
+      "originalTier": "deferred",
+      "reasonCodes": [
+        "missing-spoken-evidence",
+        "no-topic-evidence",
+        "lower-general-frequency",
+        "a2-entry"
+      ]
+    },
+    {
+      "entryId": "ent_prediction",
+      "word": "prediction",
+      "originalTier": "boundary",
+      "reasonCodes": [
+        "missing-ngsl-evidence",
+        "missing-spoken-evidence",
+        "no-topic-evidence",
+        "a2-entry"
+      ],
+      "reviewReasonZh": "预测这个抽象名词可后补，不把 predict 的可能频率直接转移。"
+    },
+    {
+      "entryId": "ent_pride",
+      "word": "pride",
+      "originalTier": "deferred",
+      "reasonCodes": [
+        "missing-spoken-evidence",
+        "no-topic-evidence",
+        "lower-general-frequency",
+        "a2-entry"
+      ]
+    },
+    {
+      "entryId": "ent_pro",
+      "word": "pro",
+      "originalTier": "deferred",
+      "reasonCodes": [
+        "missing-spoken-evidence",
+        "no-topic-evidence",
+        "lower-general-frequency",
+        "a2-entry"
+      ]
+    },
+    {
+      "entryId": "ent_progressive",
+      "word": "progressive",
+      "originalTier": "boundary",
+      "reasonCodes": [
+        "missing-ngsl-evidence",
+        "missing-spoken-evidence",
+        "no-topic-evidence",
+        "a2-entry"
+      ],
+      "reviewReasonZh": "政治、变化或语法术语义较专门，首版后置。"
+    },
+    {
+      "entryId": "ent_quietly",
+      "word": "quietly",
+      "originalTier": "deferred",
+      "reasonCodes": [
+        "missing-spoken-evidence",
+        "no-topic-evidence",
+        "lower-general-frequency",
+        "a2-entry"
+      ]
+    },
+    {
+      "entryId": "ent_raw",
+      "word": "raw",
+      "originalTier": "deferred",
+      "reasonCodes": [
+        "missing-spoken-evidence",
+        "no-topic-evidence",
+        "lower-general-frequency",
+        "a2-entry"
+      ]
+    },
+    {
+      "entryId": "ent_reunion",
+      "word": "reunion",
+      "originalTier": "boundary",
+      "reasonCodes": [
+        "missing-ngsl-evidence",
+        "missing-spoken-evidence",
+        "no-topic-evidence",
+        "a2-entry"
+      ],
+      "reviewReasonZh": "重聚活动属于较窄社交场景，可后补。"
+    },
+    {
+      "entryId": "ent_right-hand",
+      "word": "right-hand",
+      "originalTier": "boundary",
+      "reasonCodes": [
+        "missing-ngsl-evidence",
+        "missing-spoken-evidence",
+        "no-topic-evidence",
+        "a2-entry"
+      ],
+      "reviewReasonZh": "右侧的随 right 搭配覆盖，首版不另录取；不等于 right-handed。"
+    },
+    {
+      "entryId": "ent_rob",
+      "word": "rob",
+      "originalTier": "boundary",
+      "reasonCodes": [
+        "missing-ngsl-evidence",
+        "missing-spoken-evidence",
+        "no-topic-evidence",
+        "a2-entry"
+      ],
+      "reviewReasonZh": "抢劫特定动作可后补，基础求助先用 steal 等既有表达。"
+    },
+    {
+      "entryId": "ent_robin",
+      "word": "robin",
+      "originalTier": "boundary",
+      "reasonCodes": [
+        "missing-ngsl-evidence",
+        "missing-spoken-evidence",
+        "no-topic-evidence",
+        "a2-entry"
+      ],
+      "reviewReasonZh": "知更鸟为具体鸟种，后置。"
+    },
+    {
+      "entryId": "ent_romance",
+      "word": "romance",
+      "originalTier": "boundary",
+      "reasonCodes": [
+        "missing-ngsl-evidence",
+        "missing-spoken-evidence",
+        "no-topic-evidence",
+        "a2-entry"
+      ],
+      "reviewReasonZh": "爱情故事及关系题材细分名词，首版后置。"
+    },
+    {
+      "entryId": "ent_romantic",
+      "word": "romantic",
+      "originalTier": "deferred",
+      "reasonCodes": [
+        "missing-spoken-evidence",
+        "no-topic-evidence",
+        "lower-general-frequency",
+        "a2-entry"
+      ]
+    },
+    {
+      "entryId": "ent_royal",
+      "word": "royal",
+      "originalTier": "deferred",
+      "reasonCodes": [
+        "missing-spoken-evidence",
+        "no-topic-evidence",
+        "lower-general-frequency",
+        "a2-entry"
+      ]
+    },
+    {
+      "entryId": "ent_rumour",
+      "word": "rumour",
+      "originalTier": "boundary",
+      "reasonCodes": [
+        "missing-ngsl-evidence",
+        "missing-spoken-evidence",
+        "no-topic-evidence",
+        "a2-entry"
+      ],
+      "reviewReasonZh": "传闻在新闻社交有用，但基础事实表达优先；保留英式显示。"
+    },
+    {
+      "entryId": "ent_sadly",
+      "word": "sadly",
+      "originalTier": "boundary",
+      "reasonCodes": [
+        "missing-ngsl-evidence",
+        "missing-spoken-evidence",
+        "no-topic-evidence",
+        "a2-entry"
+      ],
+      "reviewReasonZh": "规则副词及评价连接用法可后补，先掌握 sad。"
+    },
+    {
+      "entryId": "ent_sake",
+      "word": "sake",
+      "originalTier": "deferred",
+      "reasonCodes": [
+        "missing-spoken-evidence",
+        "no-topic-evidence",
+        "lower-general-frequency",
+        "a2-entry"
+      ]
+    },
+    {
+      "entryId": "ent_sandy",
+      "word": "sandy",
+      "originalTier": "boundary",
+      "reasonCodes": [
+        "missing-ngsl-evidence",
+        "missing-spoken-evidence",
+        "no-topic-evidence",
+        "a2-entry"
+      ],
+      "reviewReasonZh": "沙质的属环境细节，可随 sand 扩展。"
+    },
+    {
+      "entryId": "ent_screw",
+      "word": "screw",
+      "originalTier": "boundary",
+      "reasonCodes": [
+        "missing-ngsl-evidence",
+        "missing-spoken-evidence",
+        "no-topic-evidence",
+        "a2-entry"
+      ],
+      "reviewReasonZh": "维修物件名词相对具体，首版先覆盖通用工具及故障表达。"
+    },
+    {
+      "entryId": "ent_sew",
+      "word": "sew",
+      "originalTier": "boundary",
+      "reasonCodes": [
+        "missing-ngsl-evidence",
+        "missing-spoken-evidence",
+        "no-topic-evidence",
+        "a2-entry"
+      ],
+      "reviewReasonZh": "缝纫动作对通用成人目标覆盖面有限，兴趣专题后补。"
+    },
+    {
+      "entryId": "ent_shade",
+      "word": "shade",
+      "originalTier": "deferred",
+      "reasonCodes": [
+        "missing-spoken-evidence",
+        "no-topic-evidence",
+        "lower-general-frequency",
+        "a2-entry"
+      ]
+    },
+    {
+      "entryId": "ent_shell",
+      "word": "shell",
+      "originalTier": "deferred",
+      "reasonCodes": [
+        "missing-spoken-evidence",
+        "no-topic-evidence",
+        "lower-general-frequency",
+        "a2-entry"
+      ]
+    },
+    {
+      "entryId": "ent_shine",
+      "word": "shine",
+      "originalTier": "boundary",
+      "reasonCodes": [
+        "missing-spoken-evidence",
+        "no-topic-evidence",
+        "lower-general-frequency",
+        "a2-entry",
+        "daily-use-review"
+      ],
+      "reviewReasonZh": "发光动作可后补，首版先覆盖基本光线和天气描述。"
+    },
+    {
+      "entryId": "ent_shore",
+      "word": "shore",
+      "originalTier": "deferred",
+      "reasonCodes": [
+        "missing-spoken-evidence",
+        "no-topic-evidence",
+        "lower-general-frequency",
+        "a2-entry"
+      ]
+    },
+    {
+      "entryId": "ent_silently",
+      "word": "silently",
+      "originalTier": "boundary",
+      "reasonCodes": [
+        "missing-ngsl-evidence",
+        "missing-spoken-evidence",
+        "no-topic-evidence",
+        "a2-entry"
+      ],
+      "reviewReasonZh": "方式副词随 silent 扩展，首版后置。"
+    },
+    {
+      "entryId": "ent_silly",
+      "word": "silly",
+      "originalTier": "deferred",
+      "reasonCodes": [
+        "missing-spoken-evidence",
+        "no-topic-evidence",
+        "lower-general-frequency",
+        "a2-entry"
+      ]
+    },
+    {
+      "entryId": "ent_sleepless",
+      "word": "sleepless",
+      "originalTier": "boundary",
+      "reasonCodes": [
+        "missing-ngsl-evidence",
+        "missing-spoken-evidence",
+        "no-topic-evidence",
+        "a2-entry"
+      ],
+      "reviewReasonZh": "失眠可先用 cannot sleep，形容词后置。"
+    },
+    {
+      "entryId": "ent_slim",
+      "word": "slim",
+      "originalTier": "boundary",
+      "reasonCodes": [
+        "missing-ngsl-evidence",
+        "missing-spoken-evidence",
+        "no-topic-evidence",
+        "a2-entry"
+      ],
+      "reviewReasonZh": "体型和纤薄的细分评价可后补，首版优先基础大小及状态词。"
+    },
+    {
+      "entryId": "ent_smoothly",
+      "word": "smoothly",
+      "originalTier": "boundary",
+      "reasonCodes": [
+        "missing-ngsl-evidence",
+        "missing-spoken-evidence",
+        "no-topic-evidence",
+        "a2-entry"
+      ],
+      "reviewReasonZh": "顺利地有工作价值，但可作为顺序较后的派生副词。"
+    },
+    {
+      "entryId": "ent_softly",
+      "word": "softly",
+      "originalTier": "boundary",
+      "reasonCodes": [
+        "missing-ngsl-evidence",
+        "missing-spoken-evidence",
+        "no-topic-evidence",
+        "a2-entry"
+      ],
+      "reviewReasonZh": "方式副词可随 soft 教，首版后置。"
+    },
+    {
+      "entryId": "ent_someday",
+      "word": "someday",
+      "originalTier": "boundary",
+      "reasonCodes": [
+        "missing-ngsl-evidence",
+        "missing-spoken-evidence",
+        "no-topic-evidence",
+        "a2-entry"
+      ],
+      "reviewReasonZh": "英式课程可先用 one day，原单词保留作识别扩展，不改为 phrase 计数。"
+    },
+    {
+      "entryId": "ent_spaceship",
+      "word": "spaceship",
+      "originalTier": "boundary",
+      "reasonCodes": [
+        "missing-ngsl-evidence",
+        "missing-spoken-evidence",
+        "a2-entry",
+        "low-daily-utility-review"
+      ],
+      "reviewReasonZh": "科幻和航天场景词，首版旅行价值不能由 Travel 标签推定。"
+    },
+    {
+      "entryId": "ent_splash",
+      "word": "splash",
+      "originalTier": "boundary",
+      "reasonCodes": [
+        "missing-ngsl-evidence",
+        "missing-spoken-evidence",
+        "no-topic-evidence",
+        "a2-entry"
+      ],
+      "reviewReasonZh": "溅水动作相对细分，先覆盖 spill 等日常意外表达。"
+    },
+    {
+      "entryId": "ent_sunflower",
+      "word": "sunflower",
+      "originalTier": "boundary",
+      "reasonCodes": [
+        "missing-ngsl-evidence",
+        "missing-spoken-evidence",
+        "no-topic-evidence",
+        "a2-entry"
+      ],
+      "reviewReasonZh": "具体花种对首版成人目标较窄。"
+    },
+    {
+      "entryId": "ent_sunlight",
+      "word": "sunlight",
+      "originalTier": "boundary",
+      "reasonCodes": [
+        "missing-ngsl-evidence",
+        "missing-spoken-evidence",
+        "no-topic-evidence",
+        "a2-entry"
+      ],
+      "reviewReasonZh": "阳光表达可在 sun/light 基础上扩展，首版后置。"
+    },
+    {
+      "entryId": "ent_superlative",
+      "word": "superlative",
+      "originalTier": "boundary",
+      "reasonCodes": [
+        "missing-ngsl-evidence",
+        "missing-spoken-evidence",
+        "no-topic-evidence",
+        "a2-entry"
+      ],
+      "reviewReasonZh": "最高级语法术语放语法说明，不优先占核心词名额。"
+    },
+    {
+      "entryId": "ent_superstar",
+      "word": "superstar",
+      "originalTier": "boundary",
+      "reasonCodes": [
+        "missing-ngsl-evidence",
+        "missing-spoken-evidence",
+        "a2-entry",
+        "low-daily-utility-review"
+      ],
+      "reviewReasonZh": "娱乐评价可先用 star 或 famous，首版独立增量较小。"
+    },
+    {
+      "entryId": "ent_sweat",
+      "word": "sweat",
+      "originalTier": "boundary",
+      "reasonCodes": [
+        "missing-ngsl-evidence",
+        "missing-spoken-evidence",
+        "no-topic-evidence",
+        "a2-entry"
+      ],
+      "reviewReasonZh": "出汗动作有用但优先级稍后，不用名词用途替代本条动词证据。"
+    },
+    {
+      "entryId": "ent_symphony",
+      "word": "symphony",
+      "originalTier": "boundary",
+      "reasonCodes": [
+        "missing-ngsl-evidence",
+        "missing-spoken-evidence",
+        "a2-entry",
+        "low-daily-utility-review"
+      ],
+      "reviewReasonZh": "交响乐属音乐细分领域，延后。"
+    },
+    {
+      "entryId": "ent_tablespoon",
+      "word": "tablespoon",
+      "originalTier": "boundary",
+      "reasonCodes": [
+        "missing-ngsl-evidence",
+        "missing-spoken-evidence",
+        "no-topic-evidence",
+        "a2-entry"
+      ],
+      "reviewReasonZh": "食谱专用量具单位，可在烹饪专题补充。"
+    },
+    {
+      "entryId": "ent_teenage",
+      "word": "teenage",
+      "originalTier": "boundary",
+      "reasonCodes": [
+        "missing-ngsl-evidence",
+        "missing-spoken-evidence",
+        "no-topic-evidence",
+        "a2-entry"
+      ],
+      "reviewReasonZh": "年龄段形容词可后补，首版基本年龄表达优先。"
+    },
+    {
+      "entryId": "ent_terrify",
+      "word": "terrify",
+      "originalTier": "boundary",
+      "reasonCodes": [
+        "missing-ngsl-evidence",
+        "missing-spoken-evidence",
+        "no-topic-evidence",
+        "a2-entry"
+      ],
+      "reviewReasonZh": "强烈恐惧动词可后补，先覆盖 frightened 等基础感受。"
+    },
+    {
+      "entryId": "ent_trick",
+      "word": "trick",
+      "originalTier": "deferred",
+      "reasonCodes": [
+        "missing-spoken-evidence",
+        "no-topic-evidence",
+        "lower-general-frequency",
+        "a2-entry"
+      ]
+    },
+    {
+      "entryId": "ent_underwater",
+      "word": "underwater",
+      "originalTier": "boundary",
+      "reasonCodes": [
+        "missing-ngsl-evidence",
+        "missing-spoken-evidence",
+        "no-topic-evidence",
+        "a2-entry"
+      ],
+      "reviewReasonZh": "潜水或水下活动场景较窄，可在兴趣旅行专题补。"
+    },
+    {
+      "entryId": "ent_uneasy",
+      "word": "uneasy",
+      "originalTier": "boundary",
+      "reasonCodes": [
+        "missing-ngsl-evidence",
+        "missing-spoken-evidence",
+        "no-topic-evidence",
+        "a2-entry"
+      ],
+      "reviewReasonZh": "不安的细分情绪可后补，先覆盖 worried/anxious。"
+    },
+    {
+      "entryId": "ent_unforgettable",
+      "word": "unforgettable",
+      "originalTier": "boundary",
+      "reasonCodes": [
+        "missing-ngsl-evidence",
+        "missing-spoken-evidence",
+        "no-topic-evidence",
+        "a2-entry"
+      ],
+      "reviewReasonZh": "难忘的强化评价可后补，首版优先基本经历描述。"
+    },
+    {
+      "entryId": "ent_unimportant",
+      "word": "unimportant",
+      "originalTier": "boundary",
+      "reasonCodes": [
+        "missing-ngsl-evidence",
+        "missing-spoken-evidence",
+        "no-topic-evidence",
+        "a2-entry"
+      ],
+      "reviewReasonZh": "可先用 not important，首版后置。"
+    },
+    {
+      "entryId": "ent_unpleasant",
+      "word": "unpleasant",
+      "originalTier": "boundary",
+      "reasonCodes": [
+        "missing-ngsl-evidence",
+        "missing-spoken-evidence",
+        "no-topic-evidence",
+        "a2-entry"
+      ],
+      "reviewReasonZh": "负面体验可先用 bad/uncomfortable 等，近义细分后置。"
+    },
+    {
+      "entryId": "ent_wander",
+      "word": "wander",
+      "originalTier": "deferred",
+      "reasonCodes": [
+        "missing-spoken-evidence",
+        "no-topic-evidence",
+        "lower-general-frequency",
+        "a2-entry"
+      ]
+    },
+    {
+      "entryId": "ent_weep",
+      "word": "weep",
+      "originalTier": "boundary",
+      "reasonCodes": [
+        "missing-ngsl-evidence",
+        "missing-spoken-evidence",
+        "no-topic-evidence",
+        "a2-entry"
+      ],
+      "reviewReasonZh": "源标名词，不能借哭泣动词义录取；先核查 POS，日常主动表达优先 cry。"
+    },
+    {
+      "entryId": "ent_wise",
+      "word": "wise",
+      "originalTier": "deferred",
+      "reasonCodes": [
+        "missing-spoken-evidence",
+        "no-topic-evidence",
+        "lower-general-frequency",
+        "a2-entry"
+      ]
+    },
+    {
+      "entryId": "ent_wooden",
+      "word": "wooden",
+      "originalTier": "deferred",
+      "reasonCodes": [
+        "missing-spoken-evidence",
+        "no-topic-evidence",
+        "lower-general-frequency",
+        "a2-entry"
+      ]
+    }
+  ]
+}

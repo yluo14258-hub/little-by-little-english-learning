@@ -1,0 +1,60 @@
+{
+  "version": "a1-a2-phrase-content-v1-draft",
+  "phrasesProcessed": 250,
+  "formalEntries": 250,
+  "learningItems": 272,
+  "chineseMeanings": 272,
+  "englishExamples": 272,
+  "chineseExamples": 272,
+  "goldenReusedEntries": 6,
+  "goldenReusedItems": 6,
+  "tatoebaAdoptedExamples": 6,
+  "projectAuthoredExamples": 266,
+  "potentialMultiSenseReviewed": 36,
+  "splitMultiSensePhrases": 22,
+  "singleBasicSenseAfterReview": 14,
+  "actualMultiSensePhrases": 22,
+  "componentComplete": 250,
+  "componentCompletePercent": 100.0,
+  "humanReviewPending": 244,
+  "sensePending": [],
+  "chinesePending": [],
+  "examplePending": [],
+  "teachingIssuesPending": [],
+  "finalAudit": {
+    "itemsChecked": 272,
+    "multiSensePhrasesChecked": 22,
+    "fixedAcceptanceSamplePhrases": 50,
+    "documentedHumanApprovedPhrases": 6,
+    "newDraftPhrasesAwaitingHumanApproval": 244,
+    "scope": "Complete item/example editorial pass plus mechanical checks; draft is not human-approved."
+  },
+  "sourceLimitations": {
+    "projectEditorialCEFRLevels": 244,
+    "newPhrasesWithoutWholePhraseIPA": 244,
+    "h1TatoebaSurfaceOccurrencesNotAdopted": 132,
+    "note": "IPA is optional; missing IPA does not reduce component completeness. Word ranks are not phrase frequencies."
+  },
+  "tatoebaCandidateReview": {
+    "golden-preserved": 5,
+    "level-or-context": 14,
+    "project-example-preferred": 65,
+    "sense-mismatch": 18,
+    "traditional-translation": 27,
+    "translation-mismatch": 3
+  },
+  "duplicateIds": 0,
+  "duplicateEntries": 0,
+  "dataLinkErrors": 0,
+  "senseExampleMismatches": 0,
+  "sourceConflicts": 0,
+  "coreWordConflicts": 0,
+  "frozenOrderSha256": "451e06bfec794e98d32d2bf55000d18870ebfff29e437ad11f6f97adbc8e6458",
+  "status": {
+    "reviewedGoldenEntries": 6,
+    "newDraftEntries": 244,
+    "reviewedGoldenItems": 6,
+    "newDraftItems": 266
+  },
+  "repositoryScope": "Draft repository is separate from existing learning-page repositories."
+}

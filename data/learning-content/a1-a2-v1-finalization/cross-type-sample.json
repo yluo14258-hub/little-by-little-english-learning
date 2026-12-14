@@ -1,0 +1,576 @@
+{
+  "version": "a1-a2-formal-content-v1-final",
+  "method": "fixed IDs across kinds; no random sampling",
+  "groups": [
+    {
+      "caseId": "hello-word-vs-standalone-expression",
+      "decision": "intentional-distinct-instructional-units",
+      "reason": "核心词 hello 展示句中词项/词性用法；Hello. 展示独立问候语。大小写和句末标点不同，不合并 stable ID。",
+      "records": [
+        {
+          "category": "coreWords",
+          "entry": {
+            "id": "ent_hello",
+            "kind": "word",
+            "text": "hello",
+            "normalizedText": "hello",
+            "status": "draft",
+            "pronunciation": {
+              "rawVariants": [
+                {
+                  "variant": 1,
+                  "ipa": "h ɛ l ˈəʊ"
+                },
+                {
+                  "variant": 2,
+                  "ipa": "h ə l ˈəʊ"
+                },
+                {
+                  "variant": 3,
+                  "ipa": "h ˈɛ l əʊ"
+                }
+              ],
+              "displayIpa": "/heˈləʊ/"
+            }
+          },
+          "learningItems": [
+            {
+              "item": {
+                "id": "itm_hello-greeting",
+                "entryId": "ent_hello",
+                "senseKey": "greeting",
+                "cefrLevel": "A1",
+                "partOfSpeech": "noun",
+                "meaning": {
+                  "primaryZh": "问候；你好"
+                },
+                "priorityScore": 72,
+                "status": "draft"
+              },
+              "examples": [
+                {
+                  "id": "ex_hello-greeting-batch3",
+                  "learningItemId": "itm_hello-greeting",
+                  "english": "She said hello to her neighbour.",
+                  "chinese": "她向邻居问了好。",
+                  "origin": {
+                    "source": "project"
+                  },
+                  "status": "draft"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "category": "expressions",
+          "entry": {
+            "id": "ent_expr-hello",
+            "kind": "expression",
+            "text": "Hello.",
+            "normalizedText": "hello.",
+            "status": "draft"
+          },
+          "learningItems": [
+            {
+              "item": {
+                "id": "itm_expr-hello-main",
+                "entryId": "ent_expr-hello",
+                "senseKey": "main",
+                "cefrLevel": "A1",
+                "topic": "greetings",
+                "meaning": {
+                  "primaryZh": "你好。"
+                },
+                "priorityScore": 70,
+                "status": "draft"
+              },
+              "examples": [
+                {
+                  "id": "ex_expr-hello-main",
+                  "learningItemId": "itm_expr-hello-main",
+                  "english": "Hello. Is this seat free?",
+                  "chinese": "你好。这个座位有人吗？",
+                  "origin": {
+                    "source": "project"
+                  },
+                  "status": "draft"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "caseId": "right-word-phrase-expression",
+      "decision": "related-forms-distinct-senses-and-units",
+      "reason": "right 的方向/正确义、on the right 的方位短语、right bus 中表示‘正确’的完整交通问句分别保留。",
+      "records": [
+        {
+          "category": "coreWords",
+          "entry": {
+            "id": "ent_right",
+            "kind": "word",
+            "text": "right",
+            "normalizedText": "right",
+            "status": "reviewed",
+            "pronunciation": {
+              "rawVariants": [
+                {
+                  "variant": 1,
+                  "ipa": "ɹ ˈaɪ t"
+                }
+              ],
+              "displayIpa": "/raɪt/"
+            }
+          },
+          "learningItems": [
+            {
+              "item": {
+                "id": "itm_right-correct",
+                "entryId": "ent_right",
+                "senseKey": "correct",
+                "cefrLevel": "A1",
+                "partOfSpeech": "adjective",
+                "meaning": {
+                  "primaryZh": "正确的"
+                },
+                "priorityScore": 52,
+                "status": "reviewed"
+              },
+              "examples": [
+                {
+                  "id": "ex_right-correct-final",
+                  "learningItemId": "itm_right-correct",
+                  "english": "You may be right.",
+                  "chinese": "你可能是对的。",
+                  "origin": {
+                    "source": "tatoeba",
+                    "externalSentenceId": "17224",
+                    "externalTranslationId": "465867"
+                  },
+                  "status": "draft"
+                }
+              ]
+            },
+            {
+              "item": {
+                "id": "itm_right-direction",
+                "entryId": "ent_right",
+                "senseKey": "direction",
+                "cefrLevel": "A1",
+                "partOfSpeech": "adverb",
+                "meaning": {
+                  "primaryZh": "向右"
+                },
+                "priorityScore": 52,
+                "status": "draft"
+              },
+              "examples": [
+                {
+                  "id": "ex_right-direction-final",
+                  "learningItemId": "itm_right-direction",
+                  "english": "Turn right at the corner.",
+                  "chinese": "在拐角处向右转。",
+                  "origin": {
+                    "source": "project"
+                  },
+                  "status": "draft"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "category": "phrases",
+          "entry": {
+            "id": "ent_on-the-right",
+            "kind": "phrase",
+            "text": "on the right",
+            "normalizedText": "on the right",
+            "status": "draft"
+          },
+          "learningItems": [
+            {
+              "item": {
+                "id": "itm_on-the-right-main",
+                "entryId": "ent_on-the-right",
+                "senseKey": "main",
+                "cefrLevel": "A1",
+                "meaning": {
+                  "primaryZh": "在右边"
+                },
+                "priorityScore": 70,
+                "status": "draft",
+                "partOfSpeech": "adverb"
+              },
+              "examples": [
+                {
+                  "id": "ex_on-the-right-main",
+                  "learningItemId": "itm_on-the-right-main",
+                  "english": "The bus stop is on the right.",
+                  "chinese": "公交车站在右边。",
+                  "origin": {
+                    "source": "project"
+                  },
+                  "status": "draft"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "category": "expressions",
+          "entry": {
+            "id": "ent_expr-is-this-the-right-bus-for-the-city-centre",
+            "kind": "expression",
+            "text": "Is this the right bus for the city centre?",
+            "normalizedText": "is this the right bus for the city centre?",
+            "status": "draft"
+          },
+          "learningItems": [
+            {
+              "item": {
+                "id": "itm_expr-is-this-the-right-bus-for-the-city-centre-main",
+                "entryId": "ent_expr-is-this-the-right-bus-for-the-city-centre",
+                "senseKey": "main",
+                "cefrLevel": "A2",
+                "topic": "transport",
+                "meaning": {
+                  "primaryZh": "这辆公交车去市中心吗？"
+                },
+                "priorityScore": 60,
+                "status": "draft"
+              },
+              "examples": [
+                {
+                  "id": "ex_expr-is-this-the-right-bus-for-the-city-centre-main",
+                  "learningItemId": "itm_expr-is-this-the-right-bus-for-the-city-centre-main",
+                  "english": "Is this the right bus for the city centre?",
+                  "chinese": "这辆公交车去市中心吗？",
+                  "origin": {
+                    "source": "project"
+                  },
+                  "status": "draft"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "caseId": "take-word-phrase-expression",
+      "decision": "word-phrase-utterance-distinction",
+      "reason": "take 词项、take away 词组及点餐外带问句保持各自教学单位；表达中出现词组不构成重复 Entry。",
+      "records": [
+        {
+          "category": "coreWords",
+          "entry": {
+            "id": "ent_take",
+            "kind": "word",
+            "text": "take",
+            "normalizedText": "take",
+            "status": "draft",
+            "pronunciation": {
+              "rawVariants": [
+                {
+                  "variant": 1,
+                  "ipa": "t ˈeɪ k"
+                }
+              ],
+              "displayIpa": "/teɪk/"
+            }
+          },
+          "learningItems": [
+            {
+              "item": {
+                "id": "itm_take-carry-away",
+                "entryId": "ent_take",
+                "senseKey": "carry-away",
+                "cefrLevel": "A1",
+                "partOfSpeech": "verb",
+                "meaning": {
+                  "primaryZh": "拿；带走"
+                },
+                "priorityScore": 88,
+                "status": "draft"
+              },
+              "examples": [
+                {
+                  "id": "ex_take-carry-away-batch3",
+                  "learningItemId": "itm_take-carry-away",
+                  "english": "Please take this bag with you.",
+                  "chinese": "请把这个包带走。",
+                  "origin": {
+                    "source": "project"
+                  },
+                  "status": "draft"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "category": "phrases",
+          "entry": {
+            "id": "ent_take-away",
+            "kind": "phrase",
+            "text": "take away",
+            "normalizedText": "take away",
+            "status": "draft"
+          },
+          "learningItems": [
+            {
+              "item": {
+                "id": "itm_take-away-food",
+                "entryId": "ent_take-away",
+                "senseKey": "food",
+                "cefrLevel": "A2",
+                "meaning": {
+                  "primaryZh": "把食物打包带走"
+                },
+                "priorityScore": 60,
+                "status": "draft",
+                "partOfSpeech": "verb"
+              },
+              "examples": [
+                {
+                  "id": "ex_take-away-food",
+                  "learningItemId": "itm_take-away-food",
+                  "english": "Can I take away the rest of my meal?",
+                  "chinese": "我可以把剩下的饭菜打包带走吗？",
+                  "origin": {
+                    "source": "project"
+                  },
+                  "status": "draft"
+                }
+              ]
+            },
+            {
+              "item": {
+                "id": "itm_take-away-remove",
+                "entryId": "ent_take-away",
+                "senseKey": "remove",
+                "cefrLevel": "A2",
+                "meaning": {
+                  "primaryZh": "拿走"
+                },
+                "priorityScore": 60,
+                "status": "draft",
+                "partOfSpeech": "verb"
+              },
+              "examples": [
+                {
+                  "id": "ex_take-away-remove",
+                  "learningItemId": "itm_take-away-remove",
+                  "english": "Please take away these empty cups.",
+                  "chinese": "请把这些空杯子拿走。",
+                  "origin": {
+                    "source": "project"
+                  },
+                  "status": "draft"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "category": "expressions",
+          "entry": {
+            "id": "ent_expr-could-i-have-this-to-take-away",
+            "kind": "expression",
+            "text": "Could I have this to take away?",
+            "normalizedText": "could i have this to take away?",
+            "status": "draft"
+          },
+          "learningItems": [
+            {
+              "item": {
+                "id": "itm_expr-could-i-have-this-to-take-away-main",
+                "entryId": "ent_expr-could-i-have-this-to-take-away",
+                "senseKey": "main",
+                "cefrLevel": "A2",
+                "topic": "dining",
+                "meaning": {
+                  "primaryZh": "这个可以打包带走吗？"
+                },
+                "priorityScore": 60,
+                "status": "draft"
+              },
+              "examples": [
+                {
+                  "id": "ex_expr-could-i-have-this-to-take-away-main",
+                  "learningItemId": "itm_expr-could-i-have-this-to-take-away-main",
+                  "english": "Could I have this to take away? I'm in a hurry.",
+                  "chinese": "这个可以打包带走吗？我赶时间。",
+                  "origin": {
+                    "source": "project"
+                  },
+                  "status": "draft"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "caseId": "make-word-phrasal-verb-utterance",
+      "decision": "word-phrase-utterance-distinction",
+      "reason": "make 词项、make up 词组和 make it less spicy 请求用途不同；make up 与 make-up 的既有独立 ID 规则保留。",
+      "records": [
+        {
+          "category": "coreWords",
+          "entry": {
+            "id": "ent_make",
+            "kind": "word",
+            "text": "make",
+            "normalizedText": "make",
+            "status": "draft",
+            "pronunciation": {
+              "rawVariants": [
+                {
+                  "variant": 1,
+                  "ipa": "m ˈeɪ k"
+                }
+              ],
+              "displayIpa": "/meɪk/"
+            }
+          },
+          "learningItems": [
+            {
+              "item": {
+                "id": "itm_make-create",
+                "entryId": "ent_make",
+                "senseKey": "create",
+                "cefrLevel": "A1",
+                "partOfSpeech": "verb",
+                "meaning": {
+                  "primaryZh": "做；制作"
+                },
+                "priorityScore": 88,
+                "status": "draft"
+              },
+              "examples": [
+                {
+                  "id": "ex_make-create-batch3",
+                  "learningItemId": "itm_make-create",
+                  "english": "I will make dinner tonight.",
+                  "chinese": "今晚我来做晚饭。",
+                  "origin": {
+                    "source": "project"
+                  },
+                  "status": "draft"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "category": "phrases",
+          "entry": {
+            "id": "ent_make-up-verb-phrase",
+            "kind": "phrase",
+            "text": "make up",
+            "normalizedText": "make up",
+            "status": "draft"
+          },
+          "learningItems": [
+            {
+              "item": {
+                "id": "itm_make-up-verb-phrase-invent",
+                "entryId": "ent_make-up-verb-phrase",
+                "senseKey": "invent",
+                "cefrLevel": "A2",
+                "meaning": {
+                  "primaryZh": "编造"
+                },
+                "priorityScore": 60,
+                "status": "draft",
+                "partOfSpeech": "verb"
+              },
+              "examples": [
+                {
+                  "id": "ex_make-up-verb-phrase-invent",
+                  "learningItemId": "itm_make-up-verb-phrase-invent",
+                  "english": "Do not make up a story.",
+                  "chinese": "不要编故事。",
+                  "origin": {
+                    "source": "project"
+                  },
+                  "status": "draft"
+                }
+              ]
+            },
+            {
+              "item": {
+                "id": "itm_make-up-verb-phrase-reconcile",
+                "entryId": "ent_make-up-verb-phrase",
+                "senseKey": "reconcile",
+                "cefrLevel": "A2",
+                "meaning": {
+                  "primaryZh": "和好"
+                },
+                "priorityScore": 60,
+                "status": "draft",
+                "partOfSpeech": "verb"
+              },
+              "examples": [
+                {
+                  "id": "ex_make-up-verb-phrase-reconcile",
+                  "learningItemId": "itm_make-up-verb-phrase-reconcile",
+                  "english": "They want to make up after the argument.",
+                  "chinese": "他们吵架后想和好。",
+                  "origin": {
+                    "source": "project"
+                  },
+                  "status": "draft"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "category": "expressions",
+          "entry": {
+            "id": "ent_expr-could-you-make-it-less-spicy",
+            "kind": "expression",
+            "text": "Could you make it less spicy?",
+            "normalizedText": "could you make it less spicy?",
+            "status": "draft"
+          },
+          "learningItems": [
+            {
+              "item": {
+                "id": "itm_expr-could-you-make-it-less-spicy-main",
+                "entryId": "ent_expr-could-you-make-it-less-spicy",
+                "senseKey": "main",
+                "cefrLevel": "A2",
+                "topic": "dining",
+                "meaning": {
+                  "primaryZh": "这道菜能做得不那么辣吗？"
+                },
+                "priorityScore": 60,
+                "status": "draft"
+              },
+              "examples": [
+                {
+                  "id": "ex_expr-could-you-make-it-less-spicy-main",
+                  "learningItemId": "itm_expr-could-you-make-it-less-spicy-main",
+                  "english": "Could you make it less spicy? I can't eat very hot food.",
+                  "chinese": "这道菜能做得不那么辣吗？我吃不了太辣的。",
+                  "origin": {
+                    "source": "project"
+                  },
+                  "status": "draft"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

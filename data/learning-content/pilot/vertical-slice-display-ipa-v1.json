@@ -1,0 +1,15 @@
+{
+  "version": "vertical-slice-display-ipa-v1",
+  "source": "Golden Pilot Britfone 3.0.1 raw variants",
+  "method": "Entry-by-entry learner-facing British transcription of the indicated source variant; original raw IPA and usage metadata remain in Golden Pilot",
+  "entries": [
+    { "entryId": "ent_apple", "displayIpa": "/ˈæpəl/", "sourceVariant": 1 },
+    { "entryId": "ent_water", "displayIpa": "/ˈwɔːtə/", "sourceVariant": 1 },
+    { "entryId": "ent_bank", "displayIpa": "/bæŋk/", "sourceVariant": 1 },
+    { "entryId": "ent_read", "displayIpa": "/riːd/", "sourceVariant": 1 },
+    { "entryId": "ent_light", "displayIpa": "/laɪt/", "sourceVariant": 1 },
+    { "entryId": "ent_watch", "displayIpa": "/wɒtʃ/", "sourceVariant": 1 },
+    { "entryId": "ent_advice", "displayIpa": "/ədˈvaɪs/", "sourceVariant": 1 },
+    { "entryId": "ent_decide", "displayIpa": "/dɪˈsaɪd/", "sourceVariant": 1 }
+  ]
+}

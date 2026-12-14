@@ -1,0 +1,6392 @@
+{
+  "version": "a1-a2-phrase-list-v1",
+  "selectionStatus": "locked-v1",
+  "contentKind": "phrase",
+  "note": "Selection artifact, not a LearningContentCatalog; new Entry IDs are reserved, not published or loaded by Repository.",
+  "orderingMethod": "V1 positions are frozen in candidate-review.tsv. The original order used basic A1 phrases followed by an A1/A2 and type mix; later metadata corrections never recalculate positions. Four bands progress from foundation to extension.",
+  "entries": [
+    {
+      "order": 1,
+      "phraseId": "ent_get-up",
+      "text": "get up",
+      "standardSpelling": "get up",
+      "normalizedText": "get up",
+      "recommendedCEFR": "A1",
+      "cefrBasis": "project-editorial",
+      "type": "phrasal-verb",
+      "domains": [
+        "daily"
+      ],
+      "primaryTeachingUseZh": "起床",
+      "selectionReasonZh": "项目编辑判断：动词与小品词共同形成「起床」这一用法；拆开记忆易漏掉整体意义，可用于日常交流。",
+      "multipleBasicSenses": false,
+      "reusesExistingEntry": false,
+      "existingEntryId": null,
+      "sourceEvidence": [
+        {
+          "source": "tatoeba",
+          "sourceVersion": "2026-09-26",
+          "recordId": "20090",
+          "scope": "unreviewed-surface-occurrence-only"
+        }
+      ],
+      "reviewStatus": "project-editorial-reviewed",
+      "orderingBand": 1
+    },
+    {
+      "order": 2,
+      "phraseId": "ent_ask-for-help",
+      "text": "ask for help",
+      "standardSpelling": "ask for help",
+      "normalizedText": "ask for help",
+      "recommendedCEFR": "A1",
+      "cefrBasis": "project-editorial",
+      "type": "collocation",
+      "domains": [
+        "daily",
+        "travel"
+      ],
+      "primaryTeachingUseZh": "寻求帮助",
+      "selectionReasonZh": "项目编辑判断：习惯搭配可直接表达「寻求帮助」；在日常交流、旅行中比逐词临时拼装更实用。",
+      "multipleBasicSenses": false,
+      "reusesExistingEntry": false,
+      "existingEntryId": null,
+      "sourceEvidence": [],
+      "reviewStatus": "project-editorial-reviewed",
+      "orderingBand": 1
+    },
+    {
+      "order": 3,
+      "phraseId": "ent_have-to",
+      "text": "have to",
+      "standardSpelling": "have to",
+      "normalizedText": "have to",
+      "recommendedCEFR": "A1",
+      "cefrBasis": "cefr-j-1.6",
+      "type": "grammar",
+      "domains": [
+        "daily",
+        "travel",
+        "business"
+      ],
+      "primaryTeachingUseZh": "必须；不得不",
+      "selectionReasonZh": "Golden 已审核、CEFR-J 有对应词组记录；作为「必须；不得不」整体学习，沿用既有 Entry。",
+      "multipleBasicSenses": false,
+      "reusesExistingEntry": true,
+      "existingEntryId": "ent_have-to",
+      "sourceEvidence": [
+        {
+          "source": "golden",
+          "contentVersion": "a1-a2-golden-pilot-2026-09-30-v2",
+          "entryId": "ent_have-to",
+          "learningItemIds": [
+            "itm_have-to-necessity"
+          ]
+        },
+        {
+          "source": "cefr-j",
+          "sourceVersion": "1.6",
+          "recordId": "3152",
+          "scope": "phrase-and-level"
+        },
+        {
+          "source": "tatoeba",
+          "sourceVersion": "2026-09-26",
+          "recordId": "1887384",
+          "scope": "unreviewed-surface-occurrence-only"
+        }
+      ],
+      "reviewStatus": "project-editorial-reviewed",
+      "orderingBand": 1
+    },
+    {
+      "order": 4,
+      "phraseId": "ent_on-the-left",
+      "text": "on the left",
+      "standardSpelling": "on the left",
+      "normalizedText": "on the left",
+      "recommendedCEFR": "A1",
+      "cefrBasis": "project-editorial",
+      "type": "adverbial",
+      "domains": [
+        "daily",
+        "travel"
+      ],
+      "primaryTeachingUseZh": "在左边",
+      "selectionReasonZh": "项目编辑判断：方向说明中的固定方位表达；与 on the right 对应，但左右含义不同，均有旅行用途。",
+      "multipleBasicSenses": false,
+      "reusesExistingEntry": false,
+      "existingEntryId": null,
+      "sourceEvidence": [
+        {
+          "source": "tatoeba",
+          "sourceVersion": "2026-09-26",
+          "recordId": "542530",
+          "scope": "unreviewed-surface-occurrence-only"
+        }
+      ],
+      "reviewStatus": "project-editorial-reviewed",
+      "orderingBand": 1
+    },
+    {
+      "order": 5,
+      "phraseId": "ent_ice-cream",
+      "text": "ice cream",
+      "standardSpelling": "ice cream",
+      "normalizedText": "ice cream",
+      "recommendedCEFR": "A1",
+      "cefrBasis": "cefr-j-1.6",
+      "type": "compound-noun",
+      "domains": [
+        "daily"
+      ],
+      "primaryTeachingUseZh": "冰淇淋这种食品",
+      "selectionReasonZh": "Golden 已审核、CEFR-J 有对应词组记录；作为「冰淇淋这种食品」整体学习，沿用既有 Entry。",
+      "multipleBasicSenses": false,
+      "reusesExistingEntry": true,
+      "existingEntryId": "ent_ice-cream",
+      "sourceEvidence": [
+        {
+          "source": "golden",
+          "contentVersion": "a1-a2-golden-pilot-2026-09-30-v2",
+          "entryId": "ent_ice-cream",
+          "learningItemIds": [
+            "itm_ice-cream-dessert"
+          ]
+        },
+        {
+          "source": "cefr-j",
+          "sourceVersion": "1.6",
+          "recordId": "3346",
+          "scope": "phrase-and-level"
+        },
+        {
+          "source": "tatoeba",
+          "sourceVersion": "2026-09-26",
+          "recordId": "3825531",
+          "scope": "unreviewed-surface-occurrence-only"
+        }
+      ],
+      "reviewStatus": "project-editorial-reviewed",
+      "orderingBand": 1
+    },
+    {
+      "order": 6,
+      "phraseId": "ent_look-for",
+      "text": "look for",
+      "standardSpelling": "look for",
+      "normalizedText": "look for",
+      "recommendedCEFR": "A1",
+      "cefrBasis": "project-editorial",
+      "type": "prepositional-verb",
+      "domains": [
+        "daily"
+      ],
+      "primaryTeachingUseZh": "寻找",
+      "selectionReasonZh": "项目编辑判断：动词需要连同介词一起掌握，才能表达「寻找」；可用于日常交流。",
+      "multipleBasicSenses": false,
+      "reusesExistingEntry": false,
+      "existingEntryId": null,
+      "sourceEvidence": [],
+      "reviewStatus": "project-editorial-reviewed",
+      "orderingBand": 1
+    },
+    {
+      "order": 7,
+      "phraseId": "ent_in-front-of",
+      "text": "in front of",
+      "standardSpelling": "in front of",
+      "normalizedText": "in front of",
+      "recommendedCEFR": "A1",
+      "cefrBasis": "project-editorial",
+      "type": "preposition",
+      "domains": [
+        "daily",
+        "travel"
+      ],
+      "primaryTeachingUseZh": "在……前面",
+      "selectionReasonZh": "项目编辑判断：整组表达「在……前面」的关系；作为固定关系词学习更易迁移到日常交流、旅行。",
+      "multipleBasicSenses": false,
+      "reusesExistingEntry": false,
+      "existingEntryId": null,
+      "sourceEvidence": [
+        {
+          "source": "tatoeba",
+          "sourceVersion": "2026-09-26",
+          "recordId": "264764",
+          "scope": "unreviewed-surface-occurrence-only"
+        }
+      ],
+      "reviewStatus": "project-editorial-reviewed",
+      "orderingBand": 1
+    },
+    {
+      "order": 8,
+      "phraseId": "ent_wake-up",
+      "text": "wake up",
+      "standardSpelling": "wake up",
+      "normalizedText": "wake up",
+      "recommendedCEFR": "A1",
+      "cefrBasis": "project-editorial",
+      "type": "phrasal-verb",
+      "domains": [
+        "daily"
+      ],
+      "primaryTeachingUseZh": "醒来",
+      "selectionReasonZh": "项目编辑判断：动词与小品词共同形成「醒来」这一用法；拆开记忆易漏掉整体意义，可用于日常交流。",
+      "multipleBasicSenses": false,
+      "reusesExistingEntry": false,
+      "existingEntryId": null,
+      "sourceEvidence": [
+        {
+          "source": "tatoeba",
+          "sourceVersion": "2026-09-26",
+          "recordId": "7798499",
+          "scope": "unreviewed-surface-occurrence-only"
+        }
+      ],
+      "reviewStatus": "project-editorial-reviewed",
+      "orderingBand": 1
+    },
+    {
+      "order": 9,
+      "phraseId": "ent_get-back",
+      "text": "get back",
+      "standardSpelling": "get back",
+      "normalizedText": "get back",
+      "recommendedCEFR": "A2",
+      "cefrBasis": "project-editorial",
+      "type": "phrasal-verb",
+      "domains": [
+        "daily",
+        "travel"
+      ],
+      "primaryTeachingUseZh": "返回",
+      "selectionReasonZh": "项目编辑判断：动词与小品词共同形成「返回」这一用法；拆开记忆易漏掉整体意义，可用于日常交流、旅行。",
+      "multipleBasicSenses": true,
+      "reusesExistingEntry": false,
+      "existingEntryId": null,
+      "sourceEvidence": [
+        {
+          "source": "tatoeba",
+          "sourceVersion": "2026-09-26",
+          "recordId": "1418642",
+          "scope": "unreviewed-surface-occurrence-only"
+        }
+      ],
+      "reviewStatus": "project-editorial-reviewed",
+      "orderingBand": 1
+    },
+    {
+      "order": 10,
+      "phraseId": "ent_take-a-shower",
+      "text": "take a shower",
+      "standardSpelling": "take a shower",
+      "normalizedText": "take a shower",
+      "recommendedCEFR": "A1",
+      "cefrBasis": "project-editorial",
+      "type": "collocation",
+      "domains": [
+        "daily"
+      ],
+      "primaryTeachingUseZh": "洗淋浴",
+      "selectionReasonZh": "项目编辑判断：习惯搭配可直接表达「洗淋浴」；在日常交流中比逐词临时拼装更实用。",
+      "multipleBasicSenses": false,
+      "reusesExistingEntry": false,
+      "existingEntryId": null,
+      "sourceEvidence": [
+        {
+          "source": "tatoeba",
+          "sourceVersion": "2026-09-26",
+          "recordId": "53048",
+          "scope": "unreviewed-surface-occurrence-only"
+        }
+      ],
+      "reviewStatus": "project-editorial-reviewed",
+      "orderingBand": 1
+    },
+    {
+      "order": 11,
+      "phraseId": "ent_would-like-to",
+      "text": "would like to",
+      "standardSpelling": "would like to",
+      "normalizedText": "would like to",
+      "recommendedCEFR": "A1",
+      "cefrBasis": "project-editorial",
+      "type": "grammar",
+      "domains": [
+        "daily",
+        "travel"
+      ],
+      "primaryTeachingUseZh": "想要做某事的礼貌说法",
+      "selectionReasonZh": "项目编辑判断：基础结构整体用于表达「想要做某事的礼貌说法」；连同搭配方式学习，便于日常交流、旅行。",
+      "multipleBasicSenses": false,
+      "reusesExistingEntry": false,
+      "existingEntryId": null,
+      "sourceEvidence": [
+        {
+          "source": "tatoeba",
+          "sourceVersion": "2026-09-26",
+          "recordId": "1981",
+          "scope": "unreviewed-surface-occurrence-only"
+        }
+      ],
+      "reviewStatus": "project-editorial-reviewed",
+      "orderingBand": 1
+    },
+    {
+      "order": 12,
+      "phraseId": "ent_on-time",
+      "text": "on time",
+      "standardSpelling": "on time",
+      "normalizedText": "on time",
+      "recommendedCEFR": "A2",
+      "cefrBasis": "project-editorial",
+      "type": "adverbial",
+      "domains": [
+        "daily",
+        "travel",
+        "business"
+      ],
+      "primaryTeachingUseZh": "准时",
+      "selectionReasonZh": "项目编辑判断：固定状语整体表示「准时」，可直接帮助理解或描述日常交流、旅行、基础工作沟通。",
+      "multipleBasicSenses": false,
+      "reusesExistingEntry": false,
+      "existingEntryId": null,
+      "sourceEvidence": [
+        {
+          "source": "tatoeba",
+          "sourceVersion": "2026-09-26",
+          "recordId": "8640281",
+          "scope": "unreviewed-surface-occurrence-only"
+        }
+      ],
+      "reviewStatus": "project-editorial-reviewed",
+      "orderingBand": 1
+    },
+    {
+      "order": 13,
+      "phraseId": "ent_credit-card",
+      "text": "credit card",
+      "standardSpelling": "credit card",
+      "normalizedText": "credit card",
+      "recommendedCEFR": "A1",
+      "cefrBasis": "cefr-j-1.6",
+      "type": "compound-noun",
+      "domains": [
+        "daily",
+        "travel"
+      ],
+      "primaryTeachingUseZh": "信用卡",
+      "selectionReasonZh": "Golden 已审核、CEFR-J 有对应词组记录；作为「信用卡」整体学习，沿用既有 Entry。",
+      "multipleBasicSenses": false,
+      "reusesExistingEntry": true,
+      "existingEntryId": "ent_credit-card",
+      "sourceEvidence": [
+        {
+          "source": "golden",
+          "contentVersion": "a1-a2-golden-pilot-2026-09-30-v2",
+          "entryId": "ent_credit-card",
+          "learningItemIds": [
+            "itm_credit-card-payment"
+          ]
+        },
+        {
+          "source": "cefr-j",
+          "sourceVersion": "1.6",
+          "recordId": "1567",
+          "scope": "phrase-and-level"
+        },
+        {
+          "source": "tatoeba",
+          "sourceVersion": "2026-09-26",
+          "recordId": "2819451",
+          "scope": "unreviewed-surface-occurrence-only"
+        }
+      ],
+      "reviewStatus": "project-editorial-reviewed",
+      "orderingBand": 1
+    },
+    {
+      "order": 14,
+      "phraseId": "ent_look-at",
+      "text": "look at",
+      "standardSpelling": "look at",
+      "normalizedText": "look at",
+      "recommendedCEFR": "A1",
+      "cefrBasis": "project-editorial",
+      "type": "prepositional-verb",
+      "domains": [
+        "daily"
+      ],
+      "primaryTeachingUseZh": "看；看着（某人或某物）",
+      "selectionReasonZh": "项目编辑修正：look at 后接观看对象；明确看着的对象，避免与表示朝某方向看的 look towards 混淆。",
+      "multipleBasicSenses": false,
+      "reusesExistingEntry": false,
+      "existingEntryId": null,
+      "sourceEvidence": [
+        {
+          "source": "tatoeba",
+          "sourceVersion": "2026-09-26",
+          "recordId": "2648989",
+          "scope": "unreviewed-surface-occurrence-only"
+        }
+      ],
+      "reviewStatus": "project-editorial-reviewed",
+      "orderingBand": 1
+    },
+    {
+      "order": 15,
+      "phraseId": "ent_next-to",
+      "text": "next to",
+      "standardSpelling": "next to",
+      "normalizedText": "next to",
+      "recommendedCEFR": "A2",
+      "cefrBasis": "cefr-j-1.6",
+      "type": "preposition",
+      "domains": [
+        "daily",
+        "travel"
+      ],
+      "primaryTeachingUseZh": "在……旁边",
+      "selectionReasonZh": "Golden 已审核、CEFR-J 有对应词组记录；作为「在……旁边」整体学习，沿用既有 Entry。",
+      "multipleBasicSenses": false,
+      "reusesExistingEntry": true,
+      "existingEntryId": "ent_next-to",
+      "sourceEvidence": [
+        {
+          "source": "golden",
+          "contentVersion": "a1-a2-golden-pilot-2026-09-30-v2",
+          "entryId": "ent_next-to",
+          "learningItemIds": [
+            "itm_next-to-position"
+          ]
+        },
+        {
+          "source": "cefr-j",
+          "sourceVersion": "1.6",
+          "recordId": "4491",
+          "scope": "phrase-and-level"
+        },
+        {
+          "source": "tatoeba",
+          "sourceVersion": "2026-09-26",
+          "recordId": "4761620",
+          "scope": "unreviewed-surface-occurrence-only"
+        }
+      ],
+      "reviewStatus": "project-editorial-reviewed",
+      "orderingBand": 1
+    },
+    {
+      "order": 16,
+      "phraseId": "ent_sit-down",
+      "text": "sit down",
+      "standardSpelling": "sit down",
+      "normalizedText": "sit down",
+      "recommendedCEFR": "A1",
+      "cefrBasis": "project-editorial",
+      "type": "phrasal-verb",
+      "domains": [
+        "daily"
+      ],
+      "primaryTeachingUseZh": "坐下",
+      "selectionReasonZh": "项目编辑判断：动词与小品词共同形成「坐下」这一用法；拆开记忆易漏掉整体意义，可用于日常交流。",
+      "multipleBasicSenses": false,
+      "reusesExistingEntry": false,
+      "existingEntryId": null,
+      "sourceEvidence": [
+        {
+          "source": "tatoeba",
+          "sourceVersion": "2026-09-26",
+          "recordId": "2991410",
+          "scope": "unreviewed-surface-occurrence-only"
+        }
+      ],
+      "reviewStatus": "project-editorial-reviewed",
+      "orderingBand": 1
+    },
+    {
+      "order": 17,
+      "phraseId": "ent_stand-up",
+      "text": "stand up",
+      "standardSpelling": "stand up",
+      "normalizedText": "stand up",
+      "recommendedCEFR": "A1",
+      "cefrBasis": "project-editorial",
+      "type": "phrasal-verb",
+      "domains": [
+        "daily"
+      ],
+      "primaryTeachingUseZh": "站起来",
+      "selectionReasonZh": "项目编辑判断：动词与小品词共同形成「站起来」这一用法；拆开记忆易漏掉整体意义，可用于日常交流。",
+      "multipleBasicSenses": false,
+      "reusesExistingEntry": false,
+      "existingEntryId": null,
+      "sourceEvidence": [
+        {
+          "source": "tatoeba",
+          "sourceVersion": "2026-09-26",
+          "recordId": "1142337",
+          "scope": "unreviewed-surface-occurrence-only"
+        }
+      ],
+      "reviewStatus": "project-editorial-reviewed",
+      "orderingBand": 1
+    },
+    {
+      "order": 18,
+      "phraseId": "ent_take-care-of",
+      "text": "take care of",
+      "standardSpelling": "take care of",
+      "normalizedText": "take care of",
+      "recommendedCEFR": "A2",
+      "cefrBasis": "project-editorial",
+      "type": "collocation",
+      "domains": [
+        "daily"
+      ],
+      "primaryTeachingUseZh": "照顾",
+      "selectionReasonZh": "项目编辑判断：习惯搭配可直接表达「照顾」；在日常交流中比逐词临时拼装更实用。",
+      "multipleBasicSenses": false,
+      "reusesExistingEntry": false,
+      "existingEntryId": null,
+      "sourceEvidence": [
+        {
+          "source": "tatoeba",
+          "sourceVersion": "2026-09-26",
+          "recordId": "64257",
+          "scope": "unreviewed-surface-occurrence-only"
+        }
+      ],
+      "reviewStatus": "project-editorial-reviewed",
+      "orderingBand": 1
+    },
+    {
+      "order": 19,
+      "phraseId": "ent_have-got",
+      "text": "have got",
+      "standardSpelling": "have got",
+      "normalizedText": "have got",
+      "recommendedCEFR": "A1",
+      "cefrBasis": "project-editorial",
+      "type": "grammar",
+      "domains": [
+        "daily"
+      ],
+      "primaryTeachingUseZh": "拥有；有",
+      "selectionReasonZh": "项目编辑判断：基础结构整体用于表达「拥有；有」；连同搭配方式学习，便于日常交流。",
+      "multipleBasicSenses": true,
+      "reusesExistingEntry": false,
+      "existingEntryId": null,
+      "sourceEvidence": [],
+      "reviewStatus": "project-editorial-reviewed",
+      "orderingBand": 1
+    },
+    {
+      "order": 20,
+      "phraseId": "ent_on-the-right",
+      "text": "on the right",
+      "standardSpelling": "on the right",
+      "normalizedText": "on the right",
+      "recommendedCEFR": "A1",
+      "cefrBasis": "project-editorial",
+      "type": "adverbial",
+      "domains": [
+        "daily",
+        "travel"
+      ],
+      "primaryTeachingUseZh": "在右边",
+      "selectionReasonZh": "项目编辑判断：方向说明中的固定方位表达；与 on the left 对应，但左右含义不同，均有旅行用途。",
+      "multipleBasicSenses": false,
+      "reusesExistingEntry": false,
+      "existingEntryId": null,
+      "sourceEvidence": [
+        {
+          "source": "tatoeba",
+          "sourceVersion": "2026-09-26",
+          "recordId": "17344",
+          "scope": "unreviewed-surface-occurrence-only"
+        }
+      ],
+      "reviewStatus": "project-editorial-reviewed",
+      "orderingBand": 1
+    },
+    {
+      "order": 21,
+      "phraseId": "ent_bus-stop",
+      "text": "bus stop",
+      "standardSpelling": "bus stop",
+      "normalizedText": "bus stop",
+      "recommendedCEFR": "A2",
+      "cefrBasis": "cefr-j-1.6",
+      "type": "compound-noun",
+      "domains": [
+        "daily",
+        "travel"
+      ],
+      "primaryTeachingUseZh": "公交车站",
+      "selectionReasonZh": "Golden 已审核、CEFR-J 有对应词组记录；作为「公交车站」整体学习，沿用既有 Entry。",
+      "multipleBasicSenses": false,
+      "reusesExistingEntry": true,
+      "existingEntryId": "ent_bus-stop",
+      "sourceEvidence": [
+        {
+          "source": "golden",
+          "contentVersion": "a1-a2-golden-pilot-2026-09-30-v2",
+          "entryId": "ent_bus-stop",
+          "learningItemIds": [
+            "itm_bus-stop-place"
+          ]
+        },
+        {
+          "source": "cefr-j",
+          "sourceVersion": "1.6",
+          "recordId": "911",
+          "scope": "phrase-and-level"
+        }
+      ],
+      "reviewStatus": "project-editorial-reviewed",
+      "orderingBand": 1
+    },
+    {
+      "order": 22,
+      "phraseId": "ent_come-from",
+      "text": "come from",
+      "standardSpelling": "come from",
+      "normalizedText": "come from",
+      "recommendedCEFR": "A1",
+      "cefrBasis": "project-editorial",
+      "type": "prepositional-verb",
+      "domains": [
+        "daily"
+      ],
+      "primaryTeachingUseZh": "来自",
+      "selectionReasonZh": "项目编辑判断：动词需要连同介词一起掌握，才能表达「来自」；可用于日常交流。",
+      "multipleBasicSenses": false,
+      "reusesExistingEntry": false,
+      "existingEntryId": null,
+      "sourceEvidence": [
+        {
+          "source": "tatoeba",
+          "sourceVersion": "2026-09-26",
+          "recordId": "781118",
+          "scope": "unreviewed-surface-occurrence-only"
+        }
+      ],
+      "reviewStatus": "project-editorial-reviewed",
+      "orderingBand": 1
+    },
+    {
+      "order": 23,
+      "phraseId": "ent_come-in",
+      "text": "come in",
+      "standardSpelling": "come in",
+      "normalizedText": "come in",
+      "recommendedCEFR": "A1",
+      "cefrBasis": "project-editorial",
+      "type": "phrasal-verb",
+      "domains": [
+        "daily"
+      ],
+      "primaryTeachingUseZh": "进来",
+      "selectionReasonZh": "项目编辑判断：动词与小品词共同形成「进来」这一用法；拆开记忆易漏掉整体意义，可用于日常交流。",
+      "multipleBasicSenses": false,
+      "reusesExistingEntry": false,
+      "existingEntryId": null,
+      "sourceEvidence": [
+        {
+          "source": "tatoeba",
+          "sourceVersion": "2026-09-26",
+          "recordId": "456355",
+          "scope": "unreviewed-surface-occurrence-only"
+        }
+      ],
+      "reviewStatus": "project-editorial-reviewed",
+      "orderingBand": 1
+    },
+    {
+      "order": 24,
+      "phraseId": "ent_as-soon-as",
+      "text": "as soon as",
+      "standardSpelling": "as soon as",
+      "normalizedText": "as soon as",
+      "recommendedCEFR": "A2",
+      "cefrBasis": "project-editorial",
+      "type": "conjunction",
+      "domains": [
+        "daily"
+      ],
+      "primaryTeachingUseZh": "一……就……",
+      "selectionReasonZh": "项目编辑判断：整组作为连接结构表示「一……就……」，有助于理解基础句间关系。",
+      "multipleBasicSenses": false,
+      "reusesExistingEntry": false,
+      "existingEntryId": null,
+      "sourceEvidence": [],
+      "reviewStatus": "project-editorial-reviewed",
+      "orderingBand": 1
+    },
+    {
+      "order": 25,
+      "phraseId": "ent_go-out",
+      "text": "go out",
+      "standardSpelling": "go out",
+      "normalizedText": "go out",
+      "recommendedCEFR": "A1",
+      "cefrBasis": "project-editorial",
+      "type": "phrasal-verb",
+      "domains": [
+        "daily"
+      ],
+      "primaryTeachingUseZh": "外出",
+      "selectionReasonZh": "项目编辑判断：动词与小品词共同形成「外出」这一用法；拆开记忆易漏掉整体意义，可用于日常交流。",
+      "multipleBasicSenses": true,
+      "reusesExistingEntry": false,
+      "existingEntryId": null,
+      "sourceEvidence": [
+        {
+          "source": "tatoeba",
+          "sourceVersion": "2026-09-26",
+          "recordId": "256630",
+          "scope": "unreviewed-surface-occurrence-only"
+        }
+      ],
+      "reviewStatus": "project-editorial-reviewed",
+      "orderingBand": 1
+    },
+    {
+      "order": 26,
+      "phraseId": "ent_have-breakfast",
+      "text": "have breakfast",
+      "standardSpelling": "have breakfast",
+      "normalizedText": "have breakfast",
+      "recommendedCEFR": "A1",
+      "cefrBasis": "project-editorial",
+      "type": "collocation",
+      "domains": [
+        "daily"
+      ],
+      "primaryTeachingUseZh": "吃早餐",
+      "selectionReasonZh": "项目编辑判断：以此为餐饮搭配样板；have lunch/dinner 是餐名替换，不另计数。",
+      "multipleBasicSenses": false,
+      "reusesExistingEntry": false,
+      "existingEntryId": null,
+      "sourceEvidence": [],
+      "reviewStatus": "project-editorial-reviewed",
+      "orderingBand": 1
+    },
+    {
+      "order": 27,
+      "phraseId": "ent_be-able-to",
+      "text": "be able to",
+      "standardSpelling": "be able to",
+      "normalizedText": "be able to",
+      "recommendedCEFR": "A2",
+      "cefrBasis": "project-editorial",
+      "type": "grammar",
+      "domains": [
+        "daily",
+        "business"
+      ],
+      "primaryTeachingUseZh": "能够做某事",
+      "selectionReasonZh": "项目编辑判断：基础结构整体用于表达「能够做某事」；连同搭配方式学习，便于日常交流、基础工作沟通。",
+      "multipleBasicSenses": false,
+      "reusesExistingEntry": false,
+      "existingEntryId": null,
+      "sourceEvidence": [
+        {
+          "source": "tatoeba",
+          "sourceVersion": "2026-09-26",
+          "recordId": "3343070",
+          "scope": "unreviewed-surface-occurrence-only"
+        }
+      ],
+      "reviewStatus": "project-editorial-reviewed",
+      "orderingBand": 1
+    },
+    {
+      "order": 28,
+      "phraseId": "ent_at-home",
+      "text": "at home",
+      "standardSpelling": "at home",
+      "normalizedText": "at home",
+      "recommendedCEFR": "A1",
+      "cefrBasis": "project-editorial",
+      "type": "adverbial",
+      "domains": [
+        "daily"
+      ],
+      "primaryTeachingUseZh": "在家",
+      "selectionReasonZh": "项目编辑判断：固定状语整体表示「在家」，可直接帮助理解或描述日常交流。",
+      "multipleBasicSenses": false,
+      "reusesExistingEntry": false,
+      "existingEntryId": null,
+      "sourceEvidence": [
+        {
+          "source": "tatoeba",
+          "sourceVersion": "2026-09-26",
+          "recordId": "29049",
+          "scope": "unreviewed-surface-occurrence-only"
+        }
+      ],
+      "reviewStatus": "project-editorial-reviewed",
+      "orderingBand": 1
+    },
+    {
+      "order": 29,
+      "phraseId": "ent_train-station",
+      "text": "train station",
+      "standardSpelling": "train station",
+      "normalizedText": "train station",
+      "recommendedCEFR": "A1",
+      "cefrBasis": "project-editorial",
+      "type": "compound-noun",
+      "domains": [
+        "travel"
+      ],
+      "primaryTeachingUseZh": "火车站",
+      "selectionReasonZh": "项目编辑判断：整体命名「火车站」，是旅行中可直接识别的词汇单位。",
+      "multipleBasicSenses": false,
+      "reusesExistingEntry": false,
+      "existingEntryId": null,
+      "sourceEvidence": [
+        {
+          "source": "tatoeba",
+          "sourceVersion": "2026-09-26",
+          "recordId": "4048962",
+          "scope": "unreviewed-surface-occurrence-only"
+        }
+      ],
+      "reviewStatus": "project-editorial-reviewed",
+      "orderingBand": 1
+    },
+    {
+      "order": 30,
+      "phraseId": "ent_look-after",
+      "text": "look after",
+      "standardSpelling": "look after",
+      "normalizedText": "look after",
+      "recommendedCEFR": "A2",
+      "cefrBasis": "project-editorial",
+      "type": "prepositional-verb",
+      "domains": [
+        "daily"
+      ],
+      "primaryTeachingUseZh": "照顾",
+      "selectionReasonZh": "项目编辑判断：动词需要连同介词一起掌握，才能表达「照顾」；可用于日常交流。",
+      "multipleBasicSenses": false,
+      "reusesExistingEntry": false,
+      "existingEntryId": null,
+      "sourceEvidence": [
+        {
+          "source": "tatoeba",
+          "sourceVersion": "2026-09-26",
+          "recordId": "3736938",
+          "scope": "unreviewed-surface-occurrence-only"
+        }
+      ],
+      "reviewStatus": "project-editorial-reviewed",
+      "orderingBand": 1
+    },
+    {
+      "order": 31,
+      "phraseId": "ent_come-back",
+      "text": "come back",
+      "standardSpelling": "come back",
+      "normalizedText": "come back",
+      "recommendedCEFR": "A1",
+      "cefrBasis": "project-editorial",
+      "type": "phrasal-verb",
+      "domains": [
+        "daily"
+      ],
+      "primaryTeachingUseZh": "回来",
+      "selectionReasonZh": "项目编辑判断：动词与小品词共同形成「回来」这一用法；拆开记忆易漏掉整体意义，可用于日常交流。",
+      "multipleBasicSenses": false,
+      "reusesExistingEntry": false,
+      "existingEntryId": null,
+      "sourceEvidence": [
+        {
+          "source": "tatoeba",
+          "sourceVersion": "2026-09-26",
+          "recordId": "6851140",
+          "scope": "unreviewed-surface-occurrence-only"
+        }
+      ],
+      "reviewStatus": "project-editorial-reviewed",
+      "orderingBand": 1
+    },
+    {
+      "order": 32,
+      "phraseId": "ent_go-back",
+      "text": "go back",
+      "standardSpelling": "go back",
+      "normalizedText": "go back",
+      "recommendedCEFR": "A1",
+      "cefrBasis": "project-editorial",
+      "type": "phrasal-verb",
+      "domains": [
+        "daily",
+        "travel"
+      ],
+      "primaryTeachingUseZh": "返回",
+      "selectionReasonZh": "项目编辑判断：动词与小品词共同形成「返回」这一用法；拆开记忆易漏掉整体意义，可用于日常交流、旅行。",
+      "multipleBasicSenses": false,
+      "reusesExistingEntry": false,
+      "existingEntryId": null,
+      "sourceEvidence": [
+        {
+          "source": "tatoeba",
+          "sourceVersion": "2026-09-26",
+          "recordId": "12491795",
+          "scope": "unreviewed-surface-occurrence-only"
+        }
+      ],
+      "reviewStatus": "project-editorial-reviewed",
+      "orderingBand": 1
+    },
+    {
+      "order": 33,
+      "phraseId": "ent_slow-down",
+      "text": "slow down",
+      "standardSpelling": "slow down",
+      "normalizedText": "slow down",
+      "recommendedCEFR": "A2",
+      "cefrBasis": "project-editorial",
+      "type": "phrasal-verb",
+      "domains": [
+        "daily",
+        "travel"
+      ],
+      "primaryTeachingUseZh": "放慢速度",
+      "selectionReasonZh": "项目编辑判断：动词与小品词共同形成「放慢速度」这一用法；拆开记忆易漏掉整体意义，可用于日常交流、旅行。",
+      "multipleBasicSenses": false,
+      "reusesExistingEntry": false,
+      "existingEntryId": null,
+      "sourceEvidence": [
+        {
+          "source": "tatoeba",
+          "sourceVersion": "2026-09-26",
+          "recordId": "3311883",
+          "scope": "unreviewed-surface-occurrence-only"
+        }
+      ],
+      "reviewStatus": "project-editorial-reviewed",
+      "orderingBand": 1
+    },
+    {
+      "order": 34,
+      "phraseId": "ent_go-shopping",
+      "text": "go shopping",
+      "standardSpelling": "go shopping",
+      "normalizedText": "go shopping",
+      "recommendedCEFR": "A1",
+      "cefrBasis": "project-editorial",
+      "type": "collocation",
+      "domains": [
+        "daily",
+        "travel"
+      ],
+      "primaryTeachingUseZh": "去购物",
+      "selectionReasonZh": "项目编辑判断：习惯搭配可直接表达「去购物」；在日常交流、旅行中比逐词临时拼装更实用。",
+      "multipleBasicSenses": false,
+      "reusesExistingEntry": false,
+      "existingEntryId": null,
+      "sourceEvidence": [],
+      "reviewStatus": "project-editorial-reviewed",
+      "orderingBand": 1
+    },
+    {
+      "order": 35,
+      "phraseId": "ent_there-is",
+      "text": "there is",
+      "standardSpelling": "there is",
+      "normalizedText": "there is",
+      "recommendedCEFR": "A1",
+      "cefrBasis": "project-editorial",
+      "type": "grammar",
+      "domains": [
+        "daily",
+        "travel"
+      ],
+      "primaryTeachingUseZh": "有一个；存在",
+      "selectionReasonZh": "项目编辑判断：基础存在句型作为一个结构教授；复数 there are 是其语法变化，不另占名额。",
+      "multipleBasicSenses": false,
+      "reusesExistingEntry": false,
+      "existingEntryId": null,
+      "sourceEvidence": [
+        {
+          "source": "tatoeba",
+          "sourceVersion": "2026-09-26",
+          "recordId": "3349419",
+          "scope": "unreviewed-surface-occurrence-only"
+        }
+      ],
+      "reviewStatus": "project-editorial-reviewed",
+      "orderingBand": 1
+    },
+    {
+      "order": 36,
+      "phraseId": "ent_in-time",
+      "text": "in time",
+      "standardSpelling": "in time",
+      "normalizedText": "in time",
+      "recommendedCEFR": "A2",
+      "cefrBasis": "project-editorial",
+      "type": "adverbial",
+      "domains": [
+        "daily"
+      ],
+      "primaryTeachingUseZh": "及时",
+      "selectionReasonZh": "项目编辑判断：固定状语整体表示「及时」，可直接帮助理解或描述日常交流。",
+      "multipleBasicSenses": false,
+      "reusesExistingEntry": false,
+      "existingEntryId": null,
+      "sourceEvidence": [],
+      "reviewStatus": "project-editorial-reviewed",
+      "orderingBand": 1
+    },
+    {
+      "order": 37,
+      "phraseId": "ent_phone-number",
+      "text": "phone number",
+      "standardSpelling": "phone number",
+      "normalizedText": "phone number",
+      "recommendedCEFR": "A1",
+      "cefrBasis": "project-editorial",
+      "type": "compound-noun",
+      "domains": [
+        "daily",
+        "business"
+      ],
+      "primaryTeachingUseZh": "电话号码",
+      "selectionReasonZh": "项目编辑判断：整体命名「电话号码」，是日常交流、基础工作沟通中可直接识别的词汇单位。",
+      "multipleBasicSenses": false,
+      "reusesExistingEntry": false,
+      "existingEntryId": null,
+      "sourceEvidence": [
+        {
+          "source": "tatoeba",
+          "sourceVersion": "2026-09-26",
+          "recordId": "466624",
+          "scope": "unreviewed-surface-occurrence-only"
+        }
+      ],
+      "reviewStatus": "project-editorial-reviewed",
+      "orderingBand": 1
+    },
+    {
+      "order": 38,
+      "phraseId": "ent_wait-for",
+      "text": "wait for",
+      "standardSpelling": "wait for",
+      "normalizedText": "wait for",
+      "recommendedCEFR": "A1",
+      "cefrBasis": "project-editorial",
+      "type": "prepositional-verb",
+      "domains": [
+        "daily",
+        "travel"
+      ],
+      "primaryTeachingUseZh": "等待",
+      "selectionReasonZh": "项目编辑判断：动词需要连同介词一起掌握，才能表达「等待」；可用于日常交流、旅行。",
+      "multipleBasicSenses": false,
+      "reusesExistingEntry": false,
+      "existingEntryId": null,
+      "sourceEvidence": [
+        {
+          "source": "tatoeba",
+          "sourceVersion": "2026-09-26",
+          "recordId": "2262019",
+          "scope": "unreviewed-surface-occurrence-only"
+        }
+      ],
+      "reviewStatus": "project-editorial-reviewed",
+      "orderingBand": 1
+    },
+    {
+      "order": 39,
+      "phraseId": "ent_because-of",
+      "text": "because of",
+      "standardSpelling": "because of",
+      "normalizedText": "because of",
+      "recommendedCEFR": "A2",
+      "cefrBasis": "project-editorial",
+      "type": "preposition",
+      "domains": [
+        "daily"
+      ],
+      "primaryTeachingUseZh": "因为",
+      "selectionReasonZh": "项目编辑判断：整组表达「因为」的关系；作为固定关系词学习更易迁移到日常交流。",
+      "multipleBasicSenses": false,
+      "reusesExistingEntry": false,
+      "existingEntryId": null,
+      "sourceEvidence": [
+        {
+          "source": "tatoeba",
+          "sourceVersion": "2026-09-26",
+          "recordId": "4728310",
+          "scope": "unreviewed-surface-occurrence-only"
+        }
+      ],
+      "reviewStatus": "project-editorial-reviewed",
+      "orderingBand": 1
+    },
+    {
+      "order": 40,
+      "phraseId": "ent_hurry-up",
+      "text": "hurry up",
+      "standardSpelling": "hurry up",
+      "normalizedText": "hurry up",
+      "recommendedCEFR": "A1",
+      "cefrBasis": "project-editorial",
+      "type": "phrasal-verb",
+      "domains": [
+        "daily"
+      ],
+      "primaryTeachingUseZh": "快点",
+      "selectionReasonZh": "项目编辑判断：动词与小品词共同形成「快点」这一用法；拆开记忆易漏掉整体意义，可用于日常交流。",
+      "multipleBasicSenses": false,
+      "reusesExistingEntry": false,
+      "existingEntryId": null,
+      "sourceEvidence": [
+        {
+          "source": "tatoeba",
+          "sourceVersion": "2026-09-26",
+          "recordId": "13596064",
+          "scope": "unreviewed-surface-occurrence-only"
+        }
+      ],
+      "reviewStatus": "project-editorial-reviewed",
+      "orderingBand": 1
+    },
+    {
+      "order": 41,
+      "phraseId": "ent_turn-on",
+      "text": "turn on",
+      "standardSpelling": "turn on",
+      "normalizedText": "turn on",
+      "recommendedCEFR": "A1",
+      "cefrBasis": "project-editorial",
+      "type": "phrasal-verb",
+      "domains": [
+        "daily"
+      ],
+      "primaryTeachingUseZh": "打开设备",
+      "selectionReasonZh": "项目编辑判断：动词与小品词共同形成「打开设备」这一用法；拆开记忆易漏掉整体意义，可用于日常交流。",
+      "multipleBasicSenses": false,
+      "reusesExistingEntry": false,
+      "existingEntryId": null,
+      "sourceEvidence": [
+        {
+          "source": "tatoeba",
+          "sourceVersion": "2026-09-26",
+          "recordId": "1180903",
+          "scope": "unreviewed-surface-occurrence-only"
+        }
+      ],
+      "reviewStatus": "project-editorial-reviewed",
+      "orderingBand": 1
+    },
+    {
+      "order": 42,
+      "phraseId": "ent_make-a-mistake",
+      "text": "make a mistake",
+      "standardSpelling": "make a mistake",
+      "normalizedText": "make a mistake",
+      "recommendedCEFR": "A2",
+      "cefrBasis": "project-editorial",
+      "type": "collocation",
+      "domains": [
+        "daily",
+        "business"
+      ],
+      "primaryTeachingUseZh": "犯错",
+      "selectionReasonZh": "项目编辑判断：习惯搭配可直接表达「犯错」；在日常交流、基础工作沟通中比逐词临时拼装更实用。",
+      "multipleBasicSenses": false,
+      "reusesExistingEntry": false,
+      "existingEntryId": null,
+      "sourceEvidence": [],
+      "reviewStatus": "project-editorial-reviewed",
+      "orderingBand": 1
+    },
+    {
+      "order": 43,
+      "phraseId": "ent_how-much",
+      "text": "how much",
+      "standardSpelling": "how much",
+      "normalizedText": "how much",
+      "recommendedCEFR": "A1",
+      "cefrBasis": "project-editorial",
+      "type": "grammar",
+      "domains": [
+        "daily",
+        "travel"
+      ],
+      "primaryTeachingUseZh": "多少；多少钱",
+      "selectionReasonZh": "项目编辑判断：基础结构整体用于表达「多少；多少钱」；连同搭配方式学习，便于日常交流、旅行。",
+      "multipleBasicSenses": false,
+      "reusesExistingEntry": false,
+      "existingEntryId": null,
+      "sourceEvidence": [
+        {
+          "source": "tatoeba",
+          "sourceVersion": "2026-09-26",
+          "recordId": "2418",
+          "scope": "unreviewed-surface-occurrence-only"
+        }
+      ],
+      "reviewStatus": "project-editorial-reviewed",
+      "orderingBand": 1
+    },
+    {
+      "order": 44,
+      "phraseId": "ent_at-work",
+      "text": "at work",
+      "standardSpelling": "at work",
+      "normalizedText": "at work",
+      "recommendedCEFR": "A1",
+      "cefrBasis": "project-editorial",
+      "type": "adverbial",
+      "domains": [
+        "daily",
+        "business"
+      ],
+      "primaryTeachingUseZh": "在工作地点",
+      "selectionReasonZh": "项目编辑判断：固定状语整体表示「在工作地点」，可直接帮助理解或描述日常交流、基础工作沟通。",
+      "multipleBasicSenses": false,
+      "reusesExistingEntry": false,
+      "existingEntryId": null,
+      "sourceEvidence": [
+        {
+          "source": "tatoeba",
+          "sourceVersion": "2026-09-26",
+          "recordId": "7808539",
+          "scope": "unreviewed-surface-occurrence-only"
+        }
+      ],
+      "reviewStatus": "project-editorial-reviewed",
+      "orderingBand": 1
+    },
+    {
+      "order": 45,
+      "phraseId": "ent_post-office",
+      "text": "post office",
+      "standardSpelling": "post office",
+      "normalizedText": "post office",
+      "recommendedCEFR": "A2",
+      "cefrBasis": "cefr-j-1.6",
+      "type": "compound-noun",
+      "domains": [
+        "daily",
+        "travel"
+      ],
+      "primaryTeachingUseZh": "邮局",
+      "selectionReasonZh": "Golden 已审核、CEFR-J 有对应词组记录；作为「邮局」整体学习，沿用既有 Entry。",
+      "multipleBasicSenses": false,
+      "reusesExistingEntry": true,
+      "existingEntryId": "ent_post-office",
+      "sourceEvidence": [
+        {
+          "source": "golden",
+          "contentVersion": "a1-a2-golden-pilot-2026-09-30-v2",
+          "entryId": "ent_post-office",
+          "learningItemIds": [
+            "itm_post-office-place"
+          ]
+        },
+        {
+          "source": "cefr-j",
+          "sourceVersion": "1.6",
+          "recordId": "5156",
+          "scope": "phrase-and-level"
+        },
+        {
+          "source": "tatoeba",
+          "sourceVersion": "2026-09-26",
+          "recordId": "1477098",
+          "scope": "unreviewed-surface-occurrence-only"
+        }
+      ],
+      "reviewStatus": "project-editorial-reviewed",
+      "orderingBand": 1
+    },
+    {
+      "order": 46,
+      "phraseId": "ent_talk-about",
+      "text": "talk about",
+      "standardSpelling": "talk about",
+      "normalizedText": "talk about",
+      "recommendedCEFR": "A1",
+      "cefrBasis": "project-editorial",
+      "type": "prepositional-verb",
+      "domains": [
+        "daily",
+        "business"
+      ],
+      "primaryTeachingUseZh": "谈论",
+      "selectionReasonZh": "项目编辑判断：动词需要连同介词一起掌握，才能表达「谈论」；可用于日常交流、基础工作沟通。",
+      "multipleBasicSenses": false,
+      "reusesExistingEntry": false,
+      "existingEntryId": null,
+      "sourceEvidence": [
+        {
+          "source": "tatoeba",
+          "sourceVersion": "2026-09-26",
+          "recordId": "12899429",
+          "scope": "unreviewed-surface-occurrence-only"
+        }
+      ],
+      "reviewStatus": "project-editorial-reviewed",
+      "orderingBand": 1
+    },
+    {
+      "order": 47,
+      "phraseId": "ent_turn-off",
+      "text": "turn off",
+      "standardSpelling": "turn off",
+      "normalizedText": "turn off",
+      "recommendedCEFR": "A1",
+      "cefrBasis": "project-editorial",
+      "type": "phrasal-verb",
+      "domains": [
+        "daily"
+      ],
+      "primaryTeachingUseZh": "关闭设备",
+      "selectionReasonZh": "项目编辑判断：动词与小品词共同形成「关闭设备」这一用法；拆开记忆易漏掉整体意义，可用于日常交流。",
+      "multipleBasicSenses": false,
+      "reusesExistingEntry": false,
+      "existingEntryId": null,
+      "sourceEvidence": [
+        {
+          "source": "tatoeba",
+          "sourceVersion": "2026-09-26",
+          "recordId": "39148",
+          "scope": "unreviewed-surface-occurrence-only"
+        }
+      ],
+      "reviewStatus": "project-editorial-reviewed",
+      "orderingBand": 1
+    },
+    {
+      "order": 48,
+      "phraseId": "ent_even-though",
+      "text": "even though",
+      "standardSpelling": "even though",
+      "normalizedText": "even though",
+      "recommendedCEFR": "A2",
+      "cefrBasis": "project-editorial",
+      "type": "conjunction",
+      "domains": [
+        "daily"
+      ],
+      "primaryTeachingUseZh": "虽然",
+      "selectionReasonZh": "项目编辑判断：整组作为连接结构表示「虽然」，有助于理解基础句间关系。",
+      "multipleBasicSenses": false,
+      "reusesExistingEntry": false,
+      "existingEntryId": null,
+      "sourceEvidence": [
+        {
+          "source": "tatoeba",
+          "sourceVersion": "2026-09-26",
+          "recordId": "3967858",
+          "scope": "unreviewed-surface-occurrence-only"
+        }
+      ],
+      "reviewStatus": "project-editorial-reviewed",
+      "orderingBand": 1
+    },
+    {
+      "order": 49,
+      "phraseId": "ent_put-on",
+      "text": "put on",
+      "standardSpelling": "put on",
+      "normalizedText": "put on",
+      "recommendedCEFR": "A1",
+      "cefrBasis": "project-editorial",
+      "type": "phrasal-verb",
+      "domains": [
+        "daily"
+      ],
+      "primaryTeachingUseZh": "穿上",
+      "selectionReasonZh": "项目编辑判断：动词与小品词共同形成「穿上」这一用法；拆开记忆易漏掉整体意义，可用于日常交流。",
+      "multipleBasicSenses": true,
+      "reusesExistingEntry": false,
+      "existingEntryId": null,
+      "sourceEvidence": [
+        {
+          "source": "tatoeba",
+          "sourceVersion": "2026-09-26",
+          "recordId": "4736859",
+          "scope": "unreviewed-surface-occurrence-only"
+        }
+      ],
+      "reviewStatus": "project-editorial-reviewed",
+      "orderingBand": 1
+    },
+    {
+      "order": 50,
+      "phraseId": "ent_go-for-a-walk",
+      "text": "go for a walk",
+      "standardSpelling": "go for a walk",
+      "normalizedText": "go for a walk",
+      "recommendedCEFR": "A1",
+      "cefrBasis": "project-editorial",
+      "type": "collocation",
+      "domains": [
+        "daily"
+      ],
+      "primaryTeachingUseZh": "去散步",
+      "selectionReasonZh": "项目编辑判断：习惯搭配可直接表达「去散步」；在日常交流中比逐词临时拼装更实用。",
+      "multipleBasicSenses": false,
+      "reusesExistingEntry": false,
+      "existingEntryId": null,
+      "sourceEvidence": [
+        {
+          "source": "tatoeba",
+          "sourceVersion": "2026-09-26",
+          "recordId": "277788",
+          "scope": "unreviewed-surface-occurrence-only"
+        }
+      ],
+      "reviewStatus": "project-editorial-reviewed",
+      "orderingBand": 1
+    },
+    {
+      "order": 51,
+      "phraseId": "ent_in-order-to",
+      "text": "in order to",
+      "standardSpelling": "in order to",
+      "normalizedText": "in order to",
+      "recommendedCEFR": "A2",
+      "cefrBasis": "project-editorial",
+      "type": "grammar",
+      "domains": [
+        "daily",
+        "business"
+      ],
+      "primaryTeachingUseZh": "为了",
+      "selectionReasonZh": "项目编辑判断：基础结构整体用于表达「为了」；连同搭配方式学习，便于日常交流、基础工作沟通。",
+      "multipleBasicSenses": false,
+      "reusesExistingEntry": false,
+      "existingEntryId": null,
+      "sourceEvidence": [
+        {
+          "source": "tatoeba",
+          "sourceVersion": "2026-09-26",
+          "recordId": "3430441",
+          "scope": "unreviewed-surface-occurrence-only"
+        }
+      ],
+      "reviewStatus": "project-editorial-reviewed",
+      "orderingBand": 2
+    },
+    {
+      "order": 52,
+      "phraseId": "ent_at-school",
+      "text": "at school",
+      "standardSpelling": "at school",
+      "normalizedText": "at school",
+      "recommendedCEFR": "A1",
+      "cefrBasis": "project-editorial",
+      "type": "adverbial",
+      "domains": [
+        "daily"
+      ],
+      "primaryTeachingUseZh": "在学校",
+      "selectionReasonZh": "项目编辑判断：固定状语整体表示「在学校」，可直接帮助理解或描述日常交流。",
+      "multipleBasicSenses": false,
+      "reusesExistingEntry": false,
+      "existingEntryId": null,
+      "sourceEvidence": [
+        {
+          "source": "tatoeba",
+          "sourceVersion": "2026-09-26",
+          "recordId": "2648800",
+          "scope": "unreviewed-surface-occurrence-only"
+        }
+      ],
+      "reviewStatus": "project-editorial-reviewed",
+      "orderingBand": 2
+    },
+    {
+      "order": 53,
+      "phraseId": "ent_first-name",
+      "text": "first name",
+      "standardSpelling": "first name",
+      "normalizedText": "first name",
+      "recommendedCEFR": "A1",
+      "cefrBasis": "project-editorial",
+      "type": "compound-noun",
+      "domains": [
+        "daily",
+        "travel"
+      ],
+      "primaryTeachingUseZh": "名（不包括姓）",
+      "selectionReasonZh": "项目编辑修正：表格场景必须区分名与姓，避免学习者误填完整姓名。",
+      "multipleBasicSenses": false,
+      "reusesExistingEntry": false,
+      "existingEntryId": null,
+      "sourceEvidence": [],
+      "reviewStatus": "project-editorial-reviewed",
+      "orderingBand": 2
+    },
+    {
+      "order": 54,
+      "phraseId": "ent_ask-for",
+      "text": "ask for",
+      "standardSpelling": "ask for",
+      "normalizedText": "ask for",
+      "recommendedCEFR": "A2",
+      "cefrBasis": "project-editorial",
+      "type": "prepositional-verb",
+      "domains": [
+        "daily",
+        "business"
+      ],
+      "primaryTeachingUseZh": "请求；索要",
+      "selectionReasonZh": "项目编辑判断：动词需要连同介词一起掌握，才能表达「请求；索要」；可用于日常交流、基础工作沟通。",
+      "multipleBasicSenses": false,
+      "reusesExistingEntry": false,
+      "existingEntryId": null,
+      "sourceEvidence": [],
+      "reviewStatus": "project-editorial-reviewed",
+      "orderingBand": 2
+    },
+    {
+      "order": 55,
+      "phraseId": "ent_go-to-bed",
+      "text": "go to bed",
+      "standardSpelling": "go to bed",
+      "normalizedText": "go to bed",
+      "recommendedCEFR": "A1",
+      "cefrBasis": "project-editorial",
+      "type": "collocation",
+      "domains": [
+        "daily"
+      ],
+      "primaryTeachingUseZh": "上床睡觉",
+      "selectionReasonZh": "项目编辑判断：习惯搭配可直接表达「上床睡觉」；在日常交流中比逐词临时拼装更实用。",
+      "multipleBasicSenses": false,
+      "reusesExistingEntry": false,
+      "existingEntryId": null,
+      "sourceEvidence": [
+        {
+          "source": "tatoeba",
+          "sourceVersion": "2026-09-26",
+          "recordId": "66131",
+          "scope": "unreviewed-surface-occurrence-only"
+        }
+      ],
+      "reviewStatus": "project-editorial-reviewed",
+      "orderingBand": 2
+    },
+    {
+      "order": 56,
+      "phraseId": "ent_get-dressed",
+      "text": "get dressed",
+      "standardSpelling": "get dressed",
+      "normalizedText": "get dressed",
+      "recommendedCEFR": "A1",
+      "cefrBasis": "project-editorial",
+      "type": "collocation",
+      "domains": [
+        "daily"
+      ],
+      "primaryTeachingUseZh": "穿好衣服",
+      "selectionReasonZh": "项目编辑判断：习惯搭配可直接表达「穿好衣服」；在日常交流中比逐词临时拼装更实用。",
+      "multipleBasicSenses": false,
+      "reusesExistingEntry": false,
+      "existingEntryId": null,
+      "sourceEvidence": [],
+      "reviewStatus": "project-editorial-reviewed",
+      "orderingBand": 2
+    },
+    {
+      "order": 57,
+      "phraseId": "ent_take-off",
+      "text": "take off",
+      "standardSpelling": "take off",
+      "normalizedText": "take off",
+      "recommendedCEFR": "A2",
+      "cefrBasis": "project-editorial",
+      "type": "phrasal-verb",
+      "domains": [
+        "daily",
+        "travel"
+      ],
+      "primaryTeachingUseZh": "脱下；起飞",
+      "selectionReasonZh": "项目编辑判断：动词与小品词共同形成「脱下；起飞」这一用法；拆开记忆易漏掉整体意义，可用于日常交流、旅行。",
+      "multipleBasicSenses": true,
+      "reusesExistingEntry": false,
+      "existingEntryId": null,
+      "sourceEvidence": [
+        {
+          "source": "tatoeba",
+          "sourceVersion": "2026-09-26",
+          "recordId": "4466781",
+          "scope": "unreviewed-surface-occurrence-only"
+        }
+      ],
+      "reviewStatus": "project-editorial-reviewed",
+      "orderingBand": 2
+    },
+    {
+      "order": 58,
+      "phraseId": "ent_make-friends",
+      "text": "make friends",
+      "standardSpelling": "make friends",
+      "normalizedText": "make friends",
+      "recommendedCEFR": "A1",
+      "cefrBasis": "project-editorial",
+      "type": "collocation",
+      "domains": [
+        "daily"
+      ],
+      "primaryTeachingUseZh": "交朋友",
+      "selectionReasonZh": "项目编辑判断：习惯搭配可直接表达「交朋友」；在日常交流中比逐词临时拼装更实用。",
+      "multipleBasicSenses": false,
+      "reusesExistingEntry": false,
+      "existingEntryId": null,
+      "sourceEvidence": [
+        {
+          "source": "tatoeba",
+          "sourceVersion": "2026-09-26",
+          "recordId": "8509016",
+          "scope": "unreviewed-surface-occurrence-only"
+        }
+      ],
+      "reviewStatus": "project-editorial-reviewed",
+      "orderingBand": 2
+    },
+    {
+      "order": 59,
+      "phraseId": "ent_how-many",
+      "text": "how many",
+      "standardSpelling": "how many",
+      "normalizedText": "how many",
+      "recommendedCEFR": "A1",
+      "cefrBasis": "project-editorial",
+      "type": "grammar",
+      "domains": [
+        "daily"
+      ],
+      "primaryTeachingUseZh": "多少个",
+      "selectionReasonZh": "项目编辑判断：基础结构整体用于表达「多少个」；连同搭配方式学习，便于日常交流。",
+      "multipleBasicSenses": false,
+      "reusesExistingEntry": false,
+      "existingEntryId": null,
+      "sourceEvidence": [
+        {
+          "source": "tatoeba",
+          "sourceVersion": "2026-09-26",
+          "recordId": "11291141",
+          "scope": "unreviewed-surface-occurrence-only"
+        }
+      ],
+      "reviewStatus": "project-editorial-reviewed",
+      "orderingBand": 2
+    },
+    {
+      "order": 60,
+      "phraseId": "ent_at-the-moment",
+      "text": "at the moment",
+      "standardSpelling": "at the moment",
+      "normalizedText": "at the moment",
+      "recommendedCEFR": "A2",
+      "cefrBasis": "project-editorial",
+      "type": "adverbial",
+      "domains": [
+        "daily"
+      ],
+      "primaryTeachingUseZh": "此刻",
+      "selectionReasonZh": "项目编辑判断：固定状语整体表示「此刻」，可直接帮助理解或描述日常交流。",
+      "multipleBasicSenses": false,
+      "reusesExistingEntry": false,
+      "existingEntryId": null,
+      "sourceEvidence": [],
+      "reviewStatus": "project-editorial-reviewed",
+      "orderingBand": 2
+    },
+    {
+      "order": 61,
+      "phraseId": "ent_last-name",
+      "text": "last name",
+      "standardSpelling": "last name",
+      "normalizedText": "last name",
+      "recommendedCEFR": "A1",
+      "cefrBasis": "project-editorial",
+      "type": "compound-noun",
+      "domains": [
+        "daily",
+        "travel"
+      ],
+      "primaryTeachingUseZh": "姓氏",
+      "selectionReasonZh": "项目编辑判断：整体命名「姓氏」，是日常交流、旅行中可直接识别的词汇单位。",
+      "multipleBasicSenses": false,
+      "reusesExistingEntry": false,
+      "existingEntryId": null,
+      "sourceEvidence": [
+        {
+          "source": "tatoeba",
+          "sourceVersion": "2026-09-26",
+          "recordId": "70511",
+          "scope": "unreviewed-surface-occurrence-only"
+        }
+      ],
+      "reviewStatus": "project-editorial-reviewed",
+      "orderingBand": 2
+    },
+    {
+      "order": 62,
+      "phraseId": "ent_think-about",
+      "text": "think about",
+      "standardSpelling": "think about",
+      "normalizedText": "think about",
+      "recommendedCEFR": "A1",
+      "cefrBasis": "project-editorial",
+      "type": "prepositional-verb",
+      "domains": [
+        "daily",
+        "business"
+      ],
+      "primaryTeachingUseZh": "考虑",
+      "selectionReasonZh": "项目编辑判断：动词需要连同介词一起掌握，才能表达「考虑」；可用于日常交流、基础工作沟通。",
+      "multipleBasicSenses": false,
+      "reusesExistingEntry": false,
+      "existingEntryId": null,
+      "sourceEvidence": [
+        {
+          "source": "tatoeba",
+          "sourceVersion": "2026-09-26",
+          "recordId": "813902",
+          "scope": "unreviewed-surface-occurrence-only"
+        }
+      ],
+      "reviewStatus": "project-editorial-reviewed",
+      "orderingBand": 2
+    },
+    {
+      "order": 63,
+      "phraseId": "ent_instead-of",
+      "text": "instead of",
+      "standardSpelling": "instead of",
+      "normalizedText": "instead of",
+      "recommendedCEFR": "A2",
+      "cefrBasis": "project-editorial",
+      "type": "preposition",
+      "domains": [
+        "daily"
+      ],
+      "primaryTeachingUseZh": "代替；而不是",
+      "selectionReasonZh": "项目编辑判断：整组表达「代替；而不是」的关系；作为固定关系词学习更易迁移到日常交流。",
+      "multipleBasicSenses": false,
+      "reusesExistingEntry": false,
+      "existingEntryId": null,
+      "sourceEvidence": [
+        {
+          "source": "tatoeba",
+          "sourceVersion": "2026-09-26",
+          "recordId": "7808540",
+          "scope": "unreviewed-surface-occurrence-only"
+        }
+      ],
+      "reviewStatus": "project-editorial-reviewed",
+      "orderingBand": 2
+    },
+    {
+      "order": 64,
+      "phraseId": "ent_have-a-good-time",
+      "text": "have a good time",
+      "standardSpelling": "have a good time",
+      "normalizedText": "have a good time",
+      "recommendedCEFR": "A1",
+      "cefrBasis": "project-editorial",
+      "type": "collocation",
+      "domains": [
+        "daily",
+        "travel"
+      ],
+      "primaryTeachingUseZh": "玩得开心",
+      "selectionReasonZh": "项目编辑判断：习惯搭配可直接表达「玩得开心」；在日常交流、旅行中比逐词临时拼装更实用。",
+      "multipleBasicSenses": false,
+      "reusesExistingEntry": false,
+      "existingEntryId": null,
+      "sourceEvidence": [],
+      "reviewStatus": "project-editorial-reviewed",
+      "orderingBand": 2
+    },
+    {
+      "order": 65,
+      "phraseId": "ent_have-fun",
+      "text": "have fun",
+      "standardSpelling": "have fun",
+      "normalizedText": "have fun",
+      "recommendedCEFR": "A1",
+      "cefrBasis": "project-editorial",
+      "type": "collocation",
+      "domains": [
+        "daily"
+      ],
+      "primaryTeachingUseZh": "玩得开心",
+      "selectionReasonZh": "项目编辑判断：习惯搭配可直接表达「玩得开心」；在日常交流中比逐词临时拼装更实用。",
+      "multipleBasicSenses": false,
+      "reusesExistingEntry": false,
+      "existingEntryId": null,
+      "sourceEvidence": [],
+      "reviewStatus": "project-editorial-reviewed",
+      "orderingBand": 2
+    },
+    {
+      "order": 66,
+      "phraseId": "ent_have-a-look",
+      "text": "have a look",
+      "standardSpelling": "have a look",
+      "normalizedText": "have a look",
+      "recommendedCEFR": "A2",
+      "cefrBasis": "project-editorial",
+      "type": "collocation",
+      "domains": [
+        "daily"
+      ],
+      "primaryTeachingUseZh": "看一看",
+      "selectionReasonZh": "项目编辑判断：习惯搭配可直接表达「看一看」；在日常交流中比逐词临时拼装更实用。",
+      "multipleBasicSenses": false,
+      "reusesExistingEntry": false,
+      "existingEntryId": null,
+      "sourceEvidence": [
+        {
+          "source": "tatoeba",
+          "sourceVersion": "2026-09-26",
+          "recordId": "266871",
+          "scope": "unreviewed-surface-occurrence-only"
+        }
+      ],
+      "reviewStatus": "project-editorial-reviewed",
+      "orderingBand": 2
+    },
+    {
+      "order": 67,
+      "phraseId": "ent_what-time",
+      "text": "what time",
+      "standardSpelling": "what time",
+      "normalizedText": "what time",
+      "recommendedCEFR": "A1",
+      "cefrBasis": "project-editorial",
+      "type": "grammar",
+      "domains": [
+        "daily",
+        "travel"
+      ],
+      "primaryTeachingUseZh": "几点",
+      "selectionReasonZh": "项目编辑判断：基础结构整体用于表达「几点」；连同搭配方式学习，便于日常交流、旅行。",
+      "multipleBasicSenses": false,
+      "reusesExistingEntry": false,
+      "existingEntryId": null,
+      "sourceEvidence": [
+        {
+          "source": "tatoeba",
+          "sourceVersion": "2026-09-26",
+          "recordId": "24573",
+          "scope": "unreviewed-surface-occurrence-only"
+        }
+      ],
+      "reviewStatus": "project-editorial-reviewed",
+      "orderingBand": 2
+    },
+    {
+      "order": 68,
+      "phraseId": "ent_on-holiday",
+      "text": "on holiday",
+      "standardSpelling": "on holiday",
+      "normalizedText": "on holiday",
+      "recommendedCEFR": "A1",
+      "cefrBasis": "project-editorial",
+      "type": "adverbial",
+      "domains": [
+        "daily",
+        "travel"
+      ],
+      "primaryTeachingUseZh": "在度假",
+      "selectionReasonZh": "项目编辑判断：固定状语整体表示「在度假」，可直接帮助理解或描述日常交流、旅行。",
+      "multipleBasicSenses": false,
+      "reusesExistingEntry": false,
+      "existingEntryId": null,
+      "sourceEvidence": [
+        {
+          "source": "tatoeba",
+          "sourceVersion": "2026-09-26",
+          "recordId": "10189287",
+          "scope": "unreviewed-surface-occurrence-only"
+        }
+      ],
+      "reviewStatus": "project-editorial-reviewed",
+      "orderingBand": 2
+    },
+    {
+      "order": 69,
+      "phraseId": "ent_bus-station",
+      "text": "bus station",
+      "standardSpelling": "bus station",
+      "normalizedText": "bus station",
+      "recommendedCEFR": "A2",
+      "cefrBasis": "project-editorial",
+      "type": "compound-noun",
+      "domains": [
+        "travel"
+      ],
+      "primaryTeachingUseZh": "长途汽车站",
+      "selectionReasonZh": "项目编辑判断：整体命名「长途汽车站」，是旅行中可直接识别的词汇单位。",
+      "multipleBasicSenses": false,
+      "reusesExistingEntry": false,
+      "existingEntryId": null,
+      "sourceEvidence": [],
+      "reviewStatus": "project-editorial-reviewed",
+      "orderingBand": 2
+    },
+    {
+      "order": 70,
+      "phraseId": "ent_listen-to",
+      "text": "listen to",
+      "standardSpelling": "listen to",
+      "normalizedText": "listen to",
+      "recommendedCEFR": "A1",
+      "cefrBasis": "project-editorial",
+      "type": "prepositional-verb",
+      "domains": [
+        "daily"
+      ],
+      "primaryTeachingUseZh": "听",
+      "selectionReasonZh": "项目编辑判断：动词需要连同介词一起掌握，才能表达「听」；可用于日常交流。",
+      "multipleBasicSenses": false,
+      "reusesExistingEntry": false,
+      "existingEntryId": null,
+      "sourceEvidence": [
+        {
+          "source": "tatoeba",
+          "sourceVersion": "2026-09-26",
+          "recordId": "2648779",
+          "scope": "unreviewed-surface-occurrence-only"
+        }
+      ],
+      "reviewStatus": "project-editorial-reviewed",
+      "orderingBand": 2
+    },
+    {
+      "order": 71,
+      "phraseId": "ent_feel-sick",
+      "text": "feel sick",
+      "standardSpelling": "feel sick",
+      "normalizedText": "feel sick",
+      "recommendedCEFR": "A1",
+      "cefrBasis": "project-editorial",
+      "type": "collocation",
+      "domains": [
+        "daily",
+        "travel"
+      ],
+      "primaryTeachingUseZh": "感到恶心；不舒服",
+      "selectionReasonZh": "项目编辑判断：习惯搭配可直接表达「感到恶心；不舒服」；在日常交流、旅行中比逐词临时拼装更实用。",
+      "multipleBasicSenses": false,
+      "reusesExistingEntry": false,
+      "existingEntryId": null,
+      "sourceEvidence": [
+        {
+          "source": "tatoeba",
+          "sourceVersion": "2026-09-26",
+          "recordId": "68753",
+          "scope": "unreviewed-surface-occurrence-only"
+        }
+      ],
+      "reviewStatus": "project-editorial-reviewed",
+      "orderingBand": 2
+    },
+    {
+      "order": 72,
+      "phraseId": "ent_so-that",
+      "text": "so that",
+      "standardSpelling": "so that",
+      "normalizedText": "so that",
+      "recommendedCEFR": "A2",
+      "cefrBasis": "project-editorial",
+      "type": "conjunction",
+      "domains": [
+        "daily",
+        "business"
+      ],
+      "primaryTeachingUseZh": "为了；以便",
+      "selectionReasonZh": "项目编辑判断：整组作为连接结构表示「为了；以便」，有助于理解基础句间关系。",
+      "multipleBasicSenses": false,
+      "reusesExistingEntry": false,
+      "existingEntryId": null,
+      "sourceEvidence": [],
+      "reviewStatus": "project-editorial-reviewed",
+      "orderingBand": 2
+    },
+    {
+      "order": 73,
+      "phraseId": "ent_get-well",
+      "text": "get well",
+      "standardSpelling": "get well",
+      "normalizedText": "get well",
+      "recommendedCEFR": "A1",
+      "cefrBasis": "project-editorial",
+      "type": "collocation",
+      "domains": [
+        "daily"
+      ],
+      "primaryTeachingUseZh": "康复",
+      "selectionReasonZh": "项目编辑判断：习惯搭配可直接表达「康复」；在日常交流中比逐词临时拼装更实用。",
+      "multipleBasicSenses": false,
+      "reusesExistingEntry": false,
+      "existingEntryId": null,
+      "sourceEvidence": [],
+      "reviewStatus": "project-editorial-reviewed",
+      "orderingBand": 2
+    },
+    {
+      "order": 74,
+      "phraseId": "ent_get-lost",
+      "text": "get lost",
+      "standardSpelling": "get lost",
+      "normalizedText": "get lost",
+      "recommendedCEFR": "A1",
+      "cefrBasis": "project-editorial",
+      "type": "collocation",
+      "domains": [
+        "daily",
+        "travel"
+      ],
+      "primaryTeachingUseZh": "迷路",
+      "selectionReasonZh": "项目编辑判断：习惯搭配可直接表达「迷路」；在日常交流、旅行中比逐词临时拼装更实用。",
+      "multipleBasicSenses": false,
+      "reusesExistingEntry": false,
+      "existingEntryId": null,
+      "sourceEvidence": [],
+      "reviewStatus": "project-editorial-reviewed",
+      "orderingBand": 2
+    },
+    {
+      "order": 75,
+      "phraseId": "ent_used-to",
+      "text": "used to",
+      "standardSpelling": "used to",
+      "normalizedText": "used to",
+      "recommendedCEFR": "A2",
+      "cefrBasis": "project-editorial",
+      "type": "grammar",
+      "domains": [
+        "daily"
+      ],
+      "primaryTeachingUseZh": "过去常常",
+      "selectionReasonZh": "项目编辑判断：基础结构整体用于表达「过去常常」；连同搭配方式学习，便于日常交流。",
+      "multipleBasicSenses": false,
+      "reusesExistingEntry": false,
+      "existingEntryId": null,
+      "sourceEvidence": [
+        {
+          "source": "tatoeba",
+          "sourceVersion": "2026-09-26",
+          "recordId": "396743",
+          "scope": "unreviewed-surface-occurrence-only"
+        }
+      ],
+      "reviewStatus": "project-editorial-reviewed",
+      "orderingBand": 2
+    },
+    {
+      "order": 76,
+      "phraseId": "ent_right-now",
+      "text": "right now",
+      "standardSpelling": "right now",
+      "normalizedText": "right now",
+      "recommendedCEFR": "A1",
+      "cefrBasis": "project-editorial",
+      "type": "adverbial",
+      "domains": [
+        "daily"
+      ],
+      "primaryTeachingUseZh": "现在；立刻",
+      "selectionReasonZh": "项目编辑判断：固定状语整体表示「现在；立刻」，可直接帮助理解或描述日常交流。",
+      "multipleBasicSenses": false,
+      "reusesExistingEntry": false,
+      "existingEntryId": null,
+      "sourceEvidence": [
+        {
+          "source": "tatoeba",
+          "sourceVersion": "2026-09-26",
+          "recordId": "241640",
+          "scope": "unreviewed-surface-occurrence-only"
+        }
+      ],
+      "reviewStatus": "project-editorial-reviewed",
+      "orderingBand": 2
+    },
+    {
+      "order": 77,
+      "phraseId": "ent_mobile-phone",
+      "text": "mobile phone",
+      "standardSpelling": "mobile phone",
+      "normalizedText": "mobile phone",
+      "recommendedCEFR": "A1",
+      "cefrBasis": "project-editorial",
+      "type": "compound-noun",
+      "domains": [
+        "daily"
+      ],
+      "primaryTeachingUseZh": "手机",
+      "selectionReasonZh": "项目编辑判断：整体命名「手机」，是日常交流中可直接识别的词汇单位。",
+      "multipleBasicSenses": false,
+      "reusesExistingEntry": false,
+      "existingEntryId": null,
+      "sourceEvidence": [],
+      "reviewStatus": "project-editorial-reviewed",
+      "orderingBand": 2
+    },
+    {
+      "order": 78,
+      "phraseId": "ent_look-forward-to",
+      "text": "look forward to",
+      "standardSpelling": "look forward to",
+      "normalizedText": "look forward to",
+      "recommendedCEFR": "A2",
+      "cefrBasis": "project-editorial",
+      "type": "prepositional-verb",
+      "domains": [
+        "daily",
+        "business"
+      ],
+      "primaryTeachingUseZh": "期待",
+      "selectionReasonZh": "项目编辑判断：动词需要连同介词一起掌握，才能表达「期待」；可用于日常交流、基础工作沟通。",
+      "multipleBasicSenses": false,
+      "reusesExistingEntry": false,
+      "existingEntryId": null,
+      "sourceEvidence": [
+        {
+          "source": "tatoeba",
+          "sourceVersion": "2026-09-26",
+          "recordId": "1565471",
+          "scope": "unreviewed-surface-occurrence-only"
+        }
+      ],
+      "reviewStatus": "project-editorial-reviewed",
+      "orderingBand": 2
+    },
+    {
+      "order": 79,
+      "phraseId": "ent_be-good-at",
+      "text": "be good at",
+      "standardSpelling": "be good at",
+      "normalizedText": "be good at",
+      "recommendedCEFR": "A1",
+      "cefrBasis": "project-editorial",
+      "type": "collocation",
+      "domains": [
+        "daily"
+      ],
+      "primaryTeachingUseZh": "擅长",
+      "selectionReasonZh": "项目编辑判断：习惯搭配可直接表达「擅长」；在日常交流中比逐词临时拼装更实用。",
+      "multipleBasicSenses": false,
+      "reusesExistingEntry": false,
+      "existingEntryId": null,
+      "sourceEvidence": [],
+      "reviewStatus": "project-editorial-reviewed",
+      "orderingBand": 2
+    },
+    {
+      "order": 80,
+      "phraseId": "ent_be-late-for",
+      "text": "be late for",
+      "standardSpelling": "be late for",
+      "normalizedText": "be late for",
+      "recommendedCEFR": "A1",
+      "cefrBasis": "project-editorial",
+      "type": "collocation",
+      "domains": [
+        "daily",
+        "travel"
+      ],
+      "primaryTeachingUseZh": "……迟到",
+      "selectionReasonZh": "项目编辑修正：明确 for 后接学校、工作或会议等迟到目标；不表示做某事迟到。",
+      "multipleBasicSenses": false,
+      "reusesExistingEntry": false,
+      "existingEntryId": null,
+      "sourceEvidence": [],
+      "reviewStatus": "project-editorial-reviewed",
+      "orderingBand": 2
+    },
+    {
+      "order": 81,
+      "phraseId": "ent_try-on",
+      "text": "try on",
+      "standardSpelling": "try on",
+      "normalizedText": "try on",
+      "recommendedCEFR": "A2",
+      "cefrBasis": "project-editorial",
+      "type": "phrasal-verb",
+      "domains": [
+        "daily"
+      ],
+      "primaryTeachingUseZh": "试穿",
+      "selectionReasonZh": "项目编辑判断：动词与小品词共同形成「试穿」这一用法；拆开记忆易漏掉整体意义，可用于日常交流。",
+      "multipleBasicSenses": false,
+      "reusesExistingEntry": false,
+      "existingEntryId": null,
+      "sourceEvidence": [
+        {
+          "source": "tatoeba",
+          "sourceVersion": "2026-09-26",
+          "recordId": "61040",
+          "scope": "unreviewed-surface-occurrence-only"
+        }
+      ],
+      "reviewStatus": "project-editorial-reviewed",
+      "orderingBand": 2
+    },
+    {
+      "order": 82,
+      "phraseId": "ent_how-long",
+      "text": "how long",
+      "standardSpelling": "how long",
+      "normalizedText": "how long",
+      "recommendedCEFR": "A1",
+      "cefrBasis": "project-editorial",
+      "type": "grammar",
+      "domains": [
+        "daily",
+        "travel"
+      ],
+      "primaryTeachingUseZh": "多久；多长",
+      "selectionReasonZh": "项目编辑判断：基础结构整体用于表达「多久；多长」；连同搭配方式学习，便于日常交流、旅行。",
+      "multipleBasicSenses": true,
+      "reusesExistingEntry": false,
+      "existingEntryId": null,
+      "sourceEvidence": [
+        {
+          "source": "tatoeba",
+          "sourceVersion": "2026-09-26",
+          "recordId": "57822",
+          "scope": "unreviewed-surface-occurrence-only"
+        }
+      ],
+      "reviewStatus": "project-editorial-reviewed",
+      "orderingBand": 2
+    },
+    {
+      "order": 83,
+      "phraseId": "ent_a-lot-of",
+      "text": "a lot of",
+      "standardSpelling": "a lot of",
+      "normalizedText": "a lot of",
+      "recommendedCEFR": "A1",
+      "cefrBasis": "project-editorial",
+      "type": "grammar",
+      "domains": [
+        "daily"
+      ],
+      "primaryTeachingUseZh": "许多",
+      "selectionReasonZh": "项目编辑判断：基础结构整体用于表达「许多」；连同搭配方式学习，便于日常交流。",
+      "multipleBasicSenses": false,
+      "reusesExistingEntry": false,
+      "existingEntryId": null,
+      "sourceEvidence": [
+        {
+          "source": "tatoeba",
+          "sourceVersion": "2026-09-26",
+          "recordId": "10612638",
+          "scope": "unreviewed-surface-occurrence-only"
+        }
+      ],
+      "reviewStatus": "project-editorial-reviewed",
+      "orderingBand": 2
+    },
+    {
+      "order": 84,
+      "phraseId": "ent_at-first",
+      "text": "at first",
+      "standardSpelling": "at first",
+      "normalizedText": "at first",
+      "recommendedCEFR": "A2",
+      "cefrBasis": "project-editorial",
+      "type": "adverbial",
+      "domains": [
+        "daily"
+      ],
+      "primaryTeachingUseZh": "起初",
+      "selectionReasonZh": "项目编辑判断：固定状语整体表示「起初」，可直接帮助理解或描述日常交流。",
+      "multipleBasicSenses": false,
+      "reusesExistingEntry": false,
+      "existingEntryId": null,
+      "sourceEvidence": [
+        {
+          "source": "tatoeba",
+          "sourceVersion": "2026-09-26",
+          "recordId": "456157",
+          "scope": "unreviewed-surface-occurrence-only"
+        }
+      ],
+      "reviewStatus": "project-editorial-reviewed",
+      "orderingBand": 2
+    },
+    {
+      "order": 85,
+      "phraseId": "ent_phone-call",
+      "text": "phone call",
+      "standardSpelling": "phone call",
+      "normalizedText": "phone call",
+      "recommendedCEFR": "A1",
+      "cefrBasis": "project-editorial",
+      "type": "compound-noun",
+      "domains": [
+        "daily",
+        "business"
+      ],
+      "primaryTeachingUseZh": "电话通话",
+      "selectionReasonZh": "项目编辑判断：整体命名「电话通话」，是日常交流、基础工作沟通中可直接识别的词汇单位。",
+      "multipleBasicSenses": false,
+      "reusesExistingEntry": false,
+      "existingEntryId": null,
+      "sourceEvidence": [],
+      "reviewStatus": "project-editorial-reviewed",
+      "orderingBand": 2
+    },
+    {
+      "order": 86,
+      "phraseId": "ent_speak-to",
+      "text": "speak to",
+      "standardSpelling": "speak to",
+      "normalizedText": "speak to",
+      "recommendedCEFR": "A1",
+      "cefrBasis": "project-editorial",
+      "type": "prepositional-verb",
+      "domains": [
+        "daily",
+        "business"
+      ],
+      "primaryTeachingUseZh": "与……说话",
+      "selectionReasonZh": "项目编辑判断：动词需要连同介词一起掌握，才能表达「与……说话」；可用于日常交流、基础工作沟通。",
+      "multipleBasicSenses": false,
+      "reusesExistingEntry": false,
+      "existingEntryId": null,
+      "sourceEvidence": [],
+      "reviewStatus": "project-editorial-reviewed",
+      "orderingBand": 2
+    },
+    {
+      "order": 87,
+      "phraseId": "ent_out-of",
+      "text": "out of",
+      "standardSpelling": "out of",
+      "normalizedText": "out of",
+      "recommendedCEFR": "A2",
+      "cefrBasis": "project-editorial",
+      "type": "preposition",
+      "domains": [
+        "daily"
+      ],
+      "primaryTeachingUseZh": "从……里面出来",
+      "selectionReasonZh": "项目编辑判断：整组表达「从……里面出来」的关系；作为固定关系词学习更易迁移到日常交流。",
+      "multipleBasicSenses": true,
+      "reusesExistingEntry": false,
+      "existingEntryId": null,
+      "sourceEvidence": [
+        {
+          "source": "tatoeba",
+          "sourceVersion": "2026-09-26",
+          "recordId": "2263479",
+          "scope": "unreviewed-surface-occurrence-only"
+        }
+      ],
+      "reviewStatus": "project-editorial-reviewed",
+      "orderingBand": 2
+    },
+    {
+      "order": 88,
+      "phraseId": "ent_a-little",
+      "text": "a little",
+      "standardSpelling": "a little",
+      "normalizedText": "a little",
+      "recommendedCEFR": "A1",
+      "cefrBasis": "project-editorial",
+      "type": "grammar",
+      "domains": [
+        "daily"
+      ],
+      "primaryTeachingUseZh": "一点儿",
+      "selectionReasonZh": "项目编辑判断：基础结构整体用于表达「一点儿」；连同搭配方式学习，便于日常交流。",
+      "multipleBasicSenses": true,
+      "reusesExistingEntry": false,
+      "existingEntryId": null,
+      "sourceEvidence": [
+        {
+          "source": "tatoeba",
+          "sourceVersion": "2026-09-26",
+          "recordId": "1034563",
+          "scope": "unreviewed-surface-occurrence-only"
+        }
+      ],
+      "reviewStatus": "project-editorial-reviewed",
+      "orderingBand": 2
+    },
+    {
+      "order": 89,
+      "phraseId": "ent_a-few",
+      "text": "a few",
+      "standardSpelling": "a few",
+      "normalizedText": "a few",
+      "recommendedCEFR": "A1",
+      "cefrBasis": "project-editorial",
+      "type": "grammar",
+      "domains": [
+        "daily"
+      ],
+      "primaryTeachingUseZh": "少数几个",
+      "selectionReasonZh": "项目编辑判断：基础结构整体用于表达「少数几个」；连同搭配方式学习，便于日常交流。",
+      "multipleBasicSenses": false,
+      "reusesExistingEntry": false,
+      "existingEntryId": null,
+      "sourceEvidence": [
+        {
+          "source": "tatoeba",
+          "sourceVersion": "2026-09-26",
+          "recordId": "13055117",
+          "scope": "unreviewed-surface-occurrence-only"
+        }
+      ],
+      "reviewStatus": "project-editorial-reviewed",
+      "orderingBand": 2
+    },
+    {
+      "order": 90,
+      "phraseId": "ent_have-a-rest",
+      "text": "have a rest",
+      "standardSpelling": "have a rest",
+      "normalizedText": "have a rest",
+      "recommendedCEFR": "A2",
+      "cefrBasis": "project-editorial",
+      "type": "collocation",
+      "domains": [
+        "daily"
+      ],
+      "primaryTeachingUseZh": "休息一下",
+      "selectionReasonZh": "项目编辑判断：习惯搭配可直接表达「休息一下」；在日常交流中比逐词临时拼装更实用。",
+      "multipleBasicSenses": false,
+      "reusesExistingEntry": false,
+      "existingEntryId": null,
+      "sourceEvidence": [],
+      "reviewStatus": "project-editorial-reviewed",
+      "orderingBand": 2
+    },
+    {
+      "order": 91,
+      "phraseId": "ent_a-pair-of",
+      "text": "a pair of",
+      "standardSpelling": "a pair of",
+      "normalizedText": "a pair of",
+      "recommendedCEFR": "A1",
+      "cefrBasis": "project-editorial",
+      "type": "grammar",
+      "domains": [
+        "daily"
+      ],
+      "primaryTeachingUseZh": "一双；一对",
+      "selectionReasonZh": "项目编辑判断：常用成对物量词结构，需要整体掌握 pair 与 of 的搭配。",
+      "multipleBasicSenses": false,
+      "reusesExistingEntry": false,
+      "existingEntryId": null,
+      "sourceEvidence": [
+        {
+          "source": "tatoeba",
+          "sourceVersion": "2026-09-26",
+          "recordId": "762643",
+          "scope": "unreviewed-surface-occurrence-only"
+        }
+      ],
+      "reviewStatus": "project-editorial-reviewed",
+      "orderingBand": 2
+    },
+    {
+      "order": 92,
+      "phraseId": "ent_in-the-morning",
+      "text": "in the morning",
+      "standardSpelling": "in the morning",
+      "normalizedText": "in the morning",
+      "recommendedCEFR": "A1",
+      "cefrBasis": "project-editorial",
+      "type": "adverbial",
+      "domains": [
+        "daily"
+      ],
+      "primaryTeachingUseZh": "在早上",
+      "selectionReasonZh": "项目编辑判断：以此为时间介词搭配样板；in the afternoon/evening 是名词替换，不另计数。",
+      "multipleBasicSenses": false,
+      "reusesExistingEntry": false,
+      "existingEntryId": null,
+      "sourceEvidence": [],
+      "reviewStatus": "project-editorial-reviewed",
+      "orderingBand": 2
+    },
+    {
+      "order": 93,
+      "phraseId": "ent_email-address",
+      "text": "email address",
+      "standardSpelling": "email address",
+      "normalizedText": "email address",
+      "recommendedCEFR": "A2",
+      "cefrBasis": "project-editorial",
+      "type": "compound-noun",
+      "domains": [
+        "daily",
+        "business"
+      ],
+      "primaryTeachingUseZh": "电子邮箱地址",
+      "selectionReasonZh": "项目编辑判断：整体命名「电子邮箱地址」，是日常交流、基础工作沟通中可直接识别的词汇单位。",
+      "multipleBasicSenses": false,
+      "reusesExistingEntry": false,
+      "existingEntryId": null,
+      "sourceEvidence": [],
+      "reviewStatus": "project-editorial-reviewed",
+      "orderingBand": 2
+    },
+    {
+      "order": 94,
+      "phraseId": "ent_a-piece-of",
+      "text": "a piece of",
+      "standardSpelling": "a piece of",
+      "normalizedText": "a piece of",
+      "recommendedCEFR": "A1",
+      "cefrBasis": "project-editorial",
+      "type": "grammar",
+      "domains": [
+        "daily"
+      ],
+      "primaryTeachingUseZh": "一件；一片",
+      "selectionReasonZh": "项目编辑判断：常用不可数物量词结构，需要整体掌握 piece 与 of 的搭配。",
+      "multipleBasicSenses": false,
+      "reusesExistingEntry": false,
+      "existingEntryId": null,
+      "sourceEvidence": [
+        {
+          "source": "tatoeba",
+          "sourceVersion": "2026-09-26",
+          "recordId": "21259",
+          "scope": "unreviewed-surface-occurrence-only"
+        }
+      ],
+      "reviewStatus": "project-editorial-reviewed",
+      "orderingBand": 2
+    },
+    {
+      "order": 95,
+      "phraseId": "ent_be-going-to",
+      "text": "be going to",
+      "standardSpelling": "be going to",
+      "normalizedText": "be going to",
+      "recommendedCEFR": "A1",
+      "cefrBasis": "project-editorial",
+      "type": "grammar",
+      "domains": [
+        "daily",
+        "travel"
+      ],
+      "primaryTeachingUseZh": "将要做某事",
+      "selectionReasonZh": "项目编辑判断：基础计划和未来表达，结构固定且学习者需要整体识别。",
+      "multipleBasicSenses": false,
+      "reusesExistingEntry": false,
+      "existingEntryId": null,
+      "sourceEvidence": [],
+      "reviewStatus": "project-editorial-reviewed",
+      "orderingBand": 2
+    },
+    {
+      "order": 96,
+      "phraseId": "ent_as-long-as",
+      "text": "as long as",
+      "standardSpelling": "as long as",
+      "normalizedText": "as long as",
+      "recommendedCEFR": "A2",
+      "cefrBasis": "project-editorial",
+      "type": "conjunction",
+      "domains": [
+        "daily"
+      ],
+      "primaryTeachingUseZh": "只要",
+      "selectionReasonZh": "项目编辑判断：整组作为连接结构表示「只要」，有助于理解基础句间关系。",
+      "multipleBasicSenses": false,
+      "reusesExistingEntry": false,
+      "existingEntryId": null,
+      "sourceEvidence": [],
+      "reviewStatus": "project-editorial-reviewed",
+      "orderingBand": 2
+    },
+    {
+      "order": 97,
+      "phraseId": "ent_at-night",
+      "text": "at night",
+      "standardSpelling": "at night",
+      "normalizedText": "at night",
+      "recommendedCEFR": "A1",
+      "cefrBasis": "project-editorial",
+      "type": "adverbial",
+      "domains": [
+        "daily"
+      ],
+      "primaryTeachingUseZh": "在夜间",
+      "selectionReasonZh": "项目编辑判断：固定状语整体表示「在夜间」，可直接帮助理解或描述日常交流。",
+      "multipleBasicSenses": false,
+      "reusesExistingEntry": false,
+      "existingEntryId": null,
+      "sourceEvidence": [
+        {
+          "source": "tatoeba",
+          "sourceVersion": "2026-09-26",
+          "recordId": "5856386",
+          "scope": "unreviewed-surface-occurrence-only"
+        }
+      ],
+      "reviewStatus": "project-editorial-reviewed",
+      "orderingBand": 2
+    },
+    {
+      "order": 98,
+      "phraseId": "ent_all-day",
+      "text": "all day",
+      "standardSpelling": "all day",
+      "normalizedText": "all day",
+      "recommendedCEFR": "A1",
+      "cefrBasis": "project-editorial",
+      "type": "adverbial",
+      "domains": [
+        "daily"
+      ],
+      "primaryTeachingUseZh": "一整天",
+      "selectionReasonZh": "项目编辑判断：固定状语整体表示「一整天」，可直接帮助理解或描述日常交流。",
+      "multipleBasicSenses": false,
+      "reusesExistingEntry": false,
+      "existingEntryId": null,
+      "sourceEvidence": [
+        {
+          "source": "tatoeba",
+          "sourceVersion": "2026-09-26",
+          "recordId": "12846246",
+          "scope": "unreviewed-surface-occurrence-only"
+        }
+      ],
+      "reviewStatus": "project-editorial-reviewed",
+      "orderingBand": 2
+    },
+    {
+      "order": 99,
+      "phraseId": "ent_have-got-to",
+      "text": "have got to",
+      "standardSpelling": "have got to",
+      "normalizedText": "have got to",
+      "recommendedCEFR": "A2",
+      "cefrBasis": "project-editorial",
+      "type": "grammar",
+      "domains": [
+        "daily"
+      ],
+      "primaryTeachingUseZh": "必须做某事",
+      "selectionReasonZh": "项目编辑判断：基础结构整体用于表达「必须做某事」；连同搭配方式学习，便于日常交流。",
+      "multipleBasicSenses": false,
+      "reusesExistingEntry": false,
+      "existingEntryId": null,
+      "sourceEvidence": [],
+      "reviewStatus": "project-editorial-reviewed",
+      "orderingBand": 2
+    },
+    {
+      "order": 100,
+      "phraseId": "ent_every-day",
+      "text": "every day",
+      "standardSpelling": "every day",
+      "normalizedText": "every day",
+      "recommendedCEFR": "A1",
+      "cefrBasis": "project-editorial",
+      "type": "adverbial",
+      "domains": [
+        "daily"
+      ],
+      "primaryTeachingUseZh": "每天",
+      "selectionReasonZh": "项目编辑判断：固定状语整体表示「每天」，可直接帮助理解或描述日常交流。",
+      "multipleBasicSenses": false,
+      "reusesExistingEntry": false,
+      "existingEntryId": null,
+      "sourceEvidence": [
+        {
+          "source": "tatoeba",
+          "sourceVersion": "2026-09-26",
+          "recordId": "261849",
+          "scope": "unreviewed-surface-occurrence-only"
+        }
+      ],
+      "reviewStatus": "project-editorial-reviewed",
+      "orderingBand": 2
+    },
+    {
+      "order": 101,
+      "phraseId": "ent_once-a-week",
+      "text": "once a week",
+      "standardSpelling": "once a week",
+      "normalizedText": "once a week",
+      "recommendedCEFR": "A1",
+      "cefrBasis": "project-editorial",
+      "type": "adverbial",
+      "domains": [
+        "daily"
+      ],
+      "primaryTeachingUseZh": "每周一次",
+      "selectionReasonZh": "项目编辑判断：固定状语整体表示「每周一次」，可直接帮助理解或描述日常交流。",
+      "multipleBasicSenses": false,
+      "reusesExistingEntry": false,
+      "existingEntryId": null,
+      "sourceEvidence": [
+        {
+          "source": "tatoeba",
+          "sourceVersion": "2026-09-26",
+          "recordId": "248851",
+          "scope": "unreviewed-surface-occurrence-only"
+        }
+      ],
+      "reviewStatus": "project-editorial-reviewed",
+      "orderingBand": 2
+    },
+    {
+      "order": 102,
+      "phraseId": "ent_hear-from",
+      "text": "hear from",
+      "standardSpelling": "hear from",
+      "normalizedText": "hear from",
+      "recommendedCEFR": "A2",
+      "cefrBasis": "project-editorial",
+      "type": "prepositional-verb",
+      "domains": [
+        "daily",
+        "business"
+      ],
+      "primaryTeachingUseZh": "收到……消息",
+      "selectionReasonZh": "项目编辑判断：动词需要连同介词一起掌握，才能表达「收到……消息」；可用于日常交流、基础工作沟通。",
+      "multipleBasicSenses": false,
+      "reusesExistingEntry": false,
+      "existingEntryId": null,
+      "sourceEvidence": [],
+      "reviewStatus": "project-editorial-reviewed",
+      "orderingBand": 2
+    },
+    {
+      "order": 103,
+      "phraseId": "ent_one-day",
+      "text": "one day",
+      "standardSpelling": "one day",
+      "normalizedText": "one day",
+      "recommendedCEFR": "A1",
+      "cefrBasis": "project-editorial",
+      "type": "adverbial",
+      "domains": [
+        "daily"
+      ],
+      "primaryTeachingUseZh": "某一天",
+      "selectionReasonZh": "项目编辑判断：固定状语整体表示「某一天」，可直接帮助理解或描述日常交流。",
+      "multipleBasicSenses": true,
+      "reusesExistingEntry": false,
+      "existingEntryId": null,
+      "sourceEvidence": [],
+      "reviewStatus": "project-editorial-reviewed",
+      "orderingBand": 2
+    },
+    {
+      "order": 104,
+      "phraseId": "ent_of-course",
+      "text": "of course",
+      "standardSpelling": "of course",
+      "normalizedText": "of course",
+      "recommendedCEFR": "A1",
+      "cefrBasis": "project-editorial",
+      "type": "adverbial",
+      "domains": [
+        "daily"
+      ],
+      "primaryTeachingUseZh": "当然",
+      "selectionReasonZh": "项目编辑判断：作为简短回应中的固定话语标记，不是完整对话句；留在词组而非日常表达名单。",
+      "multipleBasicSenses": false,
+      "reusesExistingEntry": false,
+      "existingEntryId": null,
+      "sourceEvidence": [
+        {
+          "source": "tatoeba",
+          "sourceVersion": "2026-09-26",
+          "recordId": "1644796",
+          "scope": "unreviewed-surface-occurrence-only"
+        }
+      ],
+      "reviewStatus": "project-editorial-reviewed",
+      "orderingBand": 2
+    },
+    {
+      "order": 105,
+      "phraseId": "ent_look-up",
+      "text": "look up",
+      "standardSpelling": "look up",
+      "normalizedText": "look up",
+      "recommendedCEFR": "A2",
+      "cefrBasis": "project-editorial",
+      "type": "phrasal-verb",
+      "domains": [
+        "daily"
+      ],
+      "primaryTeachingUseZh": "查找信息",
+      "selectionReasonZh": "项目编辑判断：动词与小品词共同形成「查找信息」这一用法；拆开记忆易漏掉整体意义，可用于日常交流。",
+      "multipleBasicSenses": true,
+      "reusesExistingEntry": false,
+      "existingEntryId": null,
+      "sourceEvidence": [],
+      "reviewStatus": "project-editorial-reviewed",
+      "orderingBand": 2
+    },
+    {
+      "order": 106,
+      "phraseId": "ent_on-foot",
+      "text": "on foot",
+      "standardSpelling": "on foot",
+      "normalizedText": "on foot",
+      "recommendedCEFR": "A1",
+      "cefrBasis": "project-editorial",
+      "type": "adverbial",
+      "domains": [
+        "daily",
+        "travel"
+      ],
+      "primaryTeachingUseZh": "步行",
+      "selectionReasonZh": "项目编辑判断：固定状语整体表示「步行」，可直接帮助理解或描述日常交流、旅行。",
+      "multipleBasicSenses": false,
+      "reusesExistingEntry": false,
+      "existingEntryId": null,
+      "sourceEvidence": [
+        {
+          "source": "tatoeba",
+          "sourceVersion": "2026-09-26",
+          "recordId": "1937753",
+          "scope": "unreviewed-surface-occurrence-only"
+        }
+      ],
+      "reviewStatus": "project-editorial-reviewed",
+      "orderingBand": 2
+    },
+    {
+      "order": 107,
+      "phraseId": "ent_how-often",
+      "text": "how often",
+      "standardSpelling": "how often",
+      "normalizedText": "how often",
+      "recommendedCEFR": "A2",
+      "cefrBasis": "project-editorial",
+      "type": "grammar",
+      "domains": [
+        "daily"
+      ],
+      "primaryTeachingUseZh": "多久一次",
+      "selectionReasonZh": "项目编辑判断：基础结构整体用于表达「多久一次」；连同搭配方式学习，便于日常交流。",
+      "multipleBasicSenses": false,
+      "reusesExistingEntry": false,
+      "existingEntryId": null,
+      "sourceEvidence": [],
+      "reviewStatus": "project-editorial-reviewed",
+      "orderingBand": 2
+    },
+    {
+      "order": 108,
+      "phraseId": "ent_in-the-end",
+      "text": "in the end",
+      "standardSpelling": "in the end",
+      "normalizedText": "in the end",
+      "recommendedCEFR": "A2",
+      "cefrBasis": "project-editorial",
+      "type": "adverbial",
+      "domains": [
+        "daily"
+      ],
+      "primaryTeachingUseZh": "最后",
+      "selectionReasonZh": "项目编辑判断：固定状语整体表示「最后」，可直接帮助理解或描述日常交流。",
+      "multipleBasicSenses": false,
+      "reusesExistingEntry": false,
+      "existingEntryId": null,
+      "sourceEvidence": [],
+      "reviewStatus": "project-editorial-reviewed",
+      "orderingBand": 2
+    },
+    {
+      "order": 109,
+      "phraseId": "ent_cash-machine",
+      "text": "cash machine",
+      "standardSpelling": "cash machine",
+      "normalizedText": "cash machine",
+      "recommendedCEFR": "A2",
+      "cefrBasis": "project-editorial",
+      "type": "compound-noun",
+      "domains": [
+        "daily",
+        "travel"
+      ],
+      "primaryTeachingUseZh": "自动取款机",
+      "selectionReasonZh": "项目编辑判断：整体命名「自动取款机」，是日常交流、旅行中可直接识别的词汇单位。",
+      "multipleBasicSenses": false,
+      "reusesExistingEntry": false,
+      "existingEntryId": null,
+      "sourceEvidence": [],
+      "reviewStatus": "project-editorial-reviewed",
+      "orderingBand": 2
+    },
+    {
+      "order": 110,
+      "phraseId": "ent_look-out-for",
+      "text": "look out for",
+      "standardSpelling": "look out for",
+      "normalizedText": "look out for",
+      "recommendedCEFR": "A2",
+      "cefrBasis": "project-editorial",
+      "type": "prepositional-verb",
+      "domains": [
+        "daily",
+        "travel"
+      ],
+      "primaryTeachingUseZh": "留意；当心",
+      "selectionReasonZh": "项目编辑判断：固定动词词组能用于提醒和寻找；优先教授留意、当心的基础义项。",
+      "multipleBasicSenses": true,
+      "reusesExistingEntry": false,
+      "existingEntryId": null,
+      "sourceEvidence": [
+        {
+          "source": "tatoeba",
+          "sourceVersion": "2026-09-26",
+          "recordId": "18962",
+          "scope": "unreviewed-surface-occurrence-only"
+        }
+      ],
+      "reviewStatus": "project-editorial-reviewed",
+      "orderingBand": 2
+    },
+    {
+      "order": 111,
+      "phraseId": "ent_away-from",
+      "text": "away from",
+      "standardSpelling": "away from",
+      "normalizedText": "away from",
+      "recommendedCEFR": "A2",
+      "cefrBasis": "project-editorial",
+      "type": "preposition",
+      "domains": [
+        "daily",
+        "travel"
+      ],
+      "primaryTeachingUseZh": "远离",
+      "selectionReasonZh": "项目编辑判断：整组表达「远离」的关系；作为固定关系词学习更易迁移到日常交流、旅行。",
+      "multipleBasicSenses": false,
+      "reusesExistingEntry": false,
+      "existingEntryId": null,
+      "sourceEvidence": [
+        {
+          "source": "tatoeba",
+          "sourceVersion": "2026-09-26",
+          "recordId": "25539",
+          "scope": "unreviewed-surface-occurrence-only"
+        }
+      ],
+      "reviewStatus": "project-editorial-reviewed",
+      "orderingBand": 2
+    },
+    {
+      "order": 112,
+      "phraseId": "ent_as-well-as",
+      "text": "as well as",
+      "standardSpelling": "as well as",
+      "normalizedText": "as well as",
+      "recommendedCEFR": "A2",
+      "cefrBasis": "project-editorial",
+      "type": "conjunction",
+      "domains": [
+        "daily",
+        "business"
+      ],
+      "primaryTeachingUseZh": "除……之外还；和",
+      "selectionReasonZh": "项目编辑复核：连接两个并列成分，表示除前者之外还包括后者；A2 仍为项目编辑建议等级。",
+      "multipleBasicSenses": false,
+      "reusesExistingEntry": false,
+      "existingEntryId": null,
+      "sourceEvidence": [],
+      "reviewStatus": "project-editorial-reviewed",
+      "orderingBand": 2
+    },
+    {
+      "order": 113,
+      "phraseId": "ent_look-around",
+      "text": "look around",
+      "standardSpelling": "look around",
+      "normalizedText": "look around",
+      "recommendedCEFR": "A2",
+      "cefrBasis": "project-editorial",
+      "type": "phrasal-verb",
+      "domains": [
+        "daily",
+        "travel"
+      ],
+      "primaryTeachingUseZh": "四处看看",
+      "selectionReasonZh": "项目编辑判断：动词与小品词共同形成「四处看看」这一用法；拆开记忆易漏掉整体意义，可用于日常交流、旅行。",
+      "multipleBasicSenses": false,
+      "reusesExistingEntry": false,
+      "existingEntryId": null,
+      "sourceEvidence": [],
+      "reviewStatus": "project-editorial-reviewed",
+      "orderingBand": 2
+    },
+    {
+      "order": 114,
+      "phraseId": "ent_take-a-break",
+      "text": "take a break",
+      "standardSpelling": "take a break",
+      "normalizedText": "take a break",
+      "recommendedCEFR": "A2",
+      "cefrBasis": "project-editorial",
+      "type": "collocation",
+      "domains": [
+        "daily",
+        "business"
+      ],
+      "primaryTeachingUseZh": "稍作休息",
+      "selectionReasonZh": "项目编辑判断：习惯搭配可直接表达「稍作休息」；在日常交流、基础工作沟通中比逐词临时拼装更实用。",
+      "multipleBasicSenses": false,
+      "reusesExistingEntry": false,
+      "existingEntryId": null,
+      "sourceEvidence": [],
+      "reviewStatus": "project-editorial-reviewed",
+      "orderingBand": 2
+    },
+    {
+      "order": 115,
+      "phraseId": "ent_what-kind-of",
+      "text": "what kind of",
+      "standardSpelling": "what kind of",
+      "normalizedText": "what kind of",
+      "recommendedCEFR": "A2",
+      "cefrBasis": "project-editorial",
+      "type": "grammar",
+      "domains": [
+        "daily",
+        "travel"
+      ],
+      "primaryTeachingUseZh": "哪一种",
+      "selectionReasonZh": "项目编辑判断：基础结构整体用于表达「哪一种」；连同搭配方式学习，便于日常交流、旅行。",
+      "multipleBasicSenses": false,
+      "reusesExistingEntry": false,
+      "existingEntryId": null,
+      "sourceEvidence": [
+        {
+          "source": "tatoeba",
+          "sourceVersion": "2026-09-26",
+          "recordId": "4671700",
+          "scope": "unreviewed-surface-occurrence-only"
+        }
+      ],
+      "reviewStatus": "project-editorial-reviewed",
+      "orderingBand": 2
+    },
+    {
+      "order": 116,
+      "phraseId": "ent_for-now",
+      "text": "for now",
+      "standardSpelling": "for now",
+      "normalizedText": "for now",
+      "recommendedCEFR": "A2",
+      "cefrBasis": "project-editorial",
+      "type": "adverbial",
+      "domains": [
+        "daily",
+        "business"
+      ],
+      "primaryTeachingUseZh": "目前；暂时",
+      "selectionReasonZh": "项目编辑判断：固定状语整体表示「目前；暂时」，可直接帮助理解或描述日常交流、基础工作沟通。",
+      "multipleBasicSenses": false,
+      "reusesExistingEntry": false,
+      "existingEntryId": null,
+      "sourceEvidence": [
+        {
+          "source": "tatoeba",
+          "sourceVersion": "2026-09-26",
+          "recordId": "13050178",
+          "scope": "unreviewed-surface-occurrence-only"
+        }
+      ],
+      "reviewStatus": "project-editorial-reviewed",
+      "orderingBand": 2
+    },
+    {
+      "order": 117,
+      "phraseId": "ent_shopping-centre",
+      "text": "shopping centre",
+      "standardSpelling": "shopping centre",
+      "normalizedText": "shopping centre",
+      "recommendedCEFR": "A2",
+      "cefrBasis": "project-editorial",
+      "type": "compound-noun",
+      "domains": [
+        "daily",
+        "travel"
+      ],
+      "primaryTeachingUseZh": "购物中心",
+      "selectionReasonZh": "项目编辑判断：整体命名「购物中心」，是日常交流、旅行中可直接识别的词汇单位。",
+      "multipleBasicSenses": false,
+      "reusesExistingEntry": false,
+      "existingEntryId": null,
+      "sourceEvidence": [],
+      "reviewStatus": "project-editorial-reviewed",
+      "orderingBand": 2
+    },
+    {
+      "order": 118,
+      "phraseId": "ent_across-from",
+      "text": "across from",
+      "standardSpelling": "across from",
+      "normalizedText": "across from",
+      "recommendedCEFR": "A2",
+      "cefrBasis": "project-editorial",
+      "type": "preposition",
+      "domains": [
+        "travel"
+      ],
+      "primaryTeachingUseZh": "在……对面",
+      "selectionReasonZh": "项目编辑判断：整组表达「在……对面」的关系；作为固定关系词学习更易迁移到旅行。",
+      "multipleBasicSenses": false,
+      "reusesExistingEntry": false,
+      "existingEntryId": null,
+      "sourceEvidence": [
+        {
+          "source": "tatoeba",
+          "sourceVersion": "2026-09-26",
+          "recordId": "19901",
+          "scope": "unreviewed-surface-occurrence-only"
+        }
+      ],
+      "reviewStatus": "project-editorial-reviewed",
+      "orderingBand": 2
+    },
+    {
+      "order": 119,
+      "phraseId": "ent_close-to",
+      "text": "close to",
+      "standardSpelling": "close to",
+      "normalizedText": "close to",
+      "recommendedCEFR": "A2",
+      "cefrBasis": "project-editorial",
+      "type": "preposition",
+      "domains": [
+        "daily",
+        "travel"
+      ],
+      "primaryTeachingUseZh": "靠近",
+      "selectionReasonZh": "项目编辑判断：整组表达「靠近」的关系；作为固定关系词学习更易迁移到日常交流、旅行。",
+      "multipleBasicSenses": false,
+      "reusesExistingEntry": false,
+      "existingEntryId": null,
+      "sourceEvidence": [
+        {
+          "source": "tatoeba",
+          "sourceVersion": "2026-09-26",
+          "recordId": "288618",
+          "scope": "unreviewed-surface-occurrence-only"
+        }
+      ],
+      "reviewStatus": "project-editorial-reviewed",
+      "orderingBand": 2
+    },
+    {
+      "order": 120,
+      "phraseId": "ent_find-out",
+      "text": "find out",
+      "standardSpelling": "find out",
+      "normalizedText": "find out",
+      "recommendedCEFR": "A2",
+      "cefrBasis": "project-editorial",
+      "type": "phrasal-verb",
+      "domains": [
+        "daily",
+        "business"
+      ],
+      "primaryTeachingUseZh": "弄清楚",
+      "selectionReasonZh": "项目编辑判断：动词与小品词共同形成「弄清楚」这一用法；拆开记忆易漏掉整体意义，可用于日常交流、基础工作沟通。",
+      "multipleBasicSenses": false,
+      "reusesExistingEntry": false,
+      "existingEntryId": null,
+      "sourceEvidence": [],
+      "reviewStatus": "project-editorial-reviewed",
+      "orderingBand": 2
+    },
+    {
+      "order": 121,
+      "phraseId": "ent_pick-up",
+      "text": "pick up",
+      "standardSpelling": "pick up",
+      "normalizedText": "pick up",
+      "recommendedCEFR": "A2",
+      "cefrBasis": "project-editorial",
+      "type": "phrasal-verb",
+      "domains": [
+        "daily",
+        "travel"
+      ],
+      "primaryTeachingUseZh": "拿起；接人",
+      "selectionReasonZh": "项目编辑判断：动词与小品词共同形成「拿起；接人」这一用法；拆开记忆易漏掉整体意义，可用于日常交流、旅行。",
+      "multipleBasicSenses": true,
+      "reusesExistingEntry": false,
+      "existingEntryId": null,
+      "sourceEvidence": [
+        {
+          "source": "tatoeba",
+          "sourceVersion": "2026-09-26",
+          "recordId": "2891805",
+          "scope": "unreviewed-surface-occurrence-only"
+        }
+      ],
+      "reviewStatus": "project-editorial-reviewed",
+      "orderingBand": 2
+    },
+    {
+      "order": 122,
+      "phraseId": "ent_go-for-a-run",
+      "text": "go for a run",
+      "standardSpelling": "go for a run",
+      "normalizedText": "go for a run",
+      "recommendedCEFR": "A2",
+      "cefrBasis": "project-editorial",
+      "type": "collocation",
+      "domains": [
+        "daily"
+      ],
+      "primaryTeachingUseZh": "去跑步",
+      "selectionReasonZh": "项目编辑判断：习惯搭配可直接表达「去跑步」；在日常交流中比逐词临时拼装更实用。",
+      "multipleBasicSenses": false,
+      "reusesExistingEntry": false,
+      "existingEntryId": null,
+      "sourceEvidence": [],
+      "reviewStatus": "project-editorial-reviewed",
+      "orderingBand": 2
+    },
+    {
+      "order": 123,
+      "phraseId": "ent_too-much",
+      "text": "too much",
+      "standardSpelling": "too much",
+      "normalizedText": "too much",
+      "recommendedCEFR": "A2",
+      "cefrBasis": "project-editorial",
+      "type": "grammar",
+      "domains": [
+        "daily"
+      ],
+      "primaryTeachingUseZh": "过多的不可数事物",
+      "selectionReasonZh": "项目编辑判断：基础结构整体用于表达「过多的不可数事物」；连同搭配方式学习，便于日常交流。",
+      "multipleBasicSenses": false,
+      "reusesExistingEntry": false,
+      "existingEntryId": null,
+      "sourceEvidence": [
+        {
+          "source": "tatoeba",
+          "sourceVersion": "2026-09-26",
+          "recordId": "953366",
+          "scope": "unreviewed-surface-occurrence-only"
+        }
+      ],
+      "reviewStatus": "project-editorial-reviewed",
+      "orderingBand": 2
+    },
+    {
+      "order": 124,
+      "phraseId": "ent_from-now-on",
+      "text": "from now on",
+      "standardSpelling": "from now on",
+      "normalizedText": "from now on",
+      "recommendedCEFR": "A2",
+      "cefrBasis": "project-editorial",
+      "type": "adverbial",
+      "domains": [
+        "daily"
+      ],
+      "primaryTeachingUseZh": "从现在起",
+      "selectionReasonZh": "项目编辑判断：固定状语整体表示「从现在起」，可直接帮助理解或描述日常交流。",
+      "multipleBasicSenses": false,
+      "reusesExistingEntry": false,
+      "existingEntryId": null,
+      "sourceEvidence": [],
+      "reviewStatus": "project-editorial-reviewed",
+      "orderingBand": 2
+    },
+    {
+      "order": 125,
+      "phraseId": "ent_city-centre",
+      "text": "city centre",
+      "standardSpelling": "city centre",
+      "normalizedText": "city centre",
+      "recommendedCEFR": "A2",
+      "cefrBasis": "project-editorial",
+      "type": "compound-noun",
+      "domains": [
+        "travel"
+      ],
+      "primaryTeachingUseZh": "市中心",
+      "selectionReasonZh": "项目编辑判断：整体命名「市中心」，是旅行中可直接识别的词汇单位。",
+      "multipleBasicSenses": false,
+      "reusesExistingEntry": false,
+      "existingEntryId": null,
+      "sourceEvidence": [],
+      "reviewStatus": "project-editorial-reviewed",
+      "orderingBand": 2
+    },
+    {
+      "order": 126,
+      "phraseId": "ent_far-from",
+      "text": "far from",
+      "standardSpelling": "far from",
+      "normalizedText": "far from",
+      "recommendedCEFR": "A2",
+      "cefrBasis": "project-editorial",
+      "type": "preposition",
+      "domains": [
+        "daily",
+        "travel"
+      ],
+      "primaryTeachingUseZh": "远离；离……很远",
+      "selectionReasonZh": "项目编辑判断：整组表达「远离；离……很远」的关系；作为固定关系词学习更易迁移到日常交流、旅行。",
+      "multipleBasicSenses": false,
+      "reusesExistingEntry": false,
+      "existingEntryId": null,
+      "sourceEvidence": [
+        {
+          "source": "tatoeba",
+          "sourceVersion": "2026-09-26",
+          "recordId": "287309",
+          "scope": "unreviewed-surface-occurrence-only"
+        }
+      ],
+      "reviewStatus": "project-editorial-reviewed",
+      "orderingBand": 3
+    },
+    {
+      "order": 127,
+      "phraseId": "ent_in-the-middle-of",
+      "text": "in the middle of",
+      "standardSpelling": "in the middle of",
+      "normalizedText": "in the middle of",
+      "recommendedCEFR": "A2",
+      "cefrBasis": "project-editorial",
+      "type": "preposition",
+      "domains": [
+        "daily",
+        "travel"
+      ],
+      "primaryTeachingUseZh": "在……中间",
+      "selectionReasonZh": "项目编辑判断：整组表达「在……中间」的关系；作为固定关系词学习更易迁移到日常交流、旅行。",
+      "multipleBasicSenses": false,
+      "reusesExistingEntry": false,
+      "existingEntryId": null,
+      "sourceEvidence": [
+        {
+          "source": "tatoeba",
+          "sourceVersion": "2026-09-26",
+          "recordId": "2541869",
+          "scope": "unreviewed-surface-occurrence-only"
+        }
+      ],
+      "reviewStatus": "project-editorial-reviewed",
+      "orderingBand": 3
+    },
+    {
+      "order": 128,
+      "phraseId": "ent_put-down",
+      "text": "put down",
+      "standardSpelling": "put down",
+      "normalizedText": "put down",
+      "recommendedCEFR": "A2",
+      "cefrBasis": "project-editorial",
+      "type": "phrasal-verb",
+      "domains": [
+        "daily"
+      ],
+      "primaryTeachingUseZh": "放下",
+      "selectionReasonZh": "项目编辑判断：动词与小品词共同形成「放下」这一用法；拆开记忆易漏掉整体意义，可用于日常交流。",
+      "multipleBasicSenses": true,
+      "reusesExistingEntry": false,
+      "existingEntryId": null,
+      "sourceEvidence": [],
+      "reviewStatus": "project-editorial-reviewed",
+      "orderingBand": 3
+    },
+    {
+      "order": 129,
+      "phraseId": "ent_give-back",
+      "text": "give back",
+      "standardSpelling": "give back",
+      "normalizedText": "give back",
+      "recommendedCEFR": "A2",
+      "cefrBasis": "project-editorial",
+      "type": "phrasal-verb",
+      "domains": [
+        "daily"
+      ],
+      "primaryTeachingUseZh": "归还",
+      "selectionReasonZh": "项目编辑判断：动词与小品词共同形成「归还」这一用法；拆开记忆易漏掉整体意义，可用于日常交流。",
+      "multipleBasicSenses": false,
+      "reusesExistingEntry": false,
+      "existingEntryId": null,
+      "sourceEvidence": [],
+      "reviewStatus": "project-editorial-reviewed",
+      "orderingBand": 3
+    },
+    {
+      "order": 130,
+      "phraseId": "ent_do-the-dishes",
+      "text": "do the dishes",
+      "standardSpelling": "do the dishes",
+      "normalizedText": "do the dishes",
+      "recommendedCEFR": "A2",
+      "cefrBasis": "project-editorial",
+      "type": "collocation",
+      "domains": [
+        "daily"
+      ],
+      "primaryTeachingUseZh": "洗餐具",
+      "selectionReasonZh": "项目编辑判断：习惯搭配可直接表达「洗餐具」；在日常交流中比逐词临时拼装更实用。",
+      "multipleBasicSenses": false,
+      "reusesExistingEntry": false,
+      "existingEntryId": null,
+      "sourceEvidence": [
+        {
+          "source": "tatoeba",
+          "sourceVersion": "2026-09-26",
+          "recordId": "244971",
+          "scope": "unreviewed-surface-occurrence-only"
+        }
+      ],
+      "reviewStatus": "project-editorial-reviewed",
+      "orderingBand": 3
+    },
+    {
+      "order": 131,
+      "phraseId": "ent_too-many",
+      "text": "too many",
+      "standardSpelling": "too many",
+      "normalizedText": "too many",
+      "recommendedCEFR": "A2",
+      "cefrBasis": "project-editorial",
+      "type": "grammar",
+      "domains": [
+        "daily"
+      ],
+      "primaryTeachingUseZh": "过多的可数事物",
+      "selectionReasonZh": "项目编辑判断：基础结构整体用于表达「过多的可数事物」；连同搭配方式学习，便于日常交流。",
+      "multipleBasicSenses": false,
+      "reusesExistingEntry": false,
+      "existingEntryId": null,
+      "sourceEvidence": [],
+      "reviewStatus": "project-editorial-reviewed",
+      "orderingBand": 3
+    },
+    {
+      "order": 132,
+      "phraseId": "ent_from-time-to-time",
+      "text": "from time to time",
+      "standardSpelling": "from time to time",
+      "normalizedText": "from time to time",
+      "recommendedCEFR": "A2",
+      "cefrBasis": "project-editorial",
+      "type": "adverbial",
+      "domains": [
+        "daily"
+      ],
+      "primaryTeachingUseZh": "偶尔",
+      "selectionReasonZh": "项目编辑判断：固定状语整体表示「偶尔」，可直接帮助理解或描述日常交流。",
+      "multipleBasicSenses": false,
+      "reusesExistingEntry": false,
+      "existingEntryId": null,
+      "sourceEvidence": [],
+      "reviewStatus": "project-editorial-reviewed",
+      "orderingBand": 3
+    },
+    {
+      "order": 133,
+      "phraseId": "ent_traffic-light",
+      "text": "traffic light",
+      "standardSpelling": "traffic light",
+      "normalizedText": "traffic light",
+      "recommendedCEFR": "A2",
+      "cefrBasis": "project-editorial",
+      "type": "compound-noun",
+      "domains": [
+        "daily",
+        "travel"
+      ],
+      "primaryTeachingUseZh": "交通信号灯",
+      "selectionReasonZh": "项目编辑判断：整体命名「交通信号灯」，是日常交流、旅行中可直接识别的词汇单位。",
+      "multipleBasicSenses": false,
+      "reusesExistingEntry": false,
+      "existingEntryId": null,
+      "sourceEvidence": [],
+      "reviewStatus": "project-editorial-reviewed",
+      "orderingBand": 3
+    },
+    {
+      "order": 134,
+      "phraseId": "ent_at-the-end-of",
+      "text": "at the end of",
+      "standardSpelling": "at the end of",
+      "normalizedText": "at the end of",
+      "recommendedCEFR": "A2",
+      "cefrBasis": "project-editorial",
+      "type": "preposition",
+      "domains": [
+        "daily",
+        "travel"
+      ],
+      "primaryTeachingUseZh": "在……末端",
+      "selectionReasonZh": "项目编辑判断：整组表达「在……末端」的关系；作为固定关系词学习更易迁移到日常交流、旅行。",
+      "multipleBasicSenses": false,
+      "reusesExistingEntry": false,
+      "existingEntryId": null,
+      "sourceEvidence": [],
+      "reviewStatus": "project-editorial-reviewed",
+      "orderingBand": 3
+    },
+    {
+      "order": 135,
+      "phraseId": "ent_at-the-beginning-of",
+      "text": "at the beginning of",
+      "standardSpelling": "at the beginning of",
+      "normalizedText": "at the beginning of",
+      "recommendedCEFR": "A2",
+      "cefrBasis": "project-editorial",
+      "type": "preposition",
+      "domains": [
+        "daily"
+      ],
+      "primaryTeachingUseZh": "在……开始时",
+      "selectionReasonZh": "项目编辑判断：整组表达「在……开始时」的关系；作为固定关系词学习更易迁移到日常交流。",
+      "multipleBasicSenses": false,
+      "reusesExistingEntry": false,
+      "existingEntryId": null,
+      "sourceEvidence": [],
+      "reviewStatus": "project-editorial-reviewed",
+      "orderingBand": 3
+    },
+    {
+      "order": 136,
+      "phraseId": "ent_come-out",
+      "text": "come out",
+      "standardSpelling": "come out",
+      "normalizedText": "come out",
+      "recommendedCEFR": "A2",
+      "cefrBasis": "project-editorial",
+      "type": "phrasal-verb",
+      "domains": [
+        "daily"
+      ],
+      "primaryTeachingUseZh": "出来",
+      "selectionReasonZh": "项目编辑判断：动词与小品词共同形成「出来」这一用法；拆开记忆易漏掉整体意义，可用于日常交流。",
+      "multipleBasicSenses": true,
+      "reusesExistingEntry": false,
+      "existingEntryId": null,
+      "sourceEvidence": [
+        {
+          "source": "tatoeba",
+          "sourceVersion": "2026-09-26",
+          "recordId": "72709",
+          "scope": "unreviewed-surface-occurrence-only"
+        }
+      ],
+      "reviewStatus": "project-editorial-reviewed",
+      "orderingBand": 3
+    },
+    {
+      "order": 137,
+      "phraseId": "ent_get-in",
+      "text": "get in",
+      "standardSpelling": "get in",
+      "normalizedText": "get in",
+      "recommendedCEFR": "A2",
+      "cefrBasis": "project-editorial",
+      "type": "phrasal-verb",
+      "domains": [
+        "daily",
+        "travel"
+      ],
+      "primaryTeachingUseZh": "进入车辆",
+      "selectionReasonZh": "项目编辑判断：动词与小品词共同形成「进入车辆」这一用法；拆开记忆易漏掉整体意义，可用于日常交流、旅行。",
+      "multipleBasicSenses": true,
+      "reusesExistingEntry": false,
+      "existingEntryId": null,
+      "sourceEvidence": [
+        {
+          "source": "tatoeba",
+          "sourceVersion": "2026-09-26",
+          "recordId": "1839425",
+          "scope": "unreviewed-surface-occurrence-only"
+        }
+      ],
+      "reviewStatus": "project-editorial-reviewed",
+      "orderingBand": 3
+    },
+    {
+      "order": 138,
+      "phraseId": "ent_do-the-washing",
+      "text": "do the washing",
+      "standardSpelling": "do the washing",
+      "normalizedText": "do the washing",
+      "recommendedCEFR": "A2",
+      "cefrBasis": "project-editorial",
+      "type": "collocation",
+      "domains": [
+        "daily"
+      ],
+      "primaryTeachingUseZh": "洗衣服",
+      "selectionReasonZh": "项目编辑判断：习惯搭配可直接表达「洗衣服」；在日常交流中比逐词临时拼装更实用。",
+      "multipleBasicSenses": false,
+      "reusesExistingEntry": false,
+      "existingEntryId": null,
+      "sourceEvidence": [],
+      "reviewStatus": "project-editorial-reviewed",
+      "orderingBand": 3
+    },
+    {
+      "order": 139,
+      "phraseId": "ent_at-least",
+      "text": "at least",
+      "standardSpelling": "at least",
+      "normalizedText": "at least",
+      "recommendedCEFR": "A2",
+      "cefrBasis": "project-editorial",
+      "type": "adverbial",
+      "domains": [
+        "daily",
+        "business"
+      ],
+      "primaryTeachingUseZh": "至少",
+      "selectionReasonZh": "项目编辑判断：固定状语整体表示「至少」，可直接帮助理解或描述日常交流、基础工作沟通。",
+      "multipleBasicSenses": false,
+      "reusesExistingEntry": false,
+      "existingEntryId": null,
+      "sourceEvidence": [
+        {
+          "source": "tatoeba",
+          "sourceVersion": "2026-09-26",
+          "recordId": "252278",
+          "scope": "unreviewed-surface-occurrence-only"
+        }
+      ],
+      "reviewStatus": "project-editorial-reviewed",
+      "orderingBand": 3
+    },
+    {
+      "order": 140,
+      "phraseId": "ent_at-most",
+      "text": "at most",
+      "standardSpelling": "at most",
+      "normalizedText": "at most",
+      "recommendedCEFR": "A2",
+      "cefrBasis": "project-editorial",
+      "type": "adverbial",
+      "domains": [
+        "daily",
+        "business"
+      ],
+      "primaryTeachingUseZh": "至多",
+      "selectionReasonZh": "项目编辑判断：固定状语整体表示「至多」，可直接帮助理解或描述日常交流、基础工作沟通。",
+      "multipleBasicSenses": false,
+      "reusesExistingEntry": false,
+      "existingEntryId": null,
+      "sourceEvidence": [],
+      "reviewStatus": "project-editorial-reviewed",
+      "orderingBand": 3
+    },
+    {
+      "order": 141,
+      "phraseId": "ent_car-park",
+      "text": "car park",
+      "standardSpelling": "car park",
+      "normalizedText": "car park",
+      "recommendedCEFR": "A2",
+      "cefrBasis": "project-editorial",
+      "type": "compound-noun",
+      "domains": [
+        "daily",
+        "travel"
+      ],
+      "primaryTeachingUseZh": "停车场",
+      "selectionReasonZh": "项目编辑判断：整体命名「停车场」，是日常交流、旅行中可直接识别的词汇单位。",
+      "multipleBasicSenses": false,
+      "reusesExistingEntry": false,
+      "existingEntryId": null,
+      "sourceEvidence": [],
+      "reviewStatus": "project-editorial-reviewed",
+      "orderingBand": 3
+    },
+    {
+      "order": 142,
+      "phraseId": "ent_on-top-of",
+      "text": "on top of",
+      "standardSpelling": "on top of",
+      "normalizedText": "on top of",
+      "recommendedCEFR": "A2",
+      "cefrBasis": "project-editorial",
+      "type": "preposition",
+      "domains": [
+        "daily"
+      ],
+      "primaryTeachingUseZh": "在……上面",
+      "selectionReasonZh": "项目编辑判断：整组表达「在……上面」的关系；作为固定关系词学习更易迁移到日常交流。",
+      "multipleBasicSenses": false,
+      "reusesExistingEntry": false,
+      "existingEntryId": null,
+      "sourceEvidence": [
+        {
+          "source": "tatoeba",
+          "sourceVersion": "2026-09-26",
+          "recordId": "7843036",
+          "scope": "unreviewed-surface-occurrence-only"
+        }
+      ],
+      "reviewStatus": "project-editorial-reviewed",
+      "orderingBand": 3
+    },
+    {
+      "order": 143,
+      "phraseId": "ent_according-to",
+      "text": "according to",
+      "standardSpelling": "according to",
+      "normalizedText": "according to",
+      "recommendedCEFR": "A2",
+      "cefrBasis": "project-editorial",
+      "type": "preposition",
+      "domains": [
+        "daily",
+        "business"
+      ],
+      "primaryTeachingUseZh": "根据",
+      "selectionReasonZh": "项目编辑判断：整组表达「根据」的关系；作为固定关系词学习更易迁移到日常交流、基础工作沟通。",
+      "multipleBasicSenses": false,
+      "reusesExistingEntry": false,
+      "existingEntryId": null,
+      "sourceEvidence": [
+        {
+          "source": "tatoeba",
+          "sourceVersion": "2026-09-26",
+          "recordId": "4555693",
+          "scope": "unreviewed-surface-occurrence-only"
+        }
+      ],
+      "reviewStatus": "project-editorial-reviewed",
+      "orderingBand": 3
+    },
+    {
+      "order": 144,
+      "phraseId": "ent_get-out",
+      "text": "get out",
+      "standardSpelling": "get out",
+      "normalizedText": "get out",
+      "recommendedCEFR": "A2",
+      "cefrBasis": "project-editorial",
+      "type": "phrasal-verb",
+      "domains": [
+        "daily",
+        "travel"
+      ],
+      "primaryTeachingUseZh": "离开车辆",
+      "selectionReasonZh": "项目编辑判断：动词与小品词共同形成「离开车辆」这一用法；拆开记忆易漏掉整体意义，可用于日常交流、旅行。",
+      "multipleBasicSenses": true,
+      "reusesExistingEntry": false,
+      "existingEntryId": null,
+      "sourceEvidence": [
+        {
+          "source": "tatoeba",
+          "sourceVersion": "2026-09-26",
+          "recordId": "33985",
+          "scope": "unreviewed-surface-occurrence-only"
+        }
+      ],
+      "reviewStatus": "project-editorial-reviewed",
+      "orderingBand": 3
+    },
+    {
+      "order": 145,
+      "phraseId": "ent_get-on",
+      "text": "get on",
+      "standardSpelling": "get on",
+      "normalizedText": "get on",
+      "recommendedCEFR": "A2",
+      "cefrBasis": "project-editorial",
+      "type": "phrasal-verb",
+      "domains": [
+        "daily",
+        "travel"
+      ],
+      "primaryTeachingUseZh": "上车",
+      "selectionReasonZh": "项目编辑判断：动词与小品词共同形成「上车」这一用法；拆开记忆易漏掉整体意义，可用于日常交流、旅行。",
+      "multipleBasicSenses": true,
+      "reusesExistingEntry": false,
+      "existingEntryId": null,
+      "sourceEvidence": [
+        {
+          "source": "tatoeba",
+          "sourceVersion": "2026-09-26",
+          "recordId": "1256569",
+          "scope": "unreviewed-surface-occurrence-only"
+        }
+      ],
+      "reviewStatus": "project-editorial-reviewed",
+      "orderingBand": 3
+    },
+    {
+      "order": 146,
+      "phraseId": "ent_make-the-bed",
+      "text": "make the bed",
+      "standardSpelling": "make the bed",
+      "normalizedText": "make the bed",
+      "recommendedCEFR": "A2",
+      "cefrBasis": "project-editorial",
+      "type": "collocation",
+      "domains": [
+        "daily"
+      ],
+      "primaryTeachingUseZh": "整理床铺",
+      "selectionReasonZh": "项目编辑判断：习惯搭配可直接表达「整理床铺」；在日常交流中比逐词临时拼装更实用。",
+      "multipleBasicSenses": false,
+      "reusesExistingEntry": false,
+      "existingEntryId": null,
+      "sourceEvidence": [],
+      "reviewStatus": "project-editorial-reviewed",
+      "orderingBand": 3
+    },
+    {
+      "order": 147,
+      "phraseId": "ent_for-example",
+      "text": "for example",
+      "standardSpelling": "for example",
+      "normalizedText": "for example",
+      "recommendedCEFR": "A2",
+      "cefrBasis": "project-editorial",
+      "type": "adverbial",
+      "domains": [
+        "daily",
+        "business"
+      ],
+      "primaryTeachingUseZh": "例如",
+      "selectionReasonZh": "项目编辑判断：固定状语整体表示「例如」，可直接帮助理解或描述日常交流、基础工作沟通。",
+      "multipleBasicSenses": false,
+      "reusesExistingEntry": false,
+      "existingEntryId": null,
+      "sourceEvidence": [],
+      "reviewStatus": "project-editorial-reviewed",
+      "orderingBand": 3
+    },
+    {
+      "order": 148,
+      "phraseId": "ent_as-usual",
+      "text": "as usual",
+      "standardSpelling": "as usual",
+      "normalizedText": "as usual",
+      "recommendedCEFR": "A2",
+      "cefrBasis": "project-editorial",
+      "type": "adverbial",
+      "domains": [
+        "daily"
+      ],
+      "primaryTeachingUseZh": "像往常一样",
+      "selectionReasonZh": "项目编辑判断：固定状语整体表示「像往常一样」，可直接帮助理解或描述日常交流。",
+      "multipleBasicSenses": false,
+      "reusesExistingEntry": false,
+      "existingEntryId": null,
+      "sourceEvidence": [
+        {
+          "source": "tatoeba",
+          "sourceVersion": "2026-09-26",
+          "recordId": "4769360",
+          "scope": "unreviewed-surface-occurrence-only"
+        }
+      ],
+      "reviewStatus": "project-editorial-reviewed",
+      "orderingBand": 3
+    },
+    {
+      "order": 149,
+      "phraseId": "ent_boarding-pass",
+      "text": "boarding pass",
+      "standardSpelling": "boarding pass",
+      "normalizedText": "boarding pass",
+      "recommendedCEFR": "A2",
+      "cefrBasis": "project-editorial",
+      "type": "compound-noun",
+      "domains": [
+        "travel"
+      ],
+      "primaryTeachingUseZh": "登机牌",
+      "selectionReasonZh": "项目编辑判断：整体命名「登机牌」，是旅行中可直接识别的词汇单位。",
+      "multipleBasicSenses": false,
+      "reusesExistingEntry": false,
+      "existingEntryId": null,
+      "sourceEvidence": [],
+      "reviewStatus": "project-editorial-reviewed",
+      "orderingBand": 3
+    },
+    {
+      "order": 150,
+      "phraseId": "ent_up-to",
+      "text": "up to",
+      "standardSpelling": "up to",
+      "normalizedText": "up to",
+      "recommendedCEFR": "A2",
+      "cefrBasis": "project-editorial",
+      "type": "preposition",
+      "domains": [
+        "daily",
+        "business"
+      ],
+      "primaryTeachingUseZh": "多达；由……决定",
+      "selectionReasonZh": "项目编辑判断：整组表达「多达；由……决定」的关系；作为固定关系词学习更易迁移到日常交流、基础工作沟通。",
+      "multipleBasicSenses": true,
+      "reusesExistingEntry": false,
+      "existingEntryId": null,
+      "sourceEvidence": [
+        {
+          "source": "tatoeba",
+          "sourceVersion": "2026-09-26",
+          "recordId": "237713",
+          "scope": "unreviewed-surface-occurrence-only"
+        }
+      ],
+      "reviewStatus": "project-editorial-reviewed",
+      "orderingBand": 3
+    },
+    {
+      "order": 151,
+      "phraseId": "ent_in-addition-to",
+      "text": "in addition to",
+      "standardSpelling": "in addition to",
+      "normalizedText": "in addition to",
+      "recommendedCEFR": "A2",
+      "cefrBasis": "project-editorial",
+      "type": "preposition",
+      "domains": [
+        "business"
+      ],
+      "primaryTeachingUseZh": "除……之外还",
+      "selectionReasonZh": "项目编辑判断：整组表达「除……之外还」的关系；作为固定关系词学习更易迁移到基础工作沟通。",
+      "multipleBasicSenses": false,
+      "reusesExistingEntry": false,
+      "existingEntryId": null,
+      "sourceEvidence": [
+        {
+          "source": "tatoeba",
+          "sourceVersion": "2026-09-26",
+          "recordId": "26336",
+          "scope": "unreviewed-surface-occurrence-only"
+        }
+      ],
+      "reviewStatus": "project-editorial-reviewed",
+      "orderingBand": 3
+    },
+    {
+      "order": 152,
+      "phraseId": "ent_get-off",
+      "text": "get off",
+      "standardSpelling": "get off",
+      "normalizedText": "get off",
+      "recommendedCEFR": "A2",
+      "cefrBasis": "project-editorial",
+      "type": "phrasal-verb",
+      "domains": [
+        "daily",
+        "travel"
+      ],
+      "primaryTeachingUseZh": "下车",
+      "selectionReasonZh": "项目编辑判断：动词与小品词共同形成「下车」这一用法；拆开记忆易漏掉整体意义，可用于日常交流、旅行。",
+      "multipleBasicSenses": true,
+      "reusesExistingEntry": false,
+      "existingEntryId": null,
+      "sourceEvidence": [
+        {
+          "source": "tatoeba",
+          "sourceVersion": "2026-09-26",
+          "recordId": "1934830",
+          "scope": "unreviewed-surface-occurrence-only"
+        }
+      ],
+      "reviewStatus": "project-editorial-reviewed",
+      "orderingBand": 3
+    },
+    {
+      "order": 153,
+      "phraseId": "ent_come-over",
+      "text": "come over",
+      "standardSpelling": "come over",
+      "normalizedText": "come over",
+      "recommendedCEFR": "A2",
+      "cefrBasis": "project-editorial",
+      "type": "phrasal-verb",
+      "domains": [
+        "daily"
+      ],
+      "primaryTeachingUseZh": "过来拜访",
+      "selectionReasonZh": "项目编辑判断：动词与小品词共同形成「过来拜访」这一用法；拆开记忆易漏掉整体意义，可用于日常交流。",
+      "multipleBasicSenses": false,
+      "reusesExistingEntry": false,
+      "existingEntryId": null,
+      "sourceEvidence": [
+        {
+          "source": "tatoeba",
+          "sourceVersion": "2026-09-26",
+          "recordId": "2173923",
+          "scope": "unreviewed-surface-occurrence-only"
+        }
+      ],
+      "reviewStatus": "project-editorial-reviewed",
+      "orderingBand": 3
+    },
+    {
+      "order": 154,
+      "phraseId": "ent_make-a-phone-call",
+      "text": "make a phone call",
+      "standardSpelling": "make a phone call",
+      "normalizedText": "make a phone call",
+      "recommendedCEFR": "A2",
+      "cefrBasis": "project-editorial",
+      "type": "collocation",
+      "domains": [
+        "daily",
+        "business"
+      ],
+      "primaryTeachingUseZh": "打电话",
+      "selectionReasonZh": "项目编辑判断：习惯搭配可直接表达「打电话」；在日常交流、基础工作沟通中比逐词临时拼装更实用。",
+      "multipleBasicSenses": false,
+      "reusesExistingEntry": false,
+      "existingEntryId": null,
+      "sourceEvidence": [],
+      "reviewStatus": "project-editorial-reviewed",
+      "orderingBand": 3
+    },
+    {
+      "order": 155,
+      "phraseId": "ent_by-the-way",
+      "text": "by the way",
+      "standardSpelling": "by the way",
+      "normalizedText": "by the way",
+      "recommendedCEFR": "A2",
+      "cefrBasis": "project-editorial",
+      "type": "adverbial",
+      "domains": [
+        "daily",
+        "business"
+      ],
+      "primaryTeachingUseZh": "顺便说一下",
+      "selectionReasonZh": "项目编辑判断：作为转换话题的固定话语标记，可在短对话中直接识别；不属于完整句子。",
+      "multipleBasicSenses": false,
+      "reusesExistingEntry": false,
+      "existingEntryId": null,
+      "sourceEvidence": [],
+      "reviewStatus": "project-editorial-reviewed",
+      "orderingBand": 3
+    },
+    {
+      "order": 156,
+      "phraseId": "ent_in-fact",
+      "text": "in fact",
+      "standardSpelling": "in fact",
+      "normalizedText": "in fact",
+      "recommendedCEFR": "A2",
+      "cefrBasis": "project-editorial",
+      "type": "adverbial",
+      "domains": [
+        "daily",
+        "business"
+      ],
+      "primaryTeachingUseZh": "事实上",
+      "selectionReasonZh": "项目编辑判断：固定状语整体表示「事实上」，可直接帮助理解或描述日常交流、基础工作沟通。",
+      "multipleBasicSenses": false,
+      "reusesExistingEntry": false,
+      "existingEntryId": null,
+      "sourceEvidence": [
+        {
+          "source": "tatoeba",
+          "sourceVersion": "2026-09-26",
+          "recordId": "500237",
+          "scope": "unreviewed-surface-occurrence-only"
+        }
+      ],
+      "reviewStatus": "project-editorial-reviewed",
+      "orderingBand": 3
+    },
+    {
+      "order": 157,
+      "phraseId": "ent_seat-belt",
+      "text": "seat belt",
+      "standardSpelling": "seat belt",
+      "normalizedText": "seat belt",
+      "recommendedCEFR": "A2",
+      "cefrBasis": "project-editorial",
+      "type": "compound-noun",
+      "domains": [
+        "travel"
+      ],
+      "primaryTeachingUseZh": "安全带",
+      "selectionReasonZh": "项目编辑判断：整体命名「安全带」，是旅行中可直接识别的词汇单位。",
+      "multipleBasicSenses": false,
+      "reusesExistingEntry": false,
+      "existingEntryId": null,
+      "sourceEvidence": [
+        {
+          "source": "tatoeba",
+          "sourceVersion": "2026-09-26",
+          "recordId": "53900",
+          "scope": "unreviewed-surface-occurrence-only"
+        }
+      ],
+      "reviewStatus": "project-editorial-reviewed",
+      "orderingBand": 3
+    },
+    {
+      "order": 158,
+      "phraseId": "ent_in-case-of",
+      "text": "in case of",
+      "standardSpelling": "in case of",
+      "normalizedText": "in case of",
+      "recommendedCEFR": "A2",
+      "cefrBasis": "project-editorial",
+      "type": "preposition",
+      "domains": [
+        "travel",
+        "business"
+      ],
+      "primaryTeachingUseZh": "如果发生……",
+      "selectionReasonZh": "项目编辑复核：固定介词词组，后接名词指如果发生某种情况；A2 仍为项目编辑建议等级。",
+      "multipleBasicSenses": false,
+      "reusesExistingEntry": false,
+      "existingEntryId": null,
+      "sourceEvidence": [
+        {
+          "source": "tatoeba",
+          "sourceVersion": "2026-09-26",
+          "recordId": "18801",
+          "scope": "unreviewed-surface-occurrence-only"
+        }
+      ],
+      "reviewStatus": "project-editorial-reviewed",
+      "orderingBand": 3
+    },
+    {
+      "order": 159,
+      "phraseId": "ent_in-need-of",
+      "text": "in need of",
+      "standardSpelling": "in need of",
+      "normalizedText": "in need of",
+      "recommendedCEFR": "A2",
+      "cefrBasis": "project-editorial",
+      "type": "preposition",
+      "domains": [
+        "daily"
+      ],
+      "primaryTeachingUseZh": "需要……",
+      "selectionReasonZh": "项目编辑判断：整组表达「需要……」的关系；作为固定关系词学习更易迁移到日常交流。",
+      "multipleBasicSenses": false,
+      "reusesExistingEntry": false,
+      "existingEntryId": null,
+      "sourceEvidence": [
+        {
+          "source": "tatoeba",
+          "sourceVersion": "2026-09-26",
+          "recordId": "248896",
+          "scope": "unreviewed-surface-occurrence-only"
+        }
+      ],
+      "reviewStatus": "project-editorial-reviewed",
+      "orderingBand": 3
+    },
+    {
+      "order": 160,
+      "phraseId": "ent_go-away",
+      "text": "go away",
+      "standardSpelling": "go away",
+      "normalizedText": "go away",
+      "recommendedCEFR": "A2",
+      "cefrBasis": "project-editorial",
+      "type": "phrasal-verb",
+      "domains": [
+        "daily"
+      ],
+      "primaryTeachingUseZh": "离开",
+      "selectionReasonZh": "项目编辑判断：动词与小品词共同形成「离开」这一用法；拆开记忆易漏掉整体意义，可用于日常交流。",
+      "multipleBasicSenses": false,
+      "reusesExistingEntry": false,
+      "existingEntryId": null,
+      "sourceEvidence": [
+        {
+          "source": "tatoeba",
+          "sourceVersion": "2026-09-26",
+          "recordId": "323447",
+          "scope": "unreviewed-surface-occurrence-only"
+        }
+      ],
+      "reviewStatus": "project-editorial-reviewed",
+      "orderingBand": 3
+    },
+    {
+      "order": 161,
+      "phraseId": "ent_go-on",
+      "text": "go on",
+      "standardSpelling": "go on",
+      "normalizedText": "go on",
+      "recommendedCEFR": "A2",
+      "cefrBasis": "project-editorial",
+      "type": "phrasal-verb",
+      "domains": [
+        "daily"
+      ],
+      "primaryTeachingUseZh": "继续；发生",
+      "selectionReasonZh": "项目编辑判断：动词与小品词共同形成「继续；发生」这一用法；拆开记忆易漏掉整体意义，可用于日常交流。",
+      "multipleBasicSenses": true,
+      "reusesExistingEntry": false,
+      "existingEntryId": null,
+      "sourceEvidence": [
+        {
+          "source": "tatoeba",
+          "sourceVersion": "2026-09-26",
+          "recordId": "301261",
+          "scope": "unreviewed-surface-occurrence-only"
+        }
+      ],
+      "reviewStatus": "project-editorial-reviewed",
+      "orderingBand": 3
+    },
+    {
+      "order": 162,
+      "phraseId": "ent_leave-a-message",
+      "text": "leave a message",
+      "standardSpelling": "leave a message",
+      "normalizedText": "leave a message",
+      "recommendedCEFR": "A2",
+      "cefrBasis": "project-editorial",
+      "type": "collocation",
+      "domains": [
+        "daily",
+        "business"
+      ],
+      "primaryTeachingUseZh": "留言",
+      "selectionReasonZh": "项目编辑判断：习惯搭配可直接表达「留言」；在日常交流、基础工作沟通中比逐词临时拼装更实用。",
+      "multipleBasicSenses": false,
+      "reusesExistingEntry": false,
+      "existingEntryId": null,
+      "sourceEvidence": [],
+      "reviewStatus": "project-editorial-reviewed",
+      "orderingBand": 3
+    },
+    {
+      "order": 163,
+      "phraseId": "ent_by-hand",
+      "text": "by hand",
+      "standardSpelling": "by hand",
+      "normalizedText": "by hand",
+      "recommendedCEFR": "A2",
+      "cefrBasis": "project-editorial",
+      "type": "adverbial",
+      "domains": [
+        "daily"
+      ],
+      "primaryTeachingUseZh": "用手工",
+      "selectionReasonZh": "项目编辑判断：固定状语整体表示「用手工」，可直接帮助理解或描述日常交流。",
+      "multipleBasicSenses": false,
+      "reusesExistingEntry": false,
+      "existingEntryId": null,
+      "sourceEvidence": [
+        {
+          "source": "tatoeba",
+          "sourceVersion": "2026-09-26",
+          "recordId": "10140640",
+          "scope": "unreviewed-surface-occurrence-only"
+        }
+      ],
+      "reviewStatus": "project-editorial-reviewed",
+      "orderingBand": 3
+    },
+    {
+      "order": 164,
+      "phraseId": "ent_by-mistake",
+      "text": "by mistake",
+      "standardSpelling": "by mistake",
+      "normalizedText": "by mistake",
+      "recommendedCEFR": "A2",
+      "cefrBasis": "project-editorial",
+      "type": "adverbial",
+      "domains": [
+        "daily"
+      ],
+      "primaryTeachingUseZh": "无意中；误做",
+      "selectionReasonZh": "项目编辑判断：固定状语整体表示「无意中；误做」，可直接帮助理解或描述日常交流。",
+      "multipleBasicSenses": false,
+      "reusesExistingEntry": false,
+      "existingEntryId": null,
+      "sourceEvidence": [],
+      "reviewStatus": "project-editorial-reviewed",
+      "orderingBand": 3
+    },
+    {
+      "order": 165,
+      "phraseId": "ent_customer-service",
+      "text": "customer service",
+      "standardSpelling": "customer service",
+      "normalizedText": "customer service",
+      "recommendedCEFR": "A2",
+      "cefrBasis": "project-editorial",
+      "type": "compound-noun",
+      "domains": [
+        "daily",
+        "business"
+      ],
+      "primaryTeachingUseZh": "客户服务",
+      "selectionReasonZh": "项目编辑判断：整体命名「客户服务」，是日常交流、基础工作沟通中可直接识别的词汇单位。",
+      "multipleBasicSenses": false,
+      "reusesExistingEntry": false,
+      "existingEntryId": null,
+      "sourceEvidence": [
+        {
+          "source": "tatoeba",
+          "sourceVersion": "2026-09-26",
+          "recordId": "12076561",
+          "scope": "unreviewed-surface-occurrence-only"
+        }
+      ],
+      "reviewStatus": "project-editorial-reviewed",
+      "orderingBand": 3
+    },
+    {
+      "order": 166,
+      "phraseId": "ent_go-ahead",
+      "text": "go ahead",
+      "standardSpelling": "go ahead",
+      "normalizedText": "go ahead",
+      "recommendedCEFR": "A2",
+      "cefrBasis": "project-editorial",
+      "type": "phrasal-verb",
+      "domains": [
+        "daily",
+        "business"
+      ],
+      "primaryTeachingUseZh": "先走；继续做",
+      "selectionReasonZh": "项目编辑判断：动词与小品词共同形成「先走；继续做」这一用法；拆开记忆易漏掉整体意义，可用于日常交流、基础工作沟通。",
+      "multipleBasicSenses": true,
+      "reusesExistingEntry": false,
+      "existingEntryId": null,
+      "sourceEvidence": [],
+      "reviewStatus": "project-editorial-reviewed",
+      "orderingBand": 3
+    },
+    {
+      "order": 167,
+      "phraseId": "ent_give-up",
+      "text": "give up",
+      "standardSpelling": "give up",
+      "normalizedText": "give up",
+      "recommendedCEFR": "A2",
+      "cefrBasis": "project-editorial",
+      "type": "phrasal-verb",
+      "domains": [
+        "daily"
+      ],
+      "primaryTeachingUseZh": "放弃",
+      "selectionReasonZh": "项目编辑判断：动词与小品词共同形成「放弃」这一用法；拆开记忆易漏掉整体意义，可用于日常交流。",
+      "multipleBasicSenses": false,
+      "reusesExistingEntry": false,
+      "existingEntryId": null,
+      "sourceEvidence": [
+        {
+          "source": "tatoeba",
+          "sourceVersion": "2026-09-26",
+          "recordId": "20606",
+          "scope": "unreviewed-surface-occurrence-only"
+        }
+      ],
+      "reviewStatus": "project-editorial-reviewed",
+      "orderingBand": 3
+    },
+    {
+      "order": 168,
+      "phraseId": "ent_carry-on",
+      "text": "carry on",
+      "standardSpelling": "carry on",
+      "normalizedText": "carry on",
+      "recommendedCEFR": "A2",
+      "cefrBasis": "project-editorial",
+      "type": "phrasal-verb",
+      "domains": [
+        "daily",
+        "business"
+      ],
+      "primaryTeachingUseZh": "继续",
+      "selectionReasonZh": "项目编辑判断：动词与小品词共同形成「继续」这一用法；拆开记忆易漏掉整体意义，可用于日常交流、基础工作沟通。",
+      "multipleBasicSenses": false,
+      "reusesExistingEntry": false,
+      "existingEntryId": null,
+      "sourceEvidence": [
+        {
+          "source": "tatoeba",
+          "sourceVersion": "2026-09-26",
+          "recordId": "69361",
+          "scope": "unreviewed-surface-occurrence-only"
+        }
+      ],
+      "reviewStatus": "project-editorial-reviewed",
+      "orderingBand": 3
+    },
+    {
+      "order": 169,
+      "phraseId": "ent_keep-on",
+      "text": "keep on",
+      "standardSpelling": "keep on",
+      "normalizedText": "keep on",
+      "recommendedCEFR": "A2",
+      "cefrBasis": "project-editorial",
+      "type": "phrasal-verb",
+      "domains": [
+        "daily"
+      ],
+      "primaryTeachingUseZh": "继续做",
+      "selectionReasonZh": "项目编辑判断：动词与小品词共同形成「继续做」这一用法；拆开记忆易漏掉整体意义，可用于日常交流。",
+      "multipleBasicSenses": false,
+      "reusesExistingEntry": false,
+      "existingEntryId": null,
+      "sourceEvidence": [],
+      "reviewStatus": "project-editorial-reviewed",
+      "orderingBand": 3
+    },
+    {
+      "order": 170,
+      "phraseId": "ent_keep-in-touch",
+      "text": "keep in touch",
+      "standardSpelling": "keep in touch",
+      "normalizedText": "keep in touch",
+      "recommendedCEFR": "A2",
+      "cefrBasis": "project-editorial",
+      "type": "collocation",
+      "domains": [
+        "daily",
+        "business"
+      ],
+      "primaryTeachingUseZh": "保持联系",
+      "selectionReasonZh": "项目编辑判断：习惯搭配可直接表达「保持联系」；在日常交流、基础工作沟通中比逐词临时拼装更实用。",
+      "multipleBasicSenses": false,
+      "reusesExistingEntry": false,
+      "existingEntryId": null,
+      "sourceEvidence": [],
+      "reviewStatus": "project-editorial-reviewed",
+      "orderingBand": 3
+    },
+    {
+      "order": 171,
+      "phraseId": "ent_in-person",
+      "text": "in person",
+      "standardSpelling": "in person",
+      "normalizedText": "in person",
+      "recommendedCEFR": "A2",
+      "cefrBasis": "project-editorial",
+      "type": "adverbial",
+      "domains": [
+        "daily",
+        "business"
+      ],
+      "primaryTeachingUseZh": "本人亲自",
+      "selectionReasonZh": "项目编辑复核：固定状语表示本人亲自到场或办理，不误作代词变形。",
+      "multipleBasicSenses": false,
+      "reusesExistingEntry": false,
+      "existingEntryId": null,
+      "sourceEvidence": [
+        {
+          "source": "tatoeba",
+          "sourceVersion": "2026-09-26",
+          "recordId": "317728",
+          "scope": "unreviewed-surface-occurrence-only"
+        }
+      ],
+      "reviewStatus": "project-editorial-reviewed",
+      "orderingBand": 3
+    },
+    {
+      "order": 172,
+      "phraseId": "ent_face-to-face",
+      "text": "face to face",
+      "standardSpelling": "face to face",
+      "normalizedText": "face to face",
+      "recommendedCEFR": "A2",
+      "cefrBasis": "project-editorial",
+      "type": "adverbial",
+      "domains": [
+        "daily",
+        "business"
+      ],
+      "primaryTeachingUseZh": "面对面地",
+      "selectionReasonZh": "项目编辑判断：固定状语整体表示「面对面地」，可直接帮助理解或描述日常交流、基础工作沟通。",
+      "multipleBasicSenses": false,
+      "reusesExistingEntry": false,
+      "existingEntryId": null,
+      "sourceEvidence": [],
+      "reviewStatus": "project-editorial-reviewed",
+      "orderingBand": 3
+    },
+    {
+      "order": 173,
+      "phraseId": "ent_opening-hours",
+      "text": "opening hours",
+      "standardSpelling": "opening hours",
+      "normalizedText": "opening hours",
+      "recommendedCEFR": "A2",
+      "cefrBasis": "project-editorial",
+      "type": "compound-noun",
+      "domains": [
+        "daily",
+        "travel"
+      ],
+      "primaryTeachingUseZh": "营业时间",
+      "selectionReasonZh": "项目编辑判断：整体命名「营业时间」，是日常交流、旅行中可直接识别的词汇单位。",
+      "multipleBasicSenses": false,
+      "reusesExistingEntry": false,
+      "existingEntryId": null,
+      "sourceEvidence": [],
+      "reviewStatus": "project-editorial-reviewed",
+      "orderingBand": 3
+    },
+    {
+      "order": 174,
+      "phraseId": "ent_hold-on",
+      "text": "hold on",
+      "standardSpelling": "hold on",
+      "normalizedText": "hold on",
+      "recommendedCEFR": "A2",
+      "cefrBasis": "project-editorial",
+      "type": "phrasal-verb",
+      "domains": [
+        "daily",
+        "business"
+      ],
+      "primaryTeachingUseZh": "稍等",
+      "selectionReasonZh": "项目编辑判断：动词与小品词共同形成「稍等」这一用法；拆开记忆易漏掉整体意义，可用于日常交流、基础工作沟通。",
+      "multipleBasicSenses": true,
+      "reusesExistingEntry": false,
+      "existingEntryId": null,
+      "sourceEvidence": [],
+      "reviewStatus": "project-editorial-reviewed",
+      "orderingBand": 3
+    },
+    {
+      "order": 175,
+      "phraseId": "ent_write-down",
+      "text": "write down",
+      "standardSpelling": "write down",
+      "normalizedText": "write down",
+      "recommendedCEFR": "A2",
+      "cefrBasis": "project-editorial",
+      "type": "phrasal-verb",
+      "domains": [
+        "daily",
+        "business"
+      ],
+      "primaryTeachingUseZh": "记下",
+      "selectionReasonZh": "项目编辑判断：动词与小品词共同形成「记下」这一用法；拆开记忆易漏掉整体意义，可用于日常交流、基础工作沟通。",
+      "multipleBasicSenses": false,
+      "reusesExistingEntry": false,
+      "existingEntryId": null,
+      "sourceEvidence": [],
+      "reviewStatus": "project-editorial-reviewed",
+      "orderingBand": 3
+    },
+    {
+      "order": 176,
+      "phraseId": "ent_fill-in",
+      "text": "fill in",
+      "standardSpelling": "fill in",
+      "normalizedText": "fill in",
+      "recommendedCEFR": "A2",
+      "cefrBasis": "project-editorial",
+      "type": "phrasal-verb",
+      "domains": [
+        "daily",
+        "travel",
+        "business"
+      ],
+      "primaryTeachingUseZh": "填写表格",
+      "selectionReasonZh": "项目编辑判断：动词与小品词共同形成「填写表格」这一用法；拆开记忆易漏掉整体意义，可用于日常交流、旅行、基础工作沟通。",
+      "multipleBasicSenses": false,
+      "reusesExistingEntry": false,
+      "existingEntryId": null,
+      "sourceEvidence": [
+        {
+          "source": "tatoeba",
+          "sourceVersion": "2026-09-26",
+          "recordId": "2665970",
+          "scope": "unreviewed-surface-occurrence-only"
+        }
+      ],
+      "reviewStatus": "project-editorial-reviewed",
+      "orderingBand": 3
+    },
+    {
+      "order": 177,
+      "phraseId": "ent_check-in",
+      "text": "check in",
+      "standardSpelling": "check in",
+      "normalizedText": "check in",
+      "recommendedCEFR": "A2",
+      "cefrBasis": "project-editorial",
+      "type": "phrasal-verb",
+      "domains": [
+        "travel"
+      ],
+      "primaryTeachingUseZh": "办理登记入住",
+      "selectionReasonZh": "项目编辑判断：动词与小品词共同形成「办理登记入住」这一用法；拆开记忆易漏掉整体意义，可用于旅行。",
+      "multipleBasicSenses": true,
+      "reusesExistingEntry": false,
+      "existingEntryId": null,
+      "sourceEvidence": [],
+      "reviewStatus": "project-editorial-reviewed",
+      "orderingBand": 3
+    },
+    {
+      "order": 178,
+      "phraseId": "ent_get-in-touch-with",
+      "text": "get in touch with",
+      "standardSpelling": "get in touch with",
+      "normalizedText": "get in touch with",
+      "recommendedCEFR": "A2",
+      "cefrBasis": "project-editorial",
+      "type": "collocation",
+      "domains": [
+        "daily",
+        "business"
+      ],
+      "primaryTeachingUseZh": "与……取得联系",
+      "selectionReasonZh": "项目编辑判断：习惯搭配可直接表达「与……取得联系」；在日常交流、基础工作沟通中比逐词临时拼装更实用。",
+      "multipleBasicSenses": false,
+      "reusesExistingEntry": false,
+      "existingEntryId": null,
+      "sourceEvidence": [
+        {
+          "source": "tatoeba",
+          "sourceVersion": "2026-09-26",
+          "recordId": "52262",
+          "scope": "unreviewed-surface-occurrence-only"
+        }
+      ],
+      "reviewStatus": "project-editorial-reviewed",
+      "orderingBand": 3
+    },
+    {
+      "order": 179,
+      "phraseId": "ent_side-by-side",
+      "text": "side by side",
+      "standardSpelling": "side by side",
+      "normalizedText": "side by side",
+      "recommendedCEFR": "A2",
+      "cefrBasis": "project-editorial",
+      "type": "adverbial",
+      "domains": [
+        "daily"
+      ],
+      "primaryTeachingUseZh": "并排地",
+      "selectionReasonZh": "项目编辑判断：固定状语整体表示「并排地」，可直接帮助理解或描述日常交流。",
+      "multipleBasicSenses": false,
+      "reusesExistingEntry": false,
+      "existingEntryId": null,
+      "sourceEvidence": [
+        {
+          "source": "tatoeba",
+          "sourceVersion": "2026-09-26",
+          "recordId": "270981",
+          "scope": "unreviewed-surface-occurrence-only"
+        }
+      ],
+      "reviewStatus": "project-editorial-reviewed",
+      "orderingBand": 3
+    },
+    {
+      "order": 180,
+      "phraseId": "ent_on-sale",
+      "text": "on sale",
+      "standardSpelling": "on sale",
+      "normalizedText": "on sale",
+      "recommendedCEFR": "A2",
+      "cefrBasis": "project-editorial",
+      "type": "adverbial",
+      "domains": [
+        "daily",
+        "travel"
+      ],
+      "primaryTeachingUseZh": "在促销",
+      "selectionReasonZh": "项目编辑判断：固定状语整体表示「在促销」，可直接帮助理解或描述日常交流、旅行。",
+      "multipleBasicSenses": false,
+      "reusesExistingEntry": false,
+      "existingEntryId": null,
+      "sourceEvidence": [
+        {
+          "source": "tatoeba",
+          "sourceVersion": "2026-09-26",
+          "recordId": "323540",
+          "scope": "unreviewed-surface-occurrence-only"
+        }
+      ],
+      "reviewStatus": "project-editorial-reviewed",
+      "orderingBand": 3
+    },
+    {
+      "order": 181,
+      "phraseId": "ent_public-transport",
+      "text": "public transport",
+      "standardSpelling": "public transport",
+      "normalizedText": "public transport",
+      "recommendedCEFR": "A2",
+      "cefrBasis": "project-editorial",
+      "type": "compound-noun",
+      "domains": [
+        "travel"
+      ],
+      "primaryTeachingUseZh": "公共交通",
+      "selectionReasonZh": "项目编辑判断：整体命名「公共交通」，是旅行中可直接识别的词汇单位。",
+      "multipleBasicSenses": false,
+      "reusesExistingEntry": false,
+      "existingEntryId": null,
+      "sourceEvidence": [],
+      "reviewStatus": "project-editorial-reviewed",
+      "orderingBand": 3
+    },
+    {
+      "order": 182,
+      "phraseId": "ent_check-out",
+      "text": "check out",
+      "standardSpelling": "check out",
+      "normalizedText": "check out",
+      "recommendedCEFR": "A2",
+      "cefrBasis": "project-editorial",
+      "type": "phrasal-verb",
+      "domains": [
+        "travel",
+        "daily"
+      ],
+      "primaryTeachingUseZh": "退房；查看",
+      "selectionReasonZh": "项目编辑判断：动词与小品词共同形成「退房；查看」这一用法；拆开记忆易漏掉整体意义，可用于旅行、日常交流。",
+      "multipleBasicSenses": true,
+      "reusesExistingEntry": false,
+      "existingEntryId": null,
+      "sourceEvidence": [],
+      "reviewStatus": "project-editorial-reviewed",
+      "orderingBand": 3
+    },
+    {
+      "order": 183,
+      "phraseId": "ent_set-off",
+      "text": "set off",
+      "standardSpelling": "set off",
+      "normalizedText": "set off",
+      "recommendedCEFR": "A2",
+      "cefrBasis": "project-editorial",
+      "type": "phrasal-verb",
+      "domains": [
+        "travel"
+      ],
+      "primaryTeachingUseZh": "出发",
+      "selectionReasonZh": "项目编辑判断：动词与小品词共同形成「出发」这一用法；拆开记忆易漏掉整体意义，可用于旅行。",
+      "multipleBasicSenses": true,
+      "reusesExistingEntry": false,
+      "existingEntryId": null,
+      "sourceEvidence": [
+        {
+          "source": "tatoeba",
+          "sourceVersion": "2026-09-26",
+          "recordId": "8637427",
+          "scope": "unreviewed-surface-occurrence-only"
+        }
+      ],
+      "reviewStatus": "project-editorial-reviewed",
+      "orderingBand": 3
+    },
+    {
+      "order": 184,
+      "phraseId": "ent_run-out-of",
+      "text": "run out of",
+      "standardSpelling": "run out of",
+      "normalizedText": "run out of",
+      "recommendedCEFR": "A2",
+      "cefrBasis": "project-editorial",
+      "type": "phrasal-verb",
+      "domains": [
+        "daily"
+      ],
+      "primaryTeachingUseZh": "用完",
+      "selectionReasonZh": "项目编辑判断：动词与小品词共同形成「用完」这一用法；拆开记忆易漏掉整体意义，可用于日常交流。",
+      "multipleBasicSenses": false,
+      "reusesExistingEntry": false,
+      "existingEntryId": null,
+      "sourceEvidence": [
+        {
+          "source": "tatoeba",
+          "sourceVersion": "2026-09-26",
+          "recordId": "3310189",
+          "scope": "unreviewed-surface-occurrence-only"
+        }
+      ],
+      "reviewStatus": "project-editorial-reviewed",
+      "orderingBand": 3
+    },
+    {
+      "order": 185,
+      "phraseId": "ent_come-across",
+      "text": "come across",
+      "standardSpelling": "come across",
+      "normalizedText": "come across",
+      "recommendedCEFR": "A2",
+      "cefrBasis": "project-editorial",
+      "type": "phrasal-verb",
+      "domains": [
+        "daily"
+      ],
+      "primaryTeachingUseZh": "偶然遇到",
+      "selectionReasonZh": "项目编辑判断：动词与小品词共同形成「偶然遇到」这一用法；拆开记忆易漏掉整体意义，可用于日常交流。",
+      "multipleBasicSenses": false,
+      "reusesExistingEntry": false,
+      "existingEntryId": null,
+      "sourceEvidence": [],
+      "reviewStatus": "project-editorial-reviewed",
+      "orderingBand": 3
+    },
+    {
+      "order": 186,
+      "phraseId": "ent_spend-time-with",
+      "text": "spend time with",
+      "standardSpelling": "spend time with",
+      "normalizedText": "spend time with",
+      "recommendedCEFR": "A2",
+      "cefrBasis": "project-editorial",
+      "type": "collocation",
+      "domains": [
+        "daily"
+      ],
+      "primaryTeachingUseZh": "与……共度时光",
+      "selectionReasonZh": "项目编辑判断：习惯搭配可直接表达「与……共度时光」；在日常交流中比逐词临时拼装更实用。",
+      "multipleBasicSenses": false,
+      "reusesExistingEntry": false,
+      "existingEntryId": null,
+      "sourceEvidence": [],
+      "reviewStatus": "project-editorial-reviewed",
+      "orderingBand": 3
+    },
+    {
+      "order": 187,
+      "phraseId": "ent_out-of-order",
+      "text": "out of order",
+      "standardSpelling": "out of order",
+      "normalizedText": "out of order",
+      "recommendedCEFR": "A2",
+      "cefrBasis": "project-editorial",
+      "type": "collocation",
+      "domains": [
+        "daily",
+        "travel"
+      ],
+      "primaryTeachingUseZh": "（设备）坏了；无法使用",
+      "selectionReasonZh": "项目编辑修正：这是用于设备状态的固定表语表达，按现有固定搭配类管理；例句用 be out of order。",
+      "multipleBasicSenses": false,
+      "reusesExistingEntry": false,
+      "existingEntryId": null,
+      "sourceEvidence": [],
+      "reviewStatus": "project-editorial-reviewed",
+      "orderingBand": 3
+    },
+    {
+      "order": 188,
+      "phraseId": "ent_no-longer",
+      "text": "no longer",
+      "standardSpelling": "no longer",
+      "normalizedText": "no longer",
+      "recommendedCEFR": "A2",
+      "cefrBasis": "project-editorial",
+      "type": "adverbial",
+      "domains": [
+        "daily",
+        "business"
+      ],
+      "primaryTeachingUseZh": "不再",
+      "selectionReasonZh": "项目编辑判断：固定否定时间表达，适合基础阅读与口语理解。",
+      "multipleBasicSenses": false,
+      "reusesExistingEntry": false,
+      "existingEntryId": null,
+      "sourceEvidence": [
+        {
+          "source": "tatoeba",
+          "sourceVersion": "2026-09-26",
+          "recordId": "2542966",
+          "scope": "unreviewed-surface-occurrence-only"
+        }
+      ],
+      "reviewStatus": "project-editorial-reviewed",
+      "orderingBand": 3
+    },
+    {
+      "order": 189,
+      "phraseId": "ent_run-into",
+      "text": "run into",
+      "standardSpelling": "run into",
+      "normalizedText": "run into",
+      "recommendedCEFR": "A2",
+      "cefrBasis": "project-editorial",
+      "type": "phrasal-verb",
+      "domains": [
+        "daily"
+      ],
+      "primaryTeachingUseZh": "偶然遇到",
+      "selectionReasonZh": "项目编辑判断：动词与小品词共同形成「偶然遇到」这一用法；拆开记忆易漏掉整体意义，可用于日常交流。",
+      "multipleBasicSenses": true,
+      "reusesExistingEntry": false,
+      "existingEntryId": null,
+      "sourceEvidence": [
+        {
+          "source": "tatoeba",
+          "sourceVersion": "2026-09-26",
+          "recordId": "1445689",
+          "scope": "unreviewed-surface-occurrence-only"
+        }
+      ],
+      "reviewStatus": "project-editorial-reviewed",
+      "orderingBand": 3
+    },
+    {
+      "order": 190,
+      "phraseId": "ent_make-up-verb-phrase",
+      "text": "make up",
+      "standardSpelling": "make up",
+      "normalizedText": "make up",
+      "recommendedCEFR": "A2",
+      "cefrBasis": "project-editorial",
+      "type": "phrasal-verb",
+      "domains": [
+        "daily"
+      ],
+      "primaryTeachingUseZh": "编造；和好",
+      "selectionReasonZh": "项目编辑判断：作为动词词组表达「编造；和好」，与核心词 make-up（名词）分开设稳定 ID。",
+      "multipleBasicSenses": true,
+      "reusesExistingEntry": false,
+      "existingEntryId": null,
+      "sourceEvidence": [
+        {
+          "source": "tatoeba",
+          "sourceVersion": "2026-09-26",
+          "recordId": "603584",
+          "scope": "unreviewed-surface-occurrence-only"
+        }
+      ],
+      "reviewStatus": "project-editorial-reviewed",
+      "orderingBand": 3
+    },
+    {
+      "order": 191,
+      "phraseId": "ent_work-out",
+      "text": "work out",
+      "standardSpelling": "work out",
+      "normalizedText": "work out",
+      "recommendedCEFR": "A2",
+      "cefrBasis": "project-editorial",
+      "type": "phrasal-verb",
+      "domains": [
+        "daily",
+        "business"
+      ],
+      "primaryTeachingUseZh": "解决；锻炼",
+      "selectionReasonZh": "项目编辑判断：动词与小品词共同形成「解决；锻炼」这一用法；拆开记忆易漏掉整体意义，可用于日常交流、基础工作沟通。",
+      "multipleBasicSenses": true,
+      "reusesExistingEntry": false,
+      "existingEntryId": null,
+      "sourceEvidence": [],
+      "reviewStatus": "project-editorial-reviewed",
+      "orderingBand": 3
+    },
+    {
+      "order": 192,
+      "phraseId": "ent_turn-around",
+      "text": "turn around",
+      "standardSpelling": "turn around",
+      "normalizedText": "turn around",
+      "recommendedCEFR": "A2",
+      "cefrBasis": "project-editorial",
+      "type": "phrasal-verb",
+      "domains": [
+        "daily",
+        "travel"
+      ],
+      "primaryTeachingUseZh": "转身；掉头",
+      "selectionReasonZh": "项目编辑判断：动词与小品词共同形成「转身；掉头」这一用法；拆开记忆易漏掉整体意义，可用于日常交流、旅行。",
+      "multipleBasicSenses": false,
+      "reusesExistingEntry": false,
+      "existingEntryId": null,
+      "sourceEvidence": [],
+      "reviewStatus": "project-editorial-reviewed",
+      "orderingBand": 3
+    },
+    {
+      "order": 193,
+      "phraseId": "ent_turn-back",
+      "text": "turn back",
+      "standardSpelling": "turn back",
+      "normalizedText": "turn back",
+      "recommendedCEFR": "A2",
+      "cefrBasis": "project-editorial",
+      "type": "phrasal-verb",
+      "domains": [
+        "travel"
+      ],
+      "primaryTeachingUseZh": "折返",
+      "selectionReasonZh": "项目编辑判断：动词与小品词共同形成「折返」这一用法；拆开记忆易漏掉整体意义，可用于旅行。",
+      "multipleBasicSenses": false,
+      "reusesExistingEntry": false,
+      "existingEntryId": null,
+      "sourceEvidence": [],
+      "reviewStatus": "project-editorial-reviewed",
+      "orderingBand": 3
+    },
+    {
+      "order": 194,
+      "phraseId": "ent_catch-a-cold",
+      "text": "catch a cold",
+      "standardSpelling": "catch a cold",
+      "normalizedText": "catch a cold",
+      "recommendedCEFR": "A2",
+      "cefrBasis": "project-editorial",
+      "type": "collocation",
+      "domains": [
+        "daily"
+      ],
+      "primaryTeachingUseZh": "感冒",
+      "selectionReasonZh": "项目编辑判断：习惯搭配可直接表达「感冒」；在日常交流中比逐词临时拼装更实用。",
+      "multipleBasicSenses": false,
+      "reusesExistingEntry": false,
+      "existingEntryId": null,
+      "sourceEvidence": [
+        {
+          "source": "tatoeba",
+          "sourceVersion": "2026-09-26",
+          "recordId": "319742",
+          "scope": "unreviewed-surface-occurrence-only"
+        }
+      ],
+      "reviewStatus": "project-editorial-reviewed",
+      "orderingBand": 3
+    },
+    {
+      "order": 195,
+      "phraseId": "ent_on-the-way",
+      "text": "on the way",
+      "standardSpelling": "on the way",
+      "normalizedText": "on the way",
+      "recommendedCEFR": "A2",
+      "cefrBasis": "project-editorial",
+      "type": "adverbial",
+      "domains": [
+        "daily",
+        "travel"
+      ],
+      "primaryTeachingUseZh": "在路上",
+      "selectionReasonZh": "项目编辑判断：固定状语整体表示「在路上」，可直接帮助理解或描述日常交流、旅行。",
+      "multipleBasicSenses": false,
+      "reusesExistingEntry": false,
+      "existingEntryId": null,
+      "sourceEvidence": [
+        {
+          "source": "tatoeba",
+          "sourceVersion": "2026-09-26",
+          "recordId": "13816475",
+          "scope": "unreviewed-surface-occurrence-only"
+        }
+      ],
+      "reviewStatus": "project-editorial-reviewed",
+      "orderingBand": 3
+    },
+    {
+      "order": 196,
+      "phraseId": "ent_in-a-hurry",
+      "text": "in a hurry",
+      "standardSpelling": "in a hurry",
+      "normalizedText": "in a hurry",
+      "recommendedCEFR": "A2",
+      "cefrBasis": "project-editorial",
+      "type": "adverbial",
+      "domains": [
+        "daily",
+        "travel"
+      ],
+      "primaryTeachingUseZh": "匆忙地",
+      "selectionReasonZh": "项目编辑判断：固定状语整体表示「匆忙地」，可直接帮助理解或描述日常交流、旅行。",
+      "multipleBasicSenses": false,
+      "reusesExistingEntry": false,
+      "existingEntryId": null,
+      "sourceEvidence": [
+        {
+          "source": "tatoeba",
+          "sourceVersion": "2026-09-26",
+          "recordId": "262958",
+          "scope": "unreviewed-surface-occurrence-only"
+        }
+      ],
+      "reviewStatus": "project-editorial-reviewed",
+      "orderingBand": 3
+    },
+    {
+      "order": 197,
+      "phraseId": "ent_bring-back",
+      "text": "bring back",
+      "standardSpelling": "bring back",
+      "normalizedText": "bring back",
+      "recommendedCEFR": "A2",
+      "cefrBasis": "project-editorial",
+      "type": "phrasal-verb",
+      "domains": [
+        "daily"
+      ],
+      "primaryTeachingUseZh": "带回来",
+      "selectionReasonZh": "项目编辑判断：动词与小品词共同形成「带回来」这一用法；拆开记忆易漏掉整体意义，可用于日常交流。",
+      "multipleBasicSenses": false,
+      "reusesExistingEntry": false,
+      "existingEntryId": null,
+      "sourceEvidence": [],
+      "reviewStatus": "project-editorial-reviewed",
+      "orderingBand": 3
+    },
+    {
+      "order": 198,
+      "phraseId": "ent_take-back",
+      "text": "take back",
+      "standardSpelling": "take back",
+      "normalizedText": "take back",
+      "recommendedCEFR": "A2",
+      "cefrBasis": "project-editorial",
+      "type": "phrasal-verb",
+      "domains": [
+        "daily"
+      ],
+      "primaryTeachingUseZh": "退还；收回",
+      "selectionReasonZh": "项目编辑判断：动词与小品词共同形成「退还；收回」这一用法；拆开记忆易漏掉整体意义，可用于日常交流。",
+      "multipleBasicSenses": true,
+      "reusesExistingEntry": false,
+      "existingEntryId": null,
+      "sourceEvidence": [],
+      "reviewStatus": "project-editorial-reviewed",
+      "orderingBand": 3
+    },
+    {
+      "order": 199,
+      "phraseId": "ent_put-away",
+      "text": "put away",
+      "standardSpelling": "put away",
+      "normalizedText": "put away",
+      "recommendedCEFR": "A2",
+      "cefrBasis": "project-editorial",
+      "type": "phrasal-verb",
+      "domains": [
+        "daily"
+      ],
+      "primaryTeachingUseZh": "收好",
+      "selectionReasonZh": "项目编辑判断：动词与小品词共同形成「收好」这一用法；拆开记忆易漏掉整体意义，可用于日常交流。",
+      "multipleBasicSenses": false,
+      "reusesExistingEntry": false,
+      "existingEntryId": null,
+      "sourceEvidence": [],
+      "reviewStatus": "project-editorial-reviewed",
+      "orderingBand": 3
+    },
+    {
+      "order": 200,
+      "phraseId": "ent_throw-away",
+      "text": "throw away",
+      "standardSpelling": "throw away",
+      "normalizedText": "throw away",
+      "recommendedCEFR": "A2",
+      "cefrBasis": "project-editorial",
+      "type": "phrasal-verb",
+      "domains": [
+        "daily"
+      ],
+      "primaryTeachingUseZh": "扔掉",
+      "selectionReasonZh": "项目编辑判断：动词与小品词共同形成「扔掉」这一用法；拆开记忆易漏掉整体意义，可用于日常交流。",
+      "multipleBasicSenses": false,
+      "reusesExistingEntry": false,
+      "existingEntryId": null,
+      "sourceEvidence": [
+        {
+          "source": "tatoeba",
+          "sourceVersion": "2026-09-26",
+          "recordId": "59199",
+          "scope": "unreviewed-surface-occurrence-only"
+        }
+      ],
+      "reviewStatus": "project-editorial-reviewed",
+      "orderingBand": 3
+    },
+    {
+      "order": 201,
+      "phraseId": "ent_take-out",
+      "text": "take out",
+      "standardSpelling": "take out",
+      "normalizedText": "take out",
+      "recommendedCEFR": "A2",
+      "cefrBasis": "project-editorial",
+      "type": "phrasal-verb",
+      "domains": [
+        "daily"
+      ],
+      "primaryTeachingUseZh": "取出；带出去",
+      "selectionReasonZh": "项目编辑判断：动词与小品词共同形成「取出；带出去」这一用法；拆开记忆易漏掉整体意义，可用于日常交流。",
+      "multipleBasicSenses": true,
+      "reusesExistingEntry": false,
+      "existingEntryId": null,
+      "sourceEvidence": [
+        {
+          "source": "tatoeba",
+          "sourceVersion": "2026-09-26",
+          "recordId": "3667566",
+          "scope": "unreviewed-surface-occurrence-only"
+        }
+      ],
+      "reviewStatus": "project-editorial-reviewed",
+      "orderingBand": 4
+    },
+    {
+      "order": 202,
+      "phraseId": "ent_make-a-reservation",
+      "text": "make a reservation",
+      "standardSpelling": "make a reservation",
+      "normalizedText": "make a reservation",
+      "recommendedCEFR": "A2",
+      "cefrBasis": "project-editorial",
+      "type": "collocation",
+      "domains": [
+        "travel",
+        "daily"
+      ],
+      "primaryTeachingUseZh": "预约；预订",
+      "selectionReasonZh": "项目编辑判断：习惯搭配可直接表达「预约；预订」；在旅行、日常交流中比逐词临时拼装更实用。",
+      "multipleBasicSenses": false,
+      "reusesExistingEntry": false,
+      "existingEntryId": null,
+      "sourceEvidence": [],
+      "reviewStatus": "project-editorial-reviewed",
+      "orderingBand": 4
+    },
+    {
+      "order": 203,
+      "phraseId": "ent_in-advance",
+      "text": "in advance",
+      "standardSpelling": "in advance",
+      "normalizedText": "in advance",
+      "recommendedCEFR": "A2",
+      "cefrBasis": "project-editorial",
+      "type": "adverbial",
+      "domains": [
+        "daily",
+        "travel",
+        "business"
+      ],
+      "primaryTeachingUseZh": "提前",
+      "selectionReasonZh": "项目编辑判断：固定状语整体表示「提前」，可直接帮助理解或描述日常交流、旅行、基础工作沟通。",
+      "multipleBasicSenses": false,
+      "reusesExistingEntry": false,
+      "existingEntryId": null,
+      "sourceEvidence": [],
+      "reviewStatus": "project-editorial-reviewed",
+      "orderingBand": 4
+    },
+    {
+      "order": 204,
+      "phraseId": "ent_for-a-while",
+      "text": "for a while",
+      "standardSpelling": "for a while",
+      "normalizedText": "for a while",
+      "recommendedCEFR": "A2",
+      "cefrBasis": "project-editorial",
+      "type": "adverbial",
+      "domains": [
+        "daily"
+      ],
+      "primaryTeachingUseZh": "一段时间",
+      "selectionReasonZh": "项目编辑判断：固定状语整体表示「一段时间」，可直接帮助理解或描述日常交流。",
+      "multipleBasicSenses": false,
+      "reusesExistingEntry": false,
+      "existingEntryId": null,
+      "sourceEvidence": [
+        {
+          "source": "tatoeba",
+          "sourceVersion": "2026-09-26",
+          "recordId": "379611",
+          "scope": "unreviewed-surface-occurrence-only"
+        }
+      ],
+      "reviewStatus": "project-editorial-reviewed",
+      "orderingBand": 4
+    },
+    {
+      "order": 205,
+      "phraseId": "ent_put-back",
+      "text": "put back",
+      "standardSpelling": "put back",
+      "normalizedText": "put back",
+      "recommendedCEFR": "A2",
+      "cefrBasis": "project-editorial",
+      "type": "phrasal-verb",
+      "domains": [
+        "daily"
+      ],
+      "primaryTeachingUseZh": "放回原处",
+      "selectionReasonZh": "项目编辑判断：动词与小品词共同形成「放回原处」这一用法；拆开记忆易漏掉整体意义，可用于日常交流。",
+      "multipleBasicSenses": false,
+      "reusesExistingEntry": false,
+      "existingEntryId": null,
+      "sourceEvidence": [],
+      "reviewStatus": "project-editorial-reviewed",
+      "orderingBand": 4
+    },
+    {
+      "order": 206,
+      "phraseId": "ent_hang-up",
+      "text": "hang up",
+      "standardSpelling": "hang up",
+      "normalizedText": "hang up",
+      "recommendedCEFR": "A2",
+      "cefrBasis": "project-editorial",
+      "type": "phrasal-verb",
+      "domains": [
+        "daily",
+        "business"
+      ],
+      "primaryTeachingUseZh": "挂断电话",
+      "selectionReasonZh": "项目编辑判断：动词与小品词共同形成「挂断电话」这一用法；拆开记忆易漏掉整体意义，可用于日常交流、基础工作沟通。",
+      "multipleBasicSenses": true,
+      "reusesExistingEntry": false,
+      "existingEntryId": null,
+      "sourceEvidence": [],
+      "reviewStatus": "project-editorial-reviewed",
+      "orderingBand": 4
+    },
+    {
+      "order": 207,
+      "phraseId": "ent_call-back",
+      "text": "call back",
+      "standardSpelling": "call back",
+      "normalizedText": "call back",
+      "recommendedCEFR": "A2",
+      "cefrBasis": "project-editorial",
+      "type": "phrasal-verb",
+      "domains": [
+        "daily",
+        "business"
+      ],
+      "primaryTeachingUseZh": "回电话",
+      "selectionReasonZh": "项目编辑判断：动词与小品词共同形成「回电话」这一用法；拆开记忆易漏掉整体意义，可用于日常交流、基础工作沟通。",
+      "multipleBasicSenses": false,
+      "reusesExistingEntry": false,
+      "existingEntryId": null,
+      "sourceEvidence": [],
+      "reviewStatus": "project-editorial-reviewed",
+      "orderingBand": 4
+    },
+    {
+      "order": 208,
+      "phraseId": "ent_call-off",
+      "text": "call off",
+      "standardSpelling": "call off",
+      "normalizedText": "call off",
+      "recommendedCEFR": "A2",
+      "cefrBasis": "project-editorial",
+      "type": "phrasal-verb",
+      "domains": [
+        "daily",
+        "business"
+      ],
+      "primaryTeachingUseZh": "取消",
+      "selectionReasonZh": "项目编辑判断：动词与小品词共同形成「取消」这一用法；拆开记忆易漏掉整体意义，可用于日常交流、基础工作沟通。",
+      "multipleBasicSenses": false,
+      "reusesExistingEntry": false,
+      "existingEntryId": null,
+      "sourceEvidence": [],
+      "reviewStatus": "project-editorial-reviewed",
+      "orderingBand": 4
+    },
+    {
+      "order": 209,
+      "phraseId": "ent_show-up",
+      "text": "show up",
+      "standardSpelling": "show up",
+      "normalizedText": "show up",
+      "recommendedCEFR": "A2",
+      "cefrBasis": "project-editorial",
+      "type": "phrasal-verb",
+      "domains": [
+        "daily"
+      ],
+      "primaryTeachingUseZh": "出现；到场",
+      "selectionReasonZh": "项目编辑判断：动词与小品词共同形成「出现；到场」这一用法；拆开记忆易漏掉整体意义，可用于日常交流。",
+      "multipleBasicSenses": false,
+      "reusesExistingEntry": false,
+      "existingEntryId": null,
+      "sourceEvidence": [],
+      "reviewStatus": "project-editorial-reviewed",
+      "orderingBand": 4
+    },
+    {
+      "order": 210,
+      "phraseId": "ent_pay-by-card",
+      "text": "pay by card",
+      "standardSpelling": "pay by card",
+      "normalizedText": "pay by card",
+      "recommendedCEFR": "A2",
+      "cefrBasis": "project-editorial",
+      "type": "collocation",
+      "domains": [
+        "daily",
+        "travel"
+      ],
+      "primaryTeachingUseZh": "刷卡付款",
+      "selectionReasonZh": "项目编辑判断：习惯搭配可直接表达「刷卡付款」；在日常交流、旅行中比逐词临时拼装更实用。",
+      "multipleBasicSenses": false,
+      "reusesExistingEntry": false,
+      "existingEntryId": null,
+      "sourceEvidence": [],
+      "reviewStatus": "project-editorial-reviewed",
+      "orderingBand": 4
+    },
+    {
+      "order": 211,
+      "phraseId": "ent_at-the-same-time",
+      "text": "at the same time",
+      "standardSpelling": "at the same time",
+      "normalizedText": "at the same time",
+      "recommendedCEFR": "A2",
+      "cefrBasis": "project-editorial",
+      "type": "adverbial",
+      "domains": [
+        "daily",
+        "business"
+      ],
+      "primaryTeachingUseZh": "同时",
+      "selectionReasonZh": "项目编辑判断：固定状语整体表示「同时」，可直接帮助理解或描述日常交流、基础工作沟通。",
+      "multipleBasicSenses": false,
+      "reusesExistingEntry": false,
+      "existingEntryId": null,
+      "sourceEvidence": [
+        {
+          "source": "tatoeba",
+          "sourceVersion": "2026-09-26",
+          "recordId": "2301964",
+          "scope": "unreviewed-surface-occurrence-only"
+        }
+      ],
+      "reviewStatus": "project-editorial-reviewed",
+      "orderingBand": 4
+    },
+    {
+      "order": 212,
+      "phraseId": "ent_first-of-all",
+      "text": "first of all",
+      "standardSpelling": "first of all",
+      "normalizedText": "first of all",
+      "recommendedCEFR": "A2",
+      "cefrBasis": "project-editorial",
+      "type": "adverbial",
+      "domains": [
+        "daily",
+        "business"
+      ],
+      "primaryTeachingUseZh": "首先",
+      "selectionReasonZh": "项目编辑判断：固定状语整体表示「首先」，可直接帮助理解或描述日常交流、基础工作沟通。",
+      "multipleBasicSenses": false,
+      "reusesExistingEntry": false,
+      "existingEntryId": null,
+      "sourceEvidence": [],
+      "reviewStatus": "project-editorial-reviewed",
+      "orderingBand": 4
+    },
+    {
+      "order": 213,
+      "phraseId": "ent_grow-up",
+      "text": "grow up",
+      "standardSpelling": "grow up",
+      "normalizedText": "grow up",
+      "recommendedCEFR": "A2",
+      "cefrBasis": "project-editorial",
+      "type": "phrasal-verb",
+      "domains": [
+        "daily"
+      ],
+      "primaryTeachingUseZh": "长大",
+      "selectionReasonZh": "项目编辑判断：动词与小品词共同形成「长大」这一用法；拆开记忆易漏掉整体意义，可用于日常交流。",
+      "multipleBasicSenses": false,
+      "reusesExistingEntry": false,
+      "existingEntryId": null,
+      "sourceEvidence": [
+        {
+          "source": "tatoeba",
+          "sourceVersion": "2026-09-26",
+          "recordId": "2210747",
+          "scope": "unreviewed-surface-occurrence-only"
+        }
+      ],
+      "reviewStatus": "project-editorial-reviewed",
+      "orderingBand": 4
+    },
+    {
+      "order": 214,
+      "phraseId": "ent_move-in",
+      "text": "move in",
+      "standardSpelling": "move in",
+      "normalizedText": "move in",
+      "recommendedCEFR": "A2",
+      "cefrBasis": "project-editorial",
+      "type": "phrasal-verb",
+      "domains": [
+        "daily"
+      ],
+      "primaryTeachingUseZh": "搬入",
+      "selectionReasonZh": "项目编辑判断：动词与小品词共同形成「搬入」这一用法；拆开记忆易漏掉整体意义，可用于日常交流。",
+      "multipleBasicSenses": false,
+      "reusesExistingEntry": false,
+      "existingEntryId": null,
+      "sourceEvidence": [],
+      "reviewStatus": "project-editorial-reviewed",
+      "orderingBand": 4
+    },
+    {
+      "order": 215,
+      "phraseId": "ent_move-out",
+      "text": "move out",
+      "standardSpelling": "move out",
+      "normalizedText": "move out",
+      "recommendedCEFR": "A2",
+      "cefrBasis": "project-editorial",
+      "type": "phrasal-verb",
+      "domains": [
+        "daily"
+      ],
+      "primaryTeachingUseZh": "搬出",
+      "selectionReasonZh": "项目编辑判断：动词与小品词共同形成「搬出」这一用法；拆开记忆易漏掉整体意义，可用于日常交流。",
+      "multipleBasicSenses": false,
+      "reusesExistingEntry": false,
+      "existingEntryId": null,
+      "sourceEvidence": [],
+      "reviewStatus": "project-editorial-reviewed",
+      "orderingBand": 4
+    },
+    {
+      "order": 216,
+      "phraseId": "ent_break-down",
+      "text": "break down",
+      "standardSpelling": "break down",
+      "normalizedText": "break down",
+      "recommendedCEFR": "A2",
+      "cefrBasis": "project-editorial",
+      "type": "phrasal-verb",
+      "domains": [
+        "daily",
+        "travel"
+      ],
+      "primaryTeachingUseZh": "车辆或机器故障",
+      "selectionReasonZh": "项目编辑判断：动词与小品词共同形成「车辆或机器故障」这一用法；拆开记忆易漏掉整体意义，可用于日常交流、旅行。",
+      "multipleBasicSenses": true,
+      "reusesExistingEntry": false,
+      "existingEntryId": null,
+      "sourceEvidence": [],
+      "reviewStatus": "project-editorial-reviewed",
+      "orderingBand": 4
+    },
+    {
+      "order": 217,
+      "phraseId": "ent_break-up",
+      "text": "break up",
+      "standardSpelling": "break up",
+      "normalizedText": "break up",
+      "recommendedCEFR": "A2",
+      "cefrBasis": "project-editorial",
+      "type": "phrasal-verb",
+      "domains": [
+        "daily"
+      ],
+      "primaryTeachingUseZh": "分手",
+      "selectionReasonZh": "项目编辑判断：动词与小品词共同形成「分手」这一用法；拆开记忆易漏掉整体意义，可用于日常交流。",
+      "multipleBasicSenses": true,
+      "reusesExistingEntry": false,
+      "existingEntryId": null,
+      "sourceEvidence": [
+        {
+          "source": "tatoeba",
+          "sourceVersion": "2026-09-26",
+          "recordId": "809936",
+          "scope": "unreviewed-surface-occurrence-only"
+        }
+      ],
+      "reviewStatus": "project-editorial-reviewed",
+      "orderingBand": 4
+    },
+    {
+      "order": 218,
+      "phraseId": "ent_pay-in-cash",
+      "text": "pay in cash",
+      "standardSpelling": "pay in cash",
+      "normalizedText": "pay in cash",
+      "recommendedCEFR": "A2",
+      "cefrBasis": "project-editorial",
+      "type": "collocation",
+      "domains": [
+        "daily",
+        "travel"
+      ],
+      "primaryTeachingUseZh": "用现金付款",
+      "selectionReasonZh": "项目编辑判断：习惯搭配可直接表达「用现金付款」；在日常交流、旅行中比逐词临时拼装更实用。",
+      "multipleBasicSenses": false,
+      "reusesExistingEntry": false,
+      "existingEntryId": null,
+      "sourceEvidence": [
+        {
+          "source": "tatoeba",
+          "sourceVersion": "2026-09-26",
+          "recordId": "707178",
+          "scope": "unreviewed-surface-occurrence-only"
+        }
+      ],
+      "reviewStatus": "project-editorial-reviewed",
+      "orderingBand": 4
+    },
+    {
+      "order": 219,
+      "phraseId": "ent_by-oneself",
+      "text": "by oneself",
+      "standardSpelling": "by oneself",
+      "normalizedText": "by oneself",
+      "recommendedCEFR": "A2",
+      "cefrBasis": "project-editorial",
+      "type": "adverbial",
+      "domains": [
+        "daily"
+      ],
+      "primaryTeachingUseZh": "独自；亲自",
+      "selectionReasonZh": "项目编辑判断：固定状语整体表示「独自；亲自」，可直接帮助理解或描述日常交流。",
+      "multipleBasicSenses": false,
+      "reusesExistingEntry": false,
+      "existingEntryId": null,
+      "sourceEvidence": [],
+      "reviewStatus": "project-editorial-reviewed",
+      "orderingBand": 4
+    },
+    {
+      "order": 220,
+      "phraseId": "ent_cut-down-on",
+      "text": "cut down on",
+      "standardSpelling": "cut down on",
+      "normalizedText": "cut down on",
+      "recommendedCEFR": "A2",
+      "cefrBasis": "project-editorial",
+      "type": "phrasal-verb",
+      "domains": [
+        "daily"
+      ],
+      "primaryTeachingUseZh": "减少某事物",
+      "selectionReasonZh": "项目编辑判断：动词与小品词共同形成「减少某事物」这一用法；拆开记忆易漏掉整体意义，可用于日常交流。",
+      "multipleBasicSenses": false,
+      "reusesExistingEntry": false,
+      "existingEntryId": null,
+      "sourceEvidence": [],
+      "reviewStatus": "project-editorial-reviewed",
+      "orderingBand": 4
+    },
+    {
+      "order": 221,
+      "phraseId": "ent_turn-up",
+      "text": "turn up",
+      "standardSpelling": "turn up",
+      "normalizedText": "turn up",
+      "recommendedCEFR": "A2",
+      "cefrBasis": "project-editorial",
+      "type": "phrasal-verb",
+      "domains": [
+        "daily"
+      ],
+      "primaryTeachingUseZh": "调大音量；出现",
+      "selectionReasonZh": "项目编辑判断：动词与小品词共同形成「调大音量；出现」这一用法；拆开记忆易漏掉整体意义，可用于日常交流。",
+      "multipleBasicSenses": true,
+      "reusesExistingEntry": false,
+      "existingEntryId": null,
+      "sourceEvidence": [
+        {
+          "source": "tatoeba",
+          "sourceVersion": "2026-09-26",
+          "recordId": "39214",
+          "scope": "unreviewed-surface-occurrence-only"
+        }
+      ],
+      "reviewStatus": "project-editorial-reviewed",
+      "orderingBand": 4
+    },
+    {
+      "order": 222,
+      "phraseId": "ent_turn-down",
+      "text": "turn down",
+      "standardSpelling": "turn down",
+      "normalizedText": "turn down",
+      "recommendedCEFR": "A2",
+      "cefrBasis": "project-editorial",
+      "type": "phrasal-verb",
+      "domains": [
+        "daily"
+      ],
+      "primaryTeachingUseZh": "调低音量；拒绝",
+      "selectionReasonZh": "项目编辑判断：动词与小品词共同形成「调低音量；拒绝」这一用法；拆开记忆易漏掉整体意义，可用于日常交流。",
+      "multipleBasicSenses": true,
+      "reusesExistingEntry": false,
+      "existingEntryId": null,
+      "sourceEvidence": [],
+      "reviewStatus": "project-editorial-reviewed",
+      "orderingBand": 4
+    },
+    {
+      "order": 223,
+      "phraseId": "ent_get-on-with",
+      "text": "get on with",
+      "standardSpelling": "get on with",
+      "normalizedText": "get on with",
+      "recommendedCEFR": "A2",
+      "cefrBasis": "project-editorial",
+      "type": "phrasal-verb",
+      "domains": [
+        "daily"
+      ],
+      "primaryTeachingUseZh": "与……相处",
+      "selectionReasonZh": "项目编辑判断：动词与小品词共同形成「与……相处」这一用法；拆开记忆易漏掉整体意义，可用于日常交流。",
+      "multipleBasicSenses": false,
+      "reusesExistingEntry": false,
+      "existingEntryId": null,
+      "sourceEvidence": [],
+      "reviewStatus": "project-editorial-reviewed",
+      "orderingBand": 4
+    },
+    {
+      "order": 224,
+      "phraseId": "ent_get-together",
+      "text": "get together",
+      "standardSpelling": "get together",
+      "normalizedText": "get together",
+      "recommendedCEFR": "A2",
+      "cefrBasis": "project-editorial",
+      "type": "phrasal-verb",
+      "domains": [
+        "daily"
+      ],
+      "primaryTeachingUseZh": "聚在一起",
+      "selectionReasonZh": "项目编辑判断：动词与小品词共同形成「聚在一起」这一用法；拆开记忆易漏掉整体意义，可用于日常交流。",
+      "multipleBasicSenses": false,
+      "reusesExistingEntry": false,
+      "existingEntryId": null,
+      "sourceEvidence": [],
+      "reviewStatus": "project-editorial-reviewed",
+      "orderingBand": 4
+    },
+    {
+      "order": 225,
+      "phraseId": "ent_eat-out",
+      "text": "eat out",
+      "standardSpelling": "eat out",
+      "normalizedText": "eat out",
+      "recommendedCEFR": "A2",
+      "cefrBasis": "project-editorial",
+      "type": "phrasal-verb",
+      "domains": [
+        "daily",
+        "travel"
+      ],
+      "primaryTeachingUseZh": "外出吃饭",
+      "selectionReasonZh": "项目编辑判断：动词与小品词共同形成「外出吃饭」这一用法；拆开记忆易漏掉整体意义，可用于日常交流、旅行。",
+      "multipleBasicSenses": false,
+      "reusesExistingEntry": false,
+      "existingEntryId": null,
+      "sourceEvidence": [
+        {
+          "source": "tatoeba",
+          "sourceVersion": "2026-09-26",
+          "recordId": "253131",
+          "scope": "unreviewed-surface-occurrence-only"
+        }
+      ],
+      "reviewStatus": "project-editorial-reviewed",
+      "orderingBand": 4
+    },
+    {
+      "order": 226,
+      "phraseId": "ent_ask-for-directions",
+      "text": "ask for directions",
+      "standardSpelling": "ask for directions",
+      "normalizedText": "ask for directions",
+      "recommendedCEFR": "A2",
+      "cefrBasis": "project-editorial",
+      "type": "collocation",
+      "domains": [
+        "travel"
+      ],
+      "primaryTeachingUseZh": "问路",
+      "selectionReasonZh": "项目编辑判断：习惯搭配可直接表达「问路」；在旅行中比逐词临时拼装更实用。",
+      "multipleBasicSenses": false,
+      "reusesExistingEntry": false,
+      "existingEntryId": null,
+      "sourceEvidence": [],
+      "reviewStatus": "project-editorial-reviewed",
+      "orderingBand": 4
+    },
+    {
+      "order": 227,
+      "phraseId": "ent_take-away",
+      "text": "take away",
+      "standardSpelling": "take away",
+      "normalizedText": "take away",
+      "recommendedCEFR": "A2",
+      "cefrBasis": "project-editorial",
+      "type": "phrasal-verb",
+      "domains": [
+        "daily",
+        "travel"
+      ],
+      "primaryTeachingUseZh": "把食物带走；拿走",
+      "selectionReasonZh": "项目编辑判断：动词与小品词共同形成「把食物带走；拿走」这一用法；拆开记忆易漏掉整体意义，可用于日常交流、旅行。",
+      "multipleBasicSenses": true,
+      "reusesExistingEntry": false,
+      "existingEntryId": null,
+      "sourceEvidence": [],
+      "reviewStatus": "project-editorial-reviewed",
+      "orderingBand": 4
+    },
+    {
+      "order": 228,
+      "phraseId": "ent_come-along",
+      "text": "come along",
+      "standardSpelling": "come along",
+      "normalizedText": "come along",
+      "recommendedCEFR": "A2",
+      "cefrBasis": "project-editorial",
+      "type": "phrasal-verb",
+      "domains": [
+        "daily",
+        "travel"
+      ],
+      "primaryTeachingUseZh": "一起去；跟着来",
+      "selectionReasonZh": "项目编辑判断：整体表达陪同参与；比单独记 come 与 along 更适合日常邀约。",
+      "multipleBasicSenses": false,
+      "reusesExistingEntry": false,
+      "existingEntryId": null,
+      "sourceEvidence": [
+        {
+          "source": "tatoeba",
+          "sourceVersion": "2026-09-26",
+          "recordId": "249620",
+          "scope": "unreviewed-surface-occurrence-only"
+        }
+      ],
+      "reviewStatus": "project-editorial-reviewed",
+      "orderingBand": 4
+    },
+    {
+      "order": 229,
+      "phraseId": "ent_fall-down",
+      "text": "fall down",
+      "standardSpelling": "fall down",
+      "normalizedText": "fall down",
+      "recommendedCEFR": "A2",
+      "cefrBasis": "project-editorial",
+      "type": "phrasal-verb",
+      "domains": [
+        "daily"
+      ],
+      "primaryTeachingUseZh": "跌倒；倒下",
+      "selectionReasonZh": "项目编辑判断：固定动作组合，适合日常描述意外跌倒。",
+      "multipleBasicSenses": false,
+      "reusesExistingEntry": false,
+      "existingEntryId": null,
+      "sourceEvidence": [],
+      "reviewStatus": "project-editorial-reviewed",
+      "orderingBand": 4
+    },
+    {
+      "order": 230,
+      "phraseId": "ent_make-a-decision",
+      "text": "make a decision",
+      "standardSpelling": "make a decision",
+      "normalizedText": "make a decision",
+      "recommendedCEFR": "A2",
+      "cefrBasis": "project-editorial",
+      "type": "collocation",
+      "domains": [
+        "daily",
+        "business"
+      ],
+      "primaryTeachingUseZh": "作决定",
+      "selectionReasonZh": "项目编辑判断：习惯搭配可直接表达「作决定」；在日常交流、基础工作沟通中比逐词临时拼装更实用。",
+      "multipleBasicSenses": false,
+      "reusesExistingEntry": false,
+      "existingEntryId": null,
+      "sourceEvidence": [],
+      "reviewStatus": "project-editorial-reviewed",
+      "orderingBand": 4
+    },
+    {
+      "order": 231,
+      "phraseId": "ent_make-a-plan",
+      "text": "make a plan",
+      "standardSpelling": "make a plan",
+      "normalizedText": "make a plan",
+      "recommendedCEFR": "A2",
+      "cefrBasis": "project-editorial",
+      "type": "collocation",
+      "domains": [
+        "daily",
+        "business"
+      ],
+      "primaryTeachingUseZh": "制订计划",
+      "selectionReasonZh": "项目编辑判断：习惯搭配可直接表达「制订计划」；在日常交流、基础工作沟通中比逐词临时拼装更实用。",
+      "multipleBasicSenses": false,
+      "reusesExistingEntry": false,
+      "existingEntryId": null,
+      "sourceEvidence": [],
+      "reviewStatus": "project-editorial-reviewed",
+      "orderingBand": 4
+    },
+    {
+      "order": 232,
+      "phraseId": "ent_make-a-choice",
+      "text": "make a choice",
+      "standardSpelling": "make a choice",
+      "normalizedText": "make a choice",
+      "recommendedCEFR": "A2",
+      "cefrBasis": "project-editorial",
+      "type": "collocation",
+      "domains": [
+        "daily"
+      ],
+      "primaryTeachingUseZh": "作选择",
+      "selectionReasonZh": "项目编辑判断：习惯搭配可直接表达「作选择」；在日常交流中比逐词临时拼装更实用。",
+      "multipleBasicSenses": false,
+      "reusesExistingEntry": false,
+      "existingEntryId": null,
+      "sourceEvidence": [],
+      "reviewStatus": "project-editorial-reviewed",
+      "orderingBand": 4
+    },
+    {
+      "order": 233,
+      "phraseId": "ent_make-sure",
+      "text": "make sure",
+      "standardSpelling": "make sure",
+      "normalizedText": "make sure",
+      "recommendedCEFR": "A2",
+      "cefrBasis": "project-editorial",
+      "type": "collocation",
+      "domains": [
+        "daily",
+        "business"
+      ],
+      "primaryTeachingUseZh": "确保；确认",
+      "selectionReasonZh": "项目编辑判断：习惯搭配可直接表达「确保；确认」；在日常交流、基础工作沟通中比逐词临时拼装更实用。",
+      "multipleBasicSenses": false,
+      "reusesExistingEntry": false,
+      "existingEntryId": null,
+      "sourceEvidence": [],
+      "reviewStatus": "project-editorial-reviewed",
+      "orderingBand": 4
+    },
+    {
+      "order": 234,
+      "phraseId": "ent_pay-attention-to",
+      "text": "pay attention to",
+      "standardSpelling": "pay attention to",
+      "normalizedText": "pay attention to",
+      "recommendedCEFR": "A2",
+      "cefrBasis": "project-editorial",
+      "type": "collocation",
+      "domains": [
+        "daily",
+        "business"
+      ],
+      "primaryTeachingUseZh": "注意",
+      "selectionReasonZh": "项目编辑判断：习惯搭配可直接表达「注意」；在日常交流、基础工作沟通中比逐词临时拼装更实用。",
+      "multipleBasicSenses": false,
+      "reusesExistingEntry": false,
+      "existingEntryId": null,
+      "sourceEvidence": [
+        {
+          "source": "tatoeba",
+          "sourceVersion": "2026-09-26",
+          "recordId": "2628657",
+          "scope": "unreviewed-surface-occurrence-only"
+        }
+      ],
+      "reviewStatus": "project-editorial-reviewed",
+      "orderingBand": 4
+    },
+    {
+      "order": 235,
+      "phraseId": "ent_take-part-in",
+      "text": "take part in",
+      "standardSpelling": "take part in",
+      "normalizedText": "take part in",
+      "recommendedCEFR": "A2",
+      "cefrBasis": "project-editorial",
+      "type": "collocation",
+      "domains": [
+        "daily",
+        "business"
+      ],
+      "primaryTeachingUseZh": "参加",
+      "selectionReasonZh": "项目编辑判断：习惯搭配可直接表达「参加」；在日常交流、基础工作沟通中比逐词临时拼装更实用。",
+      "multipleBasicSenses": false,
+      "reusesExistingEntry": false,
+      "existingEntryId": null,
+      "sourceEvidence": [],
+      "reviewStatus": "project-editorial-reviewed",
+      "orderingBand": 4
+    },
+    {
+      "order": 236,
+      "phraseId": "ent_keep-a-promise",
+      "text": "keep a promise",
+      "standardSpelling": "keep a promise",
+      "normalizedText": "keep a promise",
+      "recommendedCEFR": "A2",
+      "cefrBasis": "project-editorial",
+      "type": "collocation",
+      "domains": [
+        "daily",
+        "business"
+      ],
+      "primaryTeachingUseZh": "信守诺言",
+      "selectionReasonZh": "项目编辑判断：习惯搭配可直接表达「信守诺言」；在日常交流、基础工作沟通中比逐词临时拼装更实用。",
+      "multipleBasicSenses": false,
+      "reusesExistingEntry": false,
+      "existingEntryId": null,
+      "sourceEvidence": [],
+      "reviewStatus": "project-editorial-reviewed",
+      "orderingBand": 4
+    },
+    {
+      "order": 237,
+      "phraseId": "ent_make-an-appointment",
+      "text": "make an appointment",
+      "standardSpelling": "make an appointment",
+      "normalizedText": "make an appointment",
+      "recommendedCEFR": "A2",
+      "cefrBasis": "project-editorial",
+      "type": "collocation",
+      "domains": [
+        "daily",
+        "business"
+      ],
+      "primaryTeachingUseZh": "预约",
+      "selectionReasonZh": "项目编辑判断：习惯搭配可直接表达「预约」；在日常交流、基础工作沟通中比逐词临时拼装更实用。",
+      "multipleBasicSenses": false,
+      "reusesExistingEntry": false,
+      "existingEntryId": null,
+      "sourceEvidence": [],
+      "reviewStatus": "project-editorial-reviewed",
+      "orderingBand": 4
+    },
+    {
+      "order": 238,
+      "phraseId": "ent_make-progress",
+      "text": "make progress",
+      "standardSpelling": "make progress",
+      "normalizedText": "make progress",
+      "recommendedCEFR": "A2",
+      "cefrBasis": "project-editorial",
+      "type": "collocation",
+      "domains": [
+        "daily"
+      ],
+      "primaryTeachingUseZh": "取得进步",
+      "selectionReasonZh": "项目编辑判断：习惯搭配可直接表达「取得进步」；在日常交流中比逐词临时拼装更实用。",
+      "multipleBasicSenses": false,
+      "reusesExistingEntry": false,
+      "existingEntryId": null,
+      "sourceEvidence": [],
+      "reviewStatus": "project-editorial-reviewed",
+      "orderingBand": 4
+    },
+    {
+      "order": 239,
+      "phraseId": "ent_get-ready-for",
+      "text": "get ready for",
+      "standardSpelling": "get ready for",
+      "normalizedText": "get ready for",
+      "recommendedCEFR": "A2",
+      "cefrBasis": "project-editorial",
+      "type": "collocation",
+      "domains": [
+        "daily",
+        "travel"
+      ],
+      "primaryTeachingUseZh": "为……做好准备",
+      "selectionReasonZh": "项目编辑判断：习惯搭配可直接表达「为……做好准备」；在日常交流、旅行中比逐词临时拼装更实用。",
+      "multipleBasicSenses": false,
+      "reusesExistingEntry": false,
+      "existingEntryId": null,
+      "sourceEvidence": [],
+      "reviewStatus": "project-editorial-reviewed",
+      "orderingBand": 4
+    },
+    {
+      "order": 240,
+      "phraseId": "ent_be-interested-in",
+      "text": "be interested in",
+      "standardSpelling": "be interested in",
+      "normalizedText": "be interested in",
+      "recommendedCEFR": "A2",
+      "cefrBasis": "project-editorial",
+      "type": "collocation",
+      "domains": [
+        "daily"
+      ],
+      "primaryTeachingUseZh": "对……感兴趣",
+      "selectionReasonZh": "项目编辑判断：习惯搭配可直接表达「对……感兴趣」；在日常交流中比逐词临时拼装更实用。",
+      "multipleBasicSenses": false,
+      "reusesExistingEntry": false,
+      "existingEntryId": null,
+      "sourceEvidence": [],
+      "reviewStatus": "project-editorial-reviewed",
+      "orderingBand": 4
+    },
+    {
+      "order": 241,
+      "phraseId": "ent_be-afraid-of",
+      "text": "be afraid of",
+      "standardSpelling": "be afraid of",
+      "normalizedText": "be afraid of",
+      "recommendedCEFR": "A2",
+      "cefrBasis": "project-editorial",
+      "type": "collocation",
+      "domains": [
+        "daily"
+      ],
+      "primaryTeachingUseZh": "害怕",
+      "selectionReasonZh": "项目编辑判断：习惯搭配可直接表达「害怕」；在日常交流中比逐词临时拼装更实用。",
+      "multipleBasicSenses": false,
+      "reusesExistingEntry": false,
+      "existingEntryId": null,
+      "sourceEvidence": [],
+      "reviewStatus": "project-editorial-reviewed",
+      "orderingBand": 4
+    },
+    {
+      "order": 242,
+      "phraseId": "ent_be-proud-of",
+      "text": "be proud of",
+      "standardSpelling": "be proud of",
+      "normalizedText": "be proud of",
+      "recommendedCEFR": "A2",
+      "cefrBasis": "project-editorial",
+      "type": "collocation",
+      "domains": [
+        "daily"
+      ],
+      "primaryTeachingUseZh": "为……自豪",
+      "selectionReasonZh": "项目编辑判断：习惯搭配可直接表达「为……自豪」；在日常交流中比逐词临时拼装更实用。",
+      "multipleBasicSenses": false,
+      "reusesExistingEntry": false,
+      "existingEntryId": null,
+      "sourceEvidence": [],
+      "reviewStatus": "project-editorial-reviewed",
+      "orderingBand": 4
+    },
+    {
+      "order": 243,
+      "phraseId": "ent_be-different-from",
+      "text": "be different from",
+      "standardSpelling": "be different from",
+      "normalizedText": "be different from",
+      "recommendedCEFR": "A2",
+      "cefrBasis": "project-editorial",
+      "type": "collocation",
+      "domains": [
+        "daily"
+      ],
+      "primaryTeachingUseZh": "与……不同",
+      "selectionReasonZh": "项目编辑判断：习惯搭配可直接表达「与……不同」；在日常交流中比逐词临时拼装更实用。",
+      "multipleBasicSenses": false,
+      "reusesExistingEntry": false,
+      "existingEntryId": null,
+      "sourceEvidence": [],
+      "reviewStatus": "project-editorial-reviewed",
+      "orderingBand": 4
+    },
+    {
+      "order": 244,
+      "phraseId": "ent_be-worried-about",
+      "text": "be worried about",
+      "standardSpelling": "be worried about",
+      "normalizedText": "be worried about",
+      "recommendedCEFR": "A2",
+      "cefrBasis": "project-editorial",
+      "type": "collocation",
+      "domains": [
+        "daily"
+      ],
+      "primaryTeachingUseZh": "担心",
+      "selectionReasonZh": "项目编辑判断：习惯搭配可直接表达「担心」；在日常交流中比逐词临时拼装更实用。",
+      "multipleBasicSenses": false,
+      "reusesExistingEntry": false,
+      "existingEntryId": null,
+      "sourceEvidence": [],
+      "reviewStatus": "project-editorial-reviewed",
+      "orderingBand": 4
+    },
+    {
+      "order": 245,
+      "phraseId": "ent_be-ready-to",
+      "text": "be ready to",
+      "standardSpelling": "be ready to",
+      "normalizedText": "be ready to",
+      "recommendedCEFR": "A2",
+      "cefrBasis": "project-editorial",
+      "type": "collocation",
+      "domains": [
+        "daily"
+      ],
+      "primaryTeachingUseZh": "准备好做某事",
+      "selectionReasonZh": "项目编辑判断：习惯搭配可直接表达「准备好做某事」；在日常交流中比逐词临时拼装更实用。",
+      "multipleBasicSenses": false,
+      "reusesExistingEntry": false,
+      "existingEntryId": null,
+      "sourceEvidence": [],
+      "reviewStatus": "project-editorial-reviewed",
+      "orderingBand": 4
+    },
+    {
+      "order": 246,
+      "phraseId": "ent_take-turns",
+      "text": "take turns",
+      "standardSpelling": "take turns",
+      "normalizedText": "take turns",
+      "recommendedCEFR": "A2",
+      "cefrBasis": "project-editorial",
+      "type": "collocation",
+      "domains": [
+        "daily"
+      ],
+      "primaryTeachingUseZh": "轮流做",
+      "selectionReasonZh": "项目编辑判断：习惯搭配可直接表达「轮流做」；在日常交流中比逐词临时拼装更实用。",
+      "multipleBasicSenses": false,
+      "reusesExistingEntry": false,
+      "existingEntryId": null,
+      "sourceEvidence": [],
+      "reviewStatus": "project-editorial-reviewed",
+      "orderingBand": 4
+    },
+    {
+      "order": 247,
+      "phraseId": "ent_take-a-seat",
+      "text": "take a seat",
+      "standardSpelling": "take a seat",
+      "normalizedText": "take a seat",
+      "recommendedCEFR": "A2",
+      "cefrBasis": "project-editorial",
+      "type": "collocation",
+      "domains": [
+        "daily",
+        "travel",
+        "business"
+      ],
+      "primaryTeachingUseZh": "就座",
+      "selectionReasonZh": "项目编辑判断：习惯搭配可直接表达「就座」；在日常交流、旅行、基础工作沟通中比逐词临时拼装更实用。",
+      "multipleBasicSenses": false,
+      "reusesExistingEntry": false,
+      "existingEntryId": null,
+      "sourceEvidence": [],
+      "reviewStatus": "project-editorial-reviewed",
+      "orderingBand": 4
+    },
+    {
+      "order": 248,
+      "phraseId": "ent_make-sense",
+      "text": "make sense",
+      "standardSpelling": "make sense",
+      "normalizedText": "make sense",
+      "recommendedCEFR": "A2",
+      "cefrBasis": "project-editorial",
+      "type": "collocation",
+      "domains": [
+        "daily",
+        "business"
+      ],
+      "primaryTeachingUseZh": "讲得通",
+      "selectionReasonZh": "项目编辑判断：习惯搭配可直接表达「讲得通」；在日常交流、基础工作沟通中比逐词临时拼装更实用。",
+      "multipleBasicSenses": false,
+      "reusesExistingEntry": false,
+      "existingEntryId": null,
+      "sourceEvidence": [
+        {
+          "source": "tatoeba",
+          "sourceVersion": "2026-09-26",
+          "recordId": "1569130",
+          "scope": "unreviewed-surface-occurrence-only"
+        }
+      ],
+      "reviewStatus": "project-editorial-reviewed",
+      "orderingBand": 4
+    },
+    {
+      "order": 249,
+      "phraseId": "ent_take-place",
+      "text": "take place",
+      "standardSpelling": "take place",
+      "normalizedText": "take place",
+      "recommendedCEFR": "A2",
+      "cefrBasis": "project-editorial",
+      "type": "collocation",
+      "domains": [
+        "daily",
+        "business"
+      ],
+      "primaryTeachingUseZh": "发生；举行",
+      "selectionReasonZh": "项目编辑判断：习惯搭配可直接表达「发生；举行」；在日常交流、基础工作沟通中比逐词临时拼装更实用。",
+      "multipleBasicSenses": false,
+      "reusesExistingEntry": false,
+      "existingEntryId": null,
+      "sourceEvidence": [],
+      "reviewStatus": "project-editorial-reviewed",
+      "orderingBand": 4
+    },
+    {
+      "order": 250,
+      "phraseId": "ent_have-no-idea",
+      "text": "have no idea",
+      "standardSpelling": "have no idea",
+      "normalizedText": "have no idea",
+      "recommendedCEFR": "A2",
+      "cefrBasis": "project-editorial",
+      "type": "collocation",
+      "domains": [
+        "daily",
+        "business"
+      ],
+      "primaryTeachingUseZh": "不知道；没有头绪",
+      "selectionReasonZh": "项目编辑判断：习惯搭配可直接表达「不知道；没有头绪」；在日常交流、基础工作沟通中比逐词临时拼装更实用。",
+      "multipleBasicSenses": false,
+      "reusesExistingEntry": false,
+      "existingEntryId": null,
+      "sourceEvidence": [
+        {
+          "source": "tatoeba",
+          "sourceVersion": "2026-09-26",
+          "recordId": "273786",
+          "scope": "unreviewed-surface-occurrence-only"
+        }
+      ],
+      "reviewStatus": "project-editorial-reviewed",
+      "orderingBand": 4
+    }
+  ]
+}

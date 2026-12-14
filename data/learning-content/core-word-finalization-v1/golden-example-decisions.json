@@ -1,0 +1,28 @@
+{
+  "version": "core-word-finalization-v1",
+  "additionalItems": [
+    {"word": "colour", "partOfSpeech": "verb", "senseKey": "add-colour", "meaning": "给……涂色", "english": "Please colour the picture.", "chinese": "请给这幅画涂色。"},
+    {"word": "email", "partOfSpeech": "verb", "senseKey": "send-email", "meaning": "给……发电子邮件", "english": "Please email me the details.", "chinese": "请把详情通过电子邮件发给我。"},
+    {"word": "play", "partOfSpeech": "noun", "senseKey": "stage-drama", "meaning": "戏剧；话剧", "english": "We watched a play at school.", "chinese": "我们在学校看了一场话剧。"}
+  ],
+  "examples": [
+    {"itemId": "itm_bank-deposit", "english": "Please bank this money today.", "chinese": "请今天把这笔钱存入银行。"},
+    {"itemId": "itm_can-able", "candidateId": "cand_can_2549796_5865511", "chinese": "我们能做到吗？"},
+    {"itemId": "itm_can-container", "english": "There is a can of soup in the cupboard.", "chinese": "橱柜里有一罐汤。"},
+    {"itemId": "itm_email-message", "candidateId": "cand_email_1431957_1870348", "chinese": "我给你发了一封电子邮件。"},
+    {"itemId": "itm_explain-make-clear", "candidateId": "cand_explain_3426422_9453419", "chinese": "让我解释一下。"},
+    {"itemId": "itm_happy-pleased", "candidateId": "cand_happy_3378134_3378133", "chinese": "我不高兴。"},
+    {"itemId": "itm_improve-get-better", "english": "I want to improve my English.", "chinese": "我想提高英语水平。"},
+    {"itemId": "itm_light-not-heavy", "english": "This bag is very light.", "chinese": "这个包很轻。"},
+    {"itemId": "itm_play-activity", "candidateId": "cand_play_2011294_8715885", "chinese": "我想玩。"},
+    {"itemId": "itm_possible-can-happen", "english": "Is it possible to leave early?", "chinese": "可以早点离开吗？"},
+    {"itemId": "itm_quickly-fast", "candidateId": "cand_quickly_4729261_1694457", "chinese": "那个男孩跑得很快。"},
+    {"itemId": "itm_right-correct", "candidateId": "cand_right_17224_465867", "chinese": "你可能是对的。"},
+    {"itemId": "itm_right-direction", "english": "Turn right at the corner.", "chinese": "在拐角处向右转。"},
+    {"itemId": "itm_travel-trip", "english": "Air travel is expensive.", "chinese": "乘飞机旅行很贵。"},
+    {"itemId": "itm_travel-go", "candidateId": "cand_travel_11837131_11837130", "chinese": "我坐飞机旅行。"},
+    {"itemId": "itm_vegetable-food", "english": "I eat vegetables with every meal.", "chinese": "我每顿饭都吃蔬菜。"},
+    {"itemId": "itm_work-job", "candidateId": "cand_work_7808539_5580885", "chinese": "她在工作。"},
+    {"itemId": "itm_work-do-job", "candidateId": "cand_work_825428_827655", "chinese": "我为你工作。"}
+  ]
+}

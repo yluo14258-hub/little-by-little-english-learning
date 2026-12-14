@@ -1,0 +1,20 @@
+{
+  "cefrJ": {
+    "path": "source-cache/cefr-j-all.csv",
+    "sha256": "5555784518322ea1078fb48e9b2b43fc9267d287011fc1e4328c8faf4085e80b"
+  },
+  "britfone": {
+    "path": "source-cache/britfone-3.0.1.csv",
+    "sha256": "59f197e98520856d1cc88e380beb54e4314d8712efc4d588b6778819c502d920"
+  },
+  "ngsl": {
+    "path": "source-cache/ngsl-1.2-stats.csv",
+    "sha256": "2098bab8955a120a9766c6282a51d7d578c6cb0a7d946600d2ffb73ba25a0b44",
+    "columns": { "word": "Lemma", "rank": "SFI Rank" }
+  },
+  "ngslSpoken": {
+    "path": "source-cache/ngsl-spoken-1.2-stats.csv",
+    "sha256": "07708940c50a07cac4f507fd1e87bdd50081d7b87713a66a99beb3c8c4d11ac8",
+    "columns": { "word": "Lemma", "rank": "Rank" }
+  }
+}

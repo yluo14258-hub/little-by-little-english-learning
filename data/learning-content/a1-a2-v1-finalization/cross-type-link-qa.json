@@ -1,0 +1,66 @@
+{
+  "version": "a1-a2-formal-content-v1-final",
+  "globalDuplicateIds": 0,
+  "duplicateIdsByCatalog": [],
+  "danglingReferences": [],
+  "sourceConflicts": [],
+  "entryWithoutLearningItem": {
+    "coreWords": [
+      "ent_dig",
+      "ent_float",
+      "ent_pardon",
+      "ent_spread",
+      "ent_underline",
+      "ent_wake"
+    ],
+    "phrases": [],
+    "expressions": []
+  },
+  "itemsWithoutExample": {
+    "coreWords": [],
+    "phrases": [],
+    "expressions": []
+  },
+  "normalizedTextOverlapsAcrossKinds": [
+    {
+      "normalizedText": "hello",
+      "records": [
+        {
+          "kind": "word",
+          "id": "ent_hello",
+          "text": "hello"
+        },
+        {
+          "kind": "expression",
+          "id": "ent_expr-hello",
+          "text": "Hello."
+        }
+      ]
+    }
+  ],
+  "intentionalDistinctUnitOverlaps": [
+    {
+      "normalizedText": "hello",
+      "records": [
+        {
+          "kind": "word",
+          "id": "ent_hello",
+          "text": "hello"
+        },
+        {
+          "kind": "expression",
+          "id": "ent_expr-hello",
+          "text": "Hello."
+        }
+      ],
+      "decision": "intentional-distinct-instructional-units",
+      "reason": "hello 单词在句中作词项；Hello. 是独立问候语。"
+    }
+  ],
+  "unexplainedCrossKindOverlaps": [],
+  "makeUpIds": [
+    "ent_make-up",
+    "ent_make-up-verb-phrase"
+  ],
+  "crossTypeSampleGroups": 4
+}

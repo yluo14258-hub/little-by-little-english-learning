@@ -1,0 +1,1350 @@
+{
+  "version": "a1-a2-expression-content-v1-draft",
+  "humanReviewPending": [
+    {
+      "order": 2,
+      "expressionId": "ent_expr-hello",
+      "text": "Hello.",
+      "itemIds": [
+        "itm_expr-hello-main"
+      ],
+      "reasonZh": "新增表达教材草稿，中文、语用、示例及可选回应仍待人工验收。"
+    },
+    {
+      "order": 3,
+      "expressionId": "ent_expr-how-are-you",
+      "text": "How are you?",
+      "itemIds": [
+        "itm_expr-how-are-you-main"
+      ],
+      "reasonZh": "新增表达教材草稿，中文、语用、示例及可选回应仍待人工验收。"
+    },
+    {
+      "order": 4,
+      "expressionId": "ent_expr-nice-to-meet-you",
+      "text": "Nice to meet you.",
+      "itemIds": [
+        "itm_expr-nice-to-meet-you-main"
+      ],
+      "reasonZh": "新增表达教材草稿，中文、语用、示例及可选回应仍待人工验收。"
+    },
+    {
+      "order": 5,
+      "expressionId": "ent_expr-thank-you",
+      "text": "Thank you.",
+      "itemIds": [
+        "itm_expr-thank-you-main"
+      ],
+      "reasonZh": "新增表达教材草稿，中文、语用、示例及可选回应仍待人工验收。"
+    },
+    {
+      "order": 6,
+      "expressionId": "ent_expr-you-re-welcome",
+      "text": "You're welcome.",
+      "itemIds": [
+        "itm_expr-you-re-welcome-main"
+      ],
+      "reasonZh": "新增表达教材草稿，中文、语用、示例及可选回应仍待人工验收。"
+    },
+    {
+      "order": 7,
+      "expressionId": "ent_expr-excuse-me",
+      "text": "Excuse me.",
+      "itemIds": [
+        "itm_expr-excuse-me-attention",
+        "itm_expr-excuse-me-passing"
+      ],
+      "reasonZh": "新增表达教材草稿，中文、语用、示例及可选回应仍待人工验收。"
+    },
+    {
+      "order": 8,
+      "expressionId": "ent_expr-i-m-sorry",
+      "text": "I'm sorry.",
+      "itemIds": [
+        "itm_expr-i-m-sorry-main"
+      ],
+      "reasonZh": "新增表达教材草稿，中文、语用、示例及可选回应仍待人工验收。"
+    },
+    {
+      "order": 9,
+      "expressionId": "ent_expr-yes-please",
+      "text": "Yes, please.",
+      "itemIds": [
+        "itm_expr-yes-please-main"
+      ],
+      "reasonZh": "新增表达教材草稿，中文、语用、示例及可选回应仍待人工验收。"
+    },
+    {
+      "order": 10,
+      "expressionId": "ent_expr-no-thank-you",
+      "text": "No, thank you.",
+      "itemIds": [
+        "itm_expr-no-thank-you-main"
+      ],
+      "reasonZh": "新增表达教材草稿，中文、语用、示例及可选回应仍待人工验收。"
+    },
+    {
+      "order": 11,
+      "expressionId": "ent_expr-can-you-help-me",
+      "text": "Can you help me?",
+      "itemIds": [
+        "itm_expr-can-you-help-me-main"
+      ],
+      "reasonZh": "新增表达教材草稿，中文、语用、示例及可选回应仍待人工验收。"
+    },
+    {
+      "order": 12,
+      "expressionId": "ent_expr-could-you-help-me-please",
+      "text": "Could you help me, please?",
+      "itemIds": [
+        "itm_expr-could-you-help-me-please-main"
+      ],
+      "reasonZh": "新增表达教材草稿，中文、语用、示例及可选回应仍待人工验收。"
+    },
+    {
+      "order": 13,
+      "expressionId": "ent_expr-i-don-t-understand",
+      "text": "I don't understand.",
+      "itemIds": [
+        "itm_expr-i-don-t-understand-main"
+      ],
+      "reasonZh": "新增表达教材草稿，中文、语用、示例及可选回应仍待人工验收。"
+    },
+    {
+      "order": 14,
+      "expressionId": "ent_expr-could-you-say-that-again",
+      "text": "Could you say that again?",
+      "itemIds": [
+        "itm_expr-could-you-say-that-again-main"
+      ],
+      "reasonZh": "新增表达教材草稿，中文、语用、示例及可选回应仍待人工验收。"
+    },
+    {
+      "order": 15,
+      "expressionId": "ent_expr-could-you-speak-more-slowly",
+      "text": "Could you speak more slowly?",
+      "itemIds": [
+        "itm_expr-could-you-speak-more-slowly-main"
+      ],
+      "reasonZh": "新增表达教材草稿，中文、语用、示例及可选回应仍待人工验收。"
+    },
+    {
+      "order": 16,
+      "expressionId": "ent_expr-what-does-that-mean",
+      "text": "What does that mean?",
+      "itemIds": [
+        "itm_expr-what-does-that-mean-main"
+      ],
+      "reasonZh": "新增表达教材草稿，中文、语用、示例及可选回应仍待人工验收。"
+    },
+    {
+      "order": 17,
+      "expressionId": "ent_expr-how-do-you-spell-that",
+      "text": "How do you spell that?",
+      "itemIds": [
+        "itm_expr-how-do-you-spell-that-main"
+      ],
+      "reasonZh": "新增表达教材草稿，中文、语用、示例及可选回应仍待人工验收。"
+    },
+    {
+      "order": 18,
+      "expressionId": "ent_expr-where-is-the-toilet",
+      "text": "Where is the toilet?",
+      "itemIds": [
+        "itm_expr-where-is-the-toilet-main"
+      ],
+      "reasonZh": "新增表达教材草稿，中文、语用、示例及可选回应仍待人工验收。"
+    },
+    {
+      "order": 19,
+      "expressionId": "ent_expr-how-much-is-this",
+      "text": "How much is this?",
+      "itemIds": [
+        "itm_expr-how-much-is-this-main"
+      ],
+      "reasonZh": "新增表达教材草稿，中文、语用、示例及可选回应仍待人工验收。"
+    },
+    {
+      "order": 20,
+      "expressionId": "ent_expr-how-do-i-get-there",
+      "text": "How do I get there?",
+      "itemIds": [
+        "itm_expr-how-do-i-get-there-main"
+      ],
+      "reasonZh": "新增表达教材草稿，中文、语用、示例及可选回应仍待人工验收。"
+    },
+    {
+      "order": 21,
+      "expressionId": "ent_expr-good-afternoon",
+      "text": "Good afternoon.",
+      "itemIds": [
+        "itm_expr-good-afternoon-main"
+      ],
+      "reasonZh": "新增表达教材草稿，中文、语用、示例及可选回应仍待人工验收。"
+    },
+    {
+      "order": 22,
+      "expressionId": "ent_expr-good-evening",
+      "text": "Good evening.",
+      "itemIds": [
+        "itm_expr-good-evening-main"
+      ],
+      "reasonZh": "新增表达教材草稿，中文、语用、示例及可选回应仍待人工验收。"
+    },
+    {
+      "order": 23,
+      "expressionId": "ent_expr-i-m-fine-thanks",
+      "text": "I'm fine, thanks.",
+      "itemIds": [
+        "itm_expr-i-m-fine-thanks-main"
+      ],
+      "reasonZh": "新增表达教材草稿，中文、语用、示例及可选回应仍待人工验收。"
+    },
+    {
+      "order": 24,
+      "expressionId": "ent_expr-what-s-your-name",
+      "text": "What's your name?",
+      "itemIds": [
+        "itm_expr-what-s-your-name-main"
+      ],
+      "reasonZh": "新增表达教材草稿，中文、语用、示例及可选回应仍待人工验收。"
+    },
+    {
+      "order": 25,
+      "expressionId": "ent_expr-where-are-you-from",
+      "text": "Where are you from?",
+      "itemIds": [
+        "itm_expr-where-are-you-from-main"
+      ],
+      "reasonZh": "新增表达教材草稿，中文、语用、示例及可选回应仍待人工验收。"
+    },
+    {
+      "order": 26,
+      "expressionId": "ent_expr-see-you-later",
+      "text": "See you later.",
+      "itemIds": [
+        "itm_expr-see-you-later-main"
+      ],
+      "reasonZh": "新增表达教材草稿，中文、语用、示例及可选回应仍待人工验收。"
+    },
+    {
+      "order": 27,
+      "expressionId": "ent_expr-goodbye",
+      "text": "Goodbye.",
+      "itemIds": [
+        "itm_expr-goodbye-main"
+      ],
+      "reasonZh": "新增表达教材草稿，中文、语用、示例及可选回应仍待人工验收。"
+    },
+    {
+      "order": 28,
+      "expressionId": "ent_expr-have-a-good-day",
+      "text": "Have a good day.",
+      "itemIds": [
+        "itm_expr-have-a-good-day-main"
+      ],
+      "reasonZh": "新增表达教材草稿，中文、语用、示例及可选回应仍待人工验收。"
+    },
+    {
+      "order": 29,
+      "expressionId": "ent_expr-good-to-see-you-again",
+      "text": "Good to see you again.",
+      "itemIds": [
+        "itm_expr-good-to-see-you-again-main"
+      ],
+      "reasonZh": "新增表达教材草稿，中文、语用、示例及可选回应仍待人工验收。"
+    },
+    {
+      "order": 30,
+      "expressionId": "ent_expr-how-have-you-been",
+      "text": "How have you been?",
+      "itemIds": [
+        "itm_expr-how-have-you-been-main"
+      ],
+      "reasonZh": "新增表达教材草稿，中文、语用、示例及可选回应仍待人工验收。"
+    },
+    {
+      "order": 31,
+      "expressionId": "ent_expr-how-was-your-weekend",
+      "text": "How was your weekend?",
+      "itemIds": [
+        "itm_expr-how-was-your-weekend-main"
+      ],
+      "reasonZh": "新增表达教材草稿，中文、语用、示例及可选回应仍待人工验收。"
+    },
+    {
+      "order": 32,
+      "expressionId": "ent_expr-that-s-all-right",
+      "text": "That's all right.",
+      "itemIds": [
+        "itm_expr-that-s-all-right-main"
+      ],
+      "reasonZh": "新增表达教材草稿，中文、语用、示例及可选回应仍待人工验收。"
+    },
+    {
+      "order": 33,
+      "expressionId": "ent_expr-no-problem",
+      "text": "No problem.",
+      "itemIds": [
+        "itm_expr-no-problem-main"
+      ],
+      "reasonZh": "新增表达教材草稿，中文、语用、示例及可选回应仍待人工验收。"
+    },
+    {
+      "order": 34,
+      "expressionId": "ent_expr-congratulations",
+      "text": "Congratulations!",
+      "itemIds": [
+        "itm_expr-congratulations-main"
+      ],
+      "reasonZh": "新增表达教材草稿，中文、语用、示例及可选回应仍待人工验收。"
+    },
+    {
+      "order": 35,
+      "expressionId": "ent_expr-happy-birthday",
+      "text": "Happy birthday!",
+      "itemIds": [
+        "itm_expr-happy-birthday-main"
+      ],
+      "reasonZh": "新增表达教材草稿，中文、语用、示例及可选回应仍待人工验收。"
+    },
+    {
+      "order": 36,
+      "expressionId": "ent_expr-take-care",
+      "text": "Take care.",
+      "itemIds": [
+        "itm_expr-take-care-main"
+      ],
+      "reasonZh": "新增表达教材草稿，中文、语用、示例及可选回应仍待人工验收。"
+    },
+    {
+      "order": 37,
+      "expressionId": "ent_expr-would-you-like-to-join-us",
+      "text": "Would you like to join us?",
+      "itemIds": [
+        "itm_expr-would-you-like-to-join-us-main"
+      ],
+      "reasonZh": "新增表达教材草稿，中文、语用、示例及可选回应仍待人工验收。"
+    },
+    {
+      "order": 38,
+      "expressionId": "ent_expr-thanks-for-inviting-me",
+      "text": "Thanks for inviting me.",
+      "itemIds": [
+        "itm_expr-thanks-for-inviting-me-main"
+      ],
+      "reasonZh": "新增表达教材草稿，中文、语用、示例及可选回应仍待人工验收。"
+    },
+    {
+      "order": 39,
+      "expressionId": "ent_expr-sorry-i-can-t-make-it",
+      "text": "Sorry, I can't make it.",
+      "itemIds": [
+        "itm_expr-sorry-i-can-t-make-it-main"
+      ],
+      "reasonZh": "新增表达教材草稿，中文、语用、示例及可选回应仍待人工验收。"
+    },
+    {
+      "order": 40,
+      "expressionId": "ent_expr-maybe-another-time",
+      "text": "Maybe another time.",
+      "itemIds": [
+        "itm_expr-maybe-another-time-main"
+      ],
+      "reasonZh": "新增表达教材草稿，中文、语用、示例及可选回应仍待人工验收。"
+    },
+    {
+      "order": 41,
+      "expressionId": "ent_expr-i-ll-let-you-know",
+      "text": "I'll let you know.",
+      "itemIds": [
+        "itm_expr-i-ll-let-you-know-main"
+      ],
+      "reasonZh": "新增表达教材草稿，中文、语用、示例及可选回应仍待人工验收。"
+    },
+    {
+      "order": 42,
+      "expressionId": "ent_expr-it-was-nice-talking-to-you",
+      "text": "It was nice talking to you.",
+      "itemIds": [
+        "itm_expr-it-was-nice-talking-to-you-main"
+      ],
+      "reasonZh": "新增表达教材草稿，中文、语用、示例及可选回应仍待人工验收。"
+    },
+    {
+      "order": 43,
+      "expressionId": "ent_expr-good-night",
+      "text": "Good night.",
+      "itemIds": [
+        "itm_expr-good-night-main"
+      ],
+      "reasonZh": "新增表达教材草稿，中文、语用、示例及可选回应仍待人工验收。"
+    },
+    {
+      "order": 44,
+      "expressionId": "ent_expr-what-do-you-mean",
+      "text": "What do you mean?",
+      "itemIds": [
+        "itm_expr-what-do-you-mean-main"
+      ],
+      "reasonZh": "新增表达教材草稿，中文、语用、示例及可选回应仍待人工验收。"
+    },
+    {
+      "order": 45,
+      "expressionId": "ent_expr-could-you-write-it-down",
+      "text": "Could you write it down?",
+      "itemIds": [
+        "itm_expr-could-you-write-it-down-main"
+      ],
+      "reasonZh": "新增表达教材草稿，中文、语用、示例及可选回应仍待人工验收。"
+    },
+    {
+      "order": 46,
+      "expressionId": "ent_expr-can-i-ask-you-something",
+      "text": "Can I ask you something?",
+      "itemIds": [
+        "itm_expr-can-i-ask-you-something-main"
+      ],
+      "reasonZh": "新增表达教材草稿，中文、语用、示例及可选回应仍待人工验收。"
+    },
+    {
+      "order": 47,
+      "expressionId": "ent_expr-could-you-show-me",
+      "text": "Could you show me?",
+      "itemIds": [
+        "itm_expr-could-you-show-me-main"
+      ],
+      "reasonZh": "新增表达教材草稿，中文、语用、示例及可选回应仍待人工验收。"
+    },
+    {
+      "order": 48,
+      "expressionId": "ent_expr-could-you-explain-that",
+      "text": "Could you explain that?",
+      "itemIds": [
+        "itm_expr-could-you-explain-that-main"
+      ],
+      "reasonZh": "新增表达教材草稿，中文、语用、示例及可选回应仍待人工验收。"
+    },
+    {
+      "order": 49,
+      "expressionId": "ent_expr-just-a-moment-please",
+      "text": "Just a moment, please.",
+      "itemIds": [
+        "itm_expr-just-a-moment-please-main"
+      ],
+      "reasonZh": "新增表达教材草稿，中文、语用、示例及可选回应仍待人工验收。"
+    },
+    {
+      "order": 50,
+      "expressionId": "ent_expr-let-me-check",
+      "text": "Let me check.",
+      "itemIds": [
+        "itm_expr-let-me-check-main"
+      ],
+      "reasonZh": "新增表达教材草稿，中文、语用、示例及可选回应仍待人工验收。"
+    },
+    {
+      "order": 51,
+      "expressionId": "ent_expr-is-that-right",
+      "text": "Is that right?",
+      "itemIds": [
+        "itm_expr-is-that-right-main"
+      ],
+      "reasonZh": "新增表达教材草稿，中文、语用、示例及可选回应仍待人工验收。"
+    },
+    {
+      "order": 52,
+      "expressionId": "ent_expr-did-i-get-that-right",
+      "text": "Did I get that right?",
+      "itemIds": [
+        "itm_expr-did-i-get-that-right-main"
+      ],
+      "reasonZh": "新增表达教材草稿，中文、语用、示例及可选回应仍待人工验收。"
+    },
+    {
+      "order": 53,
+      "expressionId": "ent_expr-could-you-check-this-for-me",
+      "text": "Could you check this for me?",
+      "itemIds": [
+        "itm_expr-could-you-check-this-for-me-main"
+      ],
+      "reasonZh": "新增表达教材草稿，中文、语用、示例及可选回应仍待人工验收。"
+    },
+    {
+      "order": 54,
+      "expressionId": "ent_expr-i-m-not-sure-i-understand",
+      "text": "I'm not sure I understand.",
+      "itemIds": [
+        "itm_expr-i-m-not-sure-i-understand-main"
+      ],
+      "reasonZh": "新增表达教材草稿，中文、语用、示例及可选回应仍待人工验收。"
+    },
+    {
+      "order": 55,
+      "expressionId": "ent_expr-could-you-give-me-a-hand",
+      "text": "Could you give me a hand?",
+      "itemIds": [
+        "itm_expr-could-you-give-me-a-hand-main"
+      ],
+      "reasonZh": "新增表达教材草稿，中文、语用、示例及可选回应仍待人工验收。"
+    },
+    {
+      "order": 56,
+      "expressionId": "ent_expr-do-you-speak-english",
+      "text": "Do you speak English?",
+      "itemIds": [
+        "itm_expr-do-you-speak-english-main"
+      ],
+      "reasonZh": "新增表达教材草稿，中文、语用、示例及可选回应仍待人工验收。"
+    },
+    {
+      "order": 57,
+      "expressionId": "ent_expr-i-speak-a-little-english",
+      "text": "I speak a little English.",
+      "itemIds": [
+        "itm_expr-i-speak-a-little-english-main"
+      ],
+      "reasonZh": "新增表达教材草稿，中文、语用、示例及可选回应仍待人工验收。"
+    },
+    {
+      "order": 58,
+      "expressionId": "ent_expr-i-need-a-doctor",
+      "text": "I need a doctor.",
+      "itemIds": [
+        "itm_expr-i-need-a-doctor-main"
+      ],
+      "reasonZh": "新增表达教材草稿，中文、语用、示例及可选回应仍待人工验收。"
+    },
+    {
+      "order": 59,
+      "expressionId": "ent_expr-can-you-hear-me",
+      "text": "Can you hear me?",
+      "itemIds": [
+        "itm_expr-can-you-hear-me-main"
+      ],
+      "reasonZh": "新增表达教材草稿，中文、语用、示例及可选回应仍待人工验收。"
+    },
+    {
+      "order": 60,
+      "expressionId": "ent_expr-could-you-repeat-the-last-part",
+      "text": "Could you repeat the last part?",
+      "itemIds": [
+        "itm_expr-could-you-repeat-the-last-part-main"
+      ],
+      "reasonZh": "新增表达教材草稿，中文、语用、示例及可选回应仍待人工验收。"
+    },
+    {
+      "order": 61,
+      "expressionId": "ent_expr-can-i-pay-by-card",
+      "text": "Can I pay by card?",
+      "itemIds": [
+        "itm_expr-can-i-pay-by-card-main"
+      ],
+      "reasonZh": "新增表达教材草稿，中文、语用、示例及可选回应仍待人工验收。"
+    },
+    {
+      "order": 62,
+      "expressionId": "ent_expr-do-you-take-cash",
+      "text": "Do you take cash?",
+      "itemIds": [
+        "itm_expr-do-you-take-cash-main"
+      ],
+      "reasonZh": "新增表达教材草稿，中文、语用、示例及可选回应仍待人工验收。"
+    },
+    {
+      "order": 63,
+      "expressionId": "ent_expr-i-m-just-looking-thanks",
+      "text": "I'm just looking, thanks.",
+      "itemIds": [
+        "itm_expr-i-m-just-looking-thanks-main"
+      ],
+      "reasonZh": "新增表达教材草稿，中文、语用、示例及可选回应仍待人工验收。"
+    },
+    {
+      "order": 64,
+      "expressionId": "ent_expr-can-i-try-this-on",
+      "text": "Can I try this on?",
+      "itemIds": [
+        "itm_expr-can-i-try-this-on-main"
+      ],
+      "reasonZh": "新增表达教材草稿，中文、语用、示例及可选回应仍待人工验收。"
+    },
+    {
+      "order": 65,
+      "expressionId": "ent_expr-where-are-the-changing-rooms",
+      "text": "Where are the changing rooms?",
+      "itemIds": [
+        "itm_expr-where-are-the-changing-rooms-main"
+      ],
+      "reasonZh": "新增表达教材草稿，中文、语用、示例及可选回应仍待人工验收。"
+    },
+    {
+      "order": 66,
+      "expressionId": "ent_expr-do-you-have-this-in-a-smaller-size",
+      "text": "Do you have this in a smaller size?",
+      "itemIds": [
+        "itm_expr-do-you-have-this-in-a-smaller-size-main"
+      ],
+      "reasonZh": "新增表达教材草稿，中文、语用、示例及可选回应仍待人工验收。"
+    },
+    {
+      "order": 67,
+      "expressionId": "ent_expr-can-i-exchange-this",
+      "text": "Can I exchange this?",
+      "itemIds": [
+        "itm_expr-can-i-exchange-this-main"
+      ],
+      "reasonZh": "新增表达教材草稿，中文、语用、示例及可选回应仍待人工验收。"
+    },
+    {
+      "order": 68,
+      "expressionId": "ent_expr-could-i-have-a-receipt-please",
+      "text": "Could I have a receipt, please?",
+      "itemIds": [
+        "itm_expr-could-i-have-a-receipt-please-main"
+      ],
+      "reasonZh": "新增表达教材草稿，中文、语用、示例及可选回应仍待人工验收。"
+    },
+    {
+      "order": 69,
+      "expressionId": "ent_expr-is-there-a-discount",
+      "text": "Is there a discount?",
+      "itemIds": [
+        "itm_expr-is-there-a-discount-main"
+      ],
+      "reasonZh": "新增表达教材草稿，中文、语用、示例及可选回应仍待人工验收。"
+    },
+    {
+      "order": 70,
+      "expressionId": "ent_expr-i-d-like-to-return-this",
+      "text": "I'd like to return this.",
+      "itemIds": [
+        "itm_expr-i-d-like-to-return-this-main"
+      ],
+      "reasonZh": "新增表达教材草稿，中文、语用、示例及可选回应仍待人工验收。"
+    },
+    {
+      "order": 71,
+      "expressionId": "ent_expr-can-i-get-a-refund",
+      "text": "Can I get a refund?",
+      "itemIds": [
+        "itm_expr-can-i-get-a-refund-main"
+      ],
+      "reasonZh": "新增表达教材草稿，中文、语用、示例及可选回应仍待人工验收。"
+    },
+    {
+      "order": 72,
+      "expressionId": "ent_expr-does-this-come-with-a-guarantee",
+      "text": "Does this come with a guarantee?",
+      "itemIds": [
+        "itm_expr-does-this-come-with-a-guarantee-main"
+      ],
+      "reasonZh": "新增表达教材草稿，中文、语用、示例及可选回应仍待人工验收。"
+    },
+    {
+      "order": 73,
+      "expressionId": "ent_expr-can-you-deliver-it",
+      "text": "Can you deliver it?",
+      "itemIds": [
+        "itm_expr-can-you-deliver-it-main"
+      ],
+      "reasonZh": "新增表达教材草稿，中文、语用、示例及可选回应仍待人工验收。"
+    },
+    {
+      "order": 74,
+      "expressionId": "ent_expr-which-size-should-i-get",
+      "text": "Which size should I get?",
+      "itemIds": [
+        "itm_expr-which-size-should-i-get-main"
+      ],
+      "reasonZh": "新增表达教材草稿，中文、语用、示例及可选回应仍待人工验收。"
+    },
+    {
+      "order": 75,
+      "expressionId": "ent_expr-could-i-have-the-menu-please",
+      "text": "Could I have the menu, please?",
+      "itemIds": [
+        "itm_expr-could-i-have-the-menu-please-main"
+      ],
+      "reasonZh": "新增表达教材草稿，中文、语用、示例及可选回应仍待人工验收。"
+    },
+    {
+      "order": 76,
+      "expressionId": "ent_expr-i-d-like-a-coffee-please",
+      "text": "I'd like a coffee, please.",
+      "itemIds": [
+        "itm_expr-i-d-like-a-coffee-please-main"
+      ],
+      "reasonZh": "新增表达教材草稿，中文、语用、示例及可选回应仍待人工验收。"
+    },
+    {
+      "order": 77,
+      "expressionId": "ent_expr-could-i-have-some-water-please",
+      "text": "Could I have some water, please?",
+      "itemIds": [
+        "itm_expr-could-i-have-some-water-please-main"
+      ],
+      "reasonZh": "新增表达教材草稿，中文、语用、示例及可选回应仍待人工验收。"
+    },
+    {
+      "order": 78,
+      "expressionId": "ent_expr-can-i-order-now",
+      "text": "Can I order now?",
+      "itemIds": [
+        "itm_expr-can-i-order-now-main"
+      ],
+      "reasonZh": "新增表达教材草稿，中文、语用、示例及可选回应仍待人工验收。"
+    },
+    {
+      "order": 79,
+      "expressionId": "ent_expr-can-i-have-the-bill-please",
+      "text": "Can I have the bill, please?",
+      "itemIds": [
+        "itm_expr-can-i-have-the-bill-please-main"
+      ],
+      "reasonZh": "新增表达教材草稿，中文、语用、示例及可选回应仍待人工验收。"
+    },
+    {
+      "order": 80,
+      "expressionId": "ent_expr-could-we-have-a-table-for-two",
+      "text": "Could we have a table for two?",
+      "itemIds": [
+        "itm_expr-could-we-have-a-table-for-two-main"
+      ],
+      "reasonZh": "新增表达教材草稿，中文、语用、示例及可选回应仍待人工验收。"
+    },
+    {
+      "order": 81,
+      "expressionId": "ent_expr-i-have-a-reservation",
+      "text": "I have a reservation.",
+      "itemIds": [
+        "itm_expr-i-have-a-reservation-main"
+      ],
+      "reasonZh": "新增表达教材草稿，中文、语用、示例及可选回应仍待人工验收。"
+    },
+    {
+      "order": 82,
+      "expressionId": "ent_expr-do-you-have-any-vegetarian-options",
+      "text": "Do you have any vegetarian options?",
+      "itemIds": [
+        "itm_expr-do-you-have-any-vegetarian-options-main"
+      ],
+      "reasonZh": "新增表达教材草稿，中文、语用、示例及可选回应仍待人工验收。"
+    },
+    {
+      "order": 83,
+      "expressionId": "ent_expr-does-this-contain-nuts",
+      "text": "Does this contain nuts?",
+      "itemIds": [
+        "itm_expr-does-this-contain-nuts-main"
+      ],
+      "reasonZh": "新增表达教材草稿，中文、语用、示例及可选回应仍待人工验收。"
+    },
+    {
+      "order": 84,
+      "expressionId": "ent_expr-i-m-allergic-to-peanuts",
+      "text": "I'm allergic to peanuts.",
+      "itemIds": [
+        "itm_expr-i-m-allergic-to-peanuts-main"
+      ],
+      "reasonZh": "新增表达教材草稿，中文、语用、示例及可选回应仍待人工验收。"
+    },
+    {
+      "order": 85,
+      "expressionId": "ent_expr-could-you-recommend-something",
+      "text": "Could you recommend something?",
+      "itemIds": [
+        "itm_expr-could-you-recommend-something-main"
+      ],
+      "reasonZh": "新增表达教材草稿，中文、语用、示例及可选回应仍待人工验收。"
+    },
+    {
+      "order": 86,
+      "expressionId": "ent_expr-could-you-make-it-less-spicy",
+      "text": "Could you make it less spicy?",
+      "itemIds": [
+        "itm_expr-could-you-make-it-less-spicy-main"
+      ],
+      "reasonZh": "新增表达教材草稿，中文、语用、示例及可选回应仍待人工验收。"
+    },
+    {
+      "order": 87,
+      "expressionId": "ent_expr-can-we-pay-separately",
+      "text": "Can we pay separately?",
+      "itemIds": [
+        "itm_expr-can-we-pay-separately-main"
+      ],
+      "reasonZh": "新增表达教材草稿，中文、语用、示例及可选回应仍待人工验收。"
+    },
+    {
+      "order": 88,
+      "expressionId": "ent_expr-could-i-have-this-to-take-away",
+      "text": "Could I have this to take away?",
+      "itemIds": [
+        "itm_expr-could-i-have-this-to-take-away-main"
+      ],
+      "reasonZh": "新增表达教材草稿，中文、语用、示例及可选回应仍待人工验收。"
+    },
+    {
+      "order": 89,
+      "expressionId": "ent_expr-is-service-included",
+      "text": "Is service included?",
+      "itemIds": [
+        "itm_expr-is-service-included-main"
+      ],
+      "reasonZh": "新增表达教材草稿，中文、语用、示例及可选回应仍待人工验收。"
+    },
+    {
+      "order": 90,
+      "expressionId": "ent_expr-where-is-the-nearest-station",
+      "text": "Where is the nearest station?",
+      "itemIds": [
+        "itm_expr-where-is-the-nearest-station-main"
+      ],
+      "reasonZh": "新增表达教材草稿，中文、语用、示例及可选回应仍待人工验收。"
+    },
+    {
+      "order": 91,
+      "expressionId": "ent_expr-is-it-far-from-here",
+      "text": "Is it far from here?",
+      "itemIds": [
+        "itm_expr-is-it-far-from-here-main"
+      ],
+      "reasonZh": "新增表达教材草稿，中文、语用、示例及可选回应仍待人工验收。"
+    },
+    {
+      "order": 92,
+      "expressionId": "ent_expr-one-ticket-please",
+      "text": "One ticket, please.",
+      "itemIds": [
+        "itm_expr-one-ticket-please-main"
+      ],
+      "reasonZh": "新增表达教材草稿，中文、语用、示例及可选回应仍待人工验收。"
+    },
+    {
+      "order": 93,
+      "expressionId": "ent_expr-what-time-does-it-leave",
+      "text": "What time does it leave?",
+      "itemIds": [
+        "itm_expr-what-time-does-it-leave-main"
+      ],
+      "reasonZh": "新增表达教材草稿，中文、语用、示例及可选回应仍待人工验收。"
+    },
+    {
+      "order": 94,
+      "expressionId": "ent_expr-where-can-i-buy-a-ticket",
+      "text": "Where can I buy a ticket?",
+      "itemIds": [
+        "itm_expr-where-can-i-buy-a-ticket-main"
+      ],
+      "reasonZh": "新增表达教材草稿，中文、语用、示例及可选回应仍待人工验收。"
+    },
+    {
+      "order": 95,
+      "expressionId": "ent_expr-is-this-the-right-bus-for-the-city-centre",
+      "text": "Is this the right bus for the city centre?",
+      "itemIds": [
+        "itm_expr-is-this-the-right-bus-for-the-city-centre-main"
+      ],
+      "reasonZh": "新增表达教材草稿，中文、语用、示例及可选回应仍待人工验收。"
+    },
+    {
+      "order": 96,
+      "expressionId": "ent_expr-which-platform-does-the-train-leave-from",
+      "text": "Which platform does the train leave from?",
+      "itemIds": [
+        "itm_expr-which-platform-does-the-train-leave-from-main"
+      ],
+      "reasonZh": "新增表达教材草稿，中文、语用、示例及可选回应仍待人工验收。"
+    },
+    {
+      "order": 97,
+      "expressionId": "ent_expr-when-is-the-next-train",
+      "text": "When is the next train?",
+      "itemIds": [
+        "itm_expr-when-is-the-next-train-main"
+      ],
+      "reasonZh": "新增表达教材草稿，中文、语用、示例及可选回应仍待人工验收。"
+    },
+    {
+      "order": 98,
+      "expressionId": "ent_expr-where-should-i-get-off",
+      "text": "Where should I get off?",
+      "itemIds": [
+        "itm_expr-where-should-i-get-off-main"
+      ],
+      "reasonZh": "新增表达教材草稿，中文、语用、示例及可选回应仍待人工验收。"
+    },
+    {
+      "order": 99,
+      "expressionId": "ent_expr-does-this-train-stop-at-oxford",
+      "text": "Does this train stop at Oxford?",
+      "itemIds": [
+        "itm_expr-does-this-train-stop-at-oxford-main"
+      ],
+      "reasonZh": "新增表达教材草稿，中文、语用、示例及可选回应仍待人工验收。"
+    },
+    {
+      "order": 100,
+      "expressionId": "ent_expr-is-there-a-direct-train",
+      "text": "Is there a direct train?",
+      "itemIds": [
+        "itm_expr-is-there-a-direct-train-main"
+      ],
+      "reasonZh": "新增表达教材草稿，中文、语用、示例及可选回应仍待人工验收。"
+    },
+    {
+      "order": 101,
+      "expressionId": "ent_expr-how-long-does-it-take",
+      "text": "How long does it take?",
+      "itemIds": [
+        "itm_expr-how-long-does-it-take-main"
+      ],
+      "reasonZh": "新增表达教材草稿，中文、语用、示例及可选回应仍待人工验收。"
+    },
+    {
+      "order": 102,
+      "expressionId": "ent_expr-could-you-show-me-on-the-map",
+      "text": "Could you show me on the map?",
+      "itemIds": [
+        "itm_expr-could-you-show-me-on-the-map-main"
+      ],
+      "reasonZh": "新增表达教材草稿，中文、语用、示例及可选回应仍待人工验收。"
+    },
+    {
+      "order": 103,
+      "expressionId": "ent_expr-which-way-is-the-city-centre",
+      "text": "Which way is the city centre?",
+      "itemIds": [
+        "itm_expr-which-way-is-the-city-centre-main"
+      ],
+      "reasonZh": "新增表达教材草稿，中文、语用、示例及可选回应仍待人工验收。"
+    },
+    {
+      "order": 104,
+      "expressionId": "ent_expr-could-you-call-a-taxi-for-me",
+      "text": "Could you call a taxi for me?",
+      "itemIds": [
+        "itm_expr-could-you-call-a-taxi-for-me-main"
+      ],
+      "reasonZh": "新增表达教材草稿，中文、语用、示例及可选回应仍待人工验收。"
+    },
+    {
+      "order": 105,
+      "expressionId": "ent_expr-i-think-i-m-lost",
+      "text": "I think I'm lost.",
+      "itemIds": [
+        "itm_expr-i-think-i-m-lost-main"
+      ],
+      "reasonZh": "新增表达教材草稿，中文、语用、示例及可选回应仍待人工验收。"
+    },
+    {
+      "order": 106,
+      "expressionId": "ent_expr-can-i-use-this-ticket-on-the-bus",
+      "text": "Can I use this ticket on the bus?",
+      "itemIds": [
+        "itm_expr-can-i-use-this-ticket-on-the-bus-main"
+      ],
+      "reasonZh": "新增表达教材草稿，中文、语用、示例及可选回应仍待人工验收。"
+    },
+    {
+      "order": 107,
+      "expressionId": "ent_expr-i-have-a-booking",
+      "text": "I have a booking.",
+      "itemIds": [
+        "itm_expr-i-have-a-booking-main"
+      ],
+      "reasonZh": "新增表达教材草稿，中文、语用、示例及可选回应仍待人工验收。"
+    },
+    {
+      "order": 108,
+      "expressionId": "ent_expr-do-you-have-a-room-available",
+      "text": "Do you have a room available?",
+      "itemIds": [
+        "itm_expr-do-you-have-a-room-available-main"
+      ],
+      "reasonZh": "新增表达教材草稿，中文、语用、示例及可选回应仍待人工验收。"
+    },
+    {
+      "order": 109,
+      "expressionId": "ent_expr-can-i-check-in-now",
+      "text": "Can I check in now?",
+      "itemIds": [
+        "itm_expr-can-i-check-in-now-main"
+      ],
+      "reasonZh": "新增表达教材草稿，中文、语用、示例及可选回应仍待人工验收。"
+    },
+    {
+      "order": 110,
+      "expressionId": "ent_expr-what-time-is-check-out",
+      "text": "What time is check-out?",
+      "itemIds": [
+        "itm_expr-what-time-is-check-out-main"
+      ],
+      "reasonZh": "新增表达教材草稿，中文、语用、示例及可选回应仍待人工验收。"
+    },
+    {
+      "order": 111,
+      "expressionId": "ent_expr-is-breakfast-included",
+      "text": "Is breakfast included?",
+      "itemIds": [
+        "itm_expr-is-breakfast-included-main"
+      ],
+      "reasonZh": "新增表达教材草稿，中文、语用、示例及可选回应仍待人工验收。"
+    },
+    {
+      "order": 112,
+      "expressionId": "ent_expr-what-s-the-wi-fi-password",
+      "text": "What's the Wi-Fi password?",
+      "itemIds": [
+        "itm_expr-what-s-the-wi-fi-password-main"
+      ],
+      "reasonZh": "新增表达教材草稿，中文、语用、示例及可选回应仍待人工验收。"
+    },
+    {
+      "order": 113,
+      "expressionId": "ent_expr-could-i-check-in-early",
+      "text": "Could I check in early?",
+      "itemIds": [
+        "itm_expr-could-i-check-in-early-main"
+      ],
+      "reasonZh": "新增表达教材草稿，中文、语用、示例及可选回应仍待人工验收。"
+    },
+    {
+      "order": 114,
+      "expressionId": "ent_expr-could-i-leave-my-bags-here",
+      "text": "Could I leave my bags here?",
+      "itemIds": [
+        "itm_expr-could-i-leave-my-bags-here-main"
+      ],
+      "reasonZh": "新增表达教材草稿，中文、语用、示例及可选回应仍待人工验收。"
+    },
+    {
+      "order": 115,
+      "expressionId": "ent_expr-the-shower-isn-t-working",
+      "text": "The shower isn't working.",
+      "itemIds": [
+        "itm_expr-the-shower-isn-t-working-main"
+      ],
+      "reasonZh": "新增表达教材草稿，中文、语用、示例及可选回应仍待人工验收。"
+    },
+    {
+      "order": 116,
+      "expressionId": "ent_expr-could-i-have-another-key",
+      "text": "Could I have another key?",
+      "itemIds": [
+        "itm_expr-could-i-have-another-key-main"
+      ],
+      "reasonZh": "新增表达教材草稿，中文、语用、示例及可选回应仍待人工验收。"
+    },
+    {
+      "order": 117,
+      "expressionId": "ent_expr-are-you-free-tomorrow",
+      "text": "Are you free tomorrow?",
+      "itemIds": [
+        "itm_expr-are-you-free-tomorrow-main"
+      ],
+      "reasonZh": "新增表达教材草稿，中文、语用、示例及可选回应仍待人工验收。"
+    },
+    {
+      "order": 118,
+      "expressionId": "ent_expr-what-time-shall-we-meet",
+      "text": "What time shall we meet?",
+      "itemIds": [
+        "itm_expr-what-time-shall-we-meet-main"
+      ],
+      "reasonZh": "新增表达教材草稿，中文、语用、示例及可选回应仍待人工验收。"
+    },
+    {
+      "order": 119,
+      "expressionId": "ent_expr-let-s-meet-at-six",
+      "text": "Let's meet at six.",
+      "itemIds": [
+        "itm_expr-let-s-meet-at-six-main"
+      ],
+      "reasonZh": "新增表达教材草稿，中文、语用、示例及可选回应仍待人工验收。"
+    },
+    {
+      "order": 120,
+      "expressionId": "ent_expr-what-time-works-for-you",
+      "text": "What time works for you?",
+      "itemIds": [
+        "itm_expr-what-time-works-for-you-main"
+      ],
+      "reasonZh": "新增表达教材草稿，中文、语用、示例及可选回应仍待人工验收。"
+    },
+    {
+      "order": 121,
+      "expressionId": "ent_expr-could-we-meet-on-friday-instead",
+      "text": "Could we meet on Friday instead?",
+      "itemIds": [
+        "itm_expr-could-we-meet-on-friday-instead-main"
+      ],
+      "reasonZh": "新增表达教材草稿，中文、语用、示例及可选回应仍待人工验收。"
+    },
+    {
+      "order": 122,
+      "expressionId": "ent_expr-i-need-to-cancel-my-appointment",
+      "text": "I need to cancel my appointment.",
+      "itemIds": [
+        "itm_expr-i-need-to-cancel-my-appointment-main"
+      ],
+      "reasonZh": "新增表达教材草稿，中文、语用、示例及可选回应仍待人工验收。"
+    },
+    {
+      "order": 123,
+      "expressionId": "ent_expr-could-we-arrange-another-time",
+      "text": "Could we arrange another time?",
+      "itemIds": [
+        "itm_expr-could-we-arrange-another-time-main"
+      ],
+      "reasonZh": "新增表达教材草稿，中文、语用、示例及可选回应仍待人工验收。"
+    },
+    {
+      "order": 124,
+      "expressionId": "ent_expr-sorry-i-m-running-late",
+      "text": "Sorry, I'm running late.",
+      "itemIds": [
+        "itm_expr-sorry-i-m-running-late-main"
+      ],
+      "reasonZh": "新增表达教材草稿，中文、语用、示例及可选回应仍待人工验收。"
+    },
+    {
+      "order": 125,
+      "expressionId": "ent_expr-i-ll-be-there-in-ten-minutes",
+      "text": "I'll be there in ten minutes.",
+      "itemIds": [
+        "itm_expr-i-ll-be-there-in-ten-minutes-main"
+      ],
+      "reasonZh": "新增表达教材草稿，中文、语用、示例及可选回应仍待人工验收。"
+    },
+    {
+      "order": 126,
+      "expressionId": "ent_expr-does-tuesday-work-for-you",
+      "text": "Does Tuesday work for you?",
+      "itemIds": [
+        "itm_expr-does-tuesday-work-for-you-main"
+      ],
+      "reasonZh": "新增表达教材草稿，中文、语用、示例及可选回应仍待人工验收。"
+    },
+    {
+      "order": 127,
+      "expressionId": "ent_expr-that-sounds-good",
+      "text": "That sounds good.",
+      "itemIds": [
+        "itm_expr-that-sounds-good-main"
+      ],
+      "reasonZh": "新增表达教材草稿，中文、语用、示例及可选回应仍待人工验收。"
+    },
+    {
+      "order": 128,
+      "expressionId": "ent_expr-i-m-not-sure",
+      "text": "I'm not sure.",
+      "itemIds": [
+        "itm_expr-i-m-not-sure-main"
+      ],
+      "reasonZh": "新增表达教材草稿，中文、语用、示例及可选回应仍待人工验收。"
+    },
+    {
+      "order": 129,
+      "expressionId": "ent_expr-i-think-so",
+      "text": "I think so.",
+      "itemIds": [
+        "itm_expr-i-think-so-main"
+      ],
+      "reasonZh": "新增表达教材草稿，中文、语用、示例及可选回应仍待人工验收。"
+    },
+    {
+      "order": 130,
+      "expressionId": "ent_expr-i-don-t-think-so",
+      "text": "I don't think so.",
+      "itemIds": [
+        "itm_expr-i-don-t-think-so-main"
+      ],
+      "reasonZh": "新增表达教材草稿，中文、语用、示例及可选回应仍待人工验收。"
+    },
+    {
+      "order": 131,
+      "expressionId": "ent_expr-what-do-you-think",
+      "text": "What do you think?",
+      "itemIds": [
+        "itm_expr-what-do-you-think-main"
+      ],
+      "reasonZh": "新增表达教材草稿，中文、语用、示例及可选回应仍待人工验收。"
+    },
+    {
+      "order": 132,
+      "expressionId": "ent_expr-that-s-a-good-idea",
+      "text": "That's a good idea.",
+      "itemIds": [
+        "itm_expr-that-s-a-good-idea-main"
+      ],
+      "reasonZh": "新增表达教材草稿，中文、语用、示例及可选回应仍待人工验收。"
+    },
+    {
+      "order": 133,
+      "expressionId": "ent_expr-i-agree",
+      "text": "I agree.",
+      "itemIds": [
+        "itm_expr-i-agree-main"
+      ],
+      "reasonZh": "新增表达教材草稿，中文、语用、示例及可选回应仍待人工验收。"
+    },
+    {
+      "order": 134,
+      "expressionId": "ent_expr-i-m-not-sure-about-that",
+      "text": "I'm not sure about that.",
+      "itemIds": [
+        "itm_expr-i-m-not-sure-about-that-main"
+      ],
+      "reasonZh": "新增表达教材草稿，中文、语用、示例及可选回应仍待人工验收。"
+    },
+    {
+      "order": 135,
+      "expressionId": "ent_expr-i-see-what-you-mean",
+      "text": "I see what you mean.",
+      "itemIds": [
+        "itm_expr-i-see-what-you-mean-main"
+      ],
+      "reasonZh": "新增表达教材草稿，中文、语用、示例及可选回应仍待人工验收。"
+    },
+    {
+      "order": 136,
+      "expressionId": "ent_expr-i-d-prefer-tea",
+      "text": "I'd prefer tea.",
+      "itemIds": [
+        "itm_expr-i-d-prefer-tea-main"
+      ],
+      "reasonZh": "新增表达教材草稿，中文、语用、示例及可选回应仍待人工验收。"
+    },
+    {
+      "order": 137,
+      "expressionId": "ent_expr-i-need-a-break",
+      "text": "I need a break.",
+      "itemIds": [
+        "itm_expr-i-need-a-break-main"
+      ],
+      "reasonZh": "新增表达教材草稿，中文、语用、示例及可选回应仍待人工验收。"
+    },
+    {
+      "order": 138,
+      "expressionId": "ent_expr-that-works-for-me",
+      "text": "That works for me.",
+      "itemIds": [
+        "itm_expr-that-works-for-me-main"
+      ],
+      "reasonZh": "新增表达教材草稿，中文、语用、示例及可选回应仍待人工验收。"
+    },
+    {
+      "order": 139,
+      "expressionId": "ent_expr-could-you-send-me-the-details",
+      "text": "Could you send me the details?",
+      "itemIds": [
+        "itm_expr-could-you-send-me-the-details-main"
+      ],
+      "reasonZh": "新增表达教材草稿，中文、语用、示例及可选回应仍待人工验收。"
+    },
+    {
+      "order": 140,
+      "expressionId": "ent_expr-did-you-get-my-email",
+      "text": "Did you get my email?",
+      "itemIds": [
+        "itm_expr-did-you-get-my-email-main"
+      ],
+      "reasonZh": "新增表达教材草稿，中文、语用、示例及可选回应仍待人工验收。"
+    },
+    {
+      "order": 141,
+      "expressionId": "ent_expr-could-we-have-a-quick-call",
+      "text": "Could we have a quick call?",
+      "itemIds": [
+        "itm_expr-could-we-have-a-quick-call-main"
+      ],
+      "reasonZh": "新增表达教材草稿，中文、语用、示例及可选回应仍待人工验收。"
+    },
+    {
+      "order": 142,
+      "expressionId": "ent_expr-could-you-give-me-an-update",
+      "text": "Could you give me an update?",
+      "itemIds": [
+        "itm_expr-could-you-give-me-an-update-main"
+      ],
+      "reasonZh": "新增表达教材草稿，中文、语用、示例及可选回应仍待人工验收。"
+    },
+    {
+      "order": 143,
+      "expressionId": "ent_expr-is-the-meeting-still-on",
+      "text": "Is the meeting still on?",
+      "itemIds": [
+        "itm_expr-is-the-meeting-still-on-main"
+      ],
+      "reasonZh": "新增表达教材草稿，中文、语用、示例及可选回应仍待人工验收。"
+    },
+    {
+      "order": 144,
+      "expressionId": "ent_expr-when-do-you-need-it",
+      "text": "When do you need it?",
+      "itemIds": [
+        "itm_expr-when-do-you-need-it-main"
+      ],
+      "reasonZh": "新增表达教材草稿，中文、语用、示例及可选回应仍待人工验收。"
+    },
+    {
+      "order": 145,
+      "expressionId": "ent_expr-i-ll-get-back-to-you",
+      "text": "I'll get back to you.",
+      "itemIds": [
+        "itm_expr-i-ll-get-back-to-you-main"
+      ],
+      "reasonZh": "新增表达教材草稿，中文、语用、示例及可选回应仍待人工验收。"
+    },
+    {
+      "order": 146,
+      "expressionId": "ent_expr-sorry-for-the-delay",
+      "text": "Sorry for the delay.",
+      "itemIds": [
+        "itm_expr-sorry-for-the-delay-main"
+      ],
+      "reasonZh": "新增表达教材草稿，中文、语用、示例及可选回应仍待人工验收。"
+    },
+    {
+      "order": 147,
+      "expressionId": "ent_expr-thanks-for-your-help",
+      "text": "Thanks for your help.",
+      "itemIds": [
+        "itm_expr-thanks-for-your-help-main"
+      ],
+      "reasonZh": "新增表达教材草稿，中文、语用、示例及可选回应仍待人工验收。"
+    },
+    {
+      "order": 148,
+      "expressionId": "ent_expr-is-there-anything-else-you-need",
+      "text": "Is there anything else you need?",
+      "itemIds": [
+        "itm_expr-is-there-anything-else-you-need-main"
+      ],
+      "reasonZh": "新增表达教材草稿，中文、语用、示例及可选回应仍待人工验收。"
+    },
+    {
+      "order": 149,
+      "expressionId": "ent_expr-could-you-confirm-the-time",
+      "text": "Could you confirm the time?",
+      "itemIds": [
+        "itm_expr-could-you-confirm-the-time-main"
+      ],
+      "reasonZh": "新增表达教材草稿，中文、语用、示例及可选回应仍待人工验收。"
+    },
+    {
+      "order": 150,
+      "expressionId": "ent_expr-i-ll-check-and-let-you-know",
+      "text": "I'll check and let you know.",
+      "itemIds": [
+        "itm_expr-i-ll-check-and-let-you-know-main"
+      ],
+      "reasonZh": "新增表达教材草稿，中文、语用、示例及可选回应仍待人工验收。"
+    }
+  ],
+  "teachingIssuesPending": [],
+  "missingMeaning": [],
+  "missingExample": []
+}

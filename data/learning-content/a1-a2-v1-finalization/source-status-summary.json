@@ -1,0 +1,79 @@
+{
+  "version": "a1-a2-formal-content-v1-final",
+  "sourceManifest": "data/learning-content/pilot/source-manifest.json",
+  "sources": {
+    "cefr-j": {
+      "name": "CEFR-J Wordlist",
+      "version": "1.6",
+      "attribution": "『CEFR-J Wordlist Version 1.6』 東京外国語大学投野由紀夫研究室 (downloaded 2026-09-27 from https://www.cefr-j.org/download.html)",
+      "usageNotice": "The Wordlist page assigns copyright to the Tono Laboratory at Tokyo University of Foreign Studies and states that research, education, and commercial use is free with proper citation. The site's broader contact page also discusses permission for CEFR-J use; confirm publication requirements before final release."
+    },
+    "ngsl": {
+      "name": "NGSL with basic statistics",
+      "version": "1.2",
+      "license": "CC BY-SA 4.0",
+      "attribution": "New General Service List (NGSL), Browne, Culligan & Phillips, licensed under CC BY-SA 4.0. Source: https://www.newgeneralservicelist.com/new-general-service-list",
+      "provenanceNote": "The user supplied a saved official 1.2 statistics file. Its format and local checksum were checked; no official checksum is available to independently authenticate these exact bytes."
+    },
+    "ngsl-spoken": {
+      "name": "NGSL-Spoken with basic statistics",
+      "version": "1.2",
+      "license": "CC BY-SA 4.0",
+      "attribution": "New General Service List-Spoken (NGSL-S), Browne & Culligan, licensed under CC BY-SA 4.0. Source: https://www.newgeneralservicelist.com/ngsl-spoken",
+      "provenanceNote": "The user supplied a saved official 1.2 statistics file. Its format and local checksum were checked; no official checksum is available to independently authenticate these exact bytes."
+    },
+    "britfone": {
+      "name": "Britfone main dictionary",
+      "version": "3.0.1",
+      "license": "MIT",
+      "attribution": "Britfone by Jose Llarena, copyright 2017; retain the MIT license notice when redistributing substantial portions."
+    },
+    "tatoeba": {
+      "name": "Tatoeba English/Mandarin sentence text and direct links",
+      "license": "CC BY 2.0 FR for text; some sentences may be CC0",
+      "attribution": "Text candidates from Tatoeba (https://tatoeba.org), released under CC BY 2.0 FR. Sentence IDs link back to the original pages. No Tatoeba audio was used."
+    }
+  },
+  "evidenceByCategory": {
+    "coreWords": {
+      "britfone@3.0.1": 2206,
+      "cefr-j@1.6": 2282,
+      "ngsl-spoken@1.2": 19,
+      "ngsl@1.2": 29,
+      "project@a1-a2-golden-pilot-2026-09-30-v2": 74,
+      "project@core-batch-1-editorial-v1": 959,
+      "project@core-batch-2-editorial-v1": 1583,
+      "project@core-batch-3-editorial-v1": 3995,
+      "tatoeba@2026-09-26": 82
+    },
+    "phrases": {
+      "cefr-j@1.6": 6,
+      "project@a1-a2-golden-pilot-2026-09-30-v2": 18,
+      "project@a1-a2-phrase-content-v1-draft": 776,
+      "tatoeba@2026-09-26": 6
+    },
+    "expressions": {
+      "cefr-j@1.6": 1,
+      "project@a1-a2-expression-content-v1-draft": 449,
+      "project@a1-a2-golden-pilot-2026-09-30-v2": 3,
+      "tatoeba@2026-09-26": 1
+    }
+  },
+  "examplesByCategory": {
+    "coreWords": {
+      "project": 2186,
+      "tatoeba": 79
+    },
+    "phrases": {
+      "tatoeba": 6,
+      "project": 266
+    },
+    "expressions": {
+      "tatoeba": 1,
+      "project": 150
+    }
+  },
+  "tatoebaExamplesTotal": 86,
+  "projectAuthoredExamplesTotal": 2602,
+  "licenseReminder": "Preserve source attributions and license notices on redistribution; confirm CEFR-J publication requirements before public release per the manifest."
+}

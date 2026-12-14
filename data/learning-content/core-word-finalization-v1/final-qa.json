@@ -1,0 +1,46 @@
+{
+  "version": "core-words-v1-final-qa",
+  "coreWords": 2081,
+  "content": {
+    "formalEntries": 2081,
+    "learningItems": 2265,
+    "chineseMeanings": 2265,
+    "displayIpaEntries": 2020,
+    "examples": 2265,
+    "tatoebaExamples": 79,
+    "projectAuthoredExamples": 2186
+  },
+  "finalStatusCounts": {
+    "complete": 2009,
+    "completeWithSourceLimitation": 61,
+    "unresolvedEditorial": 10,
+    "editoriallyExcludedFromV1": 1
+  },
+  "rawComponentCounts": {
+    "noFormalSense": 6,
+    "sensePending": 8,
+    "examplePending": 0,
+    "primaryIpaPending": 61,
+    "alternateVariantPending": 3,
+    "missingBritfoneRaw": 61,
+    "goldenEditorialPending": 2
+  },
+  "integrity": {
+    "duplicates": {
+      "entries": 0,
+      "learningItems": 0,
+      "examples": 0,
+      "evidence": 0,
+      "entrySensePairs": 0
+    },
+    "sourceConflicts": 0,
+    "stableIdConflicts": 0
+  },
+  "focusedExampleScan": {
+    "scanned": 2265,
+    "targetFormMisses": [],
+    "traditionalCharacterHits": [],
+    "knownLiteralCalqueHits": [],
+    "emptyTexts": []
+  }
+}

@@ -1,0 +1,3937 @@
+{
+  "version": "core-words-v1-final-adjudication",
+  "baselineCommit": "df6db2ccd2048500a198a0e92058d7c6c0e1da5e",
+  "before": {
+    "coreWords": 2081,
+    "underlyingEntries": 2098,
+    "formalEntries": 2054,
+    "skeletons": 2349,
+    "learningItems": 2233,
+    "chineseMeanings": 2233,
+    "displayIpaEntries": 1986,
+    "examples": 2215,
+    "fullyCompleteCoreWords": 1788,
+    "needsReviewCoreWords": 293,
+    "noFormalSense": 27,
+    "sensePending": 102,
+    "chinesePending": 0,
+    "examplePending": 14,
+    "primaryIpaPending": 95,
+    "alternateVariantPending": 134,
+    "missingBritfoneRaw": 61,
+    "sourcePending": 0,
+    "goldenEditorialPending": 2,
+    "tatoebaExamples": 69,
+    "projectAuthoredExamples": 2146
+  },
+  "after": {
+    "version": "core-words-v1-final-qa",
+    "coreWords": 2081,
+    "content": {
+      "formalEntries": 2081,
+      "learningItems": 2265,
+      "chineseMeanings": 2265,
+      "displayIpaEntries": 2020,
+      "examples": 2265,
+      "tatoebaExamples": 79,
+      "projectAuthoredExamples": 2186
+    },
+    "finalStatusCounts": {
+      "complete": 2009,
+      "completeWithSourceLimitation": 61,
+      "unresolvedEditorial": 10,
+      "editoriallyExcludedFromV1": 1
+    },
+    "rawComponentCounts": {
+      "noFormalSense": 6,
+      "sensePending": 8,
+      "examplePending": 0,
+      "primaryIpaPending": 61,
+      "alternateVariantPending": 3,
+      "missingBritfoneRaw": 61,
+      "goldenEditorialPending": 2
+    },
+    "integrity": {
+      "duplicates": {
+        "entries": 0,
+        "learningItems": 0,
+        "examples": 0,
+        "evidence": 0,
+        "entrySensePairs": 0
+      },
+      "sourceConflicts": 0,
+      "stableIdConflicts": 0
+    },
+    "focusedExampleScan": {
+      "scanned": 2265,
+      "targetFormMisses": [],
+      "traditionalCharacterHits": [],
+      "knownLiteralCalqueHits": [],
+      "emptyTexts": []
+    }
+  },
+  "changeCounts": {
+    "addedEntry": 27,
+    "addedLearningItem": 32,
+    "addedExample": 50,
+    "displayIpaFilled": 34,
+    "reviewedEmptyDisplayFilled": 16,
+    "goldenEmptyExampleFilled": 18,
+    "reviewedEmptyExampleFilled": 16,
+    "staleFlagsCleared": 16,
+    "senseSkeletonsExcluded": 76,
+    "variantAdjudicated": 132,
+    "englishExampleCorrected": 2,
+    "chineseExampleCorrected": 3,
+    "chineseMeaningCorrected": 0
+  },
+  "changes": {
+    "entries": {
+      "addedIds": [
+        "ent_account",
+        "ent_aeroplane",
+        "ent_affair",
+        "ent_am-time",
+        "ent_anymore",
+        "ent_armchair",
+        "ent_being",
+        "ent_blackboard",
+        "ent_bookcase",
+        "ent_bookshelf",
+        "ent_bookshop",
+        "ent_burger",
+        "ent_businesswoman",
+        "ent_cafeteria",
+        "ent_dig",
+        "ent_float",
+        "ent_latter",
+        "ent_lead",
+        "ent_net",
+        "ent_pardon",
+        "ent_self",
+        "ent_smith",
+        "ent_split",
+        "ent_spread",
+        "ent_underline",
+        "ent_unlike",
+        "ent_wake"
+      ],
+      "added": [
+        {
+          "id": "ent_account",
+          "kind": "word",
+          "text": "account",
+          "normalizedText": "account",
+          "status": "draft",
+          "pronunciation": {
+            "rawVariants": [
+              {
+                "variant": 1,
+                "ipa": "ə k ˈaʊ n t"
+              }
+            ],
+            "displayIpa": "/əˈkaʊnt/"
+          }
+        },
+        {
+          "id": "ent_aeroplane",
+          "kind": "word",
+          "text": "aeroplane",
+          "normalizedText": "aeroplane",
+          "status": "draft",
+          "pronunciation": {
+            "rawVariants": [
+              {
+                "variant": 1,
+                "ipa": "ˌɛə ɹ ə p l ˈeɪ n"
+              }
+            ],
+            "displayIpa": "/ˌeərəˈpleɪn/"
+          }
+        },
+        {
+          "id": "ent_affair",
+          "kind": "word",
+          "text": "affair",
+          "normalizedText": "affair",
+          "status": "draft",
+          "pronunciation": {
+            "rawVariants": [
+              {
+                "variant": 1,
+                "ipa": "ə f ˈɛə"
+              }
+            ],
+            "displayIpa": "/əˈfeə/"
+          }
+        },
+        {
+          "id": "ent_am-time",
+          "kind": "word",
+          "text": "a.m.",
+          "normalizedText": "a.m.",
+          "status": "draft",
+          "pronunciation": {
+            "rawVariants": []
+          }
+        },
+        {
+          "id": "ent_anymore",
+          "kind": "word",
+          "text": "anymore",
+          "normalizedText": "anymore",
+          "status": "draft",
+          "pronunciation": {
+            "rawVariants": [
+              {
+                "variant": 1,
+                "ipa": "ˌɛ n ɪ m ˈɔː"
+              }
+            ],
+            "displayIpa": "/ˌenɪˈmɔː/"
+          }
+        },
+        {
+          "id": "ent_armchair",
+          "kind": "word",
+          "text": "armchair",
+          "normalizedText": "armchair",
+          "status": "draft",
+          "pronunciation": {
+            "rawVariants": []
+          }
+        },
+        {
+          "id": "ent_being",
+          "kind": "word",
+          "text": "being",
+          "normalizedText": "being",
+          "status": "draft",
+          "pronunciation": {
+            "rawVariants": [
+              {
+                "variant": 1,
+                "ipa": "b ˈiː ɪ ŋ"
+              }
+            ],
+            "displayIpa": "/ˈbiːɪŋ/"
+          }
+        },
+        {
+          "id": "ent_blackboard",
+          "kind": "word",
+          "text": "blackboard",
+          "normalizedText": "blackboard",
+          "status": "draft",
+          "pronunciation": {
+            "rawVariants": []
+          }
+        },
+        {
+          "id": "ent_bookcase",
+          "kind": "word",
+          "text": "bookcase",
+          "normalizedText": "bookcase",
+          "status": "draft",
+          "pronunciation": {
+            "rawVariants": []
+          }
+        },
+        {
+          "id": "ent_bookshelf",
+          "kind": "word",
+          "text": "bookshelf",
+          "normalizedText": "bookshelf",
+          "status": "draft",
+          "pronunciation": {
+            "rawVariants": []
+          }
+        },
+        {
+          "id": "ent_bookshop",
+          "kind": "word",
+          "text": "bookshop",
+          "normalizedText": "bookshop",
+          "status": "draft",
+          "pronunciation": {
+            "rawVariants": []
+          }
+        },
+        {
+          "id": "ent_burger",
+          "kind": "word",
+          "text": "burger",
+          "normalizedText": "burger",
+          "status": "draft",
+          "pronunciation": {
+            "rawVariants": []
+          }
+        },
+        {
+          "id": "ent_businesswoman",
+          "kind": "word",
+          "text": "businesswoman",
+          "normalizedText": "businesswoman",
+          "status": "draft",
+          "pronunciation": {
+            "rawVariants": []
+          }
+        },
+        {
+          "id": "ent_cafeteria",
+          "kind": "word",
+          "text": "cafeteria",
+          "normalizedText": "cafeteria",
+          "status": "draft",
+          "pronunciation": {
+            "rawVariants": []
+          }
+        },
+        {
+          "id": "ent_dig",
+          "kind": "word",
+          "text": "dig",
+          "normalizedText": "dig",
+          "status": "draft",
+          "pronunciation": {
+            "rawVariants": [
+              {
+                "variant": 1,
+                "ipa": "d ˈɪ g"
+              }
+            ],
+            "displayIpa": "/dɪg/"
+          }
+        },
+        {
+          "id": "ent_float",
+          "kind": "word",
+          "text": "float",
+          "normalizedText": "float",
+          "status": "draft",
+          "pronunciation": {
+            "rawVariants": [
+              {
+                "variant": 1,
+                "ipa": "f l ˈəʊ t"
+              }
+            ],
+            "displayIpa": "/fləʊt/"
+          }
+        },
+        {
+          "id": "ent_latter",
+          "kind": "word",
+          "text": "latter",
+          "normalizedText": "latter",
+          "status": "draft",
+          "pronunciation": {
+            "rawVariants": [
+              {
+                "variant": 1,
+                "ipa": "l ˈæ t ə"
+              }
+            ],
+            "displayIpa": "/ˈlætə/"
+          }
+        },
+        {
+          "id": "ent_lead",
+          "kind": "word",
+          "text": "lead",
+          "normalizedText": "lead",
+          "status": "draft",
+          "pronunciation": {
+            "rawVariants": [
+              {
+                "variant": 1,
+                "ipa": "l ˈiː d"
+              },
+              {
+                "variant": 2,
+                "ipa": "l ˈɛ d"
+              }
+            ],
+            "displayIpa": "/liːd/"
+          }
+        },
+        {
+          "id": "ent_net",
+          "kind": "word",
+          "text": "net",
+          "normalizedText": "net",
+          "status": "draft",
+          "pronunciation": {
+            "rawVariants": [
+              {
+                "variant": 1,
+                "ipa": "n ˈɛ t"
+              }
+            ],
+            "displayIpa": "/net/"
+          }
+        },
+        {
+          "id": "ent_pardon",
+          "kind": "word",
+          "text": "pardon",
+          "normalizedText": "pardon",
+          "status": "draft",
+          "pronunciation": {
+            "rawVariants": [
+              {
+                "variant": 1,
+                "ipa": "p ˈɑː d ə n"
+              }
+            ],
+            "displayIpa": "/ˈpɑːdən/"
+          }
+        },
+        {
+          "id": "ent_self",
+          "kind": "word",
+          "text": "self",
+          "normalizedText": "self",
+          "status": "draft",
+          "pronunciation": {
+            "rawVariants": [
+              {
+                "variant": 1,
+                "ipa": "s ˈɛ l f"
+              }
+            ],
+            "displayIpa": "/self/"
+          }
+        },
+        {
+          "id": "ent_smith",
+          "kind": "word",
+          "text": "smith",
+          "normalizedText": "smith",
+          "status": "draft",
+          "pronunciation": {
+            "rawVariants": [
+              {
+                "variant": 1,
+                "ipa": "s m ˈɪ θ"
+              }
+            ],
+            "displayIpa": "/smɪθ/"
+          }
+        },
+        {
+          "id": "ent_split",
+          "kind": "word",
+          "text": "split",
+          "normalizedText": "split",
+          "status": "draft",
+          "pronunciation": {
+            "rawVariants": [
+              {
+                "variant": 1,
+                "ipa": "s p l ˈɪ t"
+              }
+            ],
+            "displayIpa": "/splɪt/"
+          }
+        },
+        {
+          "id": "ent_spread",
+          "kind": "word",
+          "text": "spread",
+          "normalizedText": "spread",
+          "status": "draft",
+          "pronunciation": {
+            "rawVariants": [
+              {
+                "variant": 1,
+                "ipa": "s p ɹ ˈɛ d"
+              }
+            ],
+            "displayIpa": "/spred/"
+          }
+        },
+        {
+          "id": "ent_underline",
+          "kind": "word",
+          "text": "underline",
+          "normalizedText": "underline",
+          "status": "draft",
+          "pronunciation": {
+            "rawVariants": [
+              {
+                "variant": 1,
+                "ipa": "ˌɐ n d ə l ˈaɪ n"
+              },
+              {
+                "variant": 2,
+                "ipa": "ˈɐ n d ə l ˌaɪ n"
+              }
+            ],
+            "displayIpa": "/ˌʌndəˈlaɪn/"
+          }
+        },
+        {
+          "id": "ent_unlike",
+          "kind": "word",
+          "text": "unlike",
+          "normalizedText": "unlike",
+          "status": "draft",
+          "pronunciation": {
+            "rawVariants": [
+              {
+                "variant": 1,
+                "ipa": "ɐ n l ˈaɪ k"
+              }
+            ],
+            "displayIpa": "/ʌnˈlaɪk/"
+          }
+        },
+        {
+          "id": "ent_wake",
+          "kind": "word",
+          "text": "wake",
+          "normalizedText": "wake",
+          "status": "draft",
+          "pronunciation": {
+            "rawVariants": [
+              {
+                "variant": 1,
+                "ipa": "w ˈeɪ k"
+              }
+            ],
+            "displayIpa": "/weɪk/"
+          }
+        }
+      ],
+      "removedIds": [],
+      "changed": [
+        {
+          "id": "ent_colour",
+          "before": {
+            "id": "ent_colour",
+            "kind": "word",
+            "text": "colour",
+            "normalizedText": "colour",
+            "status": "reviewed",
+            "pronunciation": {
+              "rawVariants": [
+                {
+                  "variant": 1,
+                  "ipa": "k ˈɐ l ə"
+                }
+              ]
+            }
+          },
+          "after": {
+            "id": "ent_colour",
+            "kind": "word",
+            "text": "colour",
+            "normalizedText": "colour",
+            "status": "reviewed",
+            "pronunciation": {
+              "rawVariants": [
+                {
+                  "variant": 1,
+                  "ipa": "k ˈɐ l ə"
+                }
+              ],
+              "displayIpa": "/ˈkʌlə/"
+            }
+          }
+        },
+        {
+          "id": "ent_comfortable",
+          "before": {
+            "id": "ent_comfortable",
+            "kind": "word",
+            "text": "comfortable",
+            "normalizedText": "comfortable",
+            "status": "reviewed",
+            "pronunciation": {
+              "rawVariants": [
+                {
+                  "variant": 1,
+                  "ipa": "k ˈɐ m f t ə b ə l"
+                },
+                {
+                  "variant": 2,
+                  "ipa": "k ˈɐ m f ə t ə b ə l"
+                }
+              ]
+            }
+          },
+          "after": {
+            "id": "ent_comfortable",
+            "kind": "word",
+            "text": "comfortable",
+            "normalizedText": "comfortable",
+            "status": "reviewed",
+            "pronunciation": {
+              "rawVariants": [
+                {
+                  "variant": 1,
+                  "ipa": "k ˈɐ m f t ə b ə l"
+                },
+                {
+                  "variant": 2,
+                  "ipa": "k ˈɐ m f ə t ə b ə l"
+                }
+              ],
+              "displayIpa": "/ˈkʌmftəbəl/"
+            }
+          }
+        },
+        {
+          "id": "ent_email",
+          "before": {
+            "id": "ent_email",
+            "kind": "word",
+            "text": "email",
+            "normalizedText": "email",
+            "status": "reviewed",
+            "pronunciation": {
+              "rawVariants": [
+                {
+                  "variant": 1,
+                  "ipa": "ˈiː m eɪ l"
+                }
+              ]
+            }
+          },
+          "after": {
+            "id": "ent_email",
+            "kind": "word",
+            "text": "email",
+            "normalizedText": "email",
+            "status": "reviewed",
+            "pronunciation": {
+              "rawVariants": [
+                {
+                  "variant": 1,
+                  "ipa": "ˈiː m eɪ l"
+                }
+              ],
+              "displayIpa": "/ˈiːmeɪl/"
+            }
+          }
+        },
+        {
+          "id": "ent_explain",
+          "before": {
+            "id": "ent_explain",
+            "kind": "word",
+            "text": "explain",
+            "normalizedText": "explain",
+            "status": "reviewed",
+            "pronunciation": {
+              "rawVariants": [
+                {
+                  "variant": 1,
+                  "ipa": "ɪ k s p l ˈeɪ n"
+                }
+              ]
+            }
+          },
+          "after": {
+            "id": "ent_explain",
+            "kind": "word",
+            "text": "explain",
+            "normalizedText": "explain",
+            "status": "reviewed",
+            "pronunciation": {
+              "rawVariants": [
+                {
+                  "variant": 1,
+                  "ipa": "ɪ k s p l ˈeɪ n"
+                }
+              ],
+              "displayIpa": "/ɪkˈspleɪn/"
+            }
+          }
+        },
+        {
+          "id": "ent_happy",
+          "before": {
+            "id": "ent_happy",
+            "kind": "word",
+            "text": "happy",
+            "normalizedText": "happy",
+            "status": "reviewed",
+            "pronunciation": {
+              "rawVariants": [
+                {
+                  "variant": 1,
+                  "ipa": "h ˈæ p i"
+                }
+              ]
+            }
+          },
+          "after": {
+            "id": "ent_happy",
+            "kind": "word",
+            "text": "happy",
+            "normalizedText": "happy",
+            "status": "reviewed",
+            "pronunciation": {
+              "rawVariants": [
+                {
+                  "variant": 1,
+                  "ipa": "h ˈæ p i"
+                }
+              ],
+              "displayIpa": "/ˈhæpi/"
+            }
+          }
+        },
+        {
+          "id": "ent_improve",
+          "before": {
+            "id": "ent_improve",
+            "kind": "word",
+            "text": "improve",
+            "normalizedText": "improve",
+            "status": "reviewed",
+            "pronunciation": {
+              "rawVariants": [
+                {
+                  "variant": 1,
+                  "ipa": "ɪ m p ɹ ˈuː v"
+                }
+              ]
+            }
+          },
+          "after": {
+            "id": "ent_improve",
+            "kind": "word",
+            "text": "improve",
+            "normalizedText": "improve",
+            "status": "reviewed",
+            "pronunciation": {
+              "rawVariants": [
+                {
+                  "variant": 1,
+                  "ipa": "ɪ m p ɹ ˈuː v"
+                }
+              ],
+              "displayIpa": "/ɪmˈpruːv/"
+            }
+          }
+        },
+        {
+          "id": "ent_journey",
+          "before": {
+            "id": "ent_journey",
+            "kind": "word",
+            "text": "journey",
+            "normalizedText": "journey",
+            "status": "reviewed",
+            "pronunciation": {
+              "rawVariants": [
+                {
+                  "variant": 1,
+                  "ipa": "dʒ ˈɜː n i"
+                }
+              ]
+            }
+          },
+          "after": {
+            "id": "ent_journey",
+            "kind": "word",
+            "text": "journey",
+            "normalizedText": "journey",
+            "status": "reviewed",
+            "pronunciation": {
+              "rawVariants": [
+                {
+                  "variant": 1,
+                  "ipa": "dʒ ˈɜː n i"
+                }
+              ],
+              "displayIpa": "/ˈdʒɜːni/"
+            }
+          }
+        },
+        {
+          "id": "ent_oclock",
+          "before": {
+            "id": "ent_oclock",
+            "kind": "word",
+            "text": "o'clock",
+            "normalizedText": "o'clock",
+            "status": "reviewed",
+            "pronunciation": {
+              "rawVariants": [
+                {
+                  "variant": 1,
+                  "ipa": "ə k l ˈɒ k"
+                }
+              ]
+            }
+          },
+          "after": {
+            "id": "ent_oclock",
+            "kind": "word",
+            "text": "o'clock",
+            "normalizedText": "o'clock",
+            "status": "reviewed",
+            "pronunciation": {
+              "rawVariants": [
+                {
+                  "variant": 1,
+                  "ipa": "ə k l ˈɒ k"
+                }
+              ],
+              "displayIpa": "/əˈklɒk/"
+            }
+          }
+        },
+        {
+          "id": "ent_play",
+          "before": {
+            "id": "ent_play",
+            "kind": "word",
+            "text": "play",
+            "normalizedText": "play",
+            "status": "reviewed",
+            "pronunciation": {
+              "rawVariants": [
+                {
+                  "variant": 1,
+                  "ipa": "p l ˈeɪ"
+                }
+              ]
+            }
+          },
+          "after": {
+            "id": "ent_play",
+            "kind": "word",
+            "text": "play",
+            "normalizedText": "play",
+            "status": "reviewed",
+            "pronunciation": {
+              "rawVariants": [
+                {
+                  "variant": 1,
+                  "ipa": "p l ˈeɪ"
+                }
+              ],
+              "displayIpa": "/pleɪ/"
+            }
+          }
+        },
+        {
+          "id": "ent_possible",
+          "before": {
+            "id": "ent_possible",
+            "kind": "word",
+            "text": "possible",
+            "normalizedText": "possible",
+            "status": "reviewed",
+            "pronunciation": {
+              "rawVariants": [
+                {
+                  "variant": 1,
+                  "ipa": "p ˈɒ s ɪ b ə l"
+                }
+              ]
+            }
+          },
+          "after": {
+            "id": "ent_possible",
+            "kind": "word",
+            "text": "possible",
+            "normalizedText": "possible",
+            "status": "reviewed",
+            "pronunciation": {
+              "rawVariants": [
+                {
+                  "variant": 1,
+                  "ipa": "p ˈɒ s ɪ b ə l"
+                }
+              ],
+              "displayIpa": "/ˈpɒsɪbəl/"
+            }
+          }
+        },
+        {
+          "id": "ent_quickly",
+          "before": {
+            "id": "ent_quickly",
+            "kind": "word",
+            "text": "quickly",
+            "normalizedText": "quickly",
+            "status": "reviewed",
+            "pronunciation": {
+              "rawVariants": [
+                {
+                  "variant": 1,
+                  "ipa": "k w ˈɪ k l i"
+                }
+              ]
+            }
+          },
+          "after": {
+            "id": "ent_quickly",
+            "kind": "word",
+            "text": "quickly",
+            "normalizedText": "quickly",
+            "status": "reviewed",
+            "pronunciation": {
+              "rawVariants": [
+                {
+                  "variant": 1,
+                  "ipa": "k w ˈɪ k l i"
+                }
+              ],
+              "displayIpa": "/ˈkwɪkli/"
+            }
+          }
+        },
+        {
+          "id": "ent_right",
+          "before": {
+            "id": "ent_right",
+            "kind": "word",
+            "text": "right",
+            "normalizedText": "right",
+            "status": "reviewed",
+            "pronunciation": {
+              "rawVariants": [
+                {
+                  "variant": 1,
+                  "ipa": "ɹ ˈaɪ t"
+                }
+              ]
+            }
+          },
+          "after": {
+            "id": "ent_right",
+            "kind": "word",
+            "text": "right",
+            "normalizedText": "right",
+            "status": "reviewed",
+            "pronunciation": {
+              "rawVariants": [
+                {
+                  "variant": 1,
+                  "ipa": "ɹ ˈaɪ t"
+                }
+              ],
+              "displayIpa": "/raɪt/"
+            }
+          }
+        },
+        {
+          "id": "ent_schedule",
+          "before": {
+            "id": "ent_schedule",
+            "kind": "word",
+            "text": "schedule",
+            "normalizedText": "schedule",
+            "status": "reviewed",
+            "pronunciation": {
+              "rawVariants": [
+                {
+                  "variant": 1,
+                  "ipa": "ʃ ˈɛ dʒ uː l",
+                  "usage": "primary",
+                  "context": "British English learning candidate"
+                },
+                {
+                  "variant": 2,
+                  "ipa": "s k ˈɛ dʒ uː l",
+                  "usage": "alternate",
+                  "context": "other common pronunciation"
+                }
+              ]
+            }
+          },
+          "after": {
+            "id": "ent_schedule",
+            "kind": "word",
+            "text": "schedule",
+            "normalizedText": "schedule",
+            "status": "reviewed",
+            "pronunciation": {
+              "rawVariants": [
+                {
+                  "variant": 1,
+                  "ipa": "ʃ ˈɛ dʒ uː l",
+                  "usage": "primary",
+                  "context": "British English learning candidate"
+                },
+                {
+                  "variant": 2,
+                  "ipa": "s k ˈɛ dʒ uː l",
+                  "usage": "alternate",
+                  "context": "other common pronunciation"
+                }
+              ],
+              "displayIpa": "/ˈʃedʒuːl/"
+            }
+          }
+        },
+        {
+          "id": "ent_travel",
+          "before": {
+            "id": "ent_travel",
+            "kind": "word",
+            "text": "travel",
+            "normalizedText": "travel",
+            "status": "reviewed",
+            "pronunciation": {
+              "rawVariants": [
+                {
+                  "variant": 1,
+                  "ipa": "t ɹ ˈæ v ə l"
+                }
+              ]
+            }
+          },
+          "after": {
+            "id": "ent_travel",
+            "kind": "word",
+            "text": "travel",
+            "normalizedText": "travel",
+            "status": "reviewed",
+            "pronunciation": {
+              "rawVariants": [
+                {
+                  "variant": 1,
+                  "ipa": "t ɹ ˈæ v ə l"
+                }
+              ],
+              "displayIpa": "/ˈtrævəl/"
+            }
+          }
+        },
+        {
+          "id": "ent_vegetable",
+          "before": {
+            "id": "ent_vegetable",
+            "kind": "word",
+            "text": "vegetable",
+            "normalizedText": "vegetable",
+            "status": "reviewed",
+            "pronunciation": {
+              "rawVariants": [
+                {
+                  "variant": 1,
+                  "ipa": "v ˈɛ dʒ t ə b ə l"
+                }
+              ]
+            }
+          },
+          "after": {
+            "id": "ent_vegetable",
+            "kind": "word",
+            "text": "vegetable",
+            "normalizedText": "vegetable",
+            "status": "reviewed",
+            "pronunciation": {
+              "rawVariants": [
+                {
+                  "variant": 1,
+                  "ipa": "v ˈɛ dʒ t ə b ə l"
+                }
+              ],
+              "displayIpa": "/ˈvedʒtəbəl/"
+            }
+          }
+        },
+        {
+          "id": "ent_work",
+          "before": {
+            "id": "ent_work",
+            "kind": "word",
+            "text": "work",
+            "normalizedText": "work",
+            "status": "reviewed",
+            "pronunciation": {
+              "rawVariants": [
+                {
+                  "variant": 1,
+                  "ipa": "w ˈɜː k"
+                }
+              ]
+            }
+          },
+          "after": {
+            "id": "ent_work",
+            "kind": "word",
+            "text": "work",
+            "normalizedText": "work",
+            "status": "reviewed",
+            "pronunciation": {
+              "rawVariants": [
+                {
+                  "variant": 1,
+                  "ipa": "w ˈɜː k"
+                }
+              ],
+              "displayIpa": "/wɜːk/"
+            }
+          }
+        }
+      ]
+    },
+    "items": {
+      "addedIds": [
+        "itm_account-bank-account",
+        "itm_aeroplane-aircraft",
+        "itm_affair-matter",
+        "itm_am-time-before-noon",
+        "itm_anymore-no-longer",
+        "itm_armchair-chair-with-arms",
+        "itm_bear-tolerate",
+        "itm_being-person",
+        "itm_blackboard-writing-board",
+        "itm_bookcase-book-furniture",
+        "itm_bookshelf-book-shelf",
+        "itm_bookshop-book-store",
+        "itm_burger-sandwich",
+        "itm_businesswoman-woman-in-business",
+        "itm_cafeteria-self-service-restaurant",
+        "itm_catch-act-of-catching",
+        "itm_climb-act-of-climbing",
+        "itm_colour-add-colour",
+        "itm_draw-tie-in-game",
+        "itm_email-send-email",
+        "itm_latter-second-of-two",
+        "itm_lead-first-position",
+        "itm_net-after-deductions",
+        "itm_play-stage-drama",
+        "itm_second-unit-of-time",
+        "itm_self-own-person",
+        "itm_singular-one-form",
+        "itm_smith-metal-worker",
+        "itm_split-divided",
+        "itm_surf-waves",
+        "itm_to-before-verb",
+        "itm_unlike-different-from"
+      ],
+      "added": [
+        {
+          "id": "itm_account-bank-account",
+          "entryId": "ent_account",
+          "senseKey": "bank-account",
+          "cefrLevel": "A2",
+          "partOfSpeech": "noun",
+          "meaning": {
+            "primaryZh": "账户"
+          },
+          "priorityScore": 74,
+          "status": "draft"
+        },
+        {
+          "id": "itm_aeroplane-aircraft",
+          "entryId": "ent_aeroplane",
+          "senseKey": "aircraft",
+          "cefrLevel": "A1",
+          "partOfSpeech": "noun",
+          "meaning": {
+            "primaryZh": "飞机"
+          },
+          "priorityScore": 72,
+          "status": "draft"
+        },
+        {
+          "id": "itm_affair-matter",
+          "entryId": "ent_affair",
+          "senseKey": "matter",
+          "cefrLevel": "A2",
+          "partOfSpeech": "noun",
+          "meaning": {
+            "primaryZh": "事情"
+          },
+          "priorityScore": 68,
+          "status": "draft"
+        },
+        {
+          "id": "itm_am-time-before-noon",
+          "entryId": "ent_am-time",
+          "senseKey": "before-noon",
+          "cefrLevel": "A1",
+          "partOfSpeech": "adverb",
+          "meaning": {
+            "primaryZh": "上午"
+          },
+          "priorityScore": 73,
+          "status": "draft"
+        },
+        {
+          "id": "itm_anymore-no-longer",
+          "entryId": "ent_anymore",
+          "senseKey": "no-longer",
+          "cefrLevel": "A2",
+          "partOfSpeech": "adverb",
+          "meaning": {
+            "primaryZh": "不再"
+          },
+          "priorityScore": 61,
+          "status": "draft"
+        },
+        {
+          "id": "itm_armchair-chair-with-arms",
+          "entryId": "ent_armchair",
+          "senseKey": "chair-with-arms",
+          "cefrLevel": "A2",
+          "partOfSpeech": "noun",
+          "meaning": {
+            "primaryZh": "扶手椅"
+          },
+          "priorityScore": 62,
+          "status": "draft"
+        },
+        {
+          "id": "itm_bear-tolerate",
+          "entryId": "ent_bear",
+          "senseKey": "tolerate",
+          "cefrLevel": "A2",
+          "partOfSpeech": "verb",
+          "meaning": {
+            "primaryZh": "忍受"
+          },
+          "priorityScore": 83,
+          "status": "draft"
+        },
+        {
+          "id": "itm_being-person",
+          "entryId": "ent_being",
+          "senseKey": "person",
+          "cefrLevel": "A2",
+          "partOfSpeech": "noun",
+          "meaning": {
+            "primaryZh": "人"
+          },
+          "priorityScore": 73,
+          "status": "draft"
+        },
+        {
+          "id": "itm_blackboard-writing-board",
+          "entryId": "ent_blackboard",
+          "senseKey": "writing-board",
+          "cefrLevel": "A2",
+          "partOfSpeech": "noun",
+          "meaning": {
+            "primaryZh": "黑板"
+          },
+          "priorityScore": 62,
+          "status": "draft"
+        },
+        {
+          "id": "itm_bookcase-book-furniture",
+          "entryId": "ent_bookcase",
+          "senseKey": "book-furniture",
+          "cefrLevel": "A2",
+          "partOfSpeech": "noun",
+          "meaning": {
+            "primaryZh": "书柜"
+          },
+          "priorityScore": 62,
+          "status": "draft"
+        },
+        {
+          "id": "itm_bookshelf-book-shelf",
+          "entryId": "ent_bookshelf",
+          "senseKey": "book-shelf",
+          "cefrLevel": "A2",
+          "partOfSpeech": "noun",
+          "meaning": {
+            "primaryZh": "书架"
+          },
+          "priorityScore": 62,
+          "status": "draft"
+        },
+        {
+          "id": "itm_bookshop-book-store",
+          "entryId": "ent_bookshop",
+          "senseKey": "book-store",
+          "cefrLevel": "A2",
+          "partOfSpeech": "noun",
+          "meaning": {
+            "primaryZh": "书店"
+          },
+          "priorityScore": 62,
+          "status": "draft"
+        },
+        {
+          "id": "itm_burger-sandwich",
+          "entryId": "ent_burger",
+          "senseKey": "sandwich",
+          "cefrLevel": "A1",
+          "partOfSpeech": "noun",
+          "meaning": {
+            "primaryZh": "汉堡包"
+          },
+          "priorityScore": 72,
+          "status": "draft"
+        },
+        {
+          "id": "itm_businesswoman-woman-in-business",
+          "entryId": "ent_businesswoman",
+          "senseKey": "woman-in-business",
+          "cefrLevel": "A2",
+          "partOfSpeech": "noun",
+          "meaning": {
+            "primaryZh": "女商人"
+          },
+          "priorityScore": 62,
+          "status": "draft"
+        },
+        {
+          "id": "itm_cafeteria-self-service-restaurant",
+          "entryId": "ent_cafeteria",
+          "senseKey": "self-service-restaurant",
+          "cefrLevel": "A2",
+          "partOfSpeech": "noun",
+          "meaning": {
+            "primaryZh": "自助餐厅"
+          },
+          "priorityScore": 62,
+          "status": "draft"
+        },
+        {
+          "id": "itm_catch-act-of-catching",
+          "entryId": "ent_catch",
+          "senseKey": "act-of-catching",
+          "cefrLevel": "A1",
+          "partOfSpeech": "noun",
+          "meaning": {
+            "primaryZh": "接住；接球"
+          },
+          "priorityScore": 83,
+          "status": "draft"
+        },
+        {
+          "id": "itm_climb-act-of-climbing",
+          "entryId": "ent_climb",
+          "senseKey": "act-of-climbing",
+          "cefrLevel": "A1",
+          "partOfSpeech": "noun",
+          "meaning": {
+            "primaryZh": "攀登"
+          },
+          "priorityScore": 79,
+          "status": "draft"
+        },
+        {
+          "id": "itm_colour-add-colour",
+          "entryId": "ent_colour",
+          "senseKey": "add-colour",
+          "cefrLevel": "A1",
+          "partOfSpeech": "verb",
+          "meaning": {
+            "primaryZh": "给……涂色"
+          },
+          "priorityScore": 85,
+          "status": "draft"
+        },
+        {
+          "id": "itm_draw-tie-in-game",
+          "entryId": "ent_draw",
+          "senseKey": "tie-in-game",
+          "cefrLevel": "A2",
+          "partOfSpeech": "noun",
+          "meaning": {
+            "primaryZh": "平局"
+          },
+          "priorityScore": 85,
+          "status": "draft"
+        },
+        {
+          "id": "itm_email-send-email",
+          "entryId": "ent_email",
+          "senseKey": "send-email",
+          "cefrLevel": "A2",
+          "partOfSpeech": "verb",
+          "meaning": {
+            "primaryZh": "给……发电子邮件"
+          },
+          "priorityScore": 79,
+          "status": "draft"
+        },
+        {
+          "id": "itm_latter-second-of-two",
+          "entryId": "ent_latter",
+          "senseKey": "second-of-two",
+          "cefrLevel": "A2",
+          "partOfSpeech": "pronoun",
+          "meaning": {
+            "primaryZh": "后者"
+          },
+          "priorityScore": 70,
+          "status": "draft"
+        },
+        {
+          "id": "itm_lead-first-position",
+          "entryId": "ent_lead",
+          "senseKey": "first-position",
+          "cefrLevel": "A2",
+          "partOfSpeech": "noun",
+          "meaning": {
+            "primaryZh": "领先地位"
+          },
+          "priorityScore": 74,
+          "status": "draft"
+        },
+        {
+          "id": "itm_net-after-deductions",
+          "entryId": "ent_net",
+          "senseKey": "after-deductions",
+          "cefrLevel": "A2",
+          "partOfSpeech": "adjective",
+          "meaning": {
+            "primaryZh": "净的"
+          },
+          "priorityScore": 66,
+          "status": "draft"
+        },
+        {
+          "id": "itm_play-stage-drama",
+          "entryId": "ent_play",
+          "senseKey": "stage-drama",
+          "cefrLevel": "A1",
+          "partOfSpeech": "noun",
+          "meaning": {
+            "primaryZh": "戏剧；话剧"
+          },
+          "priorityScore": 91,
+          "status": "draft"
+        },
+        {
+          "id": "itm_second-unit-of-time",
+          "entryId": "ent_second",
+          "senseKey": "unit-of-time",
+          "cefrLevel": "A2",
+          "partOfSpeech": "noun",
+          "meaning": {
+            "primaryZh": "秒"
+          },
+          "priorityScore": 90,
+          "status": "draft"
+        },
+        {
+          "id": "itm_self-own-person",
+          "entryId": "ent_self",
+          "senseKey": "own-person",
+          "cefrLevel": "A1",
+          "partOfSpeech": "noun",
+          "meaning": {
+            "primaryZh": "自我"
+          },
+          "priorityScore": 74,
+          "status": "draft"
+        },
+        {
+          "id": "itm_singular-one-form",
+          "entryId": "ent_singular",
+          "senseKey": "one-form",
+          "cefrLevel": "A2",
+          "partOfSpeech": "adjective",
+          "meaning": {
+            "primaryZh": "单数的"
+          },
+          "priorityScore": 63,
+          "status": "draft"
+        },
+        {
+          "id": "itm_smith-metal-worker",
+          "entryId": "ent_smith",
+          "senseKey": "metal-worker",
+          "cefrLevel": "A1",
+          "partOfSpeech": "noun",
+          "meaning": {
+            "primaryZh": "铁匠"
+          },
+          "priorityScore": 72,
+          "status": "draft"
+        },
+        {
+          "id": "itm_split-divided",
+          "entryId": "ent_split",
+          "senseKey": "divided",
+          "cefrLevel": "A2",
+          "partOfSpeech": "adjective",
+          "meaning": {
+            "primaryZh": "分开的"
+          },
+          "priorityScore": 61,
+          "status": "draft"
+        },
+        {
+          "id": "itm_surf-waves",
+          "entryId": "ent_surf",
+          "senseKey": "waves",
+          "cefrLevel": "A1",
+          "partOfSpeech": "noun",
+          "meaning": {
+            "primaryZh": "海浪"
+          },
+          "priorityScore": 73,
+          "status": "draft"
+        },
+        {
+          "id": "itm_to-before-verb",
+          "entryId": "ent_to",
+          "senseKey": "before-verb",
+          "cefrLevel": "A1",
+          "partOfSpeech": "infinitive-marker",
+          "meaning": {
+            "primaryZh": "用于动词原形前"
+          },
+          "priorityScore": 92,
+          "status": "draft"
+        },
+        {
+          "id": "itm_unlike-different-from",
+          "entryId": "ent_unlike",
+          "senseKey": "different-from",
+          "cefrLevel": "A2",
+          "partOfSpeech": "adjective",
+          "meaning": {
+            "primaryZh": "不同的"
+          },
+          "priorityScore": 66,
+          "status": "draft"
+        }
+      ],
+      "removedIds": [],
+      "changed": []
+    },
+    "examples": {
+      "addedIds": [
+        "ex_account-bank-account-batch1",
+        "ex_aeroplane-aircraft-batch1",
+        "ex_affair-matter-batch1",
+        "ex_am-time-before-noon-batch1",
+        "ex_anymore-no-longer-batch1",
+        "ex_armchair-chair-with-arms-batch1",
+        "ex_bank-deposit-money-final",
+        "ex_bear-tolerate-batch1",
+        "ex_being-person-batch1",
+        "ex_blackboard-writing-board-batch1",
+        "ex_bookcase-book-furniture-batch1",
+        "ex_bookshelf-book-shelf-batch1",
+        "ex_bookshop-book-store-batch1",
+        "ex_burger-sandwich-batch1",
+        "ex_businesswoman-woman-in-business-batch1",
+        "ex_cafeteria-self-service-restaurant-batch1",
+        "ex_can-able-final",
+        "ex_can-container-final",
+        "ex_catch-act-of-catching-batch2",
+        "ex_climb-act-of-climbing-batch2",
+        "ex_colour-add-colour-final",
+        "ex_draw-tie-in-game-batch2",
+        "ex_email-message-final",
+        "ex_email-send-email-final",
+        "ex_explain-make-clear-final",
+        "ex_happy-pleased-final",
+        "ex_improve-get-better-final",
+        "ex_latter-second-of-two-batch3",
+        "ex_lead-first-position-batch3",
+        "ex_light-not-heavy-final",
+        "ex_net-after-deductions-batch3",
+        "ex_play-play-activity-final",
+        "ex_play-stage-drama-final",
+        "ex_possible-can-happen-final",
+        "ex_quickly-fast-final",
+        "ex_right-correct-final",
+        "ex_right-direction-final",
+        "ex_second-unit-of-time-batch3",
+        "ex_self-own-person-batch3",
+        "ex_singular-one-form-batch3",
+        "ex_smith-metal-worker-batch3",
+        "ex_split-divided-batch3",
+        "ex_surf-waves-batch3",
+        "ex_to-before-verb-batch3",
+        "ex_travel-go-final",
+        "ex_travel-trip-final",
+        "ex_unlike-different-from-batch3",
+        "ex_vegetable-food-final",
+        "ex_work-do-job-final",
+        "ex_work-job-final"
+      ],
+      "added": [
+        {
+          "id": "ex_account-bank-account-batch1",
+          "learningItemId": "itm_account-bank-account",
+          "english": "I opened a new bank account.",
+          "chinese": "我开了一个新的银行账户。",
+          "origin": {
+            "source": "project"
+          },
+          "status": "draft"
+        },
+        {
+          "id": "ex_aeroplane-aircraft-batch1",
+          "learningItemId": "itm_aeroplane-aircraft",
+          "english": "The aeroplane landed safely.",
+          "chinese": "飞机安全降落了。",
+          "origin": {
+            "source": "project"
+          },
+          "status": "draft"
+        },
+        {
+          "id": "ex_affair-matter-batch1",
+          "learningItemId": "itm_affair-matter",
+          "english": "This is a private affair.",
+          "chinese": "这是私事。",
+          "origin": {
+            "source": "project"
+          },
+          "status": "draft"
+        },
+        {
+          "id": "ex_am-time-before-noon-batch1",
+          "learningItemId": "itm_am-time-before-noon",
+          "english": "The train leaves at 8 a.m.",
+          "chinese": "火车上午八点出发。",
+          "origin": {
+            "source": "project"
+          },
+          "status": "draft"
+        },
+        {
+          "id": "ex_anymore-no-longer-batch1",
+          "learningItemId": "itm_anymore-no-longer",
+          "english": "I don't live there anymore.",
+          "chinese": "我不再住在那里了。",
+          "origin": {
+            "source": "project"
+          },
+          "status": "draft"
+        },
+        {
+          "id": "ex_armchair-chair-with-arms-batch1",
+          "learningItemId": "itm_armchair-chair-with-arms",
+          "english": "My grandfather is sitting in the armchair.",
+          "chinese": "我爷爷坐在扶手椅上。",
+          "origin": {
+            "source": "project"
+          },
+          "status": "draft"
+        },
+        {
+          "id": "ex_bank-deposit-money-final",
+          "learningItemId": "itm_bank-deposit",
+          "english": "Please bank this money today.",
+          "chinese": "请今天把这笔钱存入银行。",
+          "origin": {
+            "source": "project"
+          },
+          "status": "draft"
+        },
+        {
+          "id": "ex_bear-tolerate-batch1",
+          "learningItemId": "itm_bear-tolerate",
+          "english": "I can't bear the noise.",
+          "chinese": "我受不了这种噪声。",
+          "origin": {
+            "source": "project"
+          },
+          "status": "draft"
+        },
+        {
+          "id": "ex_being-person-batch1",
+          "learningItemId": "itm_being-person",
+          "english": "Every human being needs water.",
+          "chinese": "每个人都需要水。",
+          "origin": {
+            "source": "project"
+          },
+          "status": "draft"
+        },
+        {
+          "id": "ex_blackboard-writing-board-batch1",
+          "learningItemId": "itm_blackboard-writing-board",
+          "english": "The teacher wrote on the blackboard.",
+          "chinese": "老师在黑板上写字。",
+          "origin": {
+            "source": "project"
+          },
+          "status": "draft"
+        },
+        {
+          "id": "ex_bookcase-book-furniture-batch1",
+          "learningItemId": "itm_bookcase-book-furniture",
+          "english": "The books are in the bookcase.",
+          "chinese": "书在书柜里。",
+          "origin": {
+            "source": "project"
+          },
+          "status": "draft"
+        },
+        {
+          "id": "ex_bookshelf-book-shelf-batch1",
+          "learningItemId": "itm_bookshelf-book-shelf",
+          "english": "Put the book on the bookshelf.",
+          "chinese": "把书放到书架上。",
+          "origin": {
+            "source": "project"
+          },
+          "status": "draft"
+        },
+        {
+          "id": "ex_bookshop-book-store-batch1",
+          "learningItemId": "itm_bookshop-book-store",
+          "english": "I bought this book at the bookshop.",
+          "chinese": "我在书店买了这本书。",
+          "origin": {
+            "source": "project"
+          },
+          "status": "draft"
+        },
+        {
+          "id": "ex_burger-sandwich-batch1",
+          "learningItemId": "itm_burger-sandwich",
+          "english": "I had a burger for lunch.",
+          "chinese": "我午饭吃了一个汉堡包。",
+          "origin": {
+            "source": "project"
+          },
+          "status": "draft"
+        },
+        {
+          "id": "ex_businesswoman-woman-in-business-batch1",
+          "learningItemId": "itm_businesswoman-woman-in-business",
+          "english": "She is a successful businesswoman.",
+          "chinese": "她是一位成功的女商人。",
+          "origin": {
+            "source": "project"
+          },
+          "status": "draft"
+        },
+        {
+          "id": "ex_cafeteria-self-service-restaurant-batch1",
+          "learningItemId": "itm_cafeteria-self-service-restaurant",
+          "english": "We had lunch in the cafeteria.",
+          "chinese": "我们在自助餐厅吃了午饭。",
+          "origin": {
+            "source": "project"
+          },
+          "status": "draft"
+        },
+        {
+          "id": "ex_can-able-final",
+          "learningItemId": "itm_can-able",
+          "english": "Can we do it?",
+          "chinese": "我们能做到吗？",
+          "origin": {
+            "source": "tatoeba",
+            "externalSentenceId": "2549796",
+            "externalTranslationId": "5865511",
+            "translationAdaptedByProject": true
+          },
+          "status": "draft"
+        },
+        {
+          "id": "ex_can-container-final",
+          "learningItemId": "itm_can-container",
+          "english": "There is a can of soup in the cupboard.",
+          "chinese": "橱柜里有一罐汤。",
+          "origin": {
+            "source": "project"
+          },
+          "status": "draft"
+        },
+        {
+          "id": "ex_catch-act-of-catching-batch2",
+          "learningItemId": "itm_catch-act-of-catching",
+          "english": "That was a good catch.",
+          "chinese": "那个球接得好。",
+          "origin": {
+            "source": "project"
+          },
+          "status": "draft"
+        },
+        {
+          "id": "ex_climb-act-of-climbing-batch2",
+          "learningItemId": "itm_climb-act-of-climbing",
+          "english": "The climb was difficult.",
+          "chinese": "这次攀登很艰难。",
+          "origin": {
+            "source": "project"
+          },
+          "status": "draft"
+        },
+        {
+          "id": "ex_colour-add-colour-final",
+          "learningItemId": "itm_colour-add-colour",
+          "english": "Please colour the picture.",
+          "chinese": "请给这幅画涂色。",
+          "origin": {
+            "source": "project"
+          },
+          "status": "draft"
+        },
+        {
+          "id": "ex_draw-tie-in-game-batch2",
+          "learningItemId": "itm_draw-tie-in-game",
+          "english": "The game ended in a draw.",
+          "chinese": "比赛以平局结束。",
+          "origin": {
+            "source": "project"
+          },
+          "status": "draft"
+        },
+        {
+          "id": "ex_email-message-final",
+          "learningItemId": "itm_email-message",
+          "english": "I sent you an email.",
+          "chinese": "我给你发了一封电子邮件。",
+          "origin": {
+            "source": "tatoeba",
+            "externalSentenceId": "1431957",
+            "externalTranslationId": "1870348",
+            "translationAdaptedByProject": true
+          },
+          "status": "draft"
+        },
+        {
+          "id": "ex_email-send-email-final",
+          "learningItemId": "itm_email-send-email",
+          "english": "Please email me the details.",
+          "chinese": "请把详情通过电子邮件发给我。",
+          "origin": {
+            "source": "project"
+          },
+          "status": "draft"
+        },
+        {
+          "id": "ex_explain-make-clear-final",
+          "learningItemId": "itm_explain-make-clear",
+          "english": "Allow me to explain.",
+          "chinese": "让我解释一下。",
+          "origin": {
+            "source": "tatoeba",
+            "externalSentenceId": "3426422",
+            "externalTranslationId": "9453419",
+            "translationAdaptedByProject": true
+          },
+          "status": "draft"
+        },
+        {
+          "id": "ex_happy-pleased-final",
+          "learningItemId": "itm_happy-pleased",
+          "english": "I am not happy.",
+          "chinese": "我不高兴。",
+          "origin": {
+            "source": "tatoeba",
+            "externalSentenceId": "3378134",
+            "externalTranslationId": "3378133"
+          },
+          "status": "draft"
+        },
+        {
+          "id": "ex_improve-get-better-final",
+          "learningItemId": "itm_improve-get-better",
+          "english": "I want to improve my English.",
+          "chinese": "我想提高英语水平。",
+          "origin": {
+            "source": "project"
+          },
+          "status": "draft"
+        },
+        {
+          "id": "ex_latter-second-of-two-batch3",
+          "learningItemId": "itm_latter-second-of-two",
+          "english": "Of tea and coffee, I prefer the latter.",
+          "chinese": "茶和咖啡，我更喜欢后者。",
+          "origin": {
+            "source": "project"
+          },
+          "status": "draft"
+        },
+        {
+          "id": "ex_lead-first-position-batch3",
+          "learningItemId": "itm_lead-first-position",
+          "english": "Our team took the lead.",
+          "chinese": "我们队取得了领先。",
+          "origin": {
+            "source": "project"
+          },
+          "status": "draft"
+        },
+        {
+          "id": "ex_light-not-heavy-final",
+          "learningItemId": "itm_light-not-heavy",
+          "english": "This bag is very light.",
+          "chinese": "这个包很轻。",
+          "origin": {
+            "source": "project"
+          },
+          "status": "draft"
+        },
+        {
+          "id": "ex_net-after-deductions-batch3",
+          "learningItemId": "itm_net-after-deductions",
+          "english": "The net price is ten pounds.",
+          "chinese": "净价是十英镑。",
+          "origin": {
+            "source": "project"
+          },
+          "status": "draft"
+        },
+        {
+          "id": "ex_play-play-activity-final",
+          "learningItemId": "itm_play-activity",
+          "english": "I want to play.",
+          "chinese": "我想玩。",
+          "origin": {
+            "source": "tatoeba",
+            "externalSentenceId": "2011294",
+            "externalTranslationId": "8715885",
+            "translationAdaptedByProject": true
+          },
+          "status": "draft"
+        },
+        {
+          "id": "ex_play-stage-drama-final",
+          "learningItemId": "itm_play-stage-drama",
+          "english": "We watched a play at school.",
+          "chinese": "我们在学校看了一场话剧。",
+          "origin": {
+            "source": "project"
+          },
+          "status": "draft"
+        },
+        {
+          "id": "ex_possible-can-happen-final",
+          "learningItemId": "itm_possible-can-happen",
+          "english": "Is it possible to leave early?",
+          "chinese": "可以早点离开吗？",
+          "origin": {
+            "source": "project"
+          },
+          "status": "draft"
+        },
+        {
+          "id": "ex_quickly-fast-final",
+          "learningItemId": "itm_quickly-fast",
+          "english": "The boy runs quickly.",
+          "chinese": "那个男孩跑得很快。",
+          "origin": {
+            "source": "tatoeba",
+            "externalSentenceId": "4729261",
+            "externalTranslationId": "1694457",
+            "translationAdaptedByProject": true
+          },
+          "status": "draft"
+        },
+        {
+          "id": "ex_right-correct-final",
+          "learningItemId": "itm_right-correct",
+          "english": "You may be right.",
+          "chinese": "你可能是对的。",
+          "origin": {
+            "source": "tatoeba",
+            "externalSentenceId": "17224",
+            "externalTranslationId": "465867"
+          },
+          "status": "draft"
+        },
+        {
+          "id": "ex_right-direction-final",
+          "learningItemId": "itm_right-direction",
+          "english": "Turn right at the corner.",
+          "chinese": "在拐角处向右转。",
+          "origin": {
+            "source": "project"
+          },
+          "status": "draft"
+        },
+        {
+          "id": "ex_second-unit-of-time-batch3",
+          "learningItemId": "itm_second-unit-of-time",
+          "english": "Wait a second, please.",
+          "chinese": "请等一秒。",
+          "origin": {
+            "source": "project"
+          },
+          "status": "draft"
+        },
+        {
+          "id": "ex_self-own-person-batch3",
+          "learningItemId": "itm_self-own-person",
+          "english": "She showed her true self.",
+          "chinese": "她展现了真实的自我。",
+          "origin": {
+            "source": "project"
+          },
+          "status": "draft"
+        },
+        {
+          "id": "ex_singular-one-form-batch3",
+          "learningItemId": "itm_singular-one-form",
+          "english": "This verb is in the singular form.",
+          "chinese": "这个动词是单数形式。",
+          "origin": {
+            "source": "project"
+          },
+          "status": "draft"
+        },
+        {
+          "id": "ex_smith-metal-worker-batch3",
+          "learningItemId": "itm_smith-metal-worker",
+          "english": "The smith made a metal gate.",
+          "chinese": "铁匠做了一扇金属门。",
+          "origin": {
+            "source": "project"
+          },
+          "status": "draft"
+        },
+        {
+          "id": "ex_split-divided-batch3",
+          "learningItemId": "itm_split-divided",
+          "english": "The class is split into two groups.",
+          "chinese": "这个班分成了两组。",
+          "origin": {
+            "source": "project"
+          },
+          "status": "draft"
+        },
+        {
+          "id": "ex_surf-waves-batch3",
+          "learningItemId": "itm_surf-waves",
+          "english": "The surf was high today.",
+          "chinese": "今天海浪很高。",
+          "origin": {
+            "source": "project"
+          },
+          "status": "draft"
+        },
+        {
+          "id": "ex_to-before-verb-batch3",
+          "learningItemId": "itm_to-before-verb",
+          "english": "I want to go home.",
+          "chinese": "我想回家。",
+          "origin": {
+            "source": "project"
+          },
+          "status": "draft"
+        },
+        {
+          "id": "ex_travel-go-final",
+          "learningItemId": "itm_travel-go",
+          "english": "I travel by plane.",
+          "chinese": "我坐飞机旅行。",
+          "origin": {
+            "source": "tatoeba",
+            "externalSentenceId": "11837131",
+            "externalTranslationId": "11837130",
+            "translationAdaptedByProject": true
+          },
+          "status": "draft"
+        },
+        {
+          "id": "ex_travel-trip-final",
+          "learningItemId": "itm_travel-trip",
+          "english": "Air travel is expensive.",
+          "chinese": "乘飞机旅行很贵。",
+          "origin": {
+            "source": "project"
+          },
+          "status": "draft"
+        },
+        {
+          "id": "ex_unlike-different-from-batch3",
+          "learningItemId": "itm_unlike-different-from",
+          "english": "The two sisters are unlike each other.",
+          "chinese": "这对姐妹彼此并不相像。",
+          "origin": {
+            "source": "project"
+          },
+          "status": "draft"
+        },
+        {
+          "id": "ex_vegetable-food-final",
+          "learningItemId": "itm_vegetable-food",
+          "english": "I eat vegetables with every meal.",
+          "chinese": "我每顿饭都吃蔬菜。",
+          "origin": {
+            "source": "project"
+          },
+          "status": "draft"
+        },
+        {
+          "id": "ex_work-do-job-final",
+          "learningItemId": "itm_work-do-job",
+          "english": "I work for you.",
+          "chinese": "我为你工作。",
+          "origin": {
+            "source": "tatoeba",
+            "externalSentenceId": "825428",
+            "externalTranslationId": "827655",
+            "translationAdaptedByProject": true
+          },
+          "status": "draft"
+        },
+        {
+          "id": "ex_work-job-final",
+          "learningItemId": "itm_work-job",
+          "english": "She is at work.",
+          "chinese": "她在工作。",
+          "origin": {
+            "source": "tatoeba",
+            "externalSentenceId": "7808539",
+            "externalTranslationId": "5580885"
+          },
+          "status": "draft"
+        }
+      ],
+      "removedIds": [],
+      "changed": [
+        {
+          "id": "ex_good-positive-quality-batch3",
+          "before": {
+            "id": "ex_good-positive-quality-batch3",
+            "learningItemId": "itm_good-positive-quality",
+            "english": "The food is good.",
+            "chinese": "这食物很好。",
+            "origin": {
+              "source": "project"
+            },
+            "status": "draft"
+          },
+          "after": {
+            "id": "ex_good-positive-quality-batch3",
+            "learningItemId": "itm_good-positive-quality",
+            "english": "This book is good.",
+            "chinese": "这本书很好。",
+            "origin": {
+              "source": "project"
+            },
+            "status": "draft"
+          }
+        },
+        {
+          "id": "ex_mark-put-sign-on-batch3",
+          "before": {
+            "id": "ex_mark-put-sign-on-batch3",
+            "learningItemId": "itm_mark-put-sign-on",
+            "english": "Please mark your name on the list.",
+            "chinese": "请在名单上标出你的名字。",
+            "origin": {
+              "source": "project"
+            },
+            "status": "draft"
+          },
+          "after": {
+            "id": "ex_mark-put-sign-on-batch3",
+            "learningItemId": "itm_mark-put-sign-on",
+            "english": "Please mark the correct answer.",
+            "chinese": "请标出正确答案。",
+            "origin": {
+              "source": "project"
+            },
+            "status": "draft"
+          }
+        },
+        {
+          "id": "ex_test-exam-batch3",
+          "before": {
+            "id": "ex_test-exam-batch3",
+            "learningItemId": "itm_test-exam",
+            "english": "We have a test tomorrow.",
+            "chinese": "我们明天有测试。",
+            "origin": {
+              "source": "project"
+            },
+            "status": "draft"
+          },
+          "after": {
+            "id": "ex_test-exam-batch3",
+            "learningItemId": "itm_test-exam",
+            "english": "We have a test tomorrow.",
+            "chinese": "我们明天要测验。",
+            "origin": {
+              "source": "project"
+            },
+            "status": "draft"
+          }
+        }
+      ]
+    }
+  },
+  "excludedSenseDecisions": [
+    {
+      "entryId": "ent_bad",
+      "word": "bad",
+      "targets": [
+        {
+          "skeletonId": "skel_bad_adverb",
+          "partOfSpeech": "adverb"
+        }
+      ],
+      "notes": [
+        "该词性的候选属于口语化、非常用或超出 A1–A2 首版单词教学范围；保留来源 skeleton，不另建义项。"
+      ]
+    },
+    {
+      "entryId": "ent_being",
+      "word": "being",
+      "targets": [
+        {
+          "skeletonId": "skel_being_verb",
+          "partOfSpeech": "verb"
+        }
+      ],
+      "notes": [
+        "候选是另一词形、大小写形式或词性标注问题，不应在当前拼写的 Entry 下另建独立义项。"
+      ]
+    },
+    {
+      "entryId": "ent_cream",
+      "word": "cream",
+      "targets": [
+        {
+          "skeletonId": "skel_cream_adjective",
+          "partOfSpeech": "adjective"
+        }
+      ],
+      "notes": [
+        "这是次要或专门用法，现有来源只证明词性而不足以要求首版独立教学；保留证据供后续扩展。"
+      ]
+    },
+    {
+      "entryId": "ent_for",
+      "word": "for",
+      "targets": [
+        {
+          "skeletonId": "skel_for_conjunction",
+          "partOfSpeech": "conjunction"
+        }
+      ],
+      "notes": [
+        "这是次要或专门用法，现有来源只证明词性而不足以要求首版独立教学；保留证据供后续扩展。"
+      ]
+    },
+    {
+      "entryId": "ent_good",
+      "word": "good",
+      "targets": [
+        {
+          "skeletonId": "skel_good_adverb",
+          "partOfSpeech": "adverb"
+        }
+      ],
+      "notes": [
+        "该词性的候选属于口语化、非常用或超出 A1–A2 首版单词教学范围；保留来源 skeleton，不另建义项。"
+      ]
+    },
+    {
+      "entryId": "ent_half",
+      "word": "half",
+      "targets": [
+        {
+          "skeletonId": "skel_half_determiner",
+          "partOfSpeech": "determiner"
+        },
+        {
+          "skeletonId": "skel_half_pronoun",
+          "partOfSpeech": "pronoun"
+        }
+      ],
+      "notes": [
+        "与已建立的基础义项共用同一核心含义；首版单词卡不为这个语法词性另造一条近重复 LearningItem。"
+      ]
+    },
+    {
+      "entryId": "ent_half-price",
+      "word": "half-price",
+      "targets": [
+        {
+          "skeletonId": "skel_half-price_adverb",
+          "partOfSpeech": "adverb"
+        }
+      ],
+      "notes": [
+        "这是次要或专门用法，现有来源只证明词性而不足以要求首版独立教学；保留证据供后续扩展。"
+      ]
+    },
+    {
+      "entryId": "ent_hold",
+      "word": "hold",
+      "targets": [
+        {
+          "skeletonId": "skel_hold_noun",
+          "partOfSpeech": "noun"
+        }
+      ],
+      "notes": [
+        "这是次要或专门用法，现有来源只证明词性而不足以要求首版独立教学；保留证据供后续扩展。"
+      ]
+    },
+    {
+      "entryId": "ent_in",
+      "word": "in",
+      "targets": [
+        {
+          "skeletonId": "skel_in_adverb",
+          "partOfSpeech": "adverb"
+        }
+      ],
+      "notes": [
+        "与已建立的基础义项共用同一核心含义；首版单词卡不为这个语法词性另造一条近重复 LearningItem。"
+      ]
+    },
+    {
+      "entryId": "ent_it",
+      "word": "IT",
+      "targets": [
+        {
+          "skeletonId": "skel_it_pronoun",
+          "partOfSpeech": "pronoun"
+        }
+      ],
+      "notes": [
+        "候选是另一词形、大小写形式或词性标注问题，不应在当前拼写的 Entry 下另建独立义项。"
+      ]
+    },
+    {
+      "entryId": "ent_its",
+      "word": "its",
+      "targets": [
+        {
+          "skeletonId": "skel_its_pronoun",
+          "partOfSpeech": "pronoun"
+        }
+      ],
+      "notes": [
+        "候选是另一词形、大小写形式或词性标注问题，不应在当前拼写的 Entry 下另建独立义项。"
+      ]
+    },
+    {
+      "entryId": "ent_last",
+      "word": "last",
+      "targets": [
+        {
+          "skeletonId": "skel_last_pronoun",
+          "partOfSpeech": "pronoun"
+        }
+      ],
+      "notes": [
+        "与已建立的基础义项共用同一核心含义；首版单词卡不为这个语法词性另造一条近重复 LearningItem。"
+      ]
+    },
+    {
+      "entryId": "ent_latter",
+      "word": "latter",
+      "targets": [
+        {
+          "skeletonId": "skel_latter_adverb",
+          "partOfSpeech": "adverb"
+        }
+      ],
+      "notes": [
+        "候选是另一词形、大小写形式或词性标注问题，不应在当前拼写的 Entry 下另建独立义项。"
+      ]
+    },
+    {
+      "entryId": "ent_left",
+      "word": "left",
+      "targets": [
+        {
+          "skeletonId": "skel_left_adverb",
+          "partOfSpeech": "adverb"
+        }
+      ],
+      "notes": [
+        "与已建立的基础义项共用同一核心含义；首版单词卡不为这个语法词性另造一条近重复 LearningItem。"
+      ]
+    },
+    {
+      "entryId": "ent_less",
+      "word": "less",
+      "targets": [
+        {
+          "skeletonId": "skel_less_adverb",
+          "partOfSpeech": "adverb"
+        },
+        {
+          "skeletonId": "skel_less_pronoun",
+          "partOfSpeech": "pronoun"
+        }
+      ],
+      "notes": [
+        "与已建立的基础义项共用同一核心含义；首版单词卡不为这个语法词性另造一条近重复 LearningItem。"
+      ]
+    },
+    {
+      "entryId": "ent_lot",
+      "word": "lot",
+      "targets": [
+        {
+          "skeletonId": "skel_lot_adverb",
+          "partOfSpeech": "adverb"
+        },
+        {
+          "skeletonId": "skel_lot_pronoun",
+          "partOfSpeech": "pronoun"
+        }
+      ],
+      "notes": [
+        "与已建立的基础义项共用同一核心含义；首版单词卡不为这个语法词性另造一条近重复 LearningItem。"
+      ]
+    },
+    {
+      "entryId": "ent_many",
+      "word": "many",
+      "targets": [
+        {
+          "skeletonId": "skel_many_pronoun",
+          "partOfSpeech": "pronoun"
+        }
+      ],
+      "notes": [
+        "与已建立的基础义项共用同一核心含义；首版单词卡不为这个语法词性另造一条近重复 LearningItem。"
+      ]
+    },
+    {
+      "entryId": "ent_may",
+      "word": "may",
+      "targets": [
+        {
+          "skeletonId": "skel_may_noun",
+          "partOfSpeech": "noun"
+        }
+      ],
+      "notes": [
+        "候选是另一词形、大小写形式或词性标注问题，不应在当前拼写的 Entry 下另建独立义项。"
+      ]
+    },
+    {
+      "entryId": "ent_miss",
+      "word": "Miss",
+      "targets": [
+        {
+          "skeletonId": "skel_miss_verb",
+          "partOfSpeech": "verb"
+        }
+      ],
+      "notes": [
+        "候选是另一词形、大小写形式或词性标注问题，不应在当前拼写的 Entry 下另建独立义项。"
+      ]
+    },
+    {
+      "entryId": "ent_mobile",
+      "word": "mobile",
+      "targets": [
+        {
+          "skeletonId": "skel_mobile_adjective",
+          "partOfSpeech": "adjective"
+        }
+      ],
+      "notes": [
+        "这是次要或专门用法，现有来源只证明词性而不足以要求首版独立教学；保留证据供后续扩展。"
+      ]
+    },
+    {
+      "entryId": "ent_more",
+      "word": "more",
+      "targets": [
+        {
+          "skeletonId": "skel_more_pronoun",
+          "partOfSpeech": "pronoun"
+        }
+      ],
+      "notes": [
+        "与已建立的基础义项共用同一核心含义；首版单词卡不为这个语法词性另造一条近重复 LearningItem。"
+      ]
+    },
+    {
+      "entryId": "ent_most",
+      "word": "most",
+      "targets": [
+        {
+          "skeletonId": "skel_most_adverb",
+          "partOfSpeech": "adverb"
+        },
+        {
+          "skeletonId": "skel_most_pronoun",
+          "partOfSpeech": "pronoun"
+        }
+      ],
+      "notes": [
+        "与已建立的基础义项共用同一核心含义；首版单词卡不为这个语法词性另造一条近重复 LearningItem。"
+      ]
+    },
+    {
+      "entryId": "ent_much",
+      "word": "much",
+      "targets": [
+        {
+          "skeletonId": "skel_much_adverb",
+          "partOfSpeech": "adverb"
+        },
+        {
+          "skeletonId": "skel_much_pronoun",
+          "partOfSpeech": "pronoun"
+        }
+      ],
+      "notes": [
+        "与已建立的基础义项共用同一核心含义；首版单词卡不为这个语法词性另造一条近重复 LearningItem。"
+      ]
+    },
+    {
+      "entryId": "ent_next",
+      "word": "next",
+      "targets": [
+        {
+          "skeletonId": "skel_next_adverb",
+          "partOfSpeech": "adverb"
+        }
+      ],
+      "notes": [
+        "与已建立的基础义项共用同一核心含义；首版单词卡不为这个语法词性另造一条近重复 LearningItem。"
+      ]
+    },
+    {
+      "entryId": "ent_no",
+      "word": "no",
+      "targets": [
+        {
+          "skeletonId": "skel_no_adverb",
+          "partOfSpeech": "adverb"
+        }
+      ],
+      "notes": [
+        "与已建立的基础义项共用同一核心含义；首版单词卡不为这个语法词性另造一条近重复 LearningItem。"
+      ]
+    },
+    {
+      "entryId": "ent_north",
+      "word": "north",
+      "targets": [
+        {
+          "skeletonId": "skel_north_adjective",
+          "partOfSpeech": "adjective"
+        },
+        {
+          "skeletonId": "skel_north_adverb",
+          "partOfSpeech": "adverb"
+        }
+      ],
+      "notes": [
+        "与已建立的基础义项共用同一核心含义；首版单词卡不为这个语法词性另造一条近重复 LearningItem。"
+      ]
+    },
+    {
+      "entryId": "ent_off",
+      "word": "off",
+      "targets": [
+        {
+          "skeletonId": "skel_off_adverb",
+          "partOfSpeech": "adverb"
+        }
+      ],
+      "notes": [
+        "与已建立的基础义项共用同一核心含义；首版单词卡不为这个语法词性另造一条近重复 LearningItem。"
+      ]
+    },
+    {
+      "entryId": "ent_okay",
+      "word": "okay",
+      "targets": [
+        {
+          "skeletonId": "skel_okay_adverb",
+          "partOfSpeech": "adverb"
+        }
+      ],
+      "notes": [
+        "与已建立的基础义项共用同一核心含义；首版单词卡不为这个语法词性另造一条近重复 LearningItem。"
+      ]
+    },
+    {
+      "entryId": "ent_on",
+      "word": "on",
+      "targets": [
+        {
+          "skeletonId": "skel_on_adverb",
+          "partOfSpeech": "adverb"
+        }
+      ],
+      "notes": [
+        "与已建立的基础义项共用同一核心含义；首版单词卡不为这个语法词性另造一条近重复 LearningItem。"
+      ]
+    },
+    {
+      "entryId": "ent_one",
+      "word": "one",
+      "targets": [
+        {
+          "skeletonId": "skel_one_determiner",
+          "partOfSpeech": "determiner"
+        },
+        {
+          "skeletonId": "skel_one_pronoun",
+          "partOfSpeech": "pronoun"
+        }
+      ],
+      "notes": [
+        "与已建立的基础义项共用同一核心含义；首版单词卡不为这个语法词性另造一条近重复 LearningItem。"
+      ]
+    },
+    {
+      "entryId": "ent_only",
+      "word": "only",
+      "targets": [
+        {
+          "skeletonId": "skel_only_adjective",
+          "partOfSpeech": "adjective"
+        }
+      ],
+      "notes": [
+        "这是次要或专门用法，现有来源只证明词性而不足以要求首版独立教学；保留证据供后续扩展。"
+      ]
+    },
+    {
+      "entryId": "ent_other",
+      "word": "other",
+      "targets": [
+        {
+          "skeletonId": "skel_other_pronoun",
+          "partOfSpeech": "pronoun"
+        }
+      ],
+      "notes": [
+        "与已建立的基础义项共用同一核心含义；首版单词卡不为这个语法词性另造一条近重复 LearningItem。"
+      ]
+    },
+    {
+      "entryId": "ent_over",
+      "word": "over",
+      "targets": [
+        {
+          "skeletonId": "skel_over_adverb",
+          "partOfSpeech": "adverb"
+        }
+      ],
+      "notes": [
+        "与已建立的基础义项共用同一核心含义；首版单词卡不为这个语法词性另造一条近重复 LearningItem。"
+      ]
+    },
+    {
+      "entryId": "ent_own",
+      "word": "own",
+      "targets": [
+        {
+          "skeletonId": "skel_own_pronoun",
+          "partOfSpeech": "pronoun"
+        }
+      ],
+      "notes": [
+        "与已建立的基础义项共用同一核心含义；首版单词卡不为这个语法词性另造一条近重复 LearningItem。"
+      ]
+    },
+    {
+      "entryId": "ent_past",
+      "word": "past",
+      "targets": [
+        {
+          "skeletonId": "skel_past_adverb",
+          "partOfSpeech": "adverb"
+        }
+      ],
+      "notes": [
+        "与已建立的基础义项共用同一核心含义；首版单词卡不为这个语法词性另造一条近重复 LearningItem。"
+      ]
+    },
+    {
+      "entryId": "ent_practice",
+      "word": "practice",
+      "targets": [
+        {
+          "skeletonId": "skel_practice_verb",
+          "partOfSpeech": "verb"
+        }
+      ],
+      "notes": [
+        "候选是另一词形、大小写形式或词性标注问题，不应在当前拼写的 Entry 下另建独立义项。"
+      ]
+    },
+    {
+      "entryId": "ent_real",
+      "word": "real",
+      "targets": [
+        {
+          "skeletonId": "skel_real_adverb",
+          "partOfSpeech": "adverb"
+        }
+      ],
+      "notes": [
+        "该词性的候选属于口语化、非常用或超出 A1–A2 首版单词教学范围；保留来源 skeleton，不另建义项。"
+      ]
+    },
+    {
+      "entryId": "ent_same",
+      "word": "same",
+      "targets": [
+        {
+          "skeletonId": "skel_same_adverb",
+          "partOfSpeech": "adverb"
+        },
+        {
+          "skeletonId": "skel_same_pronoun",
+          "partOfSpeech": "pronoun"
+        }
+      ],
+      "notes": [
+        "与已建立的基础义项共用同一核心含义；首版单词卡不为这个语法词性另造一条近重复 LearningItem。"
+      ]
+    },
+    {
+      "entryId": "ent_second",
+      "word": "second",
+      "targets": [
+        {
+          "skeletonId": "skel_second_pronoun",
+          "partOfSpeech": "pronoun"
+        }
+      ],
+      "notes": [
+        "与已建立的基础义项共用同一核心含义；首版单词卡不为这个语法词性另造一条近重复 LearningItem。"
+      ]
+    },
+    {
+      "entryId": "ent_senior",
+      "word": "senior",
+      "targets": [
+        {
+          "skeletonId": "skel_senior_noun",
+          "partOfSpeech": "noun"
+        }
+      ],
+      "notes": [
+        "这是次要或专门用法，现有来源只证明词性而不足以要求首版独立教学；保留证据供后续扩展。"
+      ]
+    },
+    {
+      "entryId": "ent_several",
+      "word": "several",
+      "targets": [
+        {
+          "skeletonId": "skel_several_pronoun",
+          "partOfSpeech": "pronoun"
+        }
+      ],
+      "notes": [
+        "与已建立的基础义项共用同一核心含义；首版单词卡不为这个语法词性另造一条近重复 LearningItem。"
+      ]
+    },
+    {
+      "entryId": "ent_short",
+      "word": "short",
+      "targets": [
+        {
+          "skeletonId": "skel_short_adverb",
+          "partOfSpeech": "adverb"
+        }
+      ],
+      "notes": [
+        "这是次要或专门用法，现有来源只证明词性而不足以要求首版独立教学；保留证据供后续扩展。"
+      ]
+    },
+    {
+      "entryId": "ent_some",
+      "word": "some",
+      "targets": [
+        {
+          "skeletonId": "skel_some_pronoun",
+          "partOfSpeech": "pronoun"
+        }
+      ],
+      "notes": [
+        "与已建立的基础义项共用同一核心含义；首版单词卡不为这个语法词性另造一条近重复 LearningItem。"
+      ]
+    },
+    {
+      "entryId": "ent_south",
+      "word": "south",
+      "targets": [
+        {
+          "skeletonId": "skel_south_adjective",
+          "partOfSpeech": "adjective"
+        },
+        {
+          "skeletonId": "skel_south_adverb",
+          "partOfSpeech": "adverb"
+        }
+      ],
+      "notes": [
+        "与已建立的基础义项共用同一核心含义；首版单词卡不为这个语法词性另造一条近重复 LearningItem。"
+      ]
+    },
+    {
+      "entryId": "ent_still",
+      "word": "still",
+      "targets": [
+        {
+          "skeletonId": "skel_still_adjective",
+          "partOfSpeech": "adjective"
+        }
+      ],
+      "notes": [
+        "这是次要或专门用法，现有来源只证明词性而不足以要求首版独立教学；保留证据供后续扩展。"
+      ]
+    },
+    {
+      "entryId": "ent_such",
+      "word": "such",
+      "targets": [
+        {
+          "skeletonId": "skel_such_pronoun",
+          "partOfSpeech": "pronoun"
+        }
+      ],
+      "notes": [
+        "与已建立的基础义项共用同一核心含义；首版单词卡不为这个语法词性另造一条近重复 LearningItem。"
+      ]
+    },
+    {
+      "entryId": "ent_sure",
+      "word": "sure",
+      "targets": [
+        {
+          "skeletonId": "skel_sure_adverb",
+          "partOfSpeech": "adverb"
+        }
+      ],
+      "notes": [
+        "该词性的候选属于口语化、非常用或超出 A1–A2 首版单词教学范围；保留来源 skeleton，不另建义项。"
+      ]
+    },
+    {
+      "entryId": "ent_than",
+      "word": "than",
+      "targets": [
+        {
+          "skeletonId": "skel_than_conjunction",
+          "partOfSpeech": "conjunction"
+        }
+      ],
+      "notes": [
+        "与已建立的基础义项共用同一核心含义；首版单词卡不为这个语法词性另造一条近重复 LearningItem。"
+      ]
+    },
+    {
+      "entryId": "ent_that",
+      "word": "that",
+      "targets": [
+        {
+          "skeletonId": "skel_that_conjunction",
+          "partOfSpeech": "conjunction"
+        },
+        {
+          "skeletonId": "skel_that_pronoun",
+          "partOfSpeech": "pronoun"
+        }
+      ],
+      "notes": [
+        "与已建立的基础义项共用同一核心含义；首版单词卡不为这个语法词性另造一条近重复 LearningItem。"
+      ]
+    },
+    {
+      "entryId": "ent_these",
+      "word": "these",
+      "targets": [
+        {
+          "skeletonId": "skel_these_pronoun",
+          "partOfSpeech": "pronoun"
+        }
+      ],
+      "notes": [
+        "与已建立的基础义项共用同一核心含义；首版单词卡不为这个语法词性另造一条近重复 LearningItem。"
+      ]
+    },
+    {
+      "entryId": "ent_this",
+      "word": "this",
+      "targets": [
+        {
+          "skeletonId": "skel_this_pronoun",
+          "partOfSpeech": "pronoun"
+        }
+      ],
+      "notes": [
+        "与已建立的基础义项共用同一核心含义；首版单词卡不为这个语法词性另造一条近重复 LearningItem。"
+      ]
+    },
+    {
+      "entryId": "ent_those",
+      "word": "those",
+      "targets": [
+        {
+          "skeletonId": "skel_those_pronoun",
+          "partOfSpeech": "pronoun"
+        }
+      ],
+      "notes": [
+        "与已建立的基础义项共用同一核心含义；首版单词卡不为这个语法词性另造一条近重复 LearningItem。"
+      ]
+    },
+    {
+      "entryId": "ent_today",
+      "word": "today",
+      "targets": [
+        {
+          "skeletonId": "skel_today_noun",
+          "partOfSpeech": "noun"
+        }
+      ],
+      "notes": [
+        "与已建立的基础义项共用同一核心含义；首版单词卡不为这个语法词性另造一条近重复 LearningItem。"
+      ]
+    },
+    {
+      "entryId": "ent_tomorrow",
+      "word": "tomorrow",
+      "targets": [
+        {
+          "skeletonId": "skel_tomorrow_noun",
+          "partOfSpeech": "noun"
+        }
+      ],
+      "notes": [
+        "与已建立的基础义项共用同一核心含义；首版单词卡不为这个语法词性另造一条近重复 LearningItem。"
+      ]
+    },
+    {
+      "entryId": "ent_tonight",
+      "word": "tonight",
+      "targets": [
+        {
+          "skeletonId": "skel_tonight_noun",
+          "partOfSpeech": "noun"
+        }
+      ],
+      "notes": [
+        "与已建立的基础义项共用同一核心含义；首版单词卡不为这个语法词性另造一条近重复 LearningItem。"
+      ]
+    },
+    {
+      "entryId": "ent_uniform",
+      "word": "uniform",
+      "targets": [
+        {
+          "skeletonId": "skel_uniform_adjective",
+          "partOfSpeech": "adjective"
+        }
+      ],
+      "notes": [
+        "这是次要或专门用法，现有来源只证明词性而不足以要求首版独立教学；保留证据供后续扩展。"
+      ]
+    },
+    {
+      "entryId": "ent_up",
+      "word": "up",
+      "targets": [
+        {
+          "skeletonId": "skel_up_preposition",
+          "partOfSpeech": "preposition"
+        }
+      ],
+      "notes": [
+        "与已建立的基础义项共用同一核心含义；首版单词卡不为这个语法词性另造一条近重复 LearningItem。"
+      ]
+    },
+    {
+      "entryId": "ent_wake",
+      "word": "wake",
+      "targets": [
+        {
+          "skeletonId": "skel_wake_noun",
+          "partOfSpeech": "noun"
+        }
+      ],
+      "notes": [
+        "该词性的候选属于口语化、非常用或超出 A1–A2 首版单词教学范围；保留来源 skeleton，不另建义项。"
+      ]
+    },
+    {
+      "entryId": "ent_weekly",
+      "word": "weekly",
+      "targets": [
+        {
+          "skeletonId": "skel_weekly_adverb",
+          "partOfSpeech": "adverb"
+        }
+      ],
+      "notes": [
+        "与已建立的基础义项共用同一核心含义；首版单词卡不为这个语法词性另造一条近重复 LearningItem。"
+      ]
+    },
+    {
+      "entryId": "ent_west",
+      "word": "west",
+      "targets": [
+        {
+          "skeletonId": "skel_west_adjective",
+          "partOfSpeech": "adjective"
+        },
+        {
+          "skeletonId": "skel_west_adverb",
+          "partOfSpeech": "adverb"
+        }
+      ],
+      "notes": [
+        "与已建立的基础义项共用同一核心含义；首版单词卡不为这个语法词性另造一条近重复 LearningItem。"
+      ]
+    },
+    {
+      "entryId": "ent_what",
+      "word": "what",
+      "targets": [
+        {
+          "skeletonId": "skel_what_determiner",
+          "partOfSpeech": "determiner"
+        }
+      ],
+      "notes": [
+        "与已建立的基础义项共用同一核心含义；首版单词卡不为这个语法词性另造一条近重复 LearningItem。"
+      ]
+    },
+    {
+      "entryId": "ent_when",
+      "word": "when",
+      "targets": [
+        {
+          "skeletonId": "skel_when_conjunction",
+          "partOfSpeech": "conjunction"
+        }
+      ],
+      "notes": [
+        "与已建立的基础义项共用同一核心含义；首版单词卡不为这个语法词性另造一条近重复 LearningItem。"
+      ]
+    },
+    {
+      "entryId": "ent_where",
+      "word": "where",
+      "targets": [
+        {
+          "skeletonId": "skel_where_conjunction",
+          "partOfSpeech": "conjunction"
+        }
+      ],
+      "notes": [
+        "与已建立的基础义项共用同一核心含义；首版单词卡不为这个语法词性另造一条近重复 LearningItem。"
+      ]
+    },
+    {
+      "entryId": "ent_which",
+      "word": "which",
+      "targets": [
+        {
+          "skeletonId": "skel_which_pronoun",
+          "partOfSpeech": "pronoun"
+        }
+      ],
+      "notes": [
+        "与已建立的基础义项共用同一核心含义；首版单词卡不为这个语法词性另造一条近重复 LearningItem。"
+      ]
+    },
+    {
+      "entryId": "ent_whose",
+      "word": "whose",
+      "targets": [
+        {
+          "skeletonId": "skel_whose_pronoun",
+          "partOfSpeech": "pronoun"
+        }
+      ],
+      "notes": [
+        "与已建立的基础义项共用同一核心含义；首版单词卡不为这个语法词性另造一条近重复 LearningItem。"
+      ]
+    }
+  ],
+  "sourceLimitations": [
+    {
+      "position": 2,
+      "word": "a.m.",
+      "entryId": "ent_am-time",
+      "component": "displayIpa",
+      "reason": "No canonical-form Britfone record in the frozen source snapshot",
+      "sourceLimitation": "Britfone 3.0.1 does not cover this spelling"
+    },
+    {
+      "position": 104,
+      "word": "armchair",
+      "entryId": "ent_armchair",
+      "component": "displayIpa",
+      "reason": "No canonical-form Britfone record in the frozen source snapshot",
+      "sourceLimitation": "Britfone 3.0.1 does not cover this spelling"
+    },
+    {
+      "position": 207,
+      "word": "blackboard",
+      "entryId": "ent_blackboard",
+      "component": "displayIpa",
+      "reason": "No canonical-form Britfone record in the frozen source snapshot",
+      "sourceLimitation": "Britfone 3.0.1 does not cover this spelling"
+    },
+    {
+      "position": 223,
+      "word": "bookcase",
+      "entryId": "ent_bookcase",
+      "component": "displayIpa",
+      "reason": "No canonical-form Britfone record in the frozen source snapshot",
+      "sourceLimitation": "Britfone 3.0.1 does not cover this spelling"
+    },
+    {
+      "position": 224,
+      "word": "bookshelf",
+      "entryId": "ent_bookshelf",
+      "component": "displayIpa",
+      "reason": "No canonical-form Britfone record in the frozen source snapshot",
+      "sourceLimitation": "Britfone 3.0.1 does not cover this spelling"
+    },
+    {
+      "position": 225,
+      "word": "bookshop",
+      "entryId": "ent_bookshop",
+      "component": "displayIpa",
+      "reason": "No canonical-form Britfone record in the frozen source snapshot",
+      "sourceLimitation": "Britfone 3.0.1 does not cover this spelling"
+    },
+    {
+      "position": 264,
+      "word": "burger",
+      "entryId": "ent_burger",
+      "component": "displayIpa",
+      "reason": "No canonical-form Britfone record in the frozen source snapshot",
+      "sourceLimitation": "Britfone 3.0.1 does not cover this spelling"
+    },
+    {
+      "position": 271,
+      "word": "businesswoman",
+      "entryId": "ent_businesswoman",
+      "component": "displayIpa",
+      "reason": "No canonical-form Britfone record in the frozen source snapshot",
+      "sourceLimitation": "Britfone 3.0.1 does not cover this spelling"
+    },
+    {
+      "position": 282,
+      "word": "cafeteria",
+      "entryId": "ent_cafeteria",
+      "component": "displayIpa",
+      "reason": "No canonical-form Britfone record in the frozen source snapshot",
+      "sourceLimitation": "Britfone 3.0.1 does not cover this spelling"
+    },
+    {
+      "position": 310,
+      "word": "CD",
+      "entryId": "ent_cd",
+      "component": "displayIpa",
+      "reason": "No canonical-form Britfone record in the frozen source snapshot",
+      "sourceLimitation": "Britfone 3.0.1 does not cover this spelling"
+    },
+    {
+      "position": 314,
+      "word": "centimetre",
+      "entryId": "ent_centimetre",
+      "component": "displayIpa",
+      "reason": "No canonical-form Britfone record in the frozen source snapshot",
+      "sourceLimitation": "Britfone 3.0.1 does not cover this spelling"
+    },
+    {
+      "position": 343,
+      "word": "chilli",
+      "entryId": "ent_chilli",
+      "component": "displayIpa",
+      "reason": "No canonical-form Britfone record in the frozen source snapshot",
+      "sourceLimitation": "Britfone 3.0.1 does not cover this spelling"
+    },
+    {
+      "position": 357,
+      "word": "classmate",
+      "entryId": "ent_classmate",
+      "component": "displayIpa",
+      "reason": "No canonical-form Britfone record in the frozen source snapshot",
+      "sourceLimitation": "Britfone 3.0.1 does not cover this spelling"
+    },
+    {
+      "position": 384,
+      "word": "cola",
+      "entryId": "ent_cola",
+      "component": "displayIpa",
+      "reason": "No canonical-form Britfone record in the frozen source snapshot",
+      "sourceLimitation": "Britfone 3.0.1 does not cover this spelling"
+    },
+    {
+      "position": 567,
+      "word": "drugstore",
+      "entryId": "ent_drugstore",
+      "component": "displayIpa",
+      "reason": "No canonical-form Britfone record in the frozen source snapshot",
+      "sourceLimitation": "Britfone 3.0.1 does not cover this spelling"
+    },
+    {
+      "position": 574,
+      "word": "DVD",
+      "entryId": "ent_dvd",
+      "component": "displayIpa",
+      "reason": "No canonical-form Britfone record in the frozen source snapshot",
+      "sourceLimitation": "Britfone 3.0.1 does not cover this spelling"
+    },
+    {
+      "position": 579,
+      "word": "earring",
+      "entryId": "ent_earring",
+      "component": "displayIpa",
+      "reason": "No canonical-form Britfone record in the frozen source snapshot",
+      "sourceLimitation": "Britfone 3.0.1 does not cover this spelling"
+    },
+    {
+      "position": 619,
+      "word": "escalator",
+      "entryId": "ent_escalator",
+      "component": "displayIpa",
+      "reason": "No canonical-form Britfone record in the frozen source snapshot",
+      "sourceLimitation": "Britfone 3.0.1 does not cover this spelling"
+    },
+    {
+      "position": 737,
+      "word": "footballer",
+      "entryId": "ent_footballer",
+      "component": "displayIpa",
+      "reason": "No canonical-form Britfone record in the frozen source snapshot",
+      "sourceLimitation": "Britfone 3.0.1 does not cover this spelling"
+    },
+    {
+      "position": 802,
+      "word": "good-looking",
+      "entryId": "ent_good-looking",
+      "component": "displayIpa",
+      "reason": "No canonical-form Britfone record in the frozen source snapshot",
+      "sourceLimitation": "Britfone 3.0.1 does not cover this spelling"
+    },
+    {
+      "position": 809,
+      "word": "grandchild",
+      "entryId": "ent_grandchild",
+      "component": "displayIpa",
+      "reason": "No canonical-form Britfone record in the frozen source snapshot",
+      "sourceLimitation": "Britfone 3.0.1 does not cover this spelling"
+    },
+    {
+      "position": 811,
+      "word": "granddaughter",
+      "entryId": "ent_granddaughter",
+      "component": "displayIpa",
+      "reason": "No canonical-form Britfone record in the frozen source snapshot",
+      "sourceLimitation": "Britfone 3.0.1 does not cover this spelling"
+    },
+    {
+      "position": 816,
+      "word": "grandparent",
+      "entryId": "ent_grandparent",
+      "component": "displayIpa",
+      "reason": "No canonical-form Britfone record in the frozen source snapshot",
+      "sourceLimitation": "Britfone 3.0.1 does not cover this spelling"
+    },
+    {
+      "position": 826,
+      "word": "grilled",
+      "entryId": "ent_grilled",
+      "component": "displayIpa",
+      "reason": "No canonical-form Britfone record in the frozen source snapshot",
+      "sourceLimitation": "Britfone 3.0.1 does not cover this spelling"
+    },
+    {
+      "position": 840,
+      "word": "half-price",
+      "entryId": "ent_half-price",
+      "component": "displayIpa",
+      "reason": "No canonical-form Britfone record in the frozen source snapshot",
+      "sourceLimitation": "Britfone 3.0.1 does not cover this spelling"
+    },
+    {
+      "position": 843,
+      "word": "hamburger",
+      "entryId": "ent_hamburger",
+      "component": "displayIpa",
+      "reason": "No canonical-form Britfone record in the frozen source snapshot",
+      "sourceLimitation": "Britfone 3.0.1 does not cover this spelling"
+    },
+    {
+      "position": 861,
+      "word": "headphone",
+      "entryId": "ent_headphone",
+      "component": "displayIpa",
+      "reason": "No canonical-form Britfone record in the frozen source snapshot",
+      "sourceLimitation": "Britfone 3.0.1 does not cover this spelling"
+    },
+    {
+      "position": 862,
+      "word": "headteacher",
+      "entryId": "ent_headteacher",
+      "component": "displayIpa",
+      "reason": "No canonical-form Britfone record in the frozen source snapshot",
+      "sourceLimitation": "Britfone 3.0.1 does not cover this spelling"
+    },
+    {
+      "position": 922,
+      "word": "ID",
+      "entryId": "ent_id",
+      "component": "displayIpa",
+      "reason": "No canonical-form Britfone record in the frozen source snapshot",
+      "sourceLimitation": "Britfone 3.0.1 does not cover this spelling"
+    },
+    {
+      "position": 996,
+      "word": "kilogram",
+      "entryId": "ent_kilogram",
+      "component": "displayIpa",
+      "reason": "No canonical-form Britfone record in the frozen source snapshot",
+      "sourceLimitation": "Britfone 3.0.1 does not cover this spelling"
+    },
+    {
+      "position": 1166,
+      "word": "Mr.",
+      "entryId": "ent_mr",
+      "component": "displayIpa",
+      "reason": "No canonical-form Britfone record in the frozen source snapshot",
+      "sourceLimitation": "Britfone 3.0.1 does not cover this spelling"
+    },
+    {
+      "position": 1167,
+      "word": "Mrs.",
+      "entryId": "ent_mrs",
+      "component": "displayIpa",
+      "reason": "No canonical-form Britfone record in the frozen source snapshot",
+      "sourceLimitation": "Britfone 3.0.1 does not cover this spelling"
+    },
+    {
+      "position": 1168,
+      "word": "Ms.",
+      "entryId": "ent_ms",
+      "component": "displayIpa",
+      "reason": "No canonical-form Britfone record in the frozen source snapshot",
+      "sourceLimitation": "Britfone 3.0.1 does not cover this spelling"
+    },
+    {
+      "position": 1182,
+      "word": "napkin",
+      "entryId": "ent_napkin",
+      "component": "displayIpa",
+      "reason": "No canonical-form Britfone record in the frozen source snapshot",
+      "sourceLimitation": "Britfone 3.0.1 does not cover this spelling"
+    },
+    {
+      "position": 1262,
+      "word": "orphan",
+      "entryId": "ent_orphan",
+      "component": "displayIpa",
+      "reason": "No canonical-form Britfone record in the frozen source snapshot",
+      "sourceLimitation": "Britfone 3.0.1 does not cover this spelling"
+    },
+    {
+      "position": 1274,
+      "word": "p.m.",
+      "entryId": "ent_pm",
+      "component": "displayIpa",
+      "reason": "No canonical-form Britfone record in the frozen source snapshot",
+      "sourceLimitation": "Britfone 3.0.1 does not cover this spelling"
+    },
+    {
+      "position": 1303,
+      "word": "PC",
+      "entryId": "ent_pc",
+      "component": "displayIpa",
+      "reason": "No canonical-form Britfone record in the frozen source snapshot",
+      "sourceLimitation": "Britfone 3.0.1 does not cover this spelling"
+    },
+    {
+      "position": 1352,
+      "word": "playground",
+      "entryId": "ent_playground",
+      "component": "displayIpa",
+      "reason": "No canonical-form Britfone record in the frozen source snapshot",
+      "sourceLimitation": "Britfone 3.0.1 does not cover this spelling"
+    },
+    {
+      "position": 1365,
+      "word": "policewoman",
+      "entryId": "ent_policewoman",
+      "component": "displayIpa",
+      "reason": "No canonical-form Britfone record in the frozen source snapshot",
+      "sourceLimitation": "Britfone 3.0.1 does not cover this spelling"
+    },
+    {
+      "position": 1417,
+      "word": "punctuation",
+      "entryId": "ent_punctuation",
+      "component": "displayIpa",
+      "reason": "No canonical-form Britfone record in the frozen source snapshot",
+      "sourceLimitation": "Britfone 3.0.1 does not cover this spelling"
+    },
+    {
+      "position": 1437,
+      "word": "raincoat",
+      "entryId": "ent_raincoat",
+      "component": "displayIpa",
+      "reason": "No canonical-form Britfone record in the frozen source snapshot",
+      "sourceLimitation": "Britfone 3.0.1 does not cover this spelling"
+    },
+    {
+      "position": 1460,
+      "word": "receptionist",
+      "entryId": "ent_receptionist",
+      "component": "displayIpa",
+      "reason": "No canonical-form Britfone record in the frozen source snapshot",
+      "sourceLimitation": "Britfone 3.0.1 does not cover this spelling"
+    },
+    {
+      "position": 1462,
+      "word": "recycle",
+      "entryId": "ent_recycle",
+      "component": "displayIpa",
+      "reason": "No canonical-form Britfone record in the frozen source snapshot",
+      "sourceLimitation": "Britfone 3.0.1 does not cover this spelling"
+    },
+    {
+      "position": 1550,
+      "word": "schoolchild",
+      "entryId": "ent_schoolchild",
+      "component": "displayIpa",
+      "reason": "No canonical-form Britfone record in the frozen source snapshot",
+      "sourceLimitation": "Britfone 3.0.1 does not cover this spelling"
+    },
+    {
+      "position": 1551,
+      "word": "schoolwork",
+      "entryId": "ent_schoolwork",
+      "component": "displayIpa",
+      "reason": "No canonical-form Britfone record in the frozen source snapshot",
+      "sourceLimitation": "Britfone 3.0.1 does not cover this spelling"
+    },
+    {
+      "position": 1562,
+      "word": "seaside",
+      "entryId": "ent_seaside",
+      "component": "displayIpa",
+      "reason": "No canonical-form Britfone record in the frozen source snapshot",
+      "sourceLimitation": "Britfone 3.0.1 does not cover this spelling"
+    },
+    {
+      "position": 1617,
+      "word": "sightseeing",
+      "entryId": "ent_sightseeing",
+      "component": "displayIpa",
+      "reason": "No canonical-form Britfone record in the frozen source snapshot",
+      "sourceLimitation": "Britfone 3.0.1 does not cover this spelling"
+    },
+    {
+      "position": 1642,
+      "word": "skateboarding",
+      "entryId": "ent_skateboarding",
+      "component": "displayIpa",
+      "reason": "No canonical-form Britfone record in the frozen source snapshot",
+      "sourceLimitation": "Britfone 3.0.1 does not cover this spelling"
+    },
+    {
+      "position": 1667,
+      "word": "snowboarding",
+      "entryId": "ent_snowboarding",
+      "component": "displayIpa",
+      "reason": "No canonical-form Britfone record in the frozen source snapshot",
+      "sourceLimitation": "Britfone 3.0.1 does not cover this spelling"
+    },
+    {
+      "position": 1732,
+      "word": "stomachache",
+      "entryId": "ent_stomachache",
+      "component": "displayIpa",
+      "reason": "No canonical-form Britfone record in the frozen source snapshot",
+      "sourceLimitation": "Britfone 3.0.1 does not cover this spelling"
+    },
+    {
+      "position": 1791,
+      "word": "sweater",
+      "entryId": "ent_sweater",
+      "component": "displayIpa",
+      "reason": "No canonical-form Britfone record in the frozen source snapshot",
+      "sourceLimitation": "Britfone 3.0.1 does not cover this spelling"
+    },
+    {
+      "position": 1796,
+      "word": "swimsuit",
+      "entryId": "ent_swimsuit",
+      "component": "displayIpa",
+      "reason": "No canonical-form Britfone record in the frozen source snapshot",
+      "sourceLimitation": "Britfone 3.0.1 does not cover this spelling"
+    },
+    {
+      "position": 1861,
+      "word": "thunderstorm",
+      "entryId": "ent_thunderstorm",
+      "component": "displayIpa",
+      "reason": "No canonical-form Britfone record in the frozen source snapshot",
+      "sourceLimitation": "Britfone 3.0.1 does not cover this spelling"
+    },
+    {
+      "position": 1888,
+      "word": "toothache",
+      "entryId": "ent_toothache",
+      "component": "displayIpa",
+      "reason": "No canonical-form Britfone record in the frozen source snapshot",
+      "sourceLimitation": "Britfone 3.0.1 does not cover this spelling"
+    },
+    {
+      "position": 1889,
+      "word": "toothbrush",
+      "entryId": "ent_toothbrush",
+      "component": "displayIpa",
+      "reason": "No canonical-form Britfone record in the frozen source snapshot",
+      "sourceLimitation": "Britfone 3.0.1 does not cover this spelling"
+    },
+    {
+      "position": 1927,
+      "word": "TV",
+      "entryId": "ent_tv",
+      "component": "displayIpa",
+      "reason": "No canonical-form Britfone record in the frozen source snapshot",
+      "sourceLimitation": "Britfone 3.0.1 does not cover this spelling"
+    },
+    {
+      "position": 1944,
+      "word": "unhealthy",
+      "entryId": "ent_unhealthy",
+      "component": "displayIpa",
+      "reason": "No canonical-form Britfone record in the frozen source snapshot",
+      "sourceLimitation": "Britfone 3.0.1 does not cover this spelling"
+    },
+    {
+      "position": 1983,
+      "word": "waitress",
+      "entryId": "ent_waitress",
+      "component": "displayIpa",
+      "reason": "No canonical-form Britfone record in the frozen source snapshot",
+      "sourceLimitation": "Britfone 3.0.1 does not cover this spelling"
+    },
+    {
+      "position": 1993,
+      "word": "washing-up",
+      "entryId": "ent_washing-up",
+      "component": "displayIpa",
+      "reason": "No canonical-form Britfone record in the frozen source snapshot",
+      "sourceLimitation": "Britfone 3.0.1 does not cover this spelling"
+    },
+    {
+      "position": 2008,
+      "word": "weekday",
+      "entryId": "ent_weekday",
+      "component": "displayIpa",
+      "reason": "No canonical-form Britfone record in the frozen source snapshot",
+      "sourceLimitation": "Britfone 3.0.1 does not cover this spelling"
+    },
+    {
+      "position": 2073,
+      "word": "yoghurt",
+      "entryId": "ent_yoghurt",
+      "component": "displayIpa",
+      "reason": "No canonical-form Britfone record in the frozen source snapshot",
+      "sourceLimitation": "Britfone 3.0.1 does not cover this spelling"
+    }
+  ],
+  "unresolvedEditorial": [
+    {
+      "position": 147,
+      "word": "bank",
+      "entryId": "ent_bank",
+      "partOfSpeech": [
+        "noun",
+        "verb"
+      ],
+      "learningItemIds": [
+        "itm_bank-institution",
+        "itm_bank-deposit"
+      ],
+      "remainingIssues": [
+        "goldenEditorialPending"
+      ],
+      "existingEvidence": {
+        "cefrJRecordIds": [
+          "535",
+          "536"
+        ],
+        "britfone": [
+          {
+            "recordId": "1228",
+            "rawIpa": "b ˈæ ŋ k"
+          }
+        ],
+        "skeletonReview": [],
+        "pronunciationReview": []
+      },
+      "whyNotSafelyResolved": "Golden 的存钱动词义项仍是 draft；本次补例句不等于人工批准该义项。"
+    },
+    {
+      "position": 369,
+      "word": "close",
+      "entryId": "ent_close",
+      "partOfSpeech": [
+        "adjective",
+        "verb"
+      ],
+      "learningItemIds": [
+        "itm_close-near"
+      ],
+      "remainingIssues": [
+        "sensePending",
+        "alternateVariantPending"
+      ],
+      "existingEvidence": {
+        "cefrJRecordIds": [
+          "1213",
+          "1214"
+        ],
+        "britfone": [
+          {
+            "recordId": "2712",
+            "rawIpa": "k l ˈəʊ s"
+          },
+          {
+            "recordId": "2713",
+            "rawIpa": "k l ˈəʊ z"
+          }
+        ],
+        "skeletonReview": [
+          {
+            "entryId": "ent_close",
+            "word": "close",
+            "skeletonId": "skel_close_verb",
+            "partOfSpeech": "verb",
+            "reason": "Source POS alone cannot confirm a specific A1–A2 teaching sense"
+          }
+        ],
+        "pronunciationReview": [
+          "Additional Britfone variants need usage review"
+        ]
+      },
+      "whyNotSafelyResolved": "形容词 /s/ 与动词 /z/ 分属不同义项；现有 Entry 级主展示尚未确认动词义项读音关联。"
+    },
+    {
+      "position": 419,
+      "word": "contact",
+      "entryId": "ent_contact",
+      "partOfSpeech": [
+        "noun",
+        "verb"
+      ],
+      "learningItemIds": [
+        "itm_contact-communication",
+        "itm_contact-get-in-touch"
+      ],
+      "remainingIssues": [
+        "alternateVariantPending"
+      ],
+      "existingEvidence": {
+        "cefrJRecordIds": [
+          "1428",
+          "1429"
+        ],
+        "britfone": [
+          {
+            "recordId": "3205",
+            "rawIpa": "k ə n t ˈæ k t"
+          },
+          {
+            "recordId": "3206",
+            "rawIpa": "k ˈɒ n t ˌæ k t"
+          }
+        ],
+        "skeletonReview": [],
+        "pronunciationReview": [
+          "Additional Britfone variants need usage review"
+        ]
+      },
+      "whyNotSafelyResolved": "名词、动词已建项，但两种重音尚未与各 LearningItem 明确关联。"
+    },
+    {
+      "position": 522,
+      "word": "dig",
+      "entryId": "ent_dig",
+      "partOfSpeech": [
+        "noun"
+      ],
+      "learningItemIds": [],
+      "remainingIssues": [
+        "sensePending",
+        "noFormalSense"
+      ],
+      "existingEvidence": {
+        "cefrJRecordIds": [
+          "1871"
+        ],
+        "britfone": [
+          {
+            "recordId": "4176",
+            "rawIpa": "d ˈɪ g"
+          }
+        ],
+        "skeletonReview": [
+          {
+            "entryId": "ent_dig",
+            "word": "dig",
+            "skeletonId": "skel_dig_noun",
+            "partOfSpeech": "noun",
+            "reason": "Source POS alone cannot confirm a specific A1–A2 teaching sense"
+          }
+        ],
+        "pronunciationReview": []
+      },
+      "whyNotSafelyResolved": "CEFR-J 仅给出 noun 词性，无法证明 A1 首版应教考古挖掘还是其它名词用法。"
+    },
+    {
+      "position": 723,
+      "word": "float",
+      "entryId": "ent_float",
+      "partOfSpeech": [
+        "noun"
+      ],
+      "learningItemIds": [],
+      "remainingIssues": [
+        "sensePending",
+        "noFormalSense"
+      ],
+      "existingEvidence": {
+        "cefrJRecordIds": [
+          "2678"
+        ],
+        "britfone": [
+          {
+            "recordId": "5719",
+            "rawIpa": "f l ˈəʊ t"
+          }
+        ],
+        "skeletonReview": [
+          {
+            "entryId": "ent_float",
+            "word": "float",
+            "skeletonId": "skel_float_noun",
+            "partOfSpeech": "noun",
+            "reason": "Source POS alone cannot confirm a specific A1–A2 teaching sense"
+          }
+        ],
+        "pronunciationReview": []
+      },
+      "whyNotSafelyResolved": "CEFR-J 仅给出 noun 词性，无法在花车、饮品等不同名词义项间可靠选择。"
+    },
+    {
+      "position": 1288,
+      "word": "pardon",
+      "entryId": "ent_pardon",
+      "partOfSpeech": [
+        "noun"
+      ],
+      "learningItemIds": [],
+      "remainingIssues": [
+        "sensePending",
+        "noFormalSense"
+      ],
+      "existingEvidence": {
+        "cefrJRecordIds": [
+          "4848"
+        ],
+        "britfone": [
+          {
+            "recordId": "10329",
+            "rawIpa": "p ˈɑː d ə n"
+          }
+        ],
+        "skeletonReview": [
+          {
+            "entryId": "ent_pardon",
+            "word": "pardon",
+            "skeletonId": "skel_pardon_noun",
+            "partOfSpeech": "noun",
+            "reason": "Source POS alone cannot confirm a specific A1–A2 teaching sense"
+          }
+        ],
+        "pronunciationReview": []
+      },
+      "whyNotSafelyResolved": "来源 noun 标注无法区分日常 Pardon? 用法与正式的‘宽恕’名词义；不强建 A1 义项。"
+    },
+    {
+      "position": 1500,
+      "word": "right",
+      "entryId": "ent_right",
+      "partOfSpeech": [
+        "adjective",
+        "adverb",
+        "noun"
+      ],
+      "learningItemIds": [
+        "itm_right-correct",
+        "itm_right-direction"
+      ],
+      "remainingIssues": [
+        "sensePending",
+        "goldenEditorialPending"
+      ],
+      "existingEvidence": {
+        "cefrJRecordIds": [
+          "5778",
+          "5779",
+          "5780"
+        ],
+        "britfone": [
+          {
+            "recordId": "12246",
+            "rawIpa": "ɹ ˈaɪ t"
+          }
+        ],
+        "skeletonReview": [
+          {
+            "entryId": "ent_right",
+            "word": "right",
+            "skeletonId": "skel_right_noun",
+            "partOfSpeech": "noun",
+            "reason": "Golden sense is draft or has no reviewed teaching example"
+          }
+        ],
+        "pronunciationReview": []
+      },
+      "whyNotSafelyResolved": "Golden 的方向副词仍是 draft；noun 候选又可能是方向或权利，现有证据不足以选择。"
+    },
+    {
+      "position": 1710,
+      "word": "spread",
+      "entryId": "ent_spread",
+      "partOfSpeech": [
+        "noun"
+      ],
+      "learningItemIds": [],
+      "remainingIssues": [
+        "sensePending",
+        "noFormalSense"
+      ],
+      "existingEvidence": {
+        "cefrJRecordIds": [
+          "6462"
+        ],
+        "britfone": [
+          {
+            "recordId": "13603",
+            "rawIpa": "s p ɹ ˈɛ d"
+          }
+        ],
+        "skeletonReview": [
+          {
+            "entryId": "ent_spread",
+            "word": "spread",
+            "skeletonId": "skel_spread_noun",
+            "partOfSpeech": "noun",
+            "reason": "Source POS alone cannot confirm a specific A1–A2 teaching sense"
+          }
+        ],
+        "pronunciationReview": []
+      },
+      "whyNotSafelyResolved": "来源 noun 标注不足以在传播、范围、涂抹物等义项间可靠选择。"
+    },
+    {
+      "position": 1939,
+      "word": "underline",
+      "entryId": "ent_underline",
+      "partOfSpeech": [
+        "noun"
+      ],
+      "learningItemIds": [],
+      "remainingIssues": [
+        "sensePending",
+        "noFormalSense"
+      ],
+      "existingEvidence": {
+        "cefrJRecordIds": [
+          "7257"
+        ],
+        "britfone": [
+          {
+            "recordId": "15150",
+            "rawIpa": "ˌɐ n d ə l ˈaɪ n"
+          },
+          {
+            "recordId": "15151",
+            "rawIpa": "ˈɐ n d ə l ˌaɪ n"
+          }
+        ],
+        "skeletonReview": [
+          {
+            "entryId": "ent_underline",
+            "word": "underline",
+            "skeletonId": "skel_underline_noun",
+            "partOfSpeech": "noun",
+            "reason": "Source POS alone cannot confirm a specific A1–A2 teaching sense"
+          }
+        ],
+        "pronunciationReview": []
+      },
+      "whyNotSafelyResolved": "来源 noun 标注不足以确认 A1 首版独立名词用法；常见的动词用法不能借此代替。"
+    },
+    {
+      "position": 1958,
+      "word": "use",
+      "entryId": "ent_use",
+      "partOfSpeech": [
+        "noun",
+        "verb"
+      ],
+      "learningItemIds": [
+        "itm_use-purpose-or-act-of-using"
+      ],
+      "remainingIssues": [
+        "sensePending",
+        "alternateVariantPending"
+      ],
+      "existingEvidence": {
+        "cefrJRecordIds": [
+          "7396",
+          "7397"
+        ],
+        "britfone": [
+          {
+            "recordId": "15287",
+            "rawIpa": "j ˈuː s"
+          },
+          {
+            "recordId": "15288",
+            "rawIpa": "j ˈuː z"
+          }
+        ],
+        "skeletonReview": [
+          {
+            "entryId": "ent_use",
+            "word": "use",
+            "skeletonId": "skel_use_verb",
+            "partOfSpeech": "verb",
+            "reason": "Source POS alone cannot confirm a specific A1–A2 teaching sense"
+          }
+        ],
+        "pronunciationReview": [
+          "Additional Britfone variants need usage review"
+        ]
+      },
+      "whyNotSafelyResolved": "名词 /s/ 与动词 /z/ 分属不同义项；现有 Entry 级主展示尚未确认动词义项读音关联。"
+    }
+  ],
+  "excludedWords": [
+    {
+      "position": 1984,
+      "word": "wake",
+      "entryId": "ent_wake",
+      "reason": [
+        {
+          "entryId": "ent_wake",
+          "word": "wake",
+          "skeletonId": "skel_wake_noun",
+          "partOfSpeech": "noun",
+          "reason": "该词性的候选属于口语化、非常用或超出 A1–A2 首版单词教学范围；保留来源 skeleton，不另建义项。"
+        }
+      ]
+    }
+  ]
+}

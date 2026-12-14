@@ -1,0 +1,1673 @@
+{
+  "version": "a1-a2-expression-content-v1-draft",
+  "items": [
+    {
+      "itemId": "itm_good-morning-greeting",
+      "expressionId": "ent_good-morning",
+      "scene": "greetings",
+      "situationZh": "早上见面时打招呼",
+      "communicativePurposeZh": "问候",
+      "politeness": "neutral",
+      "reviewStatus": "reviewed-golden"
+    },
+    {
+      "itemId": "itm_expr-hello-main",
+      "expressionId": "ent_expr-hello",
+      "scene": "greetings",
+      "situationZh": "一般见面或接电话时开场",
+      "communicativePurposeZh": "问候",
+      "politeness": "neutral",
+      "reviewStatus": "draft"
+    },
+    {
+      "itemId": "itm_expr-how-are-you-main",
+      "expressionId": "ent_expr-how-are-you",
+      "scene": "greetings",
+      "situationZh": "见面时询问对方近况",
+      "communicativePurposeZh": "询问近况",
+      "politeness": "neutral",
+      "reviewStatus": "draft",
+      "commonResponse": {
+        "english": "I'm fine, thanks.",
+        "chinese": "我很好，谢谢。",
+        "source": "project-editorial"
+      }
+    },
+    {
+      "itemId": "itm_expr-nice-to-meet-you-main",
+      "expressionId": "ent_expr-nice-to-meet-you",
+      "scene": "greetings",
+      "situationZh": "初次见面时表达友好",
+      "communicativePurposeZh": "初次见面",
+      "politeness": "warm",
+      "reviewStatus": "draft",
+      "commonResponse": {
+        "english": "Nice to meet you too.",
+        "chinese": "我也很高兴认识你。",
+        "source": "project-editorial"
+      }
+    },
+    {
+      "itemId": "itm_expr-thank-you-main",
+      "expressionId": "ent_expr-thank-you",
+      "scene": "social",
+      "situationZh": "接受帮助后道谢",
+      "communicativePurposeZh": "致谢",
+      "politeness": "neutral",
+      "reviewStatus": "draft",
+      "commonResponse": {
+        "english": "You're welcome.",
+        "chinese": "不客气。",
+        "source": "project-editorial"
+      }
+    },
+    {
+      "itemId": "itm_expr-you-re-welcome-main",
+      "expressionId": "ent_expr-you-re-welcome",
+      "scene": "social",
+      "situationZh": "别人道谢时回应",
+      "communicativePurposeZh": "回应感谢",
+      "politeness": "neutral",
+      "reviewStatus": "draft"
+    },
+    {
+      "itemId": "itm_expr-excuse-me-attention",
+      "expressionId": "ent_expr-excuse-me",
+      "scene": "social",
+      "situationZh": "向对方询问信息前引起注意。",
+      "communicativePurposeZh": "礼貌引起注意",
+      "politeness": "polite",
+      "reviewStatus": "draft",
+      "toneNoteZh": "用于礼貌引起注意，不等于正式道歉。"
+    },
+    {
+      "itemId": "itm_expr-excuse-me-passing",
+      "expressionId": "ent_expr-excuse-me",
+      "scene": "social",
+      "situationZh": "在人群中请求对方让路。",
+      "communicativePurposeZh": "礼貌请求让路",
+      "politeness": "polite",
+      "reviewStatus": "draft",
+      "toneNoteZh": "在人群中请求让路，语气应温和。"
+    },
+    {
+      "itemId": "itm_expr-i-m-sorry-main",
+      "expressionId": "ent_expr-i-m-sorry",
+      "scene": "social",
+      "situationZh": "做错事时道歉",
+      "communicativePurposeZh": "道歉",
+      "politeness": "neutral",
+      "reviewStatus": "draft",
+      "toneNoteZh": "此处用于为自己的错误道歉。",
+      "commonResponse": {
+        "english": "That's all right.",
+        "chinese": "没关系。",
+        "source": "project-editorial"
+      }
+    },
+    {
+      "itemId": "itm_expr-yes-please-main",
+      "expressionId": "ent_expr-yes-please",
+      "scene": "social",
+      "situationZh": "礼貌接受别人提供的东西",
+      "communicativePurposeZh": "接受提议",
+      "politeness": "polite",
+      "reviewStatus": "draft",
+      "toneNoteZh": "用于接受对方提供的东西或帮助。"
+    },
+    {
+      "itemId": "itm_expr-no-thank-you-main",
+      "expressionId": "ent_expr-no-thank-you",
+      "scene": "social",
+      "situationZh": "礼貌拒绝别人提供的东西",
+      "communicativePurposeZh": "拒绝提议",
+      "politeness": "polite",
+      "reviewStatus": "draft",
+      "toneNoteZh": "礼貌拒绝提议，不表示生气。"
+    },
+    {
+      "itemId": "itm_expr-can-you-help-me-main",
+      "expressionId": "ent_expr-can-you-help-me",
+      "scene": "requests",
+      "situationZh": "直接向人求助",
+      "communicativePurposeZh": "请求帮助",
+      "politeness": "neutral",
+      "reviewStatus": "draft",
+      "toneNoteZh": "直接自然；向陌生人求助时可用更礼貌的 Could 形式。",
+      "commonResponse": {
+        "english": "Sure. What do you need?",
+        "chinese": "当然。你需要什么帮助？",
+        "source": "project-editorial"
+      }
+    },
+    {
+      "itemId": "itm_expr-could-you-help-me-please-main",
+      "expressionId": "ent_expr-could-you-help-me-please",
+      "scene": "requests",
+      "situationZh": "向陌生人礼貌求助",
+      "communicativePurposeZh": "礼貌求助",
+      "politeness": "polite",
+      "reviewStatus": "draft",
+      "toneNoteZh": "比 Can you help me? 更委婉，仍要注意语气和场合。",
+      "commonResponse": {
+        "english": "Of course. What do you need?",
+        "chinese": "当然可以。你需要什么帮助？",
+        "source": "project-editorial"
+      }
+    },
+    {
+      "itemId": "itm_expr-i-don-t-understand-main",
+      "expressionId": "ent_expr-i-don-t-understand",
+      "scene": "requests",
+      "situationZh": "听不懂时直接说明",
+      "communicativePurposeZh": "说明理解困难",
+      "politeness": "neutral",
+      "reviewStatus": "draft",
+      "toneNoteZh": "直接说明理解困难；语气平和即可。"
+    },
+    {
+      "itemId": "itm_expr-could-you-say-that-again-main",
+      "expressionId": "ent_expr-could-you-say-that-again",
+      "scene": "requests",
+      "situationZh": "请对方再说一遍",
+      "communicativePurposeZh": "请求重复",
+      "politeness": "polite",
+      "reviewStatus": "draft",
+      "toneNoteZh": "用于没听清时请求重复，不暗示对方说错了。",
+      "commonResponse": {
+        "english": "Of course.",
+        "chinese": "当然可以。",
+        "source": "project-editorial"
+      }
+    },
+    {
+      "itemId": "itm_expr-could-you-speak-more-slowly-main",
+      "expressionId": "ent_expr-could-you-speak-more-slowly",
+      "scene": "requests",
+      "situationZh": "听不清时请对方说慢些",
+      "communicativePurposeZh": "请求放慢语速",
+      "politeness": "polite",
+      "reviewStatus": "draft",
+      "toneNoteZh": "礼貌请求调整语速，不是批评对方。",
+      "commonResponse": {
+        "english": "Of course.",
+        "chinese": "当然可以。",
+        "source": "project-editorial"
+      }
+    },
+    {
+      "itemId": "itm_expr-what-does-that-mean-main",
+      "expressionId": "ent_expr-what-does-that-mean",
+      "scene": "requests",
+      "situationZh": "询问刚听到的词语含义",
+      "communicativePurposeZh": "询问含义",
+      "politeness": "neutral",
+      "reviewStatus": "draft",
+      "toneNoteZh": "询问词语或刚说的话的含义。"
+    },
+    {
+      "itemId": "itm_expr-how-do-you-spell-that-main",
+      "expressionId": "ent_expr-how-do-you-spell-that",
+      "scene": "requests",
+      "situationZh": "请对方拼出名字或词语",
+      "communicativePurposeZh": "询问拼写",
+      "politeness": "neutral",
+      "reviewStatus": "draft"
+    },
+    {
+      "itemId": "itm_expr-where-is-the-toilet-main",
+      "expressionId": "ent_expr-where-is-the-toilet",
+      "scene": "requests",
+      "situationZh": "询问洗手间位置",
+      "communicativePurposeZh": "寻找卫生间",
+      "politeness": "neutral",
+      "reviewStatus": "draft",
+      "toneNoteZh": "英式英语里 toilet 是直接、常见的说法。"
+    },
+    {
+      "itemId": "itm_expr-how-much-is-this-main",
+      "expressionId": "ent_expr-how-much-is-this",
+      "scene": "shopping",
+      "situationZh": "购物时问商品价格",
+      "communicativePurposeZh": "询问价格",
+      "politeness": "neutral",
+      "reviewStatus": "draft",
+      "commonResponse": {
+        "english": "It's five pounds.",
+        "chinese": "五英镑。",
+        "source": "project-editorial"
+      }
+    },
+    {
+      "itemId": "itm_expr-how-do-i-get-there-main",
+      "expressionId": "ent_expr-how-do-i-get-there",
+      "scene": "transport",
+      "situationZh": "询问到目的地的走法",
+      "communicativePurposeZh": "问路线",
+      "politeness": "neutral",
+      "reviewStatus": "draft",
+      "toneNoteZh": "先要有双方都知道的目的地。"
+    },
+    {
+      "itemId": "itm_expr-good-afternoon-main",
+      "expressionId": "ent_expr-good-afternoon",
+      "scene": "greetings",
+      "situationZh": "下午见面时打招呼",
+      "communicativePurposeZh": "问候",
+      "politeness": "neutral",
+      "reviewStatus": "draft",
+      "toneNoteZh": "下午见面时使用，比 Hello 更正式一些。"
+    },
+    {
+      "itemId": "itm_expr-good-evening-main",
+      "expressionId": "ent_expr-good-evening",
+      "scene": "greetings",
+      "situationZh": "晚上见面时打招呼",
+      "communicativePurposeZh": "问候",
+      "politeness": "neutral",
+      "reviewStatus": "draft",
+      "toneNoteZh": "晚上见面时问候；Good night 通常用于告别。"
+    },
+    {
+      "itemId": "itm_expr-i-m-fine-thanks-main",
+      "expressionId": "ent_expr-i-m-fine-thanks",
+      "scene": "greetings",
+      "situationZh": "简短回应近况并致谢",
+      "communicativePurposeZh": "回应问候",
+      "politeness": "neutral",
+      "reviewStatus": "draft",
+      "toneNoteZh": "回应 How are you?，具体情况也可如实回答。"
+    },
+    {
+      "itemId": "itm_expr-what-s-your-name-main",
+      "expressionId": "ent_expr-what-s-your-name",
+      "scene": "greetings",
+      "situationZh": "认识新朋友时问姓名",
+      "communicativePurposeZh": "询问姓名",
+      "politeness": "neutral",
+      "reviewStatus": "draft",
+      "toneNoteZh": "直接问姓名；正式场合可使用更委婉问法。"
+    },
+    {
+      "itemId": "itm_expr-where-are-you-from-main",
+      "expressionId": "ent_expr-where-are-you-from",
+      "scene": "greetings",
+      "situationZh": "询问对方来自哪里",
+      "communicativePurposeZh": "了解背景",
+      "politeness": "neutral",
+      "reviewStatus": "draft",
+      "toneNoteZh": "用于初步了解背景，避免在不合适场合追问。"
+    },
+    {
+      "itemId": "itm_expr-see-you-later-main",
+      "expressionId": "ent_expr-see-you-later",
+      "scene": "greetings",
+      "situationZh": "预计稍后再见时告别",
+      "communicativePurposeZh": "告别",
+      "politeness": "informal",
+      "reviewStatus": "draft",
+      "toneNoteZh": "通常表示预计还会见面。"
+    },
+    {
+      "itemId": "itm_expr-goodbye-main",
+      "expressionId": "ent_expr-goodbye",
+      "scene": "greetings",
+      "situationZh": "结束交谈时告别",
+      "communicativePurposeZh": "告别",
+      "politeness": "neutral",
+      "reviewStatus": "draft"
+    },
+    {
+      "itemId": "itm_expr-have-a-good-day-main",
+      "expressionId": "ent_expr-have-a-good-day",
+      "scene": "greetings",
+      "situationZh": "祝对方今天过得愉快",
+      "communicativePurposeZh": "友好告别",
+      "politeness": "warm",
+      "reviewStatus": "draft",
+      "toneNoteZh": "友好的告别语，不必理解为整天都要陪伴对方。"
+    },
+    {
+      "itemId": "itm_expr-good-to-see-you-again-main",
+      "expressionId": "ent_expr-good-to-see-you-again",
+      "scene": "greetings",
+      "situationZh": "再次见面时表达高兴",
+      "communicativePurposeZh": "再次见面",
+      "politeness": "warm",
+      "reviewStatus": "draft",
+      "commonResponse": {
+        "english": "You too.",
+        "chinese": "我也是。",
+        "source": "project-editorial"
+      }
+    },
+    {
+      "itemId": "itm_expr-how-have-you-been-main",
+      "expressionId": "ent_expr-how-have-you-been",
+      "scene": "greetings",
+      "situationZh": "久别后询问对方近况",
+      "communicativePurposeZh": "询问近况",
+      "politeness": "warm",
+      "reviewStatus": "draft",
+      "toneNoteZh": "常用于隔了一段时间再见面。"
+    },
+    {
+      "itemId": "itm_expr-how-was-your-weekend-main",
+      "expressionId": "ent_expr-how-was-your-weekend",
+      "scene": "greetings",
+      "situationZh": "询问对方周末过得如何",
+      "communicativePurposeZh": "闲聊开场",
+      "politeness": "neutral",
+      "reviewStatus": "draft",
+      "commonResponse": {
+        "english": "It was lovely, thanks.",
+        "chinese": "挺好的，谢谢。",
+        "source": "project-editorial"
+      }
+    },
+    {
+      "itemId": "itm_expr-that-s-all-right-main",
+      "expressionId": "ent_expr-that-s-all-right",
+      "scene": "social",
+      "situationZh": "告诉对方不必担心",
+      "communicativePurposeZh": "接受道歉",
+      "politeness": "warm",
+      "reviewStatus": "draft",
+      "toneNoteZh": "这里用于接受道歉。"
+    },
+    {
+      "itemId": "itm_expr-no-problem-main",
+      "expressionId": "ent_expr-no-problem",
+      "scene": "social",
+      "situationZh": "表示愿意帮忙或事情不麻烦",
+      "communicativePurposeZh": "回应请求",
+      "politeness": "informal",
+      "reviewStatus": "draft",
+      "toneNoteZh": "口语中回应请求；较正式场合可换更正式说法。"
+    },
+    {
+      "itemId": "itm_expr-congratulations-main",
+      "expressionId": "ent_expr-congratulations",
+      "scene": "social",
+      "situationZh": "得知对方好消息时祝贺",
+      "communicativePurposeZh": "祝贺",
+      "politeness": "warm",
+      "reviewStatus": "draft",
+      "commonResponse": {
+        "english": "Thank you!",
+        "chinese": "谢谢！",
+        "source": "project-editorial"
+      }
+    },
+    {
+      "itemId": "itm_expr-happy-birthday-main",
+      "expressionId": "ent_expr-happy-birthday",
+      "scene": "social",
+      "situationZh": "祝对方生日快乐",
+      "communicativePurposeZh": "祝福",
+      "politeness": "warm",
+      "reviewStatus": "draft",
+      "commonResponse": {
+        "english": "Thank you!",
+        "chinese": "谢谢！",
+        "source": "project-editorial"
+      }
+    },
+    {
+      "itemId": "itm_expr-take-care-main",
+      "expressionId": "ent_expr-take-care",
+      "scene": "social",
+      "situationZh": "分别时表达关心",
+      "communicativePurposeZh": "关心告别",
+      "politeness": "warm",
+      "reviewStatus": "draft",
+      "toneNoteZh": "表达关心的告别语。"
+    },
+    {
+      "itemId": "itm_expr-would-you-like-to-join-us-main",
+      "expressionId": "ent_expr-would-you-like-to-join-us",
+      "scene": "social",
+      "situationZh": "邀请对方一起参加活动",
+      "communicativePurposeZh": "邀请",
+      "politeness": "polite",
+      "reviewStatus": "draft",
+      "toneNoteZh": "礼貌邀请，不强迫对方答应。",
+      "commonResponse": {
+        "english": "I'd love to.",
+        "chinese": "我很乐意。",
+        "source": "project-editorial"
+      }
+    },
+    {
+      "itemId": "itm_expr-thanks-for-inviting-me-main",
+      "expressionId": "ent_expr-thanks-for-inviting-me",
+      "scene": "social",
+      "situationZh": "感谢对方邀请",
+      "communicativePurposeZh": "回应邀请",
+      "politeness": "warm",
+      "reviewStatus": "draft",
+      "commonResponse": {
+        "english": "I'm glad you had a good time.",
+        "chinese": "你玩得开心就好。",
+        "source": "project-editorial"
+      }
+    },
+    {
+      "itemId": "itm_expr-sorry-i-can-t-make-it-main",
+      "expressionId": "ent_expr-sorry-i-can-t-make-it",
+      "scene": "social",
+      "situationZh": "说明无法赴约",
+      "communicativePurposeZh": "婉拒邀请",
+      "politeness": "polite",
+      "reviewStatus": "draft",
+      "toneNoteZh": "用于婉拒已提到的活动，不必说明具体原因。"
+    },
+    {
+      "itemId": "itm_expr-maybe-another-time-main",
+      "expressionId": "ent_expr-maybe-another-time",
+      "scene": "social",
+      "situationZh": "暂时拒绝提议，不承诺以后一定相约",
+      "communicativePurposeZh": "委婉拒绝当前邀请",
+      "politeness": "polite",
+      "reviewStatus": "draft",
+      "toneNoteZh": "委婉拒绝当前邀请或建议；不承诺以后一定会见面。",
+      "commonResponse": {
+        "english": "No worries.",
+        "chinese": "没关系。",
+        "source": "project-editorial"
+      }
+    },
+    {
+      "itemId": "itm_expr-i-ll-let-you-know-main",
+      "expressionId": "ent_expr-i-ll-let-you-know",
+      "scene": "social",
+      "situationZh": "需要确定后再回复对方",
+      "communicativePurposeZh": "暂缓答复",
+      "politeness": "neutral",
+      "reviewStatus": "draft",
+      "toneNoteZh": "暂时没有答复，不表示已经同意。"
+    },
+    {
+      "itemId": "itm_expr-it-was-nice-talking-to-you-main",
+      "expressionId": "ent_expr-it-was-nice-talking-to-you",
+      "scene": "social",
+      "situationZh": "谈话结束时表示愉快",
+      "communicativePurposeZh": "结束交流",
+      "politeness": "warm",
+      "reviewStatus": "draft",
+      "toneNoteZh": "结束交谈时使用。",
+      "commonResponse": {
+        "english": "It was nice talking to you too.",
+        "chinese": "我也很高兴和你聊天。",
+        "source": "project-editorial"
+      }
+    },
+    {
+      "itemId": "itm_expr-good-night-main",
+      "expressionId": "ent_expr-good-night",
+      "scene": "social",
+      "situationZh": "睡前或深夜分别时道别",
+      "communicativePurposeZh": "晚间告别",
+      "politeness": "warm",
+      "reviewStatus": "draft",
+      "toneNoteZh": "睡前或夜间告别，不作为一般晚间见面问候。"
+    },
+    {
+      "itemId": "itm_expr-what-do-you-mean-main",
+      "expressionId": "ent_expr-what-do-you-mean",
+      "scene": "requests",
+      "situationZh": "不明白对方意思时询问",
+      "communicativePurposeZh": "请求解释",
+      "politeness": "neutral",
+      "reviewStatus": "draft",
+      "toneNoteZh": "用于请求解释，但语气较直接；不当语气可能像在质疑对方。"
+    },
+    {
+      "itemId": "itm_expr-could-you-write-it-down-main",
+      "expressionId": "ent_expr-could-you-write-it-down",
+      "scene": "requests",
+      "situationZh": "请对方把信息写出来",
+      "communicativePurposeZh": "请求写下",
+      "politeness": "polite",
+      "reviewStatus": "draft",
+      "toneNoteZh": "请对方把信息写下，而不只是重复说。"
+    },
+    {
+      "itemId": "itm_expr-can-i-ask-you-something-main",
+      "expressionId": "ent_expr-can-i-ask-you-something",
+      "scene": "requests",
+      "situationZh": "提问前征求对方注意",
+      "communicativePurposeZh": "提出问题",
+      "politeness": "neutral",
+      "reviewStatus": "draft",
+      "commonResponse": {
+        "english": "Of course.",
+        "chinese": "当然可以。",
+        "source": "project-editorial"
+      }
+    },
+    {
+      "itemId": "itm_expr-could-you-show-me-main",
+      "expressionId": "ent_expr-could-you-show-me",
+      "scene": "requests",
+      "situationZh": "请对方实际展示做法或物品",
+      "communicativePurposeZh": "请求展示",
+      "politeness": "polite",
+      "reviewStatus": "draft",
+      "toneNoteZh": "用于请对方演示具体物品的操作方法。"
+    },
+    {
+      "itemId": "itm_expr-could-you-explain-that-main",
+      "expressionId": "ent_expr-could-you-explain-that",
+      "scene": "requests",
+      "situationZh": "请对方进一步解释",
+      "communicativePurposeZh": "请求说明",
+      "politeness": "polite",
+      "reviewStatus": "draft",
+      "commonResponse": {
+        "english": "Of course.",
+        "chinese": "当然可以。",
+        "source": "project-editorial"
+      }
+    },
+    {
+      "itemId": "itm_expr-just-a-moment-please-main",
+      "expressionId": "ent_expr-just-a-moment-please",
+      "scene": "requests",
+      "situationZh": "请对方稍等片刻",
+      "communicativePurposeZh": "请求等待",
+      "politeness": "polite",
+      "reviewStatus": "draft",
+      "toneNoteZh": "用于让对方等候；不宜在紧急情况随意拖延。"
+    },
+    {
+      "itemId": "itm_expr-let-me-check-main",
+      "expressionId": "ent_expr-let-me-check",
+      "scene": "requests",
+      "situationZh": "先核查信息再回答",
+      "communicativePurposeZh": "暂缓答复",
+      "politeness": "neutral",
+      "reviewStatus": "draft",
+      "toneNoteZh": "暂缓答复并核实信息。"
+    },
+    {
+      "itemId": "itm_expr-is-that-right-main",
+      "expressionId": "ent_expr-is-that-right",
+      "scene": "requests",
+      "situationZh": "确认刚听到的信息是否正确",
+      "communicativePurposeZh": "确认事实",
+      "politeness": "neutral",
+      "reviewStatus": "draft",
+      "toneNoteZh": "用于核对刚听到的事实。"
+    },
+    {
+      "itemId": "itm_expr-did-i-get-that-right-main",
+      "expressionId": "ent_expr-did-i-get-that-right",
+      "scene": "requests",
+      "situationZh": "确认自己是否理解正确",
+      "communicativePurposeZh": "核对理解",
+      "politeness": "neutral",
+      "reviewStatus": "draft",
+      "toneNoteZh": "核对自己是否听懂；和 Is that right? 的事实确认不同。"
+    },
+    {
+      "itemId": "itm_expr-could-you-check-this-for-me-main",
+      "expressionId": "ent_expr-could-you-check-this-for-me",
+      "scene": "requests",
+      "situationZh": "请对方帮忙核查信息",
+      "communicativePurposeZh": "请求核对",
+      "politeness": "polite",
+      "reviewStatus": "draft",
+      "commonResponse": {
+        "english": "Sure.",
+        "chinese": "当然。",
+        "source": "project-editorial"
+      }
+    },
+    {
+      "itemId": "itm_expr-i-m-not-sure-i-understand-main",
+      "expressionId": "ent_expr-i-m-not-sure-i-understand",
+      "scene": "requests",
+      "situationZh": "礼貌说明自己可能没理解",
+      "communicativePurposeZh": "委婉表达困惑",
+      "politeness": "polite",
+      "reviewStatus": "draft",
+      "toneNoteZh": "比 I don't understand. 更委婉。"
+    },
+    {
+      "itemId": "itm_expr-could-you-give-me-a-hand-main",
+      "expressionId": "ent_expr-could-you-give-me-a-hand",
+      "scene": "requests",
+      "situationZh": "请对方帮忙完成眼前的事",
+      "communicativePurposeZh": "礼貌求助",
+      "politeness": "polite",
+      "reviewStatus": "draft",
+      "toneNoteZh": "口语化但自然；这里指实际帮忙。",
+      "commonResponse": {
+        "english": "Sure.",
+        "chinese": "可以。",
+        "source": "project-editorial"
+      }
+    },
+    {
+      "itemId": "itm_expr-do-you-speak-english-main",
+      "expressionId": "ent_expr-do-you-speak-english",
+      "scene": "requests",
+      "situationZh": "先确认对方是否会英语",
+      "communicativePurposeZh": "确认语言",
+      "politeness": "neutral",
+      "reviewStatus": "draft",
+      "toneNoteZh": "向陌生人发问时注意语气。"
+    },
+    {
+      "itemId": "itm_expr-i-speak-a-little-english-main",
+      "expressionId": "ent_expr-i-speak-a-little-english",
+      "scene": "requests",
+      "situationZh": "说明自己英语有限",
+      "communicativePurposeZh": "说明语言能力",
+      "politeness": "neutral",
+      "reviewStatus": "draft",
+      "toneNoteZh": "说明能力有限，不等于完全不会。"
+    },
+    {
+      "itemId": "itm_expr-i-need-a-doctor-main",
+      "expressionId": "ent_expr-i-need-a-doctor",
+      "scene": "requests",
+      "situationZh": "身体不适时寻求医生帮助",
+      "communicativePurposeZh": "紧急求助",
+      "politeness": "urgent",
+      "reviewStatus": "draft",
+      "toneNoteZh": "紧急求助应直接明确。"
+    },
+    {
+      "itemId": "itm_expr-can-you-hear-me-main",
+      "expressionId": "ent_expr-can-you-hear-me",
+      "scene": "requests",
+      "situationZh": "通话时确认对方能否听见",
+      "communicativePurposeZh": "检查通话",
+      "politeness": "neutral",
+      "reviewStatus": "draft",
+      "toneNoteZh": "用于通话音量或连接问题。",
+      "commonResponse": {
+        "english": "Yes, I can hear you.",
+        "chinese": "能，我听得见。",
+        "source": "project-editorial"
+      }
+    },
+    {
+      "itemId": "itm_expr-could-you-repeat-the-last-part-main",
+      "expressionId": "ent_expr-could-you-repeat-the-last-part",
+      "scene": "requests",
+      "situationZh": "只请对方重复最后一部分",
+      "communicativePurposeZh": "定点请求重复",
+      "politeness": "polite",
+      "reviewStatus": "draft",
+      "toneNoteZh": "只请求重复末尾信息，不要求整段重说。"
+    },
+    {
+      "itemId": "itm_expr-can-i-pay-by-card-main",
+      "expressionId": "ent_expr-can-i-pay-by-card",
+      "scene": "shopping",
+      "situationZh": "询问能否刷卡付款",
+      "communicativePurposeZh": "确认付款方式",
+      "politeness": "neutral",
+      "reviewStatus": "draft",
+      "commonResponse": {
+        "english": "Yes, of course.",
+        "chinese": "可以，当然。",
+        "source": "project-editorial"
+      }
+    },
+    {
+      "itemId": "itm_expr-do-you-take-cash-main",
+      "expressionId": "ent_expr-do-you-take-cash",
+      "scene": "shopping",
+      "situationZh": "询问店铺是否收现金",
+      "communicativePurposeZh": "确认付款方式",
+      "politeness": "neutral",
+      "reviewStatus": "draft",
+      "commonResponse": {
+        "english": "Yes, we do.",
+        "chinese": "收的。",
+        "source": "project-editorial"
+      }
+    },
+    {
+      "itemId": "itm_expr-i-m-just-looking-thanks-main",
+      "expressionId": "ent_expr-i-m-just-looking-thanks",
+      "scene": "shopping",
+      "situationZh": "暂不需要导购帮助时回应",
+      "communicativePurposeZh": "回应店员",
+      "politeness": "polite",
+      "reviewStatus": "draft",
+      "toneNoteZh": "礼貌告诉店员暂时不需要帮助。"
+    },
+    {
+      "itemId": "itm_expr-can-i-try-this-on-main",
+      "expressionId": "ent_expr-can-i-try-this-on",
+      "scene": "shopping",
+      "situationZh": "买衣服前请求试穿",
+      "communicativePurposeZh": "请求试穿",
+      "politeness": "neutral",
+      "reviewStatus": "draft",
+      "toneNoteZh": "用于衣物等可以试穿的商品。"
+    },
+    {
+      "itemId": "itm_expr-where-are-the-changing-rooms-main",
+      "expressionId": "ent_expr-where-are-the-changing-rooms",
+      "scene": "shopping",
+      "situationZh": "询问试衣间位置",
+      "communicativePurposeZh": "寻找设施",
+      "politeness": "neutral",
+      "reviewStatus": "draft",
+      "toneNoteZh": "英式英语里 changing rooms 常用于商店试衣间。"
+    },
+    {
+      "itemId": "itm_expr-do-you-have-this-in-a-smaller-size-main",
+      "expressionId": "ent_expr-do-you-have-this-in-a-smaller-size",
+      "scene": "shopping",
+      "situationZh": "询问是否有更小尺码",
+      "communicativePurposeZh": "询问尺码",
+      "politeness": "polite",
+      "reviewStatus": "draft",
+      "toneNoteZh": "this 指双方正在看的商品。"
+    },
+    {
+      "itemId": "itm_expr-can-i-exchange-this-main",
+      "expressionId": "ent_expr-can-i-exchange-this",
+      "scene": "shopping",
+      "situationZh": "询问商品能否更换",
+      "communicativePurposeZh": "询问换货",
+      "politeness": "neutral",
+      "reviewStatus": "draft",
+      "toneNoteZh": "询问换货，不等于要求退款。"
+    },
+    {
+      "itemId": "itm_expr-could-i-have-a-receipt-please-main",
+      "expressionId": "ent_expr-could-i-have-a-receipt-please",
+      "scene": "shopping",
+      "situationZh": "付款后索取收据",
+      "communicativePurposeZh": "索取凭据",
+      "politeness": "polite",
+      "reviewStatus": "draft",
+      "commonResponse": {
+        "english": "Of course.",
+        "chinese": "当然可以。",
+        "source": "project-editorial"
+      }
+    },
+    {
+      "itemId": "itm_expr-is-there-a-discount-main",
+      "expressionId": "ent_expr-is-there-a-discount",
+      "scene": "shopping",
+      "situationZh": "询问是否有折扣",
+      "communicativePurposeZh": "询问优惠",
+      "politeness": "neutral",
+      "reviewStatus": "draft",
+      "toneNoteZh": "直接询问优惠；不要预设一定有折扣。"
+    },
+    {
+      "itemId": "itm_expr-i-d-like-to-return-this-main",
+      "expressionId": "ent_expr-i-d-like-to-return-this",
+      "scene": "shopping",
+      "situationZh": "到店说明想退货",
+      "communicativePurposeZh": "提出退货",
+      "politeness": "polite",
+      "reviewStatus": "draft",
+      "toneNoteZh": "到店说明退货意图；能否退款取决于具体规则。"
+    },
+    {
+      "itemId": "itm_expr-can-i-get-a-refund-main",
+      "expressionId": "ent_expr-can-i-get-a-refund",
+      "scene": "shopping",
+      "situationZh": "询问能否退钱",
+      "communicativePurposeZh": "询问退款",
+      "politeness": "neutral",
+      "reviewStatus": "draft",
+      "toneNoteZh": "明确问能否退钱，与换货不同。"
+    },
+    {
+      "itemId": "itm_expr-does-this-come-with-a-guarantee-main",
+      "expressionId": "ent_expr-does-this-come-with-a-guarantee",
+      "scene": "shopping",
+      "situationZh": "询问商品是否附带保证或保障",
+      "communicativePurposeZh": "询问商品保障",
+      "politeness": "neutral",
+      "reviewStatus": "draft",
+      "toneNoteZh": "询问商品附带的保障；具体是否涵盖保修及期限，应看实际条款。"
+    },
+    {
+      "itemId": "itm_expr-can-you-deliver-it-main",
+      "expressionId": "ent_expr-can-you-deliver-it",
+      "scene": "shopping",
+      "situationZh": "询问能否送货",
+      "communicativePurposeZh": "询问配送",
+      "politeness": "neutral",
+      "reviewStatus": "draft",
+      "toneNoteZh": "it 指已选定的商品。"
+    },
+    {
+      "itemId": "itm_expr-which-size-should-i-get-main",
+      "expressionId": "ent_expr-which-size-should-i-get",
+      "scene": "shopping",
+      "situationZh": "请店员建议尺码",
+      "communicativePurposeZh": "寻求建议",
+      "politeness": "neutral",
+      "reviewStatus": "draft",
+      "toneNoteZh": "向店员寻求尺码建议。"
+    },
+    {
+      "itemId": "itm_expr-could-i-have-the-menu-please-main",
+      "expressionId": "ent_expr-could-i-have-the-menu-please",
+      "scene": "dining",
+      "situationZh": "入座后请服务员拿菜单",
+      "communicativePurposeZh": "索取菜单",
+      "politeness": "polite",
+      "reviewStatus": "draft",
+      "commonResponse": {
+        "english": "Of course. Here you are.",
+        "chinese": "当然，给您。",
+        "source": "project-editorial"
+      }
+    },
+    {
+      "itemId": "itm_expr-i-d-like-a-coffee-please-main",
+      "expressionId": "ent_expr-i-d-like-a-coffee-please",
+      "scene": "dining",
+      "situationZh": "礼貌点一杯咖啡",
+      "communicativePurposeZh": "点餐",
+      "politeness": "polite",
+      "reviewStatus": "draft",
+      "toneNoteZh": "礼貌点单；饮品可按实际需要替换。"
+    },
+    {
+      "itemId": "itm_expr-could-i-have-some-water-please-main",
+      "expressionId": "ent_expr-could-i-have-some-water-please",
+      "scene": "dining",
+      "situationZh": "请服务员提供饮用水",
+      "communicativePurposeZh": "索取饮水",
+      "politeness": "polite",
+      "reviewStatus": "draft",
+      "commonResponse": {
+        "english": "Of course.",
+        "chinese": "当然可以。",
+        "source": "project-editorial"
+      }
+    },
+    {
+      "itemId": "itm_expr-can-i-order-now-main",
+      "expressionId": "ent_expr-can-i-order-now",
+      "scene": "dining",
+      "situationZh": "询问现在是否可以点餐",
+      "communicativePurposeZh": "询问现在是否可以点餐",
+      "politeness": "neutral",
+      "reviewStatus": "draft",
+      "commonResponse": {
+        "english": "Yes, go ahead.",
+        "chinese": "可以，请点。",
+        "source": "project-editorial"
+      }
+    },
+    {
+      "itemId": "itm_expr-can-i-have-the-bill-please-main",
+      "expressionId": "ent_expr-can-i-have-the-bill-please",
+      "scene": "dining",
+      "situationZh": "吃完后请服务员给账单",
+      "communicativePurposeZh": "请求结账",
+      "politeness": "polite",
+      "reviewStatus": "draft",
+      "toneNoteZh": "英式餐厅常用 bill。"
+    },
+    {
+      "itemId": "itm_expr-could-we-have-a-table-for-two-main",
+      "expressionId": "ent_expr-could-we-have-a-table-for-two",
+      "scene": "dining",
+      "situationZh": "两人到店时请求安排桌位",
+      "communicativePurposeZh": "请求座位",
+      "politeness": "polite",
+      "reviewStatus": "draft",
+      "commonResponse": {
+        "english": "Yes, this way, please.",
+        "chinese": "可以，这边请。",
+        "source": "project-editorial"
+      }
+    },
+    {
+      "itemId": "itm_expr-i-have-a-reservation-main",
+      "expressionId": "ent_expr-i-have-a-reservation",
+      "scene": "dining",
+      "situationZh": "到餐厅说明自己已订位",
+      "communicativePurposeZh": "说明预订",
+      "politeness": "neutral",
+      "reviewStatus": "draft",
+      "toneNoteZh": "在餐厅报到时说；酒店场景可用 booking。"
+    },
+    {
+      "itemId": "itm_expr-do-you-have-any-vegetarian-options-main",
+      "expressionId": "ent_expr-do-you-have-any-vegetarian-options",
+      "scene": "dining",
+      "situationZh": "询问是否有素食",
+      "communicativePurposeZh": "询问饮食选择",
+      "politeness": "neutral",
+      "reviewStatus": "draft",
+      "toneNoteZh": "询问菜单选择，不代表已确认无蛋奶。"
+    },
+    {
+      "itemId": "itm_expr-does-this-contain-nuts-main",
+      "expressionId": "ent_expr-does-this-contain-nuts",
+      "scene": "dining",
+      "situationZh": "点餐前询问是否含坚果",
+      "communicativePurposeZh": "确认过敏原",
+      "politeness": "neutral",
+      "reviewStatus": "draft",
+      "toneNoteZh": "涉及过敏时仍需与店员确认具体配料。"
+    },
+    {
+      "itemId": "itm_expr-i-m-allergic-to-peanuts-main",
+      "expressionId": "ent_expr-i-m-allergic-to-peanuts",
+      "scene": "dining",
+      "situationZh": "向店员说明花生过敏",
+      "communicativePurposeZh": "告知过敏",
+      "politeness": "urgent",
+      "reviewStatus": "draft",
+      "toneNoteZh": "明确告知过敏情况，不能只靠菜名判断。"
+    },
+    {
+      "itemId": "itm_expr-could-you-recommend-something-main",
+      "expressionId": "ent_expr-could-you-recommend-something",
+      "scene": "dining",
+      "situationZh": "请服务员推荐餐食",
+      "communicativePurposeZh": "请求推荐",
+      "politeness": "polite",
+      "reviewStatus": "draft",
+      "toneNoteZh": "在餐厅语境下 something 指餐食。"
+    },
+    {
+      "itemId": "itm_expr-could-you-make-it-less-spicy-main",
+      "expressionId": "ent_expr-could-you-make-it-less-spicy",
+      "scene": "dining",
+      "situationZh": "请求把菜做得不那么辣",
+      "communicativePurposeZh": "调整口味",
+      "politeness": "polite",
+      "reviewStatus": "draft",
+      "toneNoteZh": "it 指正在点的菜；是否能调整需店员确认。"
+    },
+    {
+      "itemId": "itm_expr-can-we-pay-separately-main",
+      "expressionId": "ent_expr-can-we-pay-separately",
+      "scene": "dining",
+      "situationZh": "结账时要求分开支付",
+      "communicativePurposeZh": "提出分开付款",
+      "politeness": "neutral",
+      "reviewStatus": "draft",
+      "commonResponse": {
+        "english": "Yes, that's fine.",
+        "chinese": "可以，没问题。",
+        "source": "project-editorial"
+      }
+    },
+    {
+      "itemId": "itm_expr-could-i-have-this-to-take-away-main",
+      "expressionId": "ent_expr-could-i-have-this-to-take-away",
+      "scene": "dining",
+      "situationZh": "点餐时提出外带请求",
+      "communicativePurposeZh": "请求打包",
+      "politeness": "polite",
+      "reviewStatus": "draft",
+      "toneNoteZh": "点餐时提出外带请求；英式英语常用 take away 表示外带。"
+    },
+    {
+      "itemId": "itm_expr-is-service-included-main",
+      "expressionId": "ent_expr-is-service-included",
+      "scene": "dining",
+      "situationZh": "确认账单是否包含服务费",
+      "communicativePurposeZh": "核对费用",
+      "politeness": "neutral",
+      "reviewStatus": "draft",
+      "toneNoteZh": "餐厅结账时询问服务费，不要理解为是否有人服务。"
+    },
+    {
+      "itemId": "itm_expr-where-is-the-nearest-station-main",
+      "expressionId": "ent_expr-where-is-the-nearest-station",
+      "scene": "transport",
+      "situationZh": "询问最近车站位置",
+      "communicativePurposeZh": "问路",
+      "politeness": "neutral",
+      "reviewStatus": "draft",
+      "commonResponse": {
+        "english": "It's just around the corner.",
+        "chinese": "就在拐角那边。",
+        "source": "project-editorial"
+      }
+    },
+    {
+      "itemId": "itm_expr-is-it-far-from-here-main",
+      "expressionId": "ent_expr-is-it-far-from-here",
+      "scene": "transport",
+      "situationZh": "确认目的地是否很远",
+      "communicativePurposeZh": "询问距离",
+      "politeness": "neutral",
+      "reviewStatus": "draft",
+      "toneNoteZh": "it 指先前提到的目的地。"
+    },
+    {
+      "itemId": "itm_expr-one-ticket-please-main",
+      "expressionId": "ent_expr-one-ticket-please",
+      "scene": "transport",
+      "situationZh": "购买一张车票",
+      "communicativePurposeZh": "购票",
+      "politeness": "polite",
+      "reviewStatus": "draft",
+      "toneNoteZh": "买票时需补充目的地或票种。"
+    },
+    {
+      "itemId": "itm_expr-what-time-does-it-leave-main",
+      "expressionId": "ent_expr-what-time-does-it-leave",
+      "scene": "transport",
+      "situationZh": "询问车辆几点出发",
+      "communicativePurposeZh": "查询出发时间",
+      "politeness": "neutral",
+      "reviewStatus": "draft",
+      "toneNoteZh": "it 指已谈到的车次或交通工具。"
+    },
+    {
+      "itemId": "itm_expr-where-can-i-buy-a-ticket-main",
+      "expressionId": "ent_expr-where-can-i-buy-a-ticket",
+      "scene": "transport",
+      "situationZh": "询问在哪儿买票",
+      "communicativePurposeZh": "寻找购票处",
+      "politeness": "neutral",
+      "reviewStatus": "draft",
+      "commonResponse": {
+        "english": "Over there, by the entrance.",
+        "chinese": "在那边入口旁。",
+        "source": "project-editorial"
+      }
+    },
+    {
+      "itemId": "itm_expr-is-this-the-right-bus-for-the-city-centre-main",
+      "expressionId": "ent_expr-is-this-the-right-bus-for-the-city-centre",
+      "scene": "transport",
+      "situationZh": "上车前核对是否到市中心",
+      "communicativePurposeZh": "确认车次",
+      "politeness": "neutral",
+      "reviewStatus": "draft",
+      "toneNoteZh": "上车前确认方向，right 表示是否搭对车。"
+    },
+    {
+      "itemId": "itm_expr-which-platform-does-the-train-leave-from-main",
+      "expressionId": "ent_expr-which-platform-does-the-train-leave-from",
+      "scene": "transport",
+      "situationZh": "询问列车从哪个站台出发",
+      "communicativePurposeZh": "查询站台",
+      "politeness": "neutral",
+      "reviewStatus": "draft",
+      "toneNoteZh": "英式火车站常用 platform。"
+    },
+    {
+      "itemId": "itm_expr-when-is-the-next-train-main",
+      "expressionId": "ent_expr-when-is-the-next-train",
+      "scene": "transport",
+      "situationZh": "询问下一班火车时间",
+      "communicativePurposeZh": "查询车次",
+      "politeness": "neutral",
+      "reviewStatus": "draft",
+      "commonResponse": {
+        "english": "At half past six.",
+        "chinese": "六点半。",
+        "source": "project-editorial"
+      }
+    },
+    {
+      "itemId": "itm_expr-where-should-i-get-off-main",
+      "expressionId": "ent_expr-where-should-i-get-off",
+      "scene": "transport",
+      "situationZh": "询问自己在哪站下车",
+      "communicativePurposeZh": "确认下车站",
+      "politeness": "neutral",
+      "reviewStatus": "draft",
+      "toneNoteZh": "用于乘车途中确认下车站。"
+    },
+    {
+      "itemId": "itm_expr-does-this-train-stop-at-oxford-main",
+      "expressionId": "ent_expr-does-this-train-stop-at-oxford",
+      "scene": "transport",
+      "situationZh": "核对火车是否停靠目的地",
+      "communicativePurposeZh": "确认经停",
+      "politeness": "neutral",
+      "reviewStatus": "draft",
+      "toneNoteZh": "确认经停站，不能只凭方向判断。"
+    },
+    {
+      "itemId": "itm_expr-is-there-a-direct-train-main",
+      "expressionId": "ent_expr-is-there-a-direct-train",
+      "scene": "transport",
+      "situationZh": "询问是否有不换乘的车",
+      "communicativePurposeZh": "询问直达",
+      "politeness": "neutral",
+      "reviewStatus": "draft",
+      "toneNoteZh": "direct 表示无需换乘。"
+    },
+    {
+      "itemId": "itm_expr-how-long-does-it-take-main",
+      "expressionId": "ent_expr-how-long-does-it-take",
+      "scene": "transport",
+      "situationZh": "询问行程需要多久",
+      "communicativePurposeZh": "询问时长",
+      "politeness": "neutral",
+      "reviewStatus": "draft",
+      "toneNoteZh": "需有明确的行程作上下文。"
+    },
+    {
+      "itemId": "itm_expr-could-you-show-me-on-the-map-main",
+      "expressionId": "ent_expr-could-you-show-me-on-the-map",
+      "scene": "transport",
+      "situationZh": "请对方在地图上指出地点",
+      "communicativePurposeZh": "请求地图指路",
+      "politeness": "polite",
+      "reviewStatus": "draft",
+      "commonResponse": {
+        "english": "Of course. It's here.",
+        "chinese": "当然，在这里。",
+        "source": "project-editorial"
+      }
+    },
+    {
+      "itemId": "itm_expr-which-way-is-the-city-centre-main",
+      "expressionId": "ent_expr-which-way-is-the-city-centre",
+      "scene": "transport",
+      "situationZh": "询问去市中心的方向",
+      "communicativePurposeZh": "询问方向",
+      "politeness": "neutral",
+      "reviewStatus": "draft",
+      "toneNoteZh": "询问大致方向，不要求完整路线。"
+    },
+    {
+      "itemId": "itm_expr-could-you-call-a-taxi-for-me-main",
+      "expressionId": "ent_expr-could-you-call-a-taxi-for-me",
+      "scene": "transport",
+      "situationZh": "请对方帮忙叫出租车",
+      "communicativePurposeZh": "请求叫车",
+      "politeness": "polite",
+      "reviewStatus": "draft",
+      "commonResponse": {
+        "english": "Of course.",
+        "chinese": "当然可以。",
+        "source": "project-editorial"
+      }
+    },
+    {
+      "itemId": "itm_expr-i-think-i-m-lost-main",
+      "expressionId": "ent_expr-i-think-i-m-lost",
+      "scene": "transport",
+      "situationZh": "向人说明自己可能迷路了",
+      "communicativePurposeZh": "说明迷路",
+      "politeness": "neutral",
+      "reviewStatus": "draft",
+      "toneNoteZh": "委婉说明自己找不到路。"
+    },
+    {
+      "itemId": "itm_expr-can-i-use-this-ticket-on-the-bus-main",
+      "expressionId": "ent_expr-can-i-use-this-ticket-on-the-bus",
+      "scene": "transport",
+      "situationZh": "确认车票能否用于公交车",
+      "communicativePurposeZh": "核对票种",
+      "politeness": "neutral",
+      "reviewStatus": "draft",
+      "toneNoteZh": "不同交通系统票种规则可能不同，应实际确认。"
+    },
+    {
+      "itemId": "itm_expr-i-have-a-booking-main",
+      "expressionId": "ent_expr-i-have-a-booking",
+      "scene": "accommodation",
+      "situationZh": "到酒店报到时说明已预订",
+      "communicativePurposeZh": "说明预订",
+      "politeness": "neutral",
+      "reviewStatus": "draft",
+      "toneNoteZh": "酒店前台报到时使用。"
+    },
+    {
+      "itemId": "itm_expr-do-you-have-a-room-available-main",
+      "expressionId": "ent_expr-do-you-have-a-room-available",
+      "scene": "accommodation",
+      "situationZh": "询问酒店有没有空房",
+      "communicativePurposeZh": "查询空房",
+      "politeness": "neutral",
+      "reviewStatus": "draft",
+      "toneNoteZh": "没有提前预订时询问。"
+    },
+    {
+      "itemId": "itm_expr-can-i-check-in-now-main",
+      "expressionId": "ent_expr-can-i-check-in-now",
+      "scene": "accommodation",
+      "situationZh": "询问现在能否办理入住",
+      "communicativePurposeZh": "请求入住",
+      "politeness": "neutral",
+      "reviewStatus": "draft",
+      "toneNoteZh": "询问此刻能否入住；区别于提前入住请求。"
+    },
+    {
+      "itemId": "itm_expr-what-time-is-check-out-main",
+      "expressionId": "ent_expr-what-time-is-check-out",
+      "scene": "accommodation",
+      "situationZh": "询问几点要退房",
+      "communicativePurposeZh": "查询退房时间",
+      "politeness": "neutral",
+      "reviewStatus": "draft",
+      "toneNoteZh": "询问酒店规定的退房时间。"
+    },
+    {
+      "itemId": "itm_expr-is-breakfast-included-main",
+      "expressionId": "ent_expr-is-breakfast-included",
+      "scene": "accommodation",
+      "situationZh": "询问房费是否含早餐",
+      "communicativePurposeZh": "核对住宿内容",
+      "politeness": "neutral",
+      "reviewStatus": "draft",
+      "toneNoteZh": "询问住宿费用包含的服务。"
+    },
+    {
+      "itemId": "itm_expr-what-s-the-wi-fi-password-main",
+      "expressionId": "ent_expr-what-s-the-wi-fi-password",
+      "scene": "accommodation",
+      "situationZh": "询问无线网络密码",
+      "communicativePurposeZh": "询问网络",
+      "politeness": "neutral",
+      "reviewStatus": "draft",
+      "commonResponse": {
+        "english": "It's on your room card.",
+        "chinese": "写在你的房卡上。",
+        "source": "project-editorial"
+      }
+    },
+    {
+      "itemId": "itm_expr-could-i-check-in-early-main",
+      "expressionId": "ent_expr-could-i-check-in-early",
+      "scene": "accommodation",
+      "situationZh": "询问能否提前办理入住",
+      "communicativePurposeZh": "请求提前入住",
+      "politeness": "polite",
+      "reviewStatus": "draft",
+      "toneNoteZh": "提前入住取决于酒店是否有空房。"
+    },
+    {
+      "itemId": "itm_expr-could-i-leave-my-bags-here-main",
+      "expressionId": "ent_expr-could-i-leave-my-bags-here",
+      "scene": "accommodation",
+      "situationZh": "请求酒店暂存行李",
+      "communicativePurposeZh": "请求寄存",
+      "politeness": "polite",
+      "reviewStatus": "draft",
+      "toneNoteZh": "提出暂存行李的请求，需得到店方同意。"
+    },
+    {
+      "itemId": "itm_expr-the-shower-isn-t-working-main",
+      "expressionId": "ent_expr-the-shower-isn-t-working",
+      "scene": "accommodation",
+      "situationZh": "向酒店报告淋浴设备故障",
+      "communicativePurposeZh": "报告故障",
+      "politeness": "neutral",
+      "reviewStatus": "draft",
+      "toneNoteZh": "向酒店报告故障，不等于要求立即换房。"
+    },
+    {
+      "itemId": "itm_expr-could-i-have-another-key-main",
+      "expressionId": "ent_expr-could-i-have-another-key",
+      "scene": "accommodation",
+      "situationZh": "请求补领一张房间钥匙或卡",
+      "communicativePurposeZh": "索取房卡",
+      "politeness": "polite",
+      "reviewStatus": "draft",
+      "toneNoteZh": "key 可以指房门钥匙或房卡，依酒店实际情况。"
+    },
+    {
+      "itemId": "itm_expr-are-you-free-tomorrow-main",
+      "expressionId": "ent_expr-are-you-free-tomorrow",
+      "scene": "scheduling",
+      "situationZh": "询问明天是否有空",
+      "communicativePurposeZh": "询问空闲",
+      "politeness": "neutral",
+      "reviewStatus": "draft",
+      "toneNoteZh": "先确认对方是否有时间，不等于已约定。"
+    },
+    {
+      "itemId": "itm_expr-what-time-shall-we-meet-main",
+      "expressionId": "ent_expr-what-time-shall-we-meet",
+      "scene": "scheduling",
+      "situationZh": "商量见面的时间",
+      "communicativePurposeZh": "约定时间",
+      "politeness": "neutral",
+      "reviewStatus": "draft",
+      "toneNoteZh": "英式英语中自然的商量说法；shall we 用于提议。A1 仍是项目编辑建议，不是来源认证。",
+      "commonResponse": {
+        "english": "Let's meet at six.",
+        "chinese": "我们六点见吧。",
+        "source": "project-editorial"
+      }
+    },
+    {
+      "itemId": "itm_expr-let-s-meet-at-six-main",
+      "expressionId": "ent_expr-let-s-meet-at-six",
+      "scene": "scheduling",
+      "situationZh": "建议六点见面",
+      "communicativePurposeZh": "提出时间",
+      "politeness": "neutral",
+      "reviewStatus": "draft",
+      "toneNoteZh": "提出具体时间地点，需对方同意。"
+    },
+    {
+      "itemId": "itm_expr-what-time-works-for-you-main",
+      "expressionId": "ent_expr-what-time-works-for-you",
+      "scene": "scheduling",
+      "situationZh": "请对方给出合适时间",
+      "communicativePurposeZh": "询问方便时间",
+      "politeness": "neutral",
+      "reviewStatus": "draft",
+      "toneNoteZh": "询问对方合适时间，非字面上的“工作”。"
+    },
+    {
+      "itemId": "itm_expr-could-we-meet-on-friday-instead-main",
+      "expressionId": "ent_expr-could-we-meet-on-friday-instead",
+      "scene": "scheduling",
+      "situationZh": "提出改在星期五见面",
+      "communicativePurposeZh": "改约时间",
+      "politeness": "polite",
+      "reviewStatus": "draft",
+      "toneNoteZh": "用于改变已经谈好的时间。"
+    },
+    {
+      "itemId": "itm_expr-i-need-to-cancel-my-appointment-main",
+      "expressionId": "ent_expr-i-need-to-cancel-my-appointment",
+      "scene": "scheduling",
+      "situationZh": "告知对方需要取消预约",
+      "communicativePurposeZh": "取消预约",
+      "politeness": "neutral",
+      "reviewStatus": "draft",
+      "toneNoteZh": "应尽早通知对方；不自动表示已取消成功。"
+    },
+    {
+      "itemId": "itm_expr-could-we-arrange-another-time-main",
+      "expressionId": "ent_expr-could-we-arrange-another-time",
+      "scene": "scheduling",
+      "situationZh": "询问能否换个时间",
+      "communicativePurposeZh": "重新约时",
+      "politeness": "polite",
+      "reviewStatus": "draft",
+      "toneNoteZh": "礼貌提出改约；尚未确定新的时间。"
+    },
+    {
+      "itemId": "itm_expr-sorry-i-m-running-late-main",
+      "expressionId": "ent_expr-sorry-i-m-running-late",
+      "scene": "scheduling",
+      "situationZh": "事先告知自己会迟到",
+      "communicativePurposeZh": "通知迟到",
+      "politeness": "polite",
+      "reviewStatus": "draft",
+      "toneNoteZh": "提前告知对方，不把 soon 当作确定到达时间。"
+    },
+    {
+      "itemId": "itm_expr-i-ll-be-there-in-ten-minutes-main",
+      "expressionId": "ent_expr-i-ll-be-there-in-ten-minutes",
+      "scene": "scheduling",
+      "situationZh": "告知对方十分钟后到",
+      "communicativePurposeZh": "说明到达时间",
+      "politeness": "neutral",
+      "reviewStatus": "draft",
+      "toneNoteZh": "只有预计十分钟内能到时才这样说。"
+    },
+    {
+      "itemId": "itm_expr-does-tuesday-work-for-you-main",
+      "expressionId": "ent_expr-does-tuesday-work-for-you",
+      "scene": "scheduling",
+      "situationZh": "确认星期二是否方便",
+      "communicativePurposeZh": "确认日期",
+      "politeness": "neutral",
+      "reviewStatus": "draft",
+      "toneNoteZh": "询问日期是否合适，不是“星期二工作吗”。"
+    },
+    {
+      "itemId": "itm_expr-that-sounds-good-main",
+      "expressionId": "ent_expr-that-sounds-good",
+      "scene": "opinions",
+      "situationZh": "回应别人提议时表示认可",
+      "communicativePurposeZh": "表示赞同",
+      "politeness": "warm",
+      "reviewStatus": "draft",
+      "toneNoteZh": "对提议表示认可。"
+    },
+    {
+      "itemId": "itm_expr-i-m-not-sure-main",
+      "expressionId": "ent_expr-i-m-not-sure",
+      "scene": "opinions",
+      "situationZh": "暂时拿不准时回应",
+      "communicativePurposeZh": "表达不确定",
+      "politeness": "neutral",
+      "reviewStatus": "draft",
+      "toneNoteZh": "暂时没有结论，不等于拒绝。"
+    },
+    {
+      "itemId": "itm_expr-i-think-so-main",
+      "expressionId": "ent_expr-i-think-so",
+      "scene": "opinions",
+      "situationZh": "回答是非问题时表示大概如此",
+      "communicativePurposeZh": "表示倾向同意",
+      "politeness": "neutral",
+      "reviewStatus": "draft",
+      "toneNoteZh": "表达有保留的肯定，不等于百分之百确定。"
+    },
+    {
+      "itemId": "itm_expr-i-don-t-think-so-main",
+      "expressionId": "ent_expr-i-don-t-think-so",
+      "scene": "opinions",
+      "situationZh": "回答是非问题时表示可能不是",
+      "communicativePurposeZh": "委婉否定",
+      "politeness": "neutral",
+      "reviewStatus": "draft",
+      "toneNoteZh": "委婉表达不太确定的否定。"
+    },
+    {
+      "itemId": "itm_expr-what-do-you-think-main",
+      "expressionId": "ent_expr-what-do-you-think",
+      "scene": "opinions",
+      "situationZh": "请对方说出看法",
+      "communicativePurposeZh": "征询意见",
+      "politeness": "neutral",
+      "reviewStatus": "draft",
+      "toneNoteZh": "请对方说出自己的看法。"
+    },
+    {
+      "itemId": "itm_expr-that-s-a-good-idea-main",
+      "expressionId": "ent_expr-that-s-a-good-idea",
+      "scene": "opinions",
+      "situationZh": "赞同对方的主意",
+      "communicativePurposeZh": "肯定建议",
+      "politeness": "warm",
+      "reviewStatus": "draft",
+      "commonResponse": {
+        "english": "Thanks.",
+        "chinese": "谢谢。",
+        "source": "project-editorial"
+      }
+    },
+    {
+      "itemId": "itm_expr-i-agree-main",
+      "expressionId": "ent_expr-i-agree",
+      "scene": "opinions",
+      "situationZh": "直接表示同意对方意见",
+      "communicativePurposeZh": "明确同意",
+      "politeness": "neutral",
+      "reviewStatus": "draft",
+      "toneNoteZh": "直接表示赞同，不等于承诺执行。"
+    },
+    {
+      "itemId": "itm_expr-i-m-not-sure-about-that-main",
+      "expressionId": "ent_expr-i-m-not-sure-about-that",
+      "scene": "opinions",
+      "situationZh": "委婉表示对提议存疑",
+      "communicativePurposeZh": "保留意见",
+      "politeness": "polite",
+      "reviewStatus": "draft",
+      "toneNoteZh": "委婉保留意见，语气通常比直接反对柔和。"
+    },
+    {
+      "itemId": "itm_expr-i-see-what-you-mean-main",
+      "expressionId": "ent_expr-i-see-what-you-mean",
+      "scene": "opinions",
+      "situationZh": "表示理解对方想说的意思",
+      "communicativePurposeZh": "确认理解观点",
+      "politeness": "neutral",
+      "reviewStatus": "draft",
+      "toneNoteZh": "表示理解观点，不一定表示同意。"
+    },
+    {
+      "itemId": "itm_expr-i-d-prefer-tea-main",
+      "expressionId": "ent_expr-i-d-prefer-tea",
+      "scene": "opinions",
+      "situationZh": "在两个选择中表示更想要茶",
+      "communicativePurposeZh": "表达偏好",
+      "politeness": "polite",
+      "reviewStatus": "draft",
+      "toneNoteZh": "表达两种选择之间的偏好，较委婉。"
+    },
+    {
+      "itemId": "itm_expr-i-need-a-break-main",
+      "expressionId": "ent_expr-i-need-a-break",
+      "scene": "opinions",
+      "situationZh": "感到疲劳时提出休息需要",
+      "communicativePurposeZh": "表达自身需要",
+      "politeness": "neutral",
+      "reviewStatus": "draft",
+      "toneNoteZh": "直接说明自身需要，不等于已经获准离开。"
+    },
+    {
+      "itemId": "itm_expr-that-works-for-me-main",
+      "expressionId": "ent_expr-that-works-for-me",
+      "scene": "opinions",
+      "situationZh": "表示某个时间或方案适合自己",
+      "communicativePurposeZh": "接受安排",
+      "politeness": "neutral",
+      "reviewStatus": "draft",
+      "toneNoteZh": "表示某时间或方案对自己可行。"
+    },
+    {
+      "itemId": "itm_expr-could-you-send-me-the-details-main",
+      "expressionId": "ent_expr-could-you-send-me-the-details",
+      "scene": "work",
+      "situationZh": "请同事或客户发送详情",
+      "communicativePurposeZh": "索取信息",
+      "politeness": "polite",
+      "reviewStatus": "draft",
+      "toneNoteZh": "工作请求中应说明需要哪些资料。"
+    },
+    {
+      "itemId": "itm_expr-did-you-get-my-email-main",
+      "expressionId": "ent_expr-did-you-get-my-email",
+      "scene": "work",
+      "situationZh": "确认对方是否收到邮件",
+      "communicativePurposeZh": "确认收到",
+      "politeness": "neutral",
+      "reviewStatus": "draft",
+      "toneNoteZh": "核对是否收到，不应无端指责对方未回复。"
+    },
+    {
+      "itemId": "itm_expr-could-we-have-a-quick-call-main",
+      "expressionId": "ent_expr-could-we-have-a-quick-call",
+      "scene": "work",
+      "situationZh": "建议短时间电话沟通",
+      "communicativePurposeZh": "提议通话",
+      "politeness": "polite",
+      "reviewStatus": "draft",
+      "toneNoteZh": "提出通话建议，仍需双方确认时间。"
+    },
+    {
+      "itemId": "itm_expr-could-you-give-me-an-update-main",
+      "expressionId": "ent_expr-could-you-give-me-an-update",
+      "scene": "work",
+      "situationZh": "请对方告知最新进度",
+      "communicativePurposeZh": "询问进展",
+      "politeness": "polite",
+      "reviewStatus": "draft",
+      "toneNoteZh": "礼貌询问进展，最好说明具体事项。"
+    },
+    {
+      "itemId": "itm_expr-is-the-meeting-still-on-main",
+      "expressionId": "ent_expr-is-the-meeting-still-on",
+      "scene": "work",
+      "situationZh": "核对会议是否照常进行",
+      "communicativePurposeZh": "确认会议",
+      "politeness": "neutral",
+      "reviewStatus": "draft",
+      "toneNoteZh": "确认先前已安排的会议是否继续。"
+    },
+    {
+      "itemId": "itm_expr-when-do-you-need-it-main",
+      "expressionId": "ent_expr-when-do-you-need-it",
+      "scene": "work",
+      "situationZh": "询问对方何时需要材料",
+      "communicativePurposeZh": "确认期限",
+      "politeness": "neutral",
+      "reviewStatus": "draft",
+      "toneNoteZh": "it 指双方已谈到的材料或任务。"
+    },
+    {
+      "itemId": "itm_expr-i-ll-get-back-to-you-main",
+      "expressionId": "ent_expr-i-ll-get-back-to-you",
+      "scene": "work",
+      "situationZh": "表示稍后再给明确答复",
+      "communicativePurposeZh": "承诺回复",
+      "politeness": "neutral",
+      "reviewStatus": "draft",
+      "toneNoteZh": "表示之后回复；必要时应另给明确时间。"
+    },
+    {
+      "itemId": "itm_expr-sorry-for-the-delay-main",
+      "expressionId": "ent_expr-sorry-for-the-delay",
+      "scene": "work",
+      "situationZh": "回复晚或事情拖延时致歉",
+      "communicativePurposeZh": "为延误道歉",
+      "politeness": "polite",
+      "reviewStatus": "draft",
+      "toneNoteZh": "用于回复或交付延迟，不要把它当作原因说明。"
+    },
+    {
+      "itemId": "itm_expr-thanks-for-your-help-main",
+      "expressionId": "ent_expr-thanks-for-your-help",
+      "scene": "work",
+      "situationZh": "完成任务后感谢对方帮忙",
+      "communicativePurposeZh": "感谢协助",
+      "politeness": "warm",
+      "reviewStatus": "draft",
+      "toneNoteZh": "完成协作后道谢。"
+    },
+    {
+      "itemId": "itm_expr-is-there-anything-else-you-need-main",
+      "expressionId": "ent_expr-is-there-anything-else-you-need",
+      "scene": "work",
+      "situationZh": "询问对方还有没有其他需要",
+      "communicativePurposeZh": "确认需求",
+      "politeness": "polite",
+      "reviewStatus": "draft",
+      "toneNoteZh": "主动确认是否还有需求，不应代替具体交接。"
+    },
+    {
+      "itemId": "itm_expr-could-you-confirm-the-time-main",
+      "expressionId": "ent_expr-could-you-confirm-the-time",
+      "scene": "work",
+      "situationZh": "请对方确认约定的时间",
+      "communicativePurposeZh": "核对时间",
+      "politeness": "polite",
+      "reviewStatus": "draft",
+      "toneNoteZh": "核对约定时间，避免单凭自己猜测。"
+    },
+    {
+      "itemId": "itm_expr-i-ll-check-and-let-you-know-main",
+      "expressionId": "ent_expr-i-ll-check-and-let-you-know",
+      "scene": "work",
+      "situationZh": "先核对信息再答复",
+      "communicativePurposeZh": "核查后回复",
+      "politeness": "neutral",
+      "reviewStatus": "draft",
+      "toneNoteZh": "先核查再答复，比 I'll let you know 多一项核实动作。"
+    }
+  ]
+}

@@ -1,0 +1,81 @@
+{
+  "manifestPreparedAtUtc": "2026-09-27",
+  "manifestUpdatedAtUtc": "2026-09-30",
+  "sources": {
+    "cefrJ": {
+      "name": "CEFR-J Wordlist",
+      "version": "1.6",
+      "downloadedAtUtc": "2026-09-27",
+      "officialPage": "https://www.cefr-j.org/download.html",
+      "archiveUrl": "https://www.cefr-j.org/data/CEFRJ_wordlist_ver1.6.zip",
+      "archiveSha256": "c837d2c00ab8954ed8db48e79afd8ef37099570295fec36950dbf9322303a37a",
+      "workbookSha256": "e41033a12f92983012a0a6b201d4f1f860b7ba3de700c2c3b89660ea21a390e1",
+      "extractedAllCsvSha256": "5555784518322ea1078fb48e9b2b43fc9267d287011fc1e4328c8faf4085e80b",
+      "selectedRowsSha256": "1e9982ed0adb050518562394773f79c76c2255717f75c02b9b2aa973581d21d3",
+      "worksheet": "ALL",
+      "attribution": "『CEFR-J Wordlist Version 1.6』 東京外国語大学投野由紀夫研究室 (downloaded 2026-09-27 from https://www.cefr-j.org/download.html)",
+      "usageNotice": "The Wordlist page assigns copyright to the Tono Laboratory at Tokyo University of Foreign Studies and states that research, education, and commercial use is free with proper citation. The site's broader contact page also discusses permission for CEFR-J use; confirm publication requirements before final release."
+    },
+    "ngsl": {
+      "name": "NGSL with basic statistics",
+      "version": "1.2",
+      "status": "user-provided-original-file",
+      "receivedAtUtc": "2026-09-27",
+      "officialSite": "https://www.newgeneralservicelist.com/new-general-service-list",
+      "fileName": "NGSL_1.2_stats.csv",
+      "sha256": "2098bab8955a120a9766c6282a51d7d578c6cb0a7d946600d2ffb73ba25a0b44",
+      "selectedRowsSha256": "f933b99fcbead79c34967b057a5fa061bba1c944eb7e3b0f4d9caba26c85d6bd",
+      "rows": 2809,
+      "rankColumn": "SFI Rank",
+      "provenanceNote": "The user supplied a saved official 1.2 statistics file. Its format and local checksum were checked; no official checksum is available to independently authenticate these exact bytes.",
+      "license": "CC BY-SA 4.0",
+      "attribution": "New General Service List (NGSL), Browne, Culligan & Phillips, licensed under CC BY-SA 4.0. Source: https://www.newgeneralservicelist.com/new-general-service-list"
+    },
+    "ngslSpoken": {
+      "name": "NGSL-Spoken with basic statistics",
+      "version": "1.2",
+      "status": "user-provided-original-file",
+      "receivedAtUtc": "2026-09-27",
+      "officialSite": "https://www.newgeneralservicelist.com/ngsl-spoken",
+      "fileName": "NGSL-Spoken_1.2_stats.csv",
+      "sha256": "07708940c50a07cac4f507fd1e87bdd50081d7b87713a66a99beb3c8c4d11ac8",
+      "selectedRowsSha256": "97fcde9f5422042e5f8509003e7bee69dedae87976fe1fa1f24aba418f76cbc5",
+      "rows": 721,
+      "validRankRows": 720,
+      "rankColumn": "Rank",
+      "provenanceNote": "The user supplied a saved official 1.2 statistics file. Its format and local checksum were checked; no official checksum is available to independently authenticate these exact bytes.",
+      "license": "CC BY-SA 4.0",
+      "attribution": "New General Service List-Spoken (NGSL-S), Browne & Culligan, licensed under CC BY-SA 4.0. Source: https://www.newgeneralservicelist.com/ngsl-spoken",
+      "sourceAnomaly": "Source CSV row 407 has Lemma TRUE and #N/A in Rank, SFI, and U. No rank is inferred."
+    },
+    "britfone": {
+      "name": "Britfone main dictionary",
+      "version": "3.0.1",
+      "downloadedAtUtc": "2026-09-27",
+      "officialPage": "https://github.com/JoseLlarena/Britfone",
+      "commit": "1062be14adc96c358f2087ac5449d72130c7a6f4",
+      "rawUrl": "https://raw.githubusercontent.com/JoseLlarena/Britfone/1062be14adc96c358f2087ac5449d72130c7a6f4/britfone.main.3.0.1.csv",
+      "sha256": "59f197e98520856d1cc88e380beb54e4314d8712efc4d588b6778819c502d920",
+      "selectedRowsSha256": "6e441cc04d463b8075269d584a95b3cf2de43c72bc67285fecaa3a8069a313da",
+      "license": "MIT",
+      "attribution": "Britfone by Jose Llarena, copyright 2017; retain the MIT license notice when redistributing substantial portions."
+    },
+    "tatoeba": {
+      "name": "Tatoeba English/Mandarin sentence text and direct links",
+      "snapshotDateUtc": "2026-09-26",
+      "downloadedAtUtc": "2026-09-27",
+      "officialDownloads": "https://tatoeba.org/en/downloads",
+      "officialExportBase": "https://downloads.tatoeba.org/exports/per_language/",
+      "englishFile": "eng/eng_sentences.tsv.bz2",
+      "englishSha256": "f0568ae34496f8a03758ce6821b68da04b1fe67a9300de8d26d50494ae5aceab",
+      "mandarinFile": "cmn/cmn_sentences.tsv.bz2",
+      "mandarinSha256": "63a1448d929237509ba789422a0d392f23ec772ae47804ad6b49c6b358667bca",
+      "linksFile": "eng/eng-cmn_links.tsv.bz2",
+      "linksSha256": "1705a554287aa04d95b3d7f14ac5e801330ecc3e992c4a9791ee13f76c4f9c6d",
+      "selectedSentencesSha256": "4da643f4ba0d1e3006d9d487aaf6fcb7154baab2f2aa4deddc36b3edda3eafa9",
+      "selectedLinksSha256": "7f79cefdc8ce540741b10d5f4c2f9ed6c6493501842b0f9bdb9c30bd427d0624",
+      "license": "CC BY 2.0 FR for text; some sentences may be CC0",
+      "attribution": "Text candidates from Tatoeba (https://tatoeba.org), released under CC BY 2.0 FR. Sentence IDs link back to the original pages. No Tatoeba audio was used."
+    }
+  }
+}

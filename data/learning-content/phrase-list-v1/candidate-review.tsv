@@ -1,0 +1,297 @@
+phrase	suggestedCEFR	type	teachingIntentZh	domains	multipleBasicSenses	decision	reviewReasonZh	frozenOrder
+get up	A1	phrasal-verb	起床	daily	no	selected	项目编辑判断：动词与小品词共同形成「起床」这一用法；拆开记忆易漏掉整体意义，可用于日常交流。	1
+wake up	A1	phrasal-verb	醒来	daily	no	selected	项目编辑判断：动词与小品词共同形成「醒来」这一用法；拆开记忆易漏掉整体意义，可用于日常交流。	8
+sit down	A1	phrasal-verb	坐下	daily	no	selected	项目编辑判断：动词与小品词共同形成「坐下」这一用法；拆开记忆易漏掉整体意义，可用于日常交流。	16
+stand up	A1	phrasal-verb	站起来	daily	no	selected	项目编辑判断：动词与小品词共同形成「站起来」这一用法；拆开记忆易漏掉整体意义，可用于日常交流。	17
+come in	A1	phrasal-verb	进来	daily	no	selected	项目编辑判断：动词与小品词共同形成「进来」这一用法；拆开记忆易漏掉整体意义，可用于日常交流。	23
+go out	A1	phrasal-verb	外出	daily	yes	selected	项目编辑判断：动词与小品词共同形成「外出」这一用法；拆开记忆易漏掉整体意义，可用于日常交流。	25
+come back	A1	phrasal-verb	回来	daily	no	selected	项目编辑判断：动词与小品词共同形成「回来」这一用法；拆开记忆易漏掉整体意义，可用于日常交流。	31
+go back	A1	phrasal-verb	返回	daily,travel	no	selected	项目编辑判断：动词与小品词共同形成「返回」这一用法；拆开记忆易漏掉整体意义，可用于日常交流、旅行。	32
+get back	A2	phrasal-verb	返回	daily,travel	yes	selected	项目编辑判断：动词与小品词共同形成「返回」这一用法；拆开记忆易漏掉整体意义，可用于日常交流、旅行。	9
+hurry up	A1	phrasal-verb	快点	daily	no	selected	项目编辑判断：动词与小品词共同形成「快点」这一用法；拆开记忆易漏掉整体意义，可用于日常交流。	40
+slow down	A2	phrasal-verb	放慢速度	daily,travel	no	selected	项目编辑判断：动词与小品词共同形成「放慢速度」这一用法；拆开记忆易漏掉整体意义，可用于日常交流、旅行。	33
+turn on	A1	phrasal-verb	打开设备	daily	no	selected	项目编辑判断：动词与小品词共同形成「打开设备」这一用法；拆开记忆易漏掉整体意义，可用于日常交流。	41
+turn off	A1	phrasal-verb	关闭设备	daily	no	selected	项目编辑判断：动词与小品词共同形成「关闭设备」这一用法；拆开记忆易漏掉整体意义，可用于日常交流。	47
+put on	A1	phrasal-verb	穿上	daily	yes	selected	项目编辑判断：动词与小品词共同形成「穿上」这一用法；拆开记忆易漏掉整体意义，可用于日常交流。	49
+take off	A2	phrasal-verb	脱下；起飞	daily,travel	yes	selected	项目编辑判断：动词与小品词共同形成「脱下；起飞」这一用法；拆开记忆易漏掉整体意义，可用于日常交流、旅行。	57
+try on	A2	phrasal-verb	试穿	daily	no	selected	项目编辑判断：动词与小品词共同形成「试穿」这一用法；拆开记忆易漏掉整体意义，可用于日常交流。	81
+look for	A1	prepositional-verb	寻找	daily	no	selected	项目编辑判断：动词需要连同介词一起掌握，才能表达「寻找」；可用于日常交流。	6
+look at	A1	prepositional-verb	看；看着（某人或某物）	daily	no	selected	项目编辑修正：look at 后接观看对象；明确看着的对象，避免与表示朝某方向看的 look towards 混淆。	14
+look after	A2	prepositional-verb	照顾	daily	no	selected	项目编辑判断：动词需要连同介词一起掌握，才能表达「照顾」；可用于日常交流。	30
+look up	A2	phrasal-verb	查找信息	daily	yes	selected	项目编辑判断：动词与小品词共同形成「查找信息」这一用法；拆开记忆易漏掉整体意义，可用于日常交流。	105
+look around	A2	phrasal-verb	四处看看	daily,travel	no	selected	项目编辑判断：动词与小品词共同形成「四处看看」这一用法；拆开记忆易漏掉整体意义，可用于日常交流、旅行。	113
+find out	A2	phrasal-verb	弄清楚	daily,business	no	selected	项目编辑判断：动词与小品词共同形成「弄清楚」这一用法；拆开记忆易漏掉整体意义，可用于日常交流、基础工作沟通。	120
+pick up	A2	phrasal-verb	拿起；接人	daily,travel	yes	selected	项目编辑判断：动词与小品词共同形成「拿起；接人」这一用法；拆开记忆易漏掉整体意义，可用于日常交流、旅行。	121
+put down	A2	phrasal-verb	放下	daily	yes	selected	项目编辑判断：动词与小品词共同形成「放下」这一用法；拆开记忆易漏掉整体意义，可用于日常交流。	128
+give back	A2	phrasal-verb	归还	daily	no	selected	项目编辑判断：动词与小品词共同形成「归还」这一用法；拆开记忆易漏掉整体意义，可用于日常交流。	129
+come out	A2	phrasal-verb	出来	daily	yes	selected	项目编辑判断：动词与小品词共同形成「出来」这一用法；拆开记忆易漏掉整体意义，可用于日常交流。	136
+go in	A1	phrasal-verb	进去	daily	no	excluded	普通动词加方向副词，意义透明
+get in	A2	phrasal-verb	进入车辆	daily,travel	yes	selected	项目编辑判断：动词与小品词共同形成「进入车辆」这一用法；拆开记忆易漏掉整体意义，可用于日常交流、旅行。	137
+get out	A2	phrasal-verb	离开车辆	daily,travel	yes	selected	项目编辑判断：动词与小品词共同形成「离开车辆」这一用法；拆开记忆易漏掉整体意义，可用于日常交流、旅行。	144
+get on	A2	phrasal-verb	上车	daily,travel	yes	selected	项目编辑判断：动词与小品词共同形成「上车」这一用法；拆开记忆易漏掉整体意义，可用于日常交流、旅行。	145
+get off	A2	phrasal-verb	下车	daily,travel	yes	selected	项目编辑判断：动词与小品词共同形成「下车」这一用法；拆开记忆易漏掉整体意义，可用于日常交流、旅行。	152
+get into	A2	phrasal-verb	进入车辆	daily,travel	no	excluded	与 get in 的基础乘车义项属带宾语的句法形式变化，首版不单列。
+get out of	A2	phrasal-verb	从……出来	daily,travel	yes	excluded	与 get out 的基础离车义项属带宾语的句法形式变化，首版不单列。
+come from	A1	prepositional-verb	来自	daily	no	selected	项目编辑判断：动词需要连同介词一起掌握，才能表达「来自」；可用于日常交流。	22
+come over	A2	phrasal-verb	过来拜访	daily	no	selected	项目编辑判断：动词与小品词共同形成「过来拜访」这一用法；拆开记忆易漏掉整体意义，可用于日常交流。	153
+go away	A2	phrasal-verb	离开	daily	no	selected	项目编辑判断：动词与小品词共同形成「离开」这一用法；拆开记忆易漏掉整体意义，可用于日常交流。	160
+go on	A2	phrasal-verb	继续；发生	daily	yes	selected	项目编辑判断：动词与小品词共同形成「继续；发生」这一用法；拆开记忆易漏掉整体意义，可用于日常交流。	161
+go ahead	A2	phrasal-verb	先走；继续做	daily,business	yes	selected	项目编辑判断：动词与小品词共同形成「先走；继续做」这一用法；拆开记忆易漏掉整体意义，可用于日常交流、基础工作沟通。	166
+give up	A2	phrasal-verb	放弃	daily	no	selected	项目编辑判断：动词与小品词共同形成「放弃」这一用法；拆开记忆易漏掉整体意义，可用于日常交流。	167
+carry on	A2	phrasal-verb	继续	daily,business	no	selected	项目编辑判断：动词与小品词共同形成「继续」这一用法；拆开记忆易漏掉整体意义，可用于日常交流、基础工作沟通。	168
+keep on	A2	phrasal-verb	继续做	daily	no	selected	项目编辑判断：动词与小品词共同形成「继续做」这一用法；拆开记忆易漏掉整体意义，可用于日常交流。	169
+hold on	A2	phrasal-verb	稍等	daily,business	yes	selected	项目编辑判断：动词与小品词共同形成「稍等」这一用法；拆开记忆易漏掉整体意义，可用于日常交流、基础工作沟通。	174
+wait for	A1	prepositional-verb	等待	daily,travel	no	selected	项目编辑判断：动词需要连同介词一起掌握，才能表达「等待」；可用于日常交流、旅行。	38
+ask for	A2	prepositional-verb	请求；索要	daily,business	no	selected	项目编辑判断：动词需要连同介词一起掌握，才能表达「请求；索要」；可用于日常交流、基础工作沟通。	54
+talk about	A1	prepositional-verb	谈论	daily,business	no	selected	项目编辑判断：动词需要连同介词一起掌握，才能表达「谈论」；可用于日常交流、基础工作沟通。	46
+think about	A1	prepositional-verb	考虑	daily,business	no	selected	项目编辑判断：动词需要连同介词一起掌握，才能表达「考虑」；可用于日常交流、基础工作沟通。	62
+listen to	A1	prepositional-verb	听	daily	no	selected	项目编辑判断：动词需要连同介词一起掌握，才能表达「听」；可用于日常交流。	70
+look forward to	A2	prepositional-verb	期待	daily,business	no	selected	项目编辑判断：动词需要连同介词一起掌握，才能表达「期待」；可用于日常交流、基础工作沟通。	78
+hear from	A2	prepositional-verb	收到……消息	daily,business	no	selected	项目编辑判断：动词需要连同介词一起掌握，才能表达「收到……消息」；可用于日常交流、基础工作沟通。	102
+speak to	A1	prepositional-verb	与……说话	daily,business	no	selected	项目编辑判断：动词需要连同介词一起掌握，才能表达「与……说话」；可用于日常交流、基础工作沟通。	86
+write down	A2	phrasal-verb	记下	daily,business	no	selected	项目编辑判断：动词与小品词共同形成「记下」这一用法；拆开记忆易漏掉整体意义，可用于日常交流、基础工作沟通。	175
+fill in	A2	phrasal-verb	填写表格	daily,travel,business	no	selected	项目编辑判断：动词与小品词共同形成「填写表格」这一用法；拆开记忆易漏掉整体意义，可用于日常交流、旅行、基础工作沟通。	176
+fill out	A2	phrasal-verb	填写表格	daily,travel,business	no	excluded	与英式课程优先采用的 fill in 属近义地区用法，本版不占第二名额
+check in	A2	phrasal-verb	办理登记入住	travel	yes	selected	项目编辑判断：动词与小品词共同形成「办理登记入住」这一用法；拆开记忆易漏掉整体意义，可用于旅行。	177
+check out	A2	phrasal-verb	退房；查看	travel,daily	yes	selected	项目编辑判断：动词与小品词共同形成「退房；查看」这一用法；拆开记忆易漏掉整体意义，可用于旅行、日常交流。	182
+set off	A2	phrasal-verb	出发	travel	yes	selected	项目编辑判断：动词与小品词共同形成「出发」这一用法；拆开记忆易漏掉整体意义，可用于旅行。	183
+run out of	A2	phrasal-verb	用完	daily	no	selected	项目编辑判断：动词与小品词共同形成「用完」这一用法；拆开记忆易漏掉整体意义，可用于日常交流。	184
+come across	A2	phrasal-verb	偶然遇到	daily	no	selected	项目编辑判断：动词与小品词共同形成「偶然遇到」这一用法；拆开记忆易漏掉整体意义，可用于日常交流。	185
+run into	A2	phrasal-verb	偶然遇到	daily	yes	selected	项目编辑判断：动词与小品词共同形成「偶然遇到」这一用法；拆开记忆易漏掉整体意义，可用于日常交流。	189
+make up	A2	phrasal-verb	编造；和好	daily	yes	selected	项目编辑判断：作为动词词组表达「编造；和好」，与核心词 make-up（名词）分开设稳定 ID。	190
+work out	A2	phrasal-verb	解决；锻炼	daily,business	yes	selected	项目编辑判断：动词与小品词共同形成「解决；锻炼」这一用法；拆开记忆易漏掉整体意义，可用于日常交流、基础工作沟通。	191
+turn around	A2	phrasal-verb	转身；掉头	daily,travel	no	selected	项目编辑判断：动词与小品词共同形成「转身；掉头」这一用法；拆开记忆易漏掉整体意义，可用于日常交流、旅行。	192
+turn back	A2	phrasal-verb	折返	travel	no	selected	项目编辑判断：动词与小品词共同形成「折返」这一用法；拆开记忆易漏掉整体意义，可用于旅行。	193
+bring back	A2	phrasal-verb	带回来	daily	no	selected	项目编辑判断：动词与小品词共同形成「带回来」这一用法；拆开记忆易漏掉整体意义，可用于日常交流。	197
+take back	A2	phrasal-verb	退还；收回	daily	yes	selected	项目编辑判断：动词与小品词共同形成「退还；收回」这一用法；拆开记忆易漏掉整体意义，可用于日常交流。	198
+put away	A2	phrasal-verb	收好	daily	no	selected	项目编辑判断：动词与小品词共同形成「收好」这一用法；拆开记忆易漏掉整体意义，可用于日常交流。	199
+throw away	A2	phrasal-verb	扔掉	daily	no	selected	项目编辑判断：动词与小品词共同形成「扔掉」这一用法；拆开记忆易漏掉整体意义，可用于日常交流。	200
+take out	A2	phrasal-verb	取出；带出去	daily	yes	selected	项目编辑判断：动词与小品词共同形成「取出；带出去」这一用法；拆开记忆易漏掉整体意义，可用于日常交流。	201
+put back	A2	phrasal-verb	放回原处	daily	no	selected	项目编辑判断：动词与小品词共同形成「放回原处」这一用法；拆开记忆易漏掉整体意义，可用于日常交流。	205
+hang up	A2	phrasal-verb	挂断电话	daily,business	yes	selected	项目编辑判断：动词与小品词共同形成「挂断电话」这一用法；拆开记忆易漏掉整体意义，可用于日常交流、基础工作沟通。	206
+call back	A2	phrasal-verb	回电话	daily,business	no	selected	项目编辑判断：动词与小品词共同形成「回电话」这一用法；拆开记忆易漏掉整体意义，可用于日常交流、基础工作沟通。	207
+call off	A2	phrasal-verb	取消	daily,business	no	selected	项目编辑判断：动词与小品词共同形成「取消」这一用法；拆开记忆易漏掉整体意义，可用于日常交流、基础工作沟通。	208
+show up	A2	phrasal-verb	出现；到场	daily	no	selected	项目编辑判断：动词与小品词共同形成「出现；到场」这一用法；拆开记忆易漏掉整体意义，可用于日常交流。	209
+get along with	A2	phrasal-verb	与……相处	daily	no	excluded	英式课程优先保留 get on with 表达相处；同义替代本版暂不占第二名额。
+grow up	A2	phrasal-verb	长大	daily	no	selected	项目编辑判断：动词与小品词共同形成「长大」这一用法；拆开记忆易漏掉整体意义，可用于日常交流。	213
+move in	A2	phrasal-verb	搬入	daily	no	selected	项目编辑判断：动词与小品词共同形成「搬入」这一用法；拆开记忆易漏掉整体意义，可用于日常交流。	214
+move out	A2	phrasal-verb	搬出	daily	no	selected	项目编辑判断：动词与小品词共同形成「搬出」这一用法；拆开记忆易漏掉整体意义，可用于日常交流。	215
+break down	A2	phrasal-verb	车辆或机器故障	daily,travel	yes	selected	项目编辑判断：动词与小品词共同形成「车辆或机器故障」这一用法；拆开记忆易漏掉整体意义，可用于日常交流、旅行。	216
+break up	A2	phrasal-verb	分手	daily	yes	selected	项目编辑判断：动词与小品词共同形成「分手」这一用法；拆开记忆易漏掉整体意义，可用于日常交流。	217
+cut down on	A2	phrasal-verb	减少某事物	daily	no	selected	项目编辑判断：动词与小品词共同形成「减少某事物」这一用法；拆开记忆易漏掉整体意义，可用于日常交流。	220
+turn up	A2	phrasal-verb	调大音量；出现	daily	yes	selected	项目编辑判断：动词与小品词共同形成「调大音量；出现」这一用法；拆开记忆易漏掉整体意义，可用于日常交流。	221
+turn down	A2	phrasal-verb	调低音量；拒绝	daily	yes	selected	项目编辑判断：动词与小品词共同形成「调低音量；拒绝」这一用法；拆开记忆易漏掉整体意义，可用于日常交流。	222
+switch on	A2	phrasal-verb	打开设备	daily	no	excluded	与 turn on 的同义教学目标重叠，本版暂不单列
+switch off	A2	phrasal-verb	关闭设备	daily	no	excluded	与 turn off 的同义教学目标重叠，本版暂不单列
+in front of	A1	preposition	在……前面	daily,travel	no	selected	项目编辑判断：整组表达「在……前面」的关系；作为固定关系词学习更易迁移到日常交流、旅行。	7
+next to	A2	preposition	在……旁边	daily,travel	no	selected	Golden 已审核、CEFR-J 有对应词组记录；作为「在……旁边」整体学习，沿用既有 Entry。	15
+behind	A1	preposition	在……后面	daily	no	excluded	单个单词，不是独立词组
+because of	A2	preposition	因为	daily	no	selected	项目编辑判断：整组表达「因为」的关系；作为固定关系词学习更易迁移到日常交流。	39
+instead of	A2	preposition	代替；而不是	daily	no	selected	项目编辑判断：整组表达「代替；而不是」的关系；作为固定关系词学习更易迁移到日常交流。	63
+out of	A2	preposition	从……里面出来	daily	yes	selected	项目编辑判断：整组表达「从……里面出来」的关系；作为固定关系词学习更易迁移到日常交流。	87
+away from	A2	preposition	远离	daily,travel	no	selected	项目编辑判断：整组表达「远离」的关系；作为固定关系词学习更易迁移到日常交流、旅行。	111
+across from	A2	preposition	在……对面	travel	no	selected	项目编辑判断：整组表达「在……对面」的关系；作为固定关系词学习更易迁移到旅行。	118
+opposite to	A2	preposition	与……相对	daily	no	excluded	基础方位表达优先保留 across from 与 next to；opposite to 在此用途上不够自然，不占名额。
+close to	A2	preposition	靠近	daily,travel	no	selected	项目编辑判断：整组表达「靠近」的关系；作为固定关系词学习更易迁移到日常交流、旅行。	119
+far from	A2	preposition	远离；离……很远	daily,travel	no	selected	项目编辑判断：整组表达「远离；离……很远」的关系；作为固定关系词学习更易迁移到日常交流、旅行。	126
+on the left	A1	adverbial	在左边	daily,travel	no	selected	项目编辑判断：方向说明中的固定方位表达；与 on the right 对应，但左右含义不同，均有旅行用途。	4
+on the right	A1	adverbial	在右边	daily,travel	no	selected	项目编辑判断：方向说明中的固定方位表达；与 on the left 对应，但左右含义不同，均有旅行用途。	20
+in the middle of	A2	preposition	在……中间	daily,travel	no	selected	项目编辑判断：整组表达「在……中间」的关系；作为固定关系词学习更易迁移到日常交流、旅行。	127
+at the end of	A2	preposition	在……末端	daily,travel	no	selected	项目编辑判断：整组表达「在……末端」的关系；作为固定关系词学习更易迁移到日常交流、旅行。	134
+at the beginning of	A2	preposition	在……开始时	daily	no	selected	项目编辑判断：整组表达「在……开始时」的关系；作为固定关系词学习更易迁移到日常交流。	135
+on top of	A2	preposition	在……上面	daily	no	selected	项目编辑判断：整组表达「在……上面」的关系；作为固定关系词学习更易迁移到日常交流。	142
+at home	A1	adverbial	在家	daily	no	selected	项目编辑判断：固定状语整体表示「在家」，可直接帮助理解或描述日常交流。	28
+at work	A1	adverbial	在工作地点	daily,business	no	selected	项目编辑判断：固定状语整体表示「在工作地点」，可直接帮助理解或描述日常交流、基础工作沟通。	44
+at school	A1	adverbial	在学校	daily	no	selected	项目编辑判断：固定状语整体表示「在学校」，可直接帮助理解或描述日常交流。	52
+on holiday	A1	adverbial	在度假	daily,travel	no	selected	项目编辑判断：固定状语整体表示「在度假」，可直接帮助理解或描述日常交流、旅行。	68
+on time	A2	adverbial	准时	daily,travel,business	no	selected	项目编辑判断：固定状语整体表示「准时」，可直接帮助理解或描述日常交流、旅行、基础工作沟通。	12
+in time	A2	adverbial	及时	daily	no	selected	项目编辑判断：固定状语整体表示「及时」，可直接帮助理解或描述日常交流。	36
+at the moment	A2	adverbial	此刻	daily	no	selected	项目编辑判断：固定状语整体表示「此刻」，可直接帮助理解或描述日常交流。	60
+right now	A1	adverbial	现在；立刻	daily	no	selected	项目编辑判断：固定状语整体表示「现在；立刻」，可直接帮助理解或描述日常交流。	76
+in the morning	A1	adverbial	在早上	daily	no	selected	项目编辑判断：以此为时间介词搭配样板；in the afternoon/evening 是名词替换，不另计数。	92
+in the afternoon	A1	adverbial	在下午	daily	no	excluded	与 in the morning 同一时间名词替换模式，不逐项计数
+in the evening	A1	adverbial	在晚上	daily	no	excluded	与 in the morning 同一时间名词替换模式，不逐项计数
+at night	A1	adverbial	在夜间	daily	no	selected	项目编辑判断：固定状语整体表示「在夜间」，可直接帮助理解或描述日常交流。	97
+at first	A2	adverbial	起初	daily	no	selected	项目编辑判断：固定状语整体表示「起初」，可直接帮助理解或描述日常交流。	84
+in the end	A2	adverbial	最后	daily	no	selected	项目编辑判断：固定状语整体表示「最后」，可直接帮助理解或描述日常交流。	108
+for now	A2	adverbial	目前；暂时	daily,business	no	selected	项目编辑判断：固定状语整体表示「目前；暂时」，可直接帮助理解或描述日常交流、基础工作沟通。	116
+from now on	A2	adverbial	从现在起	daily	no	selected	项目编辑判断：固定状语整体表示「从现在起」，可直接帮助理解或描述日常交流。	124
+all day	A1	adverbial	一整天	daily	no	selected	项目编辑判断：固定状语整体表示「一整天」，可直接帮助理解或描述日常交流。	98
+every day	A1	adverbial	每天	daily	no	selected	项目编辑判断：固定状语整体表示「每天」，可直接帮助理解或描述日常交流。	100
+once a week	A1	adverbial	每周一次	daily	no	selected	项目编辑判断：固定状语整体表示「每周一次」，可直接帮助理解或描述日常交流。	101
+from time to time	A2	adverbial	偶尔	daily	no	selected	项目编辑判断：固定状语整体表示「偶尔」，可直接帮助理解或描述日常交流。	132
+one day	A1	adverbial	某一天	daily	yes	selected	项目编辑判断：固定状语整体表示「某一天」，可直接帮助理解或描述日常交流。	103
+at least	A2	adverbial	至少	daily,business	no	selected	项目编辑判断：固定状语整体表示「至少」，可直接帮助理解或描述日常交流、基础工作沟通。	139
+at most	A2	adverbial	至多	daily,business	no	selected	项目编辑判断：固定状语整体表示「至多」，可直接帮助理解或描述日常交流、基础工作沟通。	140
+for example	A2	adverbial	例如	daily,business	no	selected	项目编辑判断：固定状语整体表示「例如」，可直接帮助理解或描述日常交流、基础工作沟通。	147
+of course	A1	adverbial	当然	daily	no	selected	项目编辑判断：作为简短回应中的固定话语标记，不是完整对话句；留在词组而非日常表达名单。	104
+as usual	A2	adverbial	像往常一样	daily	no	selected	项目编辑判断：固定状语整体表示「像往常一样」，可直接帮助理解或描述日常交流。	148
+by the way	A2	adverbial	顺便说一下	daily,business	no	selected	项目编辑判断：作为转换话题的固定话语标记，可在短对话中直接识别；不属于完整句子。	155
+in fact	A2	adverbial	事实上	daily,business	no	selected	项目编辑判断：固定状语整体表示「事实上」，可直接帮助理解或描述日常交流、基础工作沟通。	156
+as soon as	A2	conjunction	一……就……	daily	no	selected	项目编辑判断：整组作为连接结构表示「一……就……」，有助于理解基础句间关系。	24
+even though	A2	conjunction	虽然	daily	no	selected	项目编辑判断：整组作为连接结构表示「虽然」，有助于理解基础句间关系。	48
+so that	A2	conjunction	为了；以便	daily,business	no	selected	项目编辑判断：整组作为连接结构表示「为了；以便」，有助于理解基础句间关系。	72
+as long as	A2	conjunction	只要	daily	no	selected	项目编辑判断：整组作为连接结构表示「只要」，有助于理解基础句间关系。	96
+have to	A1	grammar	必须；不得不	daily,travel,business	no	selected	Golden 已审核、CEFR-J 有对应词组记录；作为「必须；不得不」整体学习，沿用既有 Entry。	3
+according to	A2	preposition	根据	daily,business	no	selected	项目编辑判断：整组表达「根据」的关系；作为固定关系词学习更易迁移到日常交流、基础工作沟通。	143
+up to	A2	preposition	多达；由……决定	daily,business	yes	selected	项目编辑判断：整组表达「多达；由……决定」的关系；作为固定关系词学习更易迁移到日常交流、基础工作沟通。	150
+in addition to	A2	preposition	除……之外还	business	no	selected	项目编辑判断：整组表达「除……之外还」的关系；作为固定关系词学习更易迁移到基础工作沟通。	151
+in case of	A2	preposition	如果发生……	travel,business	no	selected	项目编辑复核：固定介词词组，后接名词指如果发生某种情况；A2 仍为项目编辑建议等级。	158
+in need of	A2	preposition	需要……	daily	no	selected	项目编辑判断：整组表达「需要……」的关系；作为固定关系词学习更易迁移到日常交流。	159
+by hand	A2	adverbial	用手工	daily	no	selected	项目编辑判断：固定状语整体表示「用手工」，可直接帮助理解或描述日常交流。	163
+by mistake	A2	adverbial	无意中；误做	daily	no	selected	项目编辑判断：固定状语整体表示「无意中；误做」，可直接帮助理解或描述日常交流。	164
+on foot	A1	adverbial	步行	daily,travel	no	selected	项目编辑判断：固定状语整体表示「步行」，可直接帮助理解或描述日常交流、旅行。	106
+by bus	A1	adverbial	乘公交车	daily,travel	no	excluded	与 by train / by car 同属可替换交通工具的开放模式，不逐项计数
+by train	A1	adverbial	乘火车	travel	no	excluded	与 by bus / by car 同属可替换交通工具的开放模式，不逐项计数
+by car	A1	adverbial	乘汽车	daily,travel	no	excluded	与 by bus / by train 同属可替换交通工具的开放模式，不逐项计数
+in person	A2	adverbial	本人亲自	daily,business	no	selected	项目编辑复核：固定状语表示本人亲自到场或办理，不误作代词变形。	171
+face to face	A2	adverbial	面对面地	daily,business	no	selected	项目编辑判断：固定状语整体表示「面对面地」，可直接帮助理解或描述日常交流、基础工作沟通。	172
+side by side	A2	adverbial	并排地	daily	no	selected	项目编辑判断：固定状语整体表示「并排地」，可直接帮助理解或描述日常交流。	179
+take care of	A2	collocation	照顾	daily	no	selected	项目编辑判断：习惯搭配可直接表达「照顾」；在日常交流中比逐词临时拼装更实用。	18
+ask for help	A1	collocation	寻求帮助	daily,travel	no	selected	项目编辑判断：习惯搭配可直接表达「寻求帮助」；在日常交流、旅行中比逐词临时拼装更实用。	2
+make a mistake	A2	collocation	犯错	daily,business	no	selected	项目编辑判断：习惯搭配可直接表达「犯错」；在日常交流、基础工作沟通中比逐词临时拼装更实用。	42
+have a look	A2	collocation	看一看	daily	no	selected	项目编辑判断：习惯搭配可直接表达「看一看」；在日常交流中比逐词临时拼装更实用。	66
+have a rest	A2	collocation	休息一下	daily	no	selected	项目编辑判断：习惯搭配可直接表达「休息一下」；在日常交流中比逐词临时拼装更实用。	90
+take a break	A2	collocation	稍作休息	daily,business	no	selected	项目编辑判断：习惯搭配可直接表达「稍作休息」；在日常交流、基础工作沟通中比逐词临时拼装更实用。	114
+take a shower	A1	collocation	洗淋浴	daily	no	selected	项目编辑判断：习惯搭配可直接表达「洗淋浴」；在日常交流中比逐词临时拼装更实用。	10
+take a bath	A1	collocation	洗澡	daily	no	excluded	与 take a shower 的基础洗浴教学目标重叠，本版保留一个
+have breakfast	A1	collocation	吃早餐	daily	no	selected	项目编辑判断：以此为餐饮搭配样板；have lunch/dinner 是餐名替换，不另计数。	26
+have lunch	A1	collocation	吃午餐	daily	no	excluded	与 have breakfast 同一餐名替换模式，不逐项计数
+have dinner	A1	collocation	吃晚餐	daily	no	excluded	与 have breakfast 同一餐名替换模式，不逐项计数
+make breakfast	A2	collocation	做早餐	daily	no	excluded	动词与宾语/状语可自由组合，整体意义透明；不占独立词组名额。
+go shopping	A1	collocation	去购物	daily,travel	no	selected	项目编辑判断：习惯搭配可直接表达「去购物」；在日常交流、旅行中比逐词临时拼装更实用。	34
+go swimming	A1	collocation	去游泳	daily	no	excluded	与 go shopping 同一可替换活动模式，不逐项计数
+go for a walk	A1	collocation	去散步	daily	no	selected	项目编辑判断：习惯搭配可直接表达「去散步」；在日常交流中比逐词临时拼装更实用。	50
+go for a run	A2	collocation	去跑步	daily	no	selected	项目编辑判断：习惯搭配可直接表达「去跑步」；在日常交流中比逐词临时拼装更实用。	122
+go to bed	A1	collocation	上床睡觉	daily	no	selected	项目编辑判断：习惯搭配可直接表达「上床睡觉」；在日常交流中比逐词临时拼装更实用。	55
+get dressed	A1	collocation	穿好衣服	daily	no	selected	项目编辑判断：习惯搭配可直接表达「穿好衣服」；在日常交流中比逐词临时拼装更实用。	56
+brush your teeth	A1	collocation	刷牙	daily	no	excluded	动词与宾语/状语可自由组合，整体意义透明；不占独立词组名额。
+wash your hands	A1	collocation	洗手	daily	no	excluded	动词与宾语/状语可自由组合，整体意义透明；不占独立词组名额。
+do the dishes	A2	collocation	洗餐具	daily	no	selected	项目编辑判断：习惯搭配可直接表达「洗餐具」；在日常交流中比逐词临时拼装更实用。	130
+do the washing	A2	collocation	洗衣服	daily	no	selected	项目编辑判断：习惯搭配可直接表达「洗衣服」；在日常交流中比逐词临时拼装更实用。	138
+make the bed	A2	collocation	整理床铺	daily	no	selected	项目编辑判断：习惯搭配可直接表达「整理床铺」；在日常交流中比逐词临时拼装更实用。	146
+clean the house	A1	collocation	打扫房子	daily	no	excluded	普通动词宾语组合，意义透明
+make a phone call	A2	collocation	打电话	daily,business	no	selected	项目编辑判断：习惯搭配可直接表达「打电话」；在日常交流、基础工作沟通中比逐词临时拼装更实用。	154
+send a message	A1	collocation	发消息	daily,business	no	excluded	普通动词宾语组合，意义透明
+leave a message	A2	collocation	留言	daily,business	no	selected	项目编辑判断：习惯搭配可直接表达「留言」；在日常交流、基础工作沟通中比逐词临时拼装更实用。	162
+keep in touch	A2	collocation	保持联系	daily,business	no	selected	项目编辑判断：习惯搭配可直接表达「保持联系」；在日常交流、基础工作沟通中比逐词临时拼装更实用。	170
+get in touch with	A2	collocation	与……取得联系	daily,business	no	selected	项目编辑判断：习惯搭配可直接表达「与……取得联系」；在日常交流、基础工作沟通中比逐词临时拼装更实用。	178
+make friends	A1	collocation	交朋友	daily	no	selected	项目编辑判断：习惯搭配可直接表达「交朋友」；在日常交流中比逐词临时拼装更实用。	58
+spend time with	A2	collocation	与……共度时光	daily	no	selected	项目编辑判断：习惯搭配可直接表达「与……共度时光」；在日常交流中比逐词临时拼装更实用。	186
+have a good time	A1	collocation	玩得开心	daily,travel	no	selected	项目编辑判断：习惯搭配可直接表达「玩得开心」；在日常交流、旅行中比逐词临时拼装更实用。	64
+have fun	A1	collocation	玩得开心	daily	no	selected	项目编辑判断：习惯搭配可直接表达「玩得开心」；在日常交流中比逐词临时拼装更实用。	65
+feel better	A1	collocation	感觉好些	daily	no	excluded	普通系动词加形容词组合，意义透明
+feel sick	A1	collocation	感到恶心；不舒服	daily,travel	no	selected	项目编辑判断：习惯搭配可直接表达「感到恶心；不舒服」；在日常交流、旅行中比逐词临时拼装更实用。	71
+catch a cold	A2	collocation	感冒	daily	no	selected	项目编辑判断：习惯搭配可直接表达「感冒」；在日常交流中比逐词临时拼装更实用。	194
+get well	A1	collocation	康复	daily	no	selected	项目编辑判断：习惯搭配可直接表达「康复」；在日常交流中比逐词临时拼装更实用。	73
+take medicine	A2	collocation	服药	daily,travel	no	excluded	动词与宾语/状语可自由组合，整体意义透明；不占独立词组名额。
+get lost	A1	collocation	迷路	daily,travel	no	selected	项目编辑判断：习惯搭配可直接表达「迷路」；在日常交流、旅行中比逐词临时拼装更实用。	74
+miss the bus	A2	collocation	没赶上公交车	daily,travel	no	excluded	动词与宾语/状语可自由组合，整体意义透明；不占独立词组名额。
+catch a train	A2	collocation	赶上火车	travel	no	excluded	动词与宾语/状语可自由组合，整体意义透明；不占独立词组名额。
+book a room	A2	collocation	预订房间	travel	no	excluded	动词与宾语/状语可自由组合，整体意义透明；不占独立词组名额。
+make a reservation	A2	collocation	预约；预订	travel,daily	no	selected	项目编辑判断：习惯搭配可直接表达「预约；预订」；在旅行、日常交流中比逐词临时拼装更实用。	202
+buy a ticket	A1	collocation	买票	travel	no	excluded	动词与宾语/状语可自由组合，整体意义透明；不占独立词组名额。
+show your passport	A2	collocation	出示护照	travel	no	excluded	动词与宾语/状语可自由组合，整体意义透明；不占独立词组名额。
+pay by card	A2	collocation	刷卡付款	daily,travel	no	selected	项目编辑判断：习惯搭配可直接表达「刷卡付款」；在日常交流、旅行中比逐词临时拼装更实用。	210
+pay in cash	A2	collocation	用现金付款	daily,travel	no	selected	项目编辑判断：习惯搭配可直接表达「用现金付款」；在日常交流、旅行中比逐词临时拼装更实用。	218
+ask for directions	A2	collocation	问路	travel	no	selected	项目编辑判断：习惯搭配可直接表达「问路」；在旅行中比逐词临时拼装更实用。	226
+change trains	A2	collocation	换乘火车	travel	no	excluded	动词与宾语/状语可自由组合，整体意义透明；不占独立词组名额。
+make a decision	A2	collocation	作决定	daily,business	no	selected	项目编辑判断：习惯搭配可直接表达「作决定」；在日常交流、基础工作沟通中比逐词临时拼装更实用。	230
+make a plan	A2	collocation	制订计划	daily,business	no	selected	项目编辑判断：习惯搭配可直接表达「制订计划」；在日常交流、基础工作沟通中比逐词临时拼装更实用。	231
+make a choice	A2	collocation	作选择	daily	no	selected	项目编辑判断：习惯搭配可直接表达「作选择」；在日常交流中比逐词临时拼装更实用。	232
+make sure	A2	collocation	确保；确认	daily,business	no	selected	项目编辑判断：习惯搭配可直接表达「确保；确认」；在日常交流、基础工作沟通中比逐词临时拼装更实用。	233
+pay attention to	A2	collocation	注意	daily,business	no	selected	项目编辑判断：习惯搭配可直接表达「注意」；在日常交流、基础工作沟通中比逐词临时拼装更实用。	234
+take part in	A2	collocation	参加	daily,business	no	selected	项目编辑判断：习惯搭配可直接表达「参加」；在日常交流、基础工作沟通中比逐词临时拼装更实用。	235
+work together	A1	collocation	一起工作	business	no	excluded	普通动词副词组合，意义透明
+solve a problem	A2	collocation	解决问题	daily,business	no	excluded	动词与宾语/状语可自由组合，整体意义透明；不占独立词组名额。
+keep a promise	A2	collocation	信守诺言	daily,business	no	selected	项目编辑判断：习惯搭配可直接表达「信守诺言」；在日常交流、基础工作沟通中比逐词临时拼装更实用。	236
+make an appointment	A2	collocation	预约	daily,business	no	selected	项目编辑判断：习惯搭配可直接表达「预约」；在日常交流、基础工作沟通中比逐词临时拼装更实用。	237
+have a meeting	A2	collocation	开会	business	no	excluded	动词与宾语/状语可自由组合，整体意义透明；不占独立词组名额。
+arrive on time	A2	collocation	准时到达	daily,business	no	excluded	动词与宾语/状语可自由组合，整体意义透明；不占独立词组名额。
+make progress	A2	collocation	取得进步	daily	no	selected	项目编辑判断：习惯搭配可直接表达「取得进步」；在日常交流中比逐词临时拼装更实用。	238
+get ready for	A2	collocation	为……做好准备	daily,travel	no	selected	项目编辑判断：习惯搭配可直接表达「为……做好准备」；在日常交流、旅行中比逐词临时拼装更实用。	239
+be interested in	A2	collocation	对……感兴趣	daily	no	selected	项目编辑判断：习惯搭配可直接表达「对……感兴趣」；在日常交流中比逐词临时拼装更实用。	240
+be good at	A1	collocation	擅长	daily	no	selected	项目编辑判断：习惯搭配可直接表达「擅长」；在日常交流中比逐词临时拼装更实用。	79
+be afraid of	A2	collocation	害怕	daily	no	selected	项目编辑判断：习惯搭配可直接表达「害怕」；在日常交流中比逐词临时拼装更实用。	241
+be proud of	A2	collocation	为……自豪	daily	no	selected	项目编辑判断：习惯搭配可直接表达「为……自豪」；在日常交流中比逐词临时拼装更实用。	242
+be different from	A2	collocation	与……不同	daily	no	selected	项目编辑判断：习惯搭配可直接表达「与……不同」；在日常交流中比逐词临时拼装更实用。	243
+be worried about	A2	collocation	担心	daily	no	selected	项目编辑判断：习惯搭配可直接表达「担心」；在日常交流中比逐词临时拼装更实用。	244
+be late for	A1	collocation	……迟到	daily,travel	no	selected	项目编辑修正：明确 for 后接学校、工作或会议等迟到目标；不表示做某事迟到。	80
+be ready to	A2	collocation	准备好做某事	daily	no	selected	项目编辑判断：习惯搭配可直接表达「准备好做某事」；在日常交流中比逐词临时拼装更实用。	245
+would like to	A1	grammar	想要做某事的礼貌说法	daily,travel	no	selected	项目编辑判断：基础结构整体用于表达「想要做某事的礼貌说法」；连同搭配方式学习，便于日常交流、旅行。	11
+be able to	A2	grammar	能够做某事	daily,business	no	selected	项目编辑判断：基础结构整体用于表达「能够做某事」；连同搭配方式学习，便于日常交流、基础工作沟通。	27
+have got	A1	grammar	拥有；有	daily	yes	selected	项目编辑判断：基础结构整体用于表达「拥有；有」；连同搭配方式学习，便于日常交流。	19
+there is	A1	grammar	有一个；存在	daily,travel	no	selected	项目编辑判断：基础存在句型作为一个结构教授；复数 there are 是其语法变化，不另占名额。	35
+how much	A1	grammar	多少；多少钱	daily,travel	no	selected	项目编辑判断：基础结构整体用于表达「多少；多少钱」；连同搭配方式学习，便于日常交流、旅行。	43
+how many	A1	grammar	多少个	daily	no	selected	项目编辑判断：基础结构整体用于表达「多少个」；连同搭配方式学习，便于日常交流。	59
+what time	A1	grammar	几点	daily,travel	no	selected	项目编辑判断：基础结构整体用于表达「几点」；连同搭配方式学习，便于日常交流、旅行。	67
+in order to	A2	grammar	为了	daily,business	no	selected	项目编辑判断：基础结构整体用于表达「为了」；连同搭配方式学习，便于日常交流、基础工作沟通。	51
+used to	A2	grammar	过去常常	daily	no	selected	项目编辑判断：基础结构整体用于表达「过去常常」；连同搭配方式学习，便于日常交流。	75
+need to	A1	grammar	需要做某事	daily	no	excluded	普通动词加不定式的开放组合，不作为独立词组。
+want to	A1	grammar	想要做某事	daily	no	excluded	普通动词加不定式的开放组合，不作为独立词组。
+plan to	A2	grammar	计划做某事	daily,travel	no	excluded	普通动词加不定式的开放语法组合
+try to	A2	grammar	努力做某事	daily	no	excluded	普通动词加不定式的开放语法组合
+have got to	A2	grammar	必须做某事	daily	no	selected	项目编辑判断：基础结构整体用于表达「必须做某事」；连同搭配方式学习，便于日常交流。	99
+there are	A1	grammar	有多个；存在	daily,travel	no	excluded	与 there is 同一存在句型的数变化，不单列词组
+how long	A1	grammar	多久；多长	daily,travel	yes	selected	项目编辑判断：基础结构整体用于表达「多久；多长」；连同搭配方式学习，便于日常交流、旅行。	82
+how often	A2	grammar	多久一次	daily	no	selected	项目编辑判断：基础结构整体用于表达「多久一次」；连同搭配方式学习，便于日常交流。	107
+what kind of	A2	grammar	哪一种	daily,travel	no	selected	项目编辑判断：基础结构整体用于表达「哪一种」；连同搭配方式学习，便于日常交流、旅行。	115
+a lot of	A1	grammar	许多	daily	no	selected	项目编辑判断：基础结构整体用于表达「许多」；连同搭配方式学习，便于日常交流。	83
+a little	A1	grammar	一点儿	daily	yes	selected	项目编辑判断：基础结构整体用于表达「一点儿」；连同搭配方式学习，便于日常交流。	88
+a few	A1	grammar	少数几个	daily	no	selected	项目编辑判断：基础结构整体用于表达「少数几个」；连同搭配方式学习，便于日常交流。	89
+too much	A2	grammar	过多的不可数事物	daily	no	selected	项目编辑判断：基础结构整体用于表达「过多的不可数事物」；连同搭配方式学习，便于日常交流。	123
+too many	A2	grammar	过多的可数事物	daily	no	selected	项目编辑判断：基础结构整体用于表达「过多的可数事物」；连同搭配方式学习，便于日常交流。	131
+ice cream	A1	compound-noun	冰淇淋这种食品	daily	no	selected	Golden 已审核、CEFR-J 有对应词组记录；作为「冰淇淋这种食品」整体学习，沿用既有 Entry。	5
+bus stop	A2	compound-noun	公交车站	daily,travel	no	selected	Golden 已审核、CEFR-J 有对应词组记录；作为「公交车站」整体学习，沿用既有 Entry。	21
+credit card	A1	compound-noun	信用卡	daily,travel	no	selected	Golden 已审核、CEFR-J 有对应词组记录；作为「信用卡」整体学习，沿用既有 Entry。	13
+post office	A2	compound-noun	邮局	daily,travel	no	selected	Golden 已审核、CEFR-J 有对应词组记录；作为「邮局」整体学习，沿用既有 Entry。	45
+train station	A1	compound-noun	火车站	travel	no	selected	项目编辑判断：整体命名「火车站」，是旅行中可直接识别的词汇单位。	29
+bus station	A2	compound-noun	长途汽车站	travel	no	selected	项目编辑判断：整体命名「长途汽车站」，是旅行中可直接识别的词汇单位。	69
+phone number	A1	compound-noun	电话号码	daily,business	no	selected	项目编辑判断：整体命名「电话号码」，是日常交流、基础工作沟通中可直接识别的词汇单位。	37
+first name	A1	compound-noun	名（不包括姓）	daily,travel	no	selected	项目编辑修正：表格场景必须区分名与姓，避免学习者误填完整姓名。	53
+last name	A1	compound-noun	姓氏	daily,travel	no	selected	项目编辑判断：整体命名「姓氏」，是日常交流、旅行中可直接识别的词汇单位。	61
+family name	A2	compound-noun	姓氏	daily,travel	no	excluded	与 last name 表达同一基础教学目标，本版保留一个
+mobile phone	A1	compound-noun	手机	daily	no	selected	项目编辑判断：整体命名「手机」，是日常交流中可直接识别的词汇单位。	77
+phone call	A1	compound-noun	电话通话	daily,business	no	selected	项目编辑判断：整体命名「电话通话」，是日常交流、基础工作沟通中可直接识别的词汇单位。	85
+email address	A2	compound-noun	电子邮箱地址	daily,business	no	selected	项目编辑判断：整体命名「电子邮箱地址」，是日常交流、基础工作沟通中可直接识别的词汇单位。	93
+cash machine	A2	compound-noun	自动取款机	daily,travel	no	selected	项目编辑判断：整体命名「自动取款机」，是日常交流、旅行中可直接识别的词汇单位。	109
+shopping centre	A2	compound-noun	购物中心	daily,travel	no	selected	项目编辑判断：整体命名「购物中心」，是日常交流、旅行中可直接识别的词汇单位。	117
+city centre	A2	compound-noun	市中心	travel	no	selected	项目编辑判断：整体命名「市中心」，是旅行中可直接识别的词汇单位。	125
+traffic light	A2	compound-noun	交通信号灯	daily,travel	no	selected	项目编辑判断：整体命名「交通信号灯」，是日常交流、旅行中可直接识别的词汇单位。	133
+car park	A2	compound-noun	停车场	daily,travel	no	selected	项目编辑判断：整体命名「停车场」，是日常交流、旅行中可直接识别的词汇单位。	141
+boarding pass	A2	compound-noun	登机牌	travel	no	selected	项目编辑判断：整体命名「登机牌」，是旅行中可直接识别的词汇单位。	149
+seat belt	A2	compound-noun	安全带	travel	no	selected	项目编辑判断：整体命名「安全带」，是旅行中可直接识别的词汇单位。	157
+room number	A1	compound-noun	房间号码	travel	no	excluded	开放名词修饰组合，不必独立记忆
+customer service	A2	compound-noun	客户服务	daily,business	no	selected	项目编辑判断：整体命名「客户服务」，是日常交流、基础工作沟通中可直接识别的词汇单位。	165
+opening hours	A2	compound-noun	营业时间	daily,travel	no	selected	项目编辑判断：整体命名「营业时间」，是日常交流、旅行中可直接识别的词汇单位。	173
+public transport	A2	compound-noun	公共交通	travel	no	selected	项目编辑判断：整体命名「公共交通」，是旅行中可直接识别的词汇单位。	181
+get on with	A2	phrasal-verb	与……相处	daily	no	selected	项目编辑判断：动词与小品词共同形成「与……相处」这一用法；拆开记忆易漏掉整体意义，可用于日常交流。	223
+get together	A2	phrasal-verb	聚在一起	daily	no	selected	项目编辑判断：动词与小品词共同形成「聚在一起」这一用法；拆开记忆易漏掉整体意义，可用于日常交流。	224
+eat out	A2	phrasal-verb	外出吃饭	daily,travel	no	selected	项目编辑判断：动词与小品词共同形成「外出吃饭」这一用法；拆开记忆易漏掉整体意义，可用于日常交流、旅行。	225
+take away	A2	phrasal-verb	把食物带走；拿走	daily,travel	yes	selected	项目编辑判断：动词与小品词共同形成「把食物带走；拿走」这一用法；拆开记忆易漏掉整体意义，可用于日常交流、旅行。	227
+take turns	A2	collocation	轮流做	daily	no	selected	项目编辑判断：习惯搭配可直接表达「轮流做」；在日常交流中比逐词临时拼装更实用。	246
+on sale	A2	adverbial	在促销	daily,travel	no	selected	项目编辑判断：固定状语整体表示「在促销」，可直接帮助理解或描述日常交流、旅行。	180
+out of order	A2	collocation	（设备）坏了；无法使用	daily,travel	no	selected	项目编辑修正：这是用于设备状态的固定表语表达，按现有固定搭配类管理；例句用 be out of order。	187
+take a seat	A2	collocation	就座	daily,travel,business	no	selected	项目编辑判断：习惯搭配可直接表达「就座」；在日常交流、旅行、基础工作沟通中比逐词临时拼装更实用。	247
+look out for	A2	prepositional-verb	留意；当心	daily,travel	yes	selected	项目编辑判断：固定动词词组能用于提醒和寻找；优先教授留意、当心的基础义项。	110
+as well as	A2	conjunction	除……之外还；和	daily,business	no	selected	项目编辑复核：连接两个并列成分，表示除前者之外还包括后者；A2 仍为项目编辑建议等级。	112
+no longer	A2	adverbial	不再	daily,business	no	selected	项目编辑判断：固定否定时间表达，适合基础阅读与口语理解。	188
+enough to	A2	grammar	足够……以便做某事	daily	no	excluded	普通形容词加不定式的开放语法框架，本阶段不单列
+looks after	A2	prepositional-verb	look after 的普通词形变化	daily	no	excluded	looks after 是 look after 的普通语法变形，归入同一 Phrase Entry，不单独占名额。
+looked after	A2	prepositional-verb	look after 的普通词形变化	daily	no	excluded	looked after 是 look after 的普通语法变形，归入同一 Phrase Entry，不单独占名额。
+looking after	A2	prepositional-verb	look after 的普通词形变化	daily	no	excluded	looking after 是 look after 的普通语法变形，归入同一 Phrase Entry，不单独占名额。
+make sense	A2	collocation	讲得通	daily,business	no	selected	项目编辑判断：习惯搭配可直接表达「讲得通」；在日常交流、基础工作沟通中比逐词临时拼装更实用。	248
+take place	A2	collocation	发生；举行	daily,business	no	selected	项目编辑判断：习惯搭配可直接表达「发生；举行」；在日常交流、基础工作沟通中比逐词临时拼装更实用。	249
+on the way	A2	adverbial	在路上	daily,travel	no	selected	项目编辑判断：固定状语整体表示「在路上」，可直接帮助理解或描述日常交流、旅行。	195
+in a hurry	A2	adverbial	匆忙地	daily,travel	no	selected	项目编辑判断：固定状语整体表示「匆忙地」，可直接帮助理解或描述日常交流、旅行。	196
+in advance	A2	adverbial	提前	daily,travel,business	no	selected	项目编辑判断：固定状语整体表示「提前」，可直接帮助理解或描述日常交流、旅行、基础工作沟通。	203
+for a while	A2	adverbial	一段时间	daily	no	selected	项目编辑判断：固定状语整体表示「一段时间」，可直接帮助理解或描述日常交流。	204
+at the same time	A2	adverbial	同时	daily,business	no	selected	项目编辑判断：固定状语整体表示「同时」，可直接帮助理解或描述日常交流、基础工作沟通。	211
+first of all	A2	adverbial	首先	daily,business	no	selected	项目编辑判断：固定状语整体表示「首先」，可直接帮助理解或描述日常交流、基础工作沟通。	212
+by oneself	A2	adverbial	独自；亲自	daily	no	selected	项目编辑判断：固定状语整体表示「独自；亲自」，可直接帮助理解或描述日常交流。	219
+a pair of	A1	grammar	一双；一对	daily	no	selected	项目编辑判断：常用成对物量词结构，需要整体掌握 pair 与 of 的搭配。	91
+a piece of	A1	grammar	一件；一片	daily	no	selected	项目编辑判断：常用不可数物量词结构，需要整体掌握 piece 与 of 的搭配。	94
+be going to	A1	grammar	将要做某事	daily,travel	no	selected	项目编辑判断：基础计划和未来表达，结构固定且学习者需要整体识别。	95
+have no idea	A2	collocation	不知道；没有头绪	daily,business	no	selected	项目编辑判断：习惯搭配可直接表达「不知道；没有头绪」；在日常交流、基础工作沟通中比逐词临时拼装更实用。	250
+come along	A2	phrasal-verb	一起去；跟着来	daily,travel	no	selected	项目编辑判断：整体表达陪同参与；比单独记 come 与 along 更适合日常邀约。	228
+fall down	A2	phrasal-verb	跌倒；倒下	daily	no	selected	项目编辑判断：固定动作组合，适合日常描述意外跌倒。	229

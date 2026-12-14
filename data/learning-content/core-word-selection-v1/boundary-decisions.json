@@ -1,0 +1,1468 @@
+{
+  "version": "boundary-review-v1.0",
+  "reviewDate": "2026-10-01",
+  "source": {
+    "catalogSha256": "31f7b2179cdfdf9ae174edc4017af49761989efdaa2ea5f0ba0b1078a93328b7",
+    "boundaryTsvSha256": "8c942bee1b0999ec3befce3212ff63174d8cd4c3acf994a25e05d4fe5dd514a2",
+    "reviewedEntries": 242,
+    "originalReviewSha256": "233dcec586928f753db6477b411a3e79c4aaf3bec0b6dcf7ffe0506c989f9518"
+  },
+  "decisions": [
+    {
+      "entryId": "ent_programme",
+      "decision": "merge-or-special-review",
+      "resolution": "include",
+      "reasonZh": "节目、活动计划值得保留；按义项显示 programme，计算机程序用 program。保留原 ID，不能全局替换拼写。"
+    },
+    {
+      "entryId": "ent_story",
+      "decision": "merge-or-special-review",
+      "resolution": "include",
+      "reasonZh": "保留 story 的故事义；storey 是楼层义的英式形式，拆开来源义项，不能作为故事义 alias。楼层义本轮不额外计入。"
+    },
+    {
+      "entryId": "ent_doctor",
+      "decision": "merge-or-special-review",
+      "resolution": "include",
+      "reasonZh": "就医和职业基础词，双频率表支持；Dr/Dr. 仅作为称谓缩写，不当作任何语境下可互换的拼写。"
+    },
+    {
+      "entryId": "ent_practice",
+      "decision": "merge-or-special-review",
+      "resolution": "include",
+      "reasonZh": "练习是基础学习词；本项目可沿用一个 Entry，但名词显示 practice、英式动词显示 practise，alias 必须带词性限制。"
+    },
+    {
+      "entryId": "ent_am-time",
+      "decision": "merge-or-special-review",
+      "resolution": "include",
+      "reasonZh": "时间表达必需，保留 ent_am-time；AM/am 只在时间语境识别，不能和 be 的 am 合并。"
+    },
+    {
+      "entryId": "ent_mommy",
+      "decision": "merge-or-special-review",
+      "resolution": "defer",
+      "reasonZh": "幼儿称呼对成人首版增量有限；英式 mummy 不在本条来源中，不能伪造来源。暂缓本条，另核查 core 的 mom/mum 重复。"
+    },
+    {
+      "entryId": "ent_license",
+      "decision": "merge-or-special-review",
+      "resolution": "defer",
+      "reasonZh": "源记录只有动词“许可”，优先级低于证件名词；不能以 driving licence 的价值录取本条。保留 license 动词拼写，名词 licence 需另有证据。"
+    },
+    {
+      "entryId": "ent_astronaut",
+      "decision": "defer",
+      "resolution": "defer",
+      "reasonZh": "航天职业词适合兴趣扩展，成人旅行和工作交流覆盖面有限。"
+    },
+    {
+      "entryId": "ent_atom",
+      "decision": "defer",
+      "resolution": "defer",
+      "reasonZh": "原子属科学主题，首版日常沟通可后置。"
+    },
+    {
+      "entryId": "ent_chimpanzee",
+      "decision": "defer",
+      "resolution": "defer",
+      "reasonZh": "具体动物种类优先级低，先掌握通用动物词。"
+    },
+    {
+      "entryId": "ent_hip-hop",
+      "decision": "defer",
+      "resolution": "defer",
+      "reasonZh": "音乐风格可在兴趣主题补充；保留原 word 分类，hip hop 形式不另计名额。"
+    },
+    {
+      "entryId": "ent_penfriend",
+      "decision": "defer",
+      "resolution": "defer",
+      "reasonZh": "笔友场景对当前成人交流目标较窄；pen pal 不作为本轮新增单词。"
+    },
+    {
+      "entryId": "ent_spaceship",
+      "decision": "defer",
+      "resolution": "defer",
+      "reasonZh": "科幻和航天场景词，首版旅行价值不能由 Travel 标签推定。"
+    },
+    {
+      "entryId": "ent_superstar",
+      "decision": "defer",
+      "resolution": "defer",
+      "reasonZh": "娱乐评价可先用 star 或 famous，首版独立增量较小。"
+    },
+    {
+      "entryId": "ent_symphony",
+      "decision": "defer",
+      "resolution": "defer",
+      "reasonZh": "交响乐属音乐细分领域，延后。"
+    },
+    {
+      "entryId": "ent_advanced",
+      "decision": "include",
+      "resolution": "include",
+      "reasonZh": "课程等级、技能和设备说明实用；选高级的形容词义，不把 advance 动词排名转移过来。"
+    },
+    {
+      "entryId": "ent_aged",
+      "decision": "defer",
+      "resolution": "defer",
+      "reasonZh": "年龄可先用 age 和 years old；该形容词的具体搭配可后置。"
+    },
+    {
+      "entryId": "ent_ambition",
+      "decision": "defer",
+      "resolution": "defer",
+      "reasonZh": "人生抱负有价值，但首版可优先用 goal、want 表达。"
+    },
+    {
+      "entryId": "ent_amused",
+      "decision": "defer",
+      "resolution": "defer",
+      "reasonZh": "细分愉悦反应可后置，先覆盖 happy、funny 等基本表达。"
+    },
+    {
+      "entryId": "ent_angrily",
+      "decision": "defer",
+      "resolution": "defer",
+      "reasonZh": "规则派生副词可随 angry 教，不优先占独立课程名额；不是拼写变体。"
+    },
+    {
+      "entryId": "ent_annoy",
+      "decision": "include",
+      "resolution": "include",
+      "reasonZh": "表达他人行为带来的烦恼，日常关系和工作沟通实用。"
+    },
+    {
+      "entryId": "ent_annoying",
+      "decision": "include",
+      "resolution": "include",
+      "reasonZh": "评价噪声、广告和问题实用；形容词功能独立，不机械并入 annoy。"
+    },
+    {
+      "entryId": "ent_armed",
+      "decision": "defer",
+      "resolution": "defer",
+      "reasonZh": "主要用于犯罪和新闻武装语境，首版后置。"
+    },
+    {
+      "entryId": "ent_artificial",
+      "decision": "defer",
+      "resolution": "defer",
+      "reasonZh": "人造物和 AI 内容有用，但对基础口语的增量低于具体生活词。"
+    },
+    {
+      "entryId": "ent_asleep",
+      "decision": "include",
+      "resolution": "include",
+      "reasonZh": "睡眠状态表达基础，区别 sleep 动词与 asleep 表语形容词。"
+    },
+    {
+      "entryId": "ent_audio",
+      "decision": "include",
+      "resolution": "include",
+      "reasonZh": "听力课程和设备设置常用；本条只支持形容词 audio，不自动扩充名词记录。"
+    },
+    {
+      "entryId": "ent_automatic",
+      "decision": "include",
+      "resolution": "include",
+      "reasonZh": "设备、汽车和设置说明常用。"
+    },
+    {
+      "entryId": "ent_bake",
+      "decision": "include",
+      "resolution": "include",
+      "reasonZh": "烘焙与做饭的基本动作，能直接用于食物交流。"
+    },
+    {
+      "entryId": "ent_battery",
+      "decision": "include",
+      "resolution": "include",
+      "reasonZh": "手机、旅行和设备故障的高实用名词。"
+    },
+    {
+      "entryId": "ent_been",
+      "decision": "merge-or-special-review",
+      "resolution": "merge",
+      "reasonZh": "源为 be 的过去分词，归入 ent_be 的屈折形式，不新增核心 Entry；学习内容仍须覆盖。",
+      "mergeTargetEntryId": "ent_be"
+    },
+    {
+      "entryId": "ent_beg",
+      "decision": "defer",
+      "resolution": "defer",
+      "reasonZh": "恳求、乞讨场景较窄，可先用 ask。"
+    },
+    {
+      "entryId": "ent_beginning",
+      "decision": "include",
+      "resolution": "include",
+      "reasonZh": "时间、故事及操作步骤的开头，作为名词保留，不视为 begin 的纯动词变形。"
+    },
+    {
+      "entryId": "ent_belly",
+      "decision": "defer",
+      "resolution": "defer",
+      "reasonZh": "口语身体词有用，但首版优先 stomach/tummy 等既有覆盖，后续补充。"
+    },
+    {
+      "entryId": "ent_blonde",
+      "decision": "defer",
+      "resolution": "defer",
+      "reasonZh": "具体发色描述可后置；blond/blonde 的形式处理不应新增重复名额。"
+    },
+    {
+      "entryId": "ent_boil",
+      "decision": "include",
+      "resolution": "include",
+      "reasonZh": "烧水、烹饪的基础动作。"
+    },
+    {
+      "entryId": "ent_boiled",
+      "decision": "defer",
+      "resolution": "defer",
+      "reasonZh": "先在 boil 的食物搭配中覆盖，首版不另设核心条目；不能直接称为拼写变体。"
+    },
+    {
+      "entryId": "ent_bored",
+      "decision": "include",
+      "resolution": "include",
+      "reasonZh": "表达自身感受，基础社交实用；与 boring 的主客体区别值得教。"
+    },
+    {
+      "entryId": "ent_brainstorm",
+      "decision": "defer",
+      "resolution": "defer",
+      "reasonZh": "源只有名词，不能借用 brainstorm 动词的职场价值；会议主题后补。"
+    },
+    {
+      "entryId": "ent_brake",
+      "decision": "include",
+      "resolution": "include",
+      "reasonZh": "驾驶、骑行和交通安全的实用名词。"
+    },
+    {
+      "entryId": "ent_brave",
+      "decision": "defer",
+      "resolution": "defer",
+      "reasonZh": "性格评价有用，但首版优先更广泛的情绪及日常状态词。"
+    },
+    {
+      "entryId": "ent_bug",
+      "decision": "include",
+      "resolution": "include",
+      "reasonZh": "虫子义可用于住宿和户外；软件问题义可作后续义项，不自动继承 A2 证据。"
+    },
+    {
+      "entryId": "ent_bulb",
+      "decision": "include",
+      "resolution": "include",
+      "reasonZh": "家庭照明及租房维修实用，优先 light bulb 的灯泡义。"
+    },
+    {
+      "entryId": "ent_centimetre",
+      "decision": "include",
+      "resolution": "include",
+      "reasonZh": "尺寸、购物和测量实用，采用英式拼写；centimeter 仅作变体。"
+    },
+    {
+      "entryId": "ent_cheer",
+      "decision": "defer",
+      "resolution": "defer",
+      "reasonZh": "加油欢呼场景较窄，cheer up 另属词组教学。"
+    },
+    {
+      "entryId": "ent_chirp",
+      "decision": "defer",
+      "resolution": "defer",
+      "reasonZh": "鸟鸣名词属自然描写细节，后置。"
+    },
+    {
+      "entryId": "ent_clone",
+      "decision": "defer",
+      "resolution": "defer",
+      "reasonZh": "克隆动词偏科技专业话题，后置。"
+    },
+    {
+      "entryId": "ent_clown",
+      "decision": "defer",
+      "resolution": "defer",
+      "reasonZh": "马戏及娱乐人物词，对成人核心目标较窄。"
+    },
+    {
+      "entryId": "ent_comparative",
+      "decision": "defer",
+      "resolution": "defer",
+      "reasonZh": "比较级这个语法术语可在语法说明中教，不优先占核心词名额。"
+    },
+    {
+      "entryId": "ent_confused",
+      "decision": "include",
+      "resolution": "include",
+      "reasonZh": "不理解说明、路线和学习内容时直接可用。"
+    },
+    {
+      "entryId": "ent_convenience",
+      "decision": "defer",
+      "resolution": "defer",
+      "reasonZh": "先保留 convenient 表达便利；convenience store 可在词组阶段处理。"
+    },
+    {
+      "entryId": "ent_convenient",
+      "decision": "include",
+      "resolution": "include",
+      "reasonZh": "评价时间、地点、交通和安排实用。"
+    },
+    {
+      "entryId": "ent_cooking",
+      "decision": "include",
+      "resolution": "include",
+      "reasonZh": "烹饪活动名词，适合兴趣和家务交流，不只是 cook 的动词变形。"
+    },
+    {
+      "entryId": "ent_cooler",
+      "decision": "defer",
+      "resolution": "defer",
+      "reasonZh": "冷藏箱等具体物件场景有限；不能借 cool 比较级的价值录取名词。"
+    },
+    {
+      "entryId": "ent_correctly",
+      "decision": "include",
+      "resolution": "include",
+      "reasonZh": "理解教程、操作指令和学习反馈实用。"
+    },
+    {
+      "entryId": "ent_creativity",
+      "decision": "defer",
+      "resolution": "defer",
+      "reasonZh": "创造力属较抽象能力讨论，首版后置。"
+    },
+    {
+      "entryId": "ent_crisp",
+      "decision": "include",
+      "resolution": "include",
+      "reasonZh": "英式薯片义支持点餐购物；教学常用复数 crisps，勿误用美式 chips 的对应关系。"
+    },
+    {
+      "entryId": "ent_crowded",
+      "decision": "include",
+      "resolution": "include",
+      "reasonZh": "交通、旅游和场所评价直接实用。"
+    },
+    {
+      "entryId": "ent_crown",
+      "decision": "defer",
+      "resolution": "defer",
+      "reasonZh": "王冠与王室文化细节可后置。"
+    },
+    {
+      "entryId": "ent_daylight",
+      "decision": "defer",
+      "resolution": "defer",
+      "reasonZh": "日光与白昼表达可先用 day/light，首版优先时间和天气基本词。"
+    },
+    {
+      "entryId": "ent_developed",
+      "decision": "defer",
+      "resolution": "defer",
+      "reasonZh": "发达的等形容词义偏社会主题，不用 develop 动词频率代替证据。"
+    },
+    {
+      "entryId": "ent_dinosaur",
+      "decision": "defer",
+      "resolution": "defer",
+      "reasonZh": "恐龙为兴趣及儿童主题词，成人通用课程后置。"
+    },
+    {
+      "entryId": "ent_disadvantage",
+      "decision": "include",
+      "resolution": "include",
+      "reasonZh": "比较产品、工作选择和旅行方案时有用。"
+    },
+    {
+      "entryId": "ent_disappointed",
+      "decision": "include",
+      "resolution": "include",
+      "reasonZh": "表达不满意与期待落差，日常反馈实用。"
+    },
+    {
+      "entryId": "ent_disappointing",
+      "decision": "defer",
+      "resolution": "defer",
+      "reasonZh": "先覆盖 disappointed，评价事物的派生形容词可在扩展阶段补充。"
+    },
+    {
+      "entryId": "ent_dishonest",
+      "decision": "defer",
+      "resolution": "defer",
+      "reasonZh": "性格与道德评价可先用 not honest，首版后置。"
+    },
+    {
+      "entryId": "ent_dizzy",
+      "decision": "include",
+      "resolution": "include",
+      "reasonZh": "身体不适的具体表达，旅行与日常求助实用。"
+    },
+    {
+      "entryId": "ent_done",
+      "decision": "merge-or-special-review",
+      "resolution": "merge",
+      "reasonZh": "源为 do 的过去分词，挂到 ent_do，不单独计数；完成状态的形容词义如需新增须另核证。",
+      "mergeTargetEntryId": "ent_do"
+    },
+    {
+      "entryId": "ent_download",
+      "decision": "include",
+      "resolution": "include",
+      "reasonZh": "数字生活、学习资料和应用操作的基础动词。"
+    },
+    {
+      "entryId": "ent_downstairs",
+      "decision": "include",
+      "resolution": "include",
+      "reasonZh": "住房、酒店和指路常用副词。"
+    },
+    {
+      "entryId": "ent_downtown",
+      "decision": "defer",
+      "resolution": "defer",
+      "reasonZh": "主要美式表达，英式课程先用 city/town centre；保留识别价值供扩展。"
+    },
+    {
+      "entryId": "ent_dressed",
+      "decision": "include",
+      "resolution": "include",
+      "reasonZh": "穿衣状态及 get dressed 日常实用，保留形容词功能。"
+    },
+    {
+      "entryId": "ent_duck",
+      "decision": "include",
+      "resolution": "include",
+      "reasonZh": "食物和基本动物双场景，本条只录取名词。"
+    },
+    {
+      "entryId": "ent_elephant",
+      "decision": "defer",
+      "resolution": "defer",
+      "reasonZh": "具体大型动物对成人工作、旅行任务增量有限，可在动物专题补。"
+    },
+    {
+      "entryId": "ent_embarrassing",
+      "decision": "include",
+      "resolution": "include",
+      "reasonZh": "描述尴尬场景，对社交和视频内容理解有用。"
+    },
+    {
+      "entryId": "ent_endangered",
+      "decision": "defer",
+      "resolution": "defer",
+      "reasonZh": "濒危动物属环境主题细分词，后置。"
+    },
+    {
+      "entryId": "ent_ending",
+      "decision": "defer",
+      "resolution": "defer",
+      "reasonZh": "故事结局有用但可先用 end；独立派生名词后置。"
+    },
+    {
+      "entryId": "ent_energetic",
+      "decision": "defer",
+      "resolution": "defer",
+      "reasonZh": "精力充沛的人物评价可后补，首版先用 energy/full of energy。"
+    },
+    {
+      "entryId": "ent_euro",
+      "decision": "include",
+      "resolution": "include",
+      "reasonZh": "欧洲旅行和价格交流直接实用。"
+    },
+    {
+      "entryId": "ent_fascinating",
+      "decision": "defer",
+      "resolution": "defer",
+      "reasonZh": "强烈兴趣的评价可先用 interesting，首版后置。"
+    },
+    {
+      "entryId": "ent_feather",
+      "decision": "defer",
+      "resolution": "defer",
+      "reasonZh": "羽毛是物体细节词，对当前目标较窄。"
+    },
+    {
+      "entryId": "ent_flea",
+      "decision": "defer",
+      "resolution": "defer",
+      "reasonZh": "跳蚤为具体虫种，flea market 不能反向证明单词核心价值。"
+    },
+    {
+      "entryId": "ent_folder",
+      "decision": "include",
+      "resolution": "include",
+      "reasonZh": "文件管理、学习和办公常用名词。"
+    },
+    {
+      "entryId": "ent_forbid",
+      "decision": "defer",
+      "resolution": "defer",
+      "reasonZh": "禁令表达可先用 not allowed；较正式动词后置。"
+    },
+    {
+      "entryId": "ent_fortunately",
+      "decision": "include",
+      "resolution": "include",
+      "reasonZh": "叙述经历时的常用态度副词，优先于同时新增多个近义词。"
+    },
+    {
+      "entryId": "ent_frank",
+      "decision": "defer",
+      "resolution": "defer",
+      "reasonZh": "坦率的偏较正式评价，先用 honest；to be frank 留给词组。"
+    },
+    {
+      "entryId": "ent_fried",
+      "decision": "include",
+      "resolution": "include",
+      "reasonZh": "点餐和菜单识别很实用，保留食物形容词，不依赖 fry 名词条目。"
+    },
+    {
+      "entryId": "ent_frightened",
+      "decision": "include",
+      "resolution": "include",
+      "reasonZh": "害怕状态的基础情绪表达。"
+    },
+    {
+      "entryId": "ent_frightening",
+      "decision": "defer",
+      "resolution": "defer",
+      "reasonZh": "先覆盖 frightened/scary 等表达，成对派生词不必都在首版入选。"
+    },
+    {
+      "entryId": "ent_fry",
+      "decision": "merge-or-special-review",
+      "resolution": "defer",
+      "reasonZh": "源只有名词，不能直接改成烹饪动词；先核查是否鱼苗或薯条义。煎炸动词值得另核来源，本轮不自动新增。"
+    },
+    {
+      "entryId": "ent_given",
+      "decision": "defer",
+      "resolution": "defer",
+      "reasonZh": "源为给定的形容词，抽象用途可后置；give 的过去分词应在 give 下教，不借用其频率录取本条。"
+    },
+    {
+      "entryId": "ent_globe",
+      "decision": "defer",
+      "resolution": "defer",
+      "reasonZh": "地球仪及全球概念可先用 world，后置。"
+    },
+    {
+      "entryId": "ent_good-looking",
+      "decision": "include",
+      "resolution": "include",
+      "reasonZh": "外貌评价日常实用，沿用既有 word 分类与 Golden ID；连字符不妨碍计作一个 Entry。"
+    },
+    {
+      "entryId": "ent_grace",
+      "decision": "defer",
+      "resolution": "defer",
+      "reasonZh": "优雅、恩典等义较抽象，首版覆盖面有限。"
+    },
+    {
+      "entryId": "ent_gram",
+      "decision": "include",
+      "resolution": "include",
+      "reasonZh": "食物重量、包装和烹饪测量实用，gramme 作变体处理。"
+    },
+    {
+      "entryId": "ent_granny",
+      "decision": "defer",
+      "resolution": "defer",
+      "reasonZh": "亲属昵称可随 grandmother 介绍，成人首版不另占名额。"
+    },
+    {
+      "entryId": "ent_greedy",
+      "decision": "defer",
+      "resolution": "defer",
+      "reasonZh": "贪婪的道德或人物评价，较基本需求表达次要。"
+    },
+    {
+      "entryId": "ent_grilled",
+      "decision": "include",
+      "resolution": "include",
+      "reasonZh": "菜单和点餐中区别烹饪方式实用。"
+    },
+    {
+      "entryId": "ent_guidebook",
+      "decision": "defer",
+      "resolution": "defer",
+      "reasonZh": "具体旅行物件可后补，先用 guide/map 和数字信息表达。"
+    },
+    {
+      "entryId": "ent_handicapped",
+      "decision": "defer",
+      "resolution": "defer",
+      "reasonZh": "用于人的标签有过时或冒犯风险，不作为首版主动表达；保留原证据，后续用 disabled 等现代用法另核来源。"
+    },
+    {
+      "entryId": "ent_happily",
+      "decision": "defer",
+      "resolution": "defer",
+      "reasonZh": "规则派生副词随 happy 教，首版独立名额后置。"
+    },
+    {
+      "entryId": "ent_harmful",
+      "decision": "include",
+      "resolution": "include",
+      "reasonZh": "评价健康、环境和产品影响实用。"
+    },
+    {
+      "entryId": "ent_harmony",
+      "decision": "defer",
+      "resolution": "defer",
+      "reasonZh": "和谐及和声偏抽象或音乐领域，后置。"
+    },
+    {
+      "entryId": "ent_harvest",
+      "decision": "defer",
+      "resolution": "defer",
+      "reasonZh": "收获名词主要农业语境，后置。"
+    },
+    {
+      "entryId": "ent_hey",
+      "decision": "include",
+      "resolution": "include",
+      "reasonZh": "招呼及引起注意的口语表达，说明非正式语气。"
+    },
+    {
+      "entryId": "ent_hiking",
+      "decision": "include",
+      "resolution": "include",
+      "reasonZh": "旅行、户外活动和兴趣交流实用的活动名词。"
+    },
+    {
+      "entryId": "ent_horror",
+      "decision": "defer",
+      "resolution": "defer",
+      "reasonZh": "恐怖片和强烈恐惧主题可后补，首版先覆盖更基本的感受词。"
+    },
+    {
+      "entryId": "ent_hug",
+      "decision": "include",
+      "resolution": "include",
+      "reasonZh": "拥抱动作及社交关系表达实用。"
+    },
+    {
+      "entryId": "ent_id",
+      "decision": "include",
+      "resolution": "include",
+      "reasonZh": "酒店、出行和身份核验直接实用，保持大写显示。"
+    },
+    {
+      "entryId": "ent_impact",
+      "decision": "include",
+      "resolution": "include",
+      "reasonZh": "工作讨论和视频讲解中的影响名词，课程价值较广。"
+    },
+    {
+      "entryId": "ent_impatient",
+      "decision": "defer",
+      "resolution": "defer",
+      "reasonZh": "细分性格和情绪可用 not patient 表达，首版后置。"
+    },
+    {
+      "entryId": "ent_importantly",
+      "decision": "defer",
+      "resolution": "defer",
+      "reasonZh": "篇章连接副词可后补，先掌握 important。"
+    },
+    {
+      "entryId": "ent_indoor",
+      "decision": "include",
+      "resolution": "include",
+      "reasonZh": "室内活动、设施和旅行选择实用；区分 indoor 形容词和 indoors 副词。"
+    },
+    {
+      "entryId": "ent_inexpensive",
+      "decision": "defer",
+      "resolution": "defer",
+      "reasonZh": "价格评价先用 cheap/not expensive，近义表达后置。"
+    },
+    {
+      "entryId": "ent_insect",
+      "decision": "include",
+      "resolution": "include",
+      "reasonZh": "虫类上位词覆盖住宿、户外和自然话题，优先于具体虫种。"
+    },
+    {
+      "entryId": "ent_inspiration",
+      "decision": "defer",
+      "resolution": "defer",
+      "reasonZh": "灵感与动机较抽象，首版日常任务优先。"
+    },
+    {
+      "entryId": "ent_instant",
+      "decision": "include",
+      "resolution": "include",
+      "reasonZh": "食品、消息及服务说明可跨场景使用。"
+    },
+    {
+      "entryId": "ent_intelligent",
+      "decision": "include",
+      "resolution": "include",
+      "reasonZh": "评价人的能力和智能产品实用的形容词。"
+    },
+    {
+      "entryId": "ent_invade",
+      "decision": "defer",
+      "resolution": "defer",
+      "reasonZh": "入侵主要新闻和历史语境，后置。"
+    },
+    {
+      "entryId": "ent_jelly",
+      "decision": "defer",
+      "resolution": "defer",
+      "reasonZh": "具体甜点或食物词后置；英美词义差异应另注，不与 jam 全局合并。"
+    },
+    {
+      "entryId": "ent_junior",
+      "decision": "include",
+      "resolution": "include",
+      "reasonZh": "初级岗位、同事职位和工作场景实用。"
+    },
+    {
+      "entryId": "ent_kilo",
+      "decision": "merge-or-special-review",
+      "resolution": "merge",
+      "reasonZh": "公斤义作为 kilogram 的口语短形式，建议同一教学 Entry 计一次；保留两条来源和原 ID 映射，不能删除原记录。",
+      "mergeTargetEntryId": "ent_kilogram"
+    },
+    {
+      "entryId": "ent_kilogram",
+      "decision": "include",
+      "resolution": "include",
+      "reasonZh": "重量、购物及行李要求实用；保留 kilogramme 变体，与 kilo 的合并建议配套。"
+    },
+    {
+      "entryId": "ent_kilometre",
+      "decision": "include",
+      "resolution": "include",
+      "reasonZh": "距离和导航基础词，英式拼写优先。"
+    },
+    {
+      "entryId": "ent_kindly",
+      "decision": "defer",
+      "resolution": "defer",
+      "reasonZh": "源为和善的形容词，不能借邮件中 kindly 副词的用途录取；先用 kind。"
+    },
+    {
+      "entryId": "ent_kit",
+      "decision": "include",
+      "resolution": "include",
+      "reasonZh": "工具包、旅行用品和工作设备常用名词。"
+    },
+    {
+      "entryId": "ent_latest",
+      "decision": "include",
+      "resolution": "include",
+      "reasonZh": "最近消息、产品和版本信息实用；不因形式像最高级而机械并入 late。"
+    },
+    {
+      "entryId": "ent_laziness",
+      "decision": "defer",
+      "resolution": "defer",
+      "reasonZh": "懒惰的抽象名词可后置，先用 lazy。"
+    },
+    {
+      "entryId": "ent_left-hand",
+      "decision": "defer",
+      "resolution": "defer",
+      "reasonZh": "左侧的可在 left 搭配中教，不优先独立录取；不等于 left-handed。"
+    },
+    {
+      "entryId": "ent_liberty",
+      "decision": "defer",
+      "resolution": "defer",
+      "reasonZh": "自由的政治或抽象义可先用 freedom，首版后置。"
+    },
+    {
+      "entryId": "ent_litre",
+      "decision": "include",
+      "resolution": "include",
+      "reasonZh": "饮品、容量和日常测量实用，英式拼写优先。"
+    },
+    {
+      "entryId": "ent_lively",
+      "decision": "defer",
+      "resolution": "defer",
+      "reasonZh": "活泼或热闹的细分描述可后补，先覆盖基本评价词。"
+    },
+    {
+      "entryId": "ent_logical",
+      "decision": "include",
+      "resolution": "include",
+      "reasonZh": "工作讨论、解释思路和判断是否合理时有用。"
+    },
+    {
+      "entryId": "ent_lost",
+      "decision": "include",
+      "resolution": "include",
+      "reasonZh": "迷路、丢失状态实用，保留形容词义；lose 的过去式不另加名额。"
+    },
+    {
+      "entryId": "ent_loudly",
+      "decision": "defer",
+      "resolution": "defer",
+      "reasonZh": "规则方式副词随 loud 覆盖，首版后置。"
+    },
+    {
+      "entryId": "ent_luckily",
+      "decision": "defer",
+      "resolution": "defer",
+      "reasonZh": "本轮优先 fortunately，保留为后续自然口语近义扩展，不合并两个词。"
+    },
+    {
+      "entryId": "ent_lyric",
+      "decision": "merge-or-special-review",
+      "resolution": "defer",
+      "reasonZh": "源为形容词，不能按歌词名词 lyrics 的价值直接入选；核实 CEFR-J 原义和 POS 后再决定。"
+    },
+    {
+      "entryId": "ent_magic",
+      "decision": "defer",
+      "resolution": "defer",
+      "reasonZh": "魔法及神奇主题对日常任务次要，虽有 NGSL 2592 支持仍后置。"
+    },
+    {
+      "entryId": "ent_make-up",
+      "decision": "include",
+      "resolution": "include",
+      "reasonZh": "化妆品和日常护理实用；名词 makeup 为变体，make up 动词短语不全局合并。"
+    },
+    {
+      "entryId": "ent_married",
+      "decision": "include",
+      "resolution": "include",
+      "reasonZh": "婚姻状态和个人介绍基础形容词，不能只按 marry 变形删除。"
+    },
+    {
+      "entryId": "ent_marvellous",
+      "decision": "defer",
+      "resolution": "defer",
+      "reasonZh": "英式评价词可后补，首版先用 great/wonderful，英式偏好不等于必须入选。"
+    },
+    {
+      "entryId": "ent_max",
+      "decision": "defer",
+      "resolution": "defer",
+      "reasonZh": "标签中的缩略形式可随 maximum 教，不优先新增独立名额。"
+    },
+    {
+      "entryId": "ent_meaning",
+      "decision": "include",
+      "resolution": "include",
+      "reasonZh": "问词义和理解信息的基础学习名词。"
+    },
+    {
+      "entryId": "ent_medal",
+      "decision": "defer",
+      "resolution": "defer",
+      "reasonZh": "奖牌主要赛事主题，首版后置。"
+    },
+    {
+      "entryId": "ent_midday",
+      "decision": "defer",
+      "resolution": "defer",
+      "reasonZh": "本轮先保留 noon，避免同时新增两个正午近义词；不是合并。"
+    },
+    {
+      "entryId": "ent_midnight",
+      "decision": "include",
+      "resolution": "include",
+      "reasonZh": "时间安排、交通及住宿直接实用。"
+    },
+    {
+      "entryId": "ent_missing",
+      "decision": "include",
+      "resolution": "include",
+      "reasonZh": "遗失物品、遗漏内容和找人实用形容词。"
+    },
+    {
+      "entryId": "ent_mysterious",
+      "decision": "defer",
+      "resolution": "defer",
+      "reasonZh": "神秘的偏叙事评价，首版后置。"
+    },
+    {
+      "entryId": "ent_napkin",
+      "decision": "include",
+      "resolution": "include",
+      "reasonZh": "餐厅和用餐求助实用名词。"
+    },
+    {
+      "entryId": "ent_noisy",
+      "decision": "include",
+      "resolution": "include",
+      "reasonZh": "酒店、邻居和环境评价常用。"
+    },
+    {
+      "entryId": "ent_noon",
+      "decision": "include",
+      "resolution": "include",
+      "reasonZh": "正午时间安排实用，与 midnight 形成必要时间覆盖。"
+    },
+    {
+      "entryId": "ent_oak",
+      "decision": "defer",
+      "resolution": "defer",
+      "reasonZh": "特定树种对首版目标较窄。"
+    },
+    {
+      "entryId": "ent_olympic",
+      "decision": "defer",
+      "resolution": "defer",
+      "reasonZh": "奥运相关形容词属赛事专题，保留大写信息后续再教。"
+    },
+    {
+      "entryId": "ent_organised",
+      "decision": "include",
+      "resolution": "include",
+      "reasonZh": "工作习惯、活动安排和个人评价实用；organised 为项目显示偏好，organized 也可见于英式用法。"
+    },
+    {
+      "entryId": "ent_overweight",
+      "decision": "defer",
+      "resolution": "defer",
+      "reasonZh": "体重描述可后置，日常健康需求先覆盖基本身体状态；避免把评价人的体型作为核心练习。"
+    },
+    {
+      "entryId": "ent_pacific",
+      "decision": "merge-or-special-review",
+      "resolution": "defer",
+      "reasonZh": "源为小写形容词，需核查和平的或 Pacific 地理义；不能擅自改成太平洋名词后录取。"
+    },
+    {
+      "entryId": "ent_peaceful",
+      "decision": "include",
+      "resolution": "include",
+      "reasonZh": "居住、旅行环境和休息体验评价实用。"
+    },
+    {
+      "entryId": "ent_physically",
+      "decision": "defer",
+      "resolution": "defer",
+      "reasonZh": "身体方面的抽象副词可后置。"
+    },
+    {
+      "entryId": "ent_pilgrim",
+      "decision": "defer",
+      "resolution": "defer",
+      "reasonZh": "朝圣者属宗教旅行细分词，后置。"
+    },
+    {
+      "entryId": "ent_pity",
+      "decision": "defer",
+      "resolution": "defer",
+      "reasonZh": "常见价值集中在 what a pity 等表达，可在表达课程再处理。"
+    },
+    {
+      "entryId": "ent_playful",
+      "decision": "defer",
+      "resolution": "defer",
+      "reasonZh": "嬉戏和性格细节描写，首版后置。"
+    },
+    {
+      "entryId": "ent_pleased",
+      "decision": "include",
+      "resolution": "include",
+      "reasonZh": "礼貌回应、见面和表达满意实用。"
+    },
+    {
+      "entryId": "ent_pleasing",
+      "decision": "defer",
+      "resolution": "defer",
+      "reasonZh": "令人满意的评价较次要，先保留 pleased，不能混用两者。"
+    },
+    {
+      "entryId": "ent_polite",
+      "decision": "include",
+      "resolution": "include",
+      "reasonZh": "礼貌行为和社交评价基础词。"
+    },
+    {
+      "entryId": "ent_pollute",
+      "decision": "defer",
+      "resolution": "defer",
+      "reasonZh": "环境主题动词可后补，首版日常沟通优先。"
+    },
+    {
+      "entryId": "ent_prediction",
+      "decision": "defer",
+      "resolution": "defer",
+      "reasonZh": "预测这个抽象名词可后补，不把 predict 的可能频率直接转移。"
+    },
+    {
+      "entryId": "ent_progressive",
+      "decision": "defer",
+      "resolution": "defer",
+      "reasonZh": "政治、变化或语法术语义较专门，首版后置。"
+    },
+    {
+      "entryId": "ent_pronounce",
+      "decision": "include",
+      "resolution": "include",
+      "reasonZh": "英语学习和发音求助直接需要。"
+    },
+    {
+      "entryId": "ent_publish",
+      "decision": "include",
+      "resolution": "include",
+      "reasonZh": "内容发布、书籍及工作沟通有用。"
+    },
+    {
+      "entryId": "ent_quit",
+      "decision": "include",
+      "resolution": "include",
+      "reasonZh": "停止活动、辞职和软件操作有跨场景价值。"
+    },
+    {
+      "entryId": "ent_rating",
+      "decision": "include",
+      "resolution": "include",
+      "reasonZh": "购物、酒店及视频评价信息实用。"
+    },
+    {
+      "entryId": "ent_recycle",
+      "decision": "include",
+      "resolution": "include",
+      "reasonZh": "日常垃圾处理和公共设施说明实用。"
+    },
+    {
+      "entryId": "ent_relaxed",
+      "decision": "include",
+      "resolution": "include",
+      "reasonZh": "描述心情及休闲体验实用形容词。"
+    },
+    {
+      "entryId": "ent_retired",
+      "decision": "include",
+      "resolution": "include",
+      "reasonZh": "个人及家庭介绍、职业状态常用。"
+    },
+    {
+      "entryId": "ent_reunion",
+      "decision": "defer",
+      "resolution": "defer",
+      "reasonZh": "重聚活动属于较窄社交场景，可后补。"
+    },
+    {
+      "entryId": "ent_right-hand",
+      "decision": "defer",
+      "resolution": "defer",
+      "reasonZh": "右侧的随 right 搭配覆盖，首版不另录取；不等于 right-handed。"
+    },
+    {
+      "entryId": "ent_roast",
+      "decision": "include",
+      "resolution": "include",
+      "reasonZh": "英式饮食及做饭常用烹饪动词，本条不自动添加名词 CEFR 记录。"
+    },
+    {
+      "entryId": "ent_rob",
+      "decision": "defer",
+      "resolution": "defer",
+      "reasonZh": "抢劫特定动作可后补，基础求助先用 steal 等既有表达。"
+    },
+    {
+      "entryId": "ent_robin",
+      "decision": "defer",
+      "resolution": "defer",
+      "reasonZh": "知更鸟为具体鸟种，后置。"
+    },
+    {
+      "entryId": "ent_romance",
+      "decision": "defer",
+      "resolution": "defer",
+      "reasonZh": "爱情故事及关系题材细分名词，首版后置。"
+    },
+    {
+      "entryId": "ent_rumour",
+      "decision": "defer",
+      "resolution": "defer",
+      "reasonZh": "传闻在新闻社交有用，但基础事实表达优先；保留英式显示。"
+    },
+    {
+      "entryId": "ent_sadly",
+      "decision": "defer",
+      "resolution": "defer",
+      "reasonZh": "规则副词及评价连接用法可后补，先掌握 sad。"
+    },
+    {
+      "entryId": "ent_sandy",
+      "decision": "defer",
+      "resolution": "defer",
+      "reasonZh": "沙质的属环境细节，可随 sand 扩展。"
+    },
+    {
+      "entryId": "ent_scenery",
+      "decision": "include",
+      "resolution": "include",
+      "reasonZh": "旅行和景色评价实用，注意不可数用法。"
+    },
+    {
+      "entryId": "ent_screw",
+      "decision": "defer",
+      "resolution": "defer",
+      "reasonZh": "维修物件名词相对具体，首版先覆盖通用工具及故障表达。"
+    },
+    {
+      "entryId": "ent_script",
+      "decision": "include",
+      "resolution": "include",
+      "reasonZh": "视频、演讲和内容制作的稿本义契合 YouTube 与工作目标。"
+    },
+    {
+      "entryId": "ent_sew",
+      "decision": "defer",
+      "resolution": "defer",
+      "reasonZh": "缝纫动作对通用成人目标覆盖面有限，兴趣专题后补。"
+    },
+    {
+      "entryId": "ent_shorts",
+      "decision": "merge-or-special-review",
+      "resolution": "include",
+      "reasonZh": "短裤是复数形式的独立服装名词，保留 ent_shorts，不能并入 ent_short；不用 short 单数替代服装义。"
+    },
+    {
+      "entryId": "ent_silently",
+      "decision": "defer",
+      "resolution": "defer",
+      "reasonZh": "方式副词随 silent 扩展，首版后置。"
+    },
+    {
+      "entryId": "ent_sleepless",
+      "decision": "defer",
+      "resolution": "defer",
+      "reasonZh": "失眠可先用 cannot sleep，形容词后置。"
+    },
+    {
+      "entryId": "ent_sleepy",
+      "decision": "include",
+      "resolution": "include",
+      "reasonZh": "困倦的日常状态，区别 asleep 的睡着。"
+    },
+    {
+      "entryId": "ent_slim",
+      "decision": "defer",
+      "resolution": "defer",
+      "reasonZh": "体型和纤薄的细分评价可后补，首版优先基础大小及状态词。"
+    },
+    {
+      "entryId": "ent_smoothly",
+      "decision": "defer",
+      "resolution": "defer",
+      "reasonZh": "顺利地有工作价值，但可作为顺序较后的派生副词。"
+    },
+    {
+      "entryId": "ent_softly",
+      "decision": "defer",
+      "resolution": "defer",
+      "reasonZh": "方式副词可随 soft 教，首版后置。"
+    },
+    {
+      "entryId": "ent_someday",
+      "decision": "defer",
+      "resolution": "defer",
+      "reasonZh": "英式课程可先用 one day，原单词保留作识别扩展，不改为 phrase 计数。"
+    },
+    {
+      "entryId": "ent_spill",
+      "decision": "include",
+      "resolution": "include",
+      "reasonZh": "洒出饮料和生活意外场景实用。"
+    },
+    {
+      "entryId": "ent_splash",
+      "decision": "defer",
+      "resolution": "defer",
+      "reasonZh": "溅水动作相对细分，先覆盖 spill 等日常意外表达。"
+    },
+    {
+      "entryId": "ent_sunflower",
+      "decision": "defer",
+      "resolution": "defer",
+      "reasonZh": "具体花种对首版成人目标较窄。"
+    },
+    {
+      "entryId": "ent_sunlight",
+      "decision": "defer",
+      "resolution": "defer",
+      "reasonZh": "阳光表达可在 sun/light 基础上扩展，首版后置。"
+    },
+    {
+      "entryId": "ent_superlative",
+      "decision": "defer",
+      "resolution": "defer",
+      "reasonZh": "最高级语法术语放语法说明，不优先占核心词名额。"
+    },
+    {
+      "entryId": "ent_surprised",
+      "decision": "include",
+      "resolution": "include",
+      "reasonZh": "个人情绪和回应消息的基础形容词。"
+    },
+    {
+      "entryId": "ent_surprising",
+      "decision": "include",
+      "resolution": "include",
+      "reasonZh": "评价事实或结果实用，保留与 surprised 的主客体区别。"
+    },
+    {
+      "entryId": "ent_swallow",
+      "decision": "include",
+      "resolution": "include",
+      "reasonZh": "饮食和身体感受的具体动作实用，本条按动词。"
+    },
+    {
+      "entryId": "ent_sweat",
+      "decision": "defer",
+      "resolution": "defer",
+      "reasonZh": "出汗动作有用但优先级稍后，不用名词用途替代本条动词证据。"
+    },
+    {
+      "entryId": "ent_tablespoon",
+      "decision": "defer",
+      "resolution": "defer",
+      "reasonZh": "食谱专用量具单位，可在烹饪专题补充。"
+    },
+    {
+      "entryId": "ent_teenage",
+      "decision": "defer",
+      "resolution": "defer",
+      "reasonZh": "年龄段形容词可后补，首版基本年龄表达优先。"
+    },
+    {
+      "entryId": "ent_terrify",
+      "decision": "defer",
+      "resolution": "defer",
+      "reasonZh": "强烈恐惧动词可后补，先覆盖 frightened 等基础感受。"
+    },
+    {
+      "entryId": "ent_third",
+      "decision": "include",
+      "resolution": "include",
+      "reasonZh": "序数用于日期、楼层和顺序，是基础功能性覆盖。"
+    },
+    {
+      "entryId": "ent_thirsty",
+      "decision": "include",
+      "resolution": "include",
+      "reasonZh": "饮水需求的基础状态形容词。"
+    },
+    {
+      "entryId": "ent_thought",
+      "decision": "include",
+      "resolution": "include",
+      "reasonZh": "想法名词在交流和工作中实用；不可因同形于 think 过去式而合并删除。"
+    },
+    {
+      "entryId": "ent_timetable",
+      "decision": "include",
+      "resolution": "include",
+      "reasonZh": "英式交通时刻表、课程安排直接实用。"
+    },
+    {
+      "entryId": "ent_uncertain",
+      "decision": "include",
+      "resolution": "include",
+      "reasonZh": "工作安排、计划和不确定信息表达实用。"
+    },
+    {
+      "entryId": "ent_uncomfortable",
+      "decision": "include",
+      "resolution": "include",
+      "reasonZh": "住宿、座位、衣物及身体感觉跨场景实用。"
+    },
+    {
+      "entryId": "ent_underwater",
+      "decision": "defer",
+      "resolution": "defer",
+      "reasonZh": "潜水或水下活动场景较窄，可在兴趣旅行专题补。"
+    },
+    {
+      "entryId": "ent_uneasy",
+      "decision": "defer",
+      "resolution": "defer",
+      "reasonZh": "不安的细分情绪可后补，先覆盖 worried/anxious。"
+    },
+    {
+      "entryId": "ent_unfair",
+      "decision": "include",
+      "resolution": "include",
+      "reasonZh": "评价规则、待遇和分配的日常表达。"
+    },
+    {
+      "entryId": "ent_unforgettable",
+      "decision": "defer",
+      "resolution": "defer",
+      "reasonZh": "难忘的强化评价可后补，首版优先基本经历描述。"
+    },
+    {
+      "entryId": "ent_unhappy",
+      "decision": "include",
+      "resolution": "include",
+      "reasonZh": "情绪及对服务不满意的常用表达。"
+    },
+    {
+      "entryId": "ent_unhealthy",
+      "decision": "include",
+      "resolution": "include",
+      "reasonZh": "饮食和生活习惯评价实用。"
+    },
+    {
+      "entryId": "ent_unimportant",
+      "decision": "defer",
+      "resolution": "defer",
+      "reasonZh": "可先用 not important，首版后置。"
+    },
+    {
+      "entryId": "ent_unnecessary",
+      "decision": "include",
+      "resolution": "include",
+      "reasonZh": "讨论多余步骤、支出及工作安排实用。"
+    },
+    {
+      "entryId": "ent_unpleasant",
+      "decision": "defer",
+      "resolution": "defer",
+      "reasonZh": "负面体验可先用 bad/uncomfortable 等，近义细分后置。"
+    },
+    {
+      "entryId": "ent_upstairs",
+      "decision": "include",
+      "resolution": "include",
+      "reasonZh": "住房、酒店和指路常用，与 downstairs 配套。"
+    },
+    {
+      "entryId": "ent_used",
+      "decision": "include",
+      "resolution": "include",
+      "reasonZh": "先教二手的形容词义；used to/get used to 另属搭配，不自动混用义项。"
+    },
+    {
+      "entryId": "ent_washing-up",
+      "decision": "include",
+      "resolution": "include",
+      "reasonZh": "英式家务名词实用，沿用已有 word 分类和连字符。"
+    },
+    {
+      "entryId": "ent_weekday",
+      "decision": "include",
+      "resolution": "include",
+      "reasonZh": "营业时间、课程及工作安排实用。"
+    },
+    {
+      "entryId": "ent_weekly",
+      "decision": "include",
+      "resolution": "include",
+      "reasonZh": "每周安排、工作汇报和订阅实用，NGSL 2661 提供额外支持。"
+    },
+    {
+      "entryId": "ent_weep",
+      "decision": "merge-or-special-review",
+      "resolution": "defer",
+      "reasonZh": "源标名词，不能借哭泣动词义录取；先核查 POS，日常主动表达优先 cry。"
+    },
+    {
+      "entryId": "ent_well-known",
+      "decision": "include",
+      "resolution": "include",
+      "reasonZh": "人物、品牌及地点知名度评价实用，按既有 word 分类计一次。"
+    },
+    {
+      "entryId": "ent_windy",
+      "decision": "include",
+      "resolution": "include",
+      "reasonZh": "天气和旅行安排的基础描述。"
+    },
+    {
+      "entryId": "ent_worldwide",
+      "decision": "include",
+      "resolution": "include",
+      "reasonZh": "服务范围、工作业务和视频内容理解有用，本条按副词。"
+    },
+    {
+      "entryId": "ent_worried",
+      "decision": "include",
+      "resolution": "include",
+      "reasonZh": "担忧的基础情绪形容词，保留独立状态用法。"
+    },
+    {
+      "entryId": "ent_worst",
+      "decision": "merge-or-special-review",
+      "resolution": "merge",
+      "reasonZh": "本条形容词是 bad 的最高级，归入 ent_bad 的形态教学，不新增独立核心名额。",
+      "mergeTargetEntryId": "ent_bad"
+    },
+    {
+      "entryId": "ent_anxious",
+      "decision": "include",
+      "resolution": "include",
+      "reasonZh": "担忧和焦虑的常用感受，有 NGSL 2666 支持；先教 worried 相关义，其他义后补。"
+    },
+    {
+      "entryId": "ent_bite",
+      "decision": "include",
+      "resolution": "include",
+      "reasonZh": "咬痕、虫咬或一口食物的名词用途实用，有 NGSL 2663 支持；不自动追加动词记录。"
+    },
+    {
+      "entryId": "ent_chat",
+      "decision": "include",
+      "resolution": "include",
+      "reasonZh": "聊天是社交和数字生活直接需要的动词，低于截线不应掩盖实用性。"
+    },
+    {
+      "entryId": "ent_click",
+      "decision": "include",
+      "resolution": "include",
+      "reasonZh": "网页、应用和学习操作直接需要的动词。"
+    },
+    {
+      "entryId": "ent_disagree",
+      "decision": "include",
+      "resolution": "include",
+      "reasonZh": "表达不同意见的核心交流动作。"
+    },
+    {
+      "entryId": "ent_envelope",
+      "decision": "defer",
+      "resolution": "defer",
+      "reasonZh": "实体邮寄有用但场景频度有限，首版优先数字沟通及旅行任务。"
+    },
+    {
+      "entryId": "ent_gentle",
+      "decision": "defer",
+      "resolution": "defer",
+      "reasonZh": "温和或轻柔的细分描述可后补，NGSL 命中不自动保证入选。"
+    },
+    {
+      "entryId": "ent_pretend",
+      "decision": "include",
+      "resolution": "include",
+      "reasonZh": "表达假装、澄清行为及理解故事对话有用，NGSL 支持。"
+    },
+    {
+      "entryId": "ent_shine",
+      "decision": "defer",
+      "resolution": "defer",
+      "reasonZh": "发光动作可后补，首版先覆盖基本光线和天气描述。"
+    },
+    {
+      "entryId": "ent_stranger",
+      "decision": "include",
+      "resolution": "include",
+      "reasonZh": "陌生人和社交安全场景实用，NGSL 支持。"
+    }
+  ]
+}

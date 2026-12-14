@@ -1,0 +1,2624 @@
+{
+  "version": "core-batch-3-editorial-v1",
+  "skeletons": [
+    {
+      "entryId": "ent_pardon",
+      "word": "pardon",
+      "skeletonId": "skel_pardon_noun",
+      "partOfSpeech": "noun",
+      "reason": "Source POS alone cannot confirm a specific A1–A2 teaching sense"
+    },
+    {
+      "entryId": "ent_right",
+      "word": "right",
+      "skeletonId": "skel_right_noun",
+      "partOfSpeech": "noun",
+      "reason": "Golden sense is draft or has no reviewed teaching example"
+    },
+    {
+      "entryId": "ent_spread",
+      "word": "spread",
+      "skeletonId": "skel_spread_noun",
+      "partOfSpeech": "noun",
+      "reason": "Source POS alone cannot confirm a specific A1–A2 teaching sense"
+    },
+    {
+      "entryId": "ent_underline",
+      "word": "underline",
+      "skeletonId": "skel_underline_noun",
+      "partOfSpeech": "noun",
+      "reason": "Source POS alone cannot confirm a specific A1–A2 teaching sense"
+    },
+    {
+      "entryId": "ent_use",
+      "word": "use",
+      "skeletonId": "skel_use_verb",
+      "partOfSpeech": "verb",
+      "reason": "Source POS alone cannot confirm a specific A1–A2 teaching sense"
+    }
+  ],
+  "excludedSkeletons": [
+    {
+      "entryId": "ent_good",
+      "word": "good",
+      "skeletonId": "skel_good_adverb",
+      "partOfSpeech": "adverb",
+      "reason": "该词性的候选属于口语化、非常用或超出 A1–A2 首版单词教学范围；保留来源 skeleton，不另建义项。"
+    },
+    {
+      "entryId": "ent_half",
+      "word": "half",
+      "skeletonId": "skel_half_determiner",
+      "partOfSpeech": "determiner",
+      "reason": "与已建立的基础义项共用同一核心含义；首版单词卡不为这个语法词性另造一条近重复 LearningItem。"
+    },
+    {
+      "entryId": "ent_half",
+      "word": "half",
+      "skeletonId": "skel_half_pronoun",
+      "partOfSpeech": "pronoun",
+      "reason": "与已建立的基础义项共用同一核心含义；首版单词卡不为这个语法词性另造一条近重复 LearningItem。"
+    },
+    {
+      "entryId": "ent_half-price",
+      "word": "half-price",
+      "skeletonId": "skel_half-price_adverb",
+      "partOfSpeech": "adverb",
+      "reason": "这是次要或专门用法，现有来源只证明词性而不足以要求首版独立教学；保留证据供后续扩展。"
+    },
+    {
+      "entryId": "ent_hold",
+      "word": "hold",
+      "skeletonId": "skel_hold_noun",
+      "partOfSpeech": "noun",
+      "reason": "这是次要或专门用法，现有来源只证明词性而不足以要求首版独立教学；保留证据供后续扩展。"
+    },
+    {
+      "entryId": "ent_in",
+      "word": "in",
+      "skeletonId": "skel_in_adverb",
+      "partOfSpeech": "adverb",
+      "reason": "与已建立的基础义项共用同一核心含义；首版单词卡不为这个语法词性另造一条近重复 LearningItem。"
+    },
+    {
+      "entryId": "ent_it",
+      "word": "IT",
+      "skeletonId": "skel_it_pronoun",
+      "partOfSpeech": "pronoun",
+      "reason": "候选是另一词形、大小写形式或词性标注问题，不应在当前拼写的 Entry 下另建独立义项。"
+    },
+    {
+      "entryId": "ent_its",
+      "word": "its",
+      "skeletonId": "skel_its_pronoun",
+      "partOfSpeech": "pronoun",
+      "reason": "候选是另一词形、大小写形式或词性标注问题，不应在当前拼写的 Entry 下另建独立义项。"
+    },
+    {
+      "entryId": "ent_last",
+      "word": "last",
+      "skeletonId": "skel_last_pronoun",
+      "partOfSpeech": "pronoun",
+      "reason": "与已建立的基础义项共用同一核心含义；首版单词卡不为这个语法词性另造一条近重复 LearningItem。"
+    },
+    {
+      "entryId": "ent_latter",
+      "word": "latter",
+      "skeletonId": "skel_latter_adverb",
+      "partOfSpeech": "adverb",
+      "reason": "候选是另一词形、大小写形式或词性标注问题，不应在当前拼写的 Entry 下另建独立义项。"
+    },
+    {
+      "entryId": "ent_left",
+      "word": "left",
+      "skeletonId": "skel_left_adverb",
+      "partOfSpeech": "adverb",
+      "reason": "与已建立的基础义项共用同一核心含义；首版单词卡不为这个语法词性另造一条近重复 LearningItem。"
+    },
+    {
+      "entryId": "ent_less",
+      "word": "less",
+      "skeletonId": "skel_less_adverb",
+      "partOfSpeech": "adverb",
+      "reason": "与已建立的基础义项共用同一核心含义；首版单词卡不为这个语法词性另造一条近重复 LearningItem。"
+    },
+    {
+      "entryId": "ent_less",
+      "word": "less",
+      "skeletonId": "skel_less_pronoun",
+      "partOfSpeech": "pronoun",
+      "reason": "与已建立的基础义项共用同一核心含义；首版单词卡不为这个语法词性另造一条近重复 LearningItem。"
+    },
+    {
+      "entryId": "ent_lot",
+      "word": "lot",
+      "skeletonId": "skel_lot_adverb",
+      "partOfSpeech": "adverb",
+      "reason": "与已建立的基础义项共用同一核心含义；首版单词卡不为这个语法词性另造一条近重复 LearningItem。"
+    },
+    {
+      "entryId": "ent_lot",
+      "word": "lot",
+      "skeletonId": "skel_lot_pronoun",
+      "partOfSpeech": "pronoun",
+      "reason": "与已建立的基础义项共用同一核心含义；首版单词卡不为这个语法词性另造一条近重复 LearningItem。"
+    },
+    {
+      "entryId": "ent_many",
+      "word": "many",
+      "skeletonId": "skel_many_pronoun",
+      "partOfSpeech": "pronoun",
+      "reason": "与已建立的基础义项共用同一核心含义；首版单词卡不为这个语法词性另造一条近重复 LearningItem。"
+    },
+    {
+      "entryId": "ent_may",
+      "word": "may",
+      "skeletonId": "skel_may_noun",
+      "partOfSpeech": "noun",
+      "reason": "候选是另一词形、大小写形式或词性标注问题，不应在当前拼写的 Entry 下另建独立义项。"
+    },
+    {
+      "entryId": "ent_miss",
+      "word": "Miss",
+      "skeletonId": "skel_miss_verb",
+      "partOfSpeech": "verb",
+      "reason": "候选是另一词形、大小写形式或词性标注问题，不应在当前拼写的 Entry 下另建独立义项。"
+    },
+    {
+      "entryId": "ent_mobile",
+      "word": "mobile",
+      "skeletonId": "skel_mobile_adjective",
+      "partOfSpeech": "adjective",
+      "reason": "这是次要或专门用法，现有来源只证明词性而不足以要求首版独立教学；保留证据供后续扩展。"
+    },
+    {
+      "entryId": "ent_more",
+      "word": "more",
+      "skeletonId": "skel_more_pronoun",
+      "partOfSpeech": "pronoun",
+      "reason": "与已建立的基础义项共用同一核心含义；首版单词卡不为这个语法词性另造一条近重复 LearningItem。"
+    },
+    {
+      "entryId": "ent_most",
+      "word": "most",
+      "skeletonId": "skel_most_adverb",
+      "partOfSpeech": "adverb",
+      "reason": "与已建立的基础义项共用同一核心含义；首版单词卡不为这个语法词性另造一条近重复 LearningItem。"
+    },
+    {
+      "entryId": "ent_most",
+      "word": "most",
+      "skeletonId": "skel_most_pronoun",
+      "partOfSpeech": "pronoun",
+      "reason": "与已建立的基础义项共用同一核心含义；首版单词卡不为这个语法词性另造一条近重复 LearningItem。"
+    },
+    {
+      "entryId": "ent_much",
+      "word": "much",
+      "skeletonId": "skel_much_adverb",
+      "partOfSpeech": "adverb",
+      "reason": "与已建立的基础义项共用同一核心含义；首版单词卡不为这个语法词性另造一条近重复 LearningItem。"
+    },
+    {
+      "entryId": "ent_much",
+      "word": "much",
+      "skeletonId": "skel_much_pronoun",
+      "partOfSpeech": "pronoun",
+      "reason": "与已建立的基础义项共用同一核心含义；首版单词卡不为这个语法词性另造一条近重复 LearningItem。"
+    },
+    {
+      "entryId": "ent_next",
+      "word": "next",
+      "skeletonId": "skel_next_adverb",
+      "partOfSpeech": "adverb",
+      "reason": "与已建立的基础义项共用同一核心含义；首版单词卡不为这个语法词性另造一条近重复 LearningItem。"
+    },
+    {
+      "entryId": "ent_no",
+      "word": "no",
+      "skeletonId": "skel_no_adverb",
+      "partOfSpeech": "adverb",
+      "reason": "与已建立的基础义项共用同一核心含义；首版单词卡不为这个语法词性另造一条近重复 LearningItem。"
+    },
+    {
+      "entryId": "ent_north",
+      "word": "north",
+      "skeletonId": "skel_north_adjective",
+      "partOfSpeech": "adjective",
+      "reason": "与已建立的基础义项共用同一核心含义；首版单词卡不为这个语法词性另造一条近重复 LearningItem。"
+    },
+    {
+      "entryId": "ent_north",
+      "word": "north",
+      "skeletonId": "skel_north_adverb",
+      "partOfSpeech": "adverb",
+      "reason": "与已建立的基础义项共用同一核心含义；首版单词卡不为这个语法词性另造一条近重复 LearningItem。"
+    },
+    {
+      "entryId": "ent_off",
+      "word": "off",
+      "skeletonId": "skel_off_adverb",
+      "partOfSpeech": "adverb",
+      "reason": "与已建立的基础义项共用同一核心含义；首版单词卡不为这个语法词性另造一条近重复 LearningItem。"
+    },
+    {
+      "entryId": "ent_okay",
+      "word": "okay",
+      "skeletonId": "skel_okay_adverb",
+      "partOfSpeech": "adverb",
+      "reason": "与已建立的基础义项共用同一核心含义；首版单词卡不为这个语法词性另造一条近重复 LearningItem。"
+    },
+    {
+      "entryId": "ent_on",
+      "word": "on",
+      "skeletonId": "skel_on_adverb",
+      "partOfSpeech": "adverb",
+      "reason": "与已建立的基础义项共用同一核心含义；首版单词卡不为这个语法词性另造一条近重复 LearningItem。"
+    },
+    {
+      "entryId": "ent_one",
+      "word": "one",
+      "skeletonId": "skel_one_determiner",
+      "partOfSpeech": "determiner",
+      "reason": "与已建立的基础义项共用同一核心含义；首版单词卡不为这个语法词性另造一条近重复 LearningItem。"
+    },
+    {
+      "entryId": "ent_one",
+      "word": "one",
+      "skeletonId": "skel_one_pronoun",
+      "partOfSpeech": "pronoun",
+      "reason": "与已建立的基础义项共用同一核心含义；首版单词卡不为这个语法词性另造一条近重复 LearningItem。"
+    },
+    {
+      "entryId": "ent_only",
+      "word": "only",
+      "skeletonId": "skel_only_adjective",
+      "partOfSpeech": "adjective",
+      "reason": "这是次要或专门用法，现有来源只证明词性而不足以要求首版独立教学；保留证据供后续扩展。"
+    },
+    {
+      "entryId": "ent_other",
+      "word": "other",
+      "skeletonId": "skel_other_pronoun",
+      "partOfSpeech": "pronoun",
+      "reason": "与已建立的基础义项共用同一核心含义；首版单词卡不为这个语法词性另造一条近重复 LearningItem。"
+    },
+    {
+      "entryId": "ent_over",
+      "word": "over",
+      "skeletonId": "skel_over_adverb",
+      "partOfSpeech": "adverb",
+      "reason": "与已建立的基础义项共用同一核心含义；首版单词卡不为这个语法词性另造一条近重复 LearningItem。"
+    },
+    {
+      "entryId": "ent_own",
+      "word": "own",
+      "skeletonId": "skel_own_pronoun",
+      "partOfSpeech": "pronoun",
+      "reason": "与已建立的基础义项共用同一核心含义；首版单词卡不为这个语法词性另造一条近重复 LearningItem。"
+    },
+    {
+      "entryId": "ent_past",
+      "word": "past",
+      "skeletonId": "skel_past_adverb",
+      "partOfSpeech": "adverb",
+      "reason": "与已建立的基础义项共用同一核心含义；首版单词卡不为这个语法词性另造一条近重复 LearningItem。"
+    },
+    {
+      "entryId": "ent_practice",
+      "word": "practice",
+      "skeletonId": "skel_practice_verb",
+      "partOfSpeech": "verb",
+      "reason": "候选是另一词形、大小写形式或词性标注问题，不应在当前拼写的 Entry 下另建独立义项。"
+    },
+    {
+      "entryId": "ent_real",
+      "word": "real",
+      "skeletonId": "skel_real_adverb",
+      "partOfSpeech": "adverb",
+      "reason": "该词性的候选属于口语化、非常用或超出 A1–A2 首版单词教学范围；保留来源 skeleton，不另建义项。"
+    },
+    {
+      "entryId": "ent_same",
+      "word": "same",
+      "skeletonId": "skel_same_adverb",
+      "partOfSpeech": "adverb",
+      "reason": "与已建立的基础义项共用同一核心含义；首版单词卡不为这个语法词性另造一条近重复 LearningItem。"
+    },
+    {
+      "entryId": "ent_same",
+      "word": "same",
+      "skeletonId": "skel_same_pronoun",
+      "partOfSpeech": "pronoun",
+      "reason": "与已建立的基础义项共用同一核心含义；首版单词卡不为这个语法词性另造一条近重复 LearningItem。"
+    },
+    {
+      "entryId": "ent_second",
+      "word": "second",
+      "skeletonId": "skel_second_pronoun",
+      "partOfSpeech": "pronoun",
+      "reason": "与已建立的基础义项共用同一核心含义；首版单词卡不为这个语法词性另造一条近重复 LearningItem。"
+    },
+    {
+      "entryId": "ent_senior",
+      "word": "senior",
+      "skeletonId": "skel_senior_noun",
+      "partOfSpeech": "noun",
+      "reason": "这是次要或专门用法，现有来源只证明词性而不足以要求首版独立教学；保留证据供后续扩展。"
+    },
+    {
+      "entryId": "ent_several",
+      "word": "several",
+      "skeletonId": "skel_several_pronoun",
+      "partOfSpeech": "pronoun",
+      "reason": "与已建立的基础义项共用同一核心含义；首版单词卡不为这个语法词性另造一条近重复 LearningItem。"
+    },
+    {
+      "entryId": "ent_short",
+      "word": "short",
+      "skeletonId": "skel_short_adverb",
+      "partOfSpeech": "adverb",
+      "reason": "这是次要或专门用法，现有来源只证明词性而不足以要求首版独立教学；保留证据供后续扩展。"
+    },
+    {
+      "entryId": "ent_some",
+      "word": "some",
+      "skeletonId": "skel_some_pronoun",
+      "partOfSpeech": "pronoun",
+      "reason": "与已建立的基础义项共用同一核心含义；首版单词卡不为这个语法词性另造一条近重复 LearningItem。"
+    },
+    {
+      "entryId": "ent_south",
+      "word": "south",
+      "skeletonId": "skel_south_adjective",
+      "partOfSpeech": "adjective",
+      "reason": "与已建立的基础义项共用同一核心含义；首版单词卡不为这个语法词性另造一条近重复 LearningItem。"
+    },
+    {
+      "entryId": "ent_south",
+      "word": "south",
+      "skeletonId": "skel_south_adverb",
+      "partOfSpeech": "adverb",
+      "reason": "与已建立的基础义项共用同一核心含义；首版单词卡不为这个语法词性另造一条近重复 LearningItem。"
+    },
+    {
+      "entryId": "ent_still",
+      "word": "still",
+      "skeletonId": "skel_still_adjective",
+      "partOfSpeech": "adjective",
+      "reason": "这是次要或专门用法，现有来源只证明词性而不足以要求首版独立教学；保留证据供后续扩展。"
+    },
+    {
+      "entryId": "ent_such",
+      "word": "such",
+      "skeletonId": "skel_such_pronoun",
+      "partOfSpeech": "pronoun",
+      "reason": "与已建立的基础义项共用同一核心含义；首版单词卡不为这个语法词性另造一条近重复 LearningItem。"
+    },
+    {
+      "entryId": "ent_sure",
+      "word": "sure",
+      "skeletonId": "skel_sure_adverb",
+      "partOfSpeech": "adverb",
+      "reason": "该词性的候选属于口语化、非常用或超出 A1–A2 首版单词教学范围；保留来源 skeleton，不另建义项。"
+    },
+    {
+      "entryId": "ent_than",
+      "word": "than",
+      "skeletonId": "skel_than_conjunction",
+      "partOfSpeech": "conjunction",
+      "reason": "与已建立的基础义项共用同一核心含义；首版单词卡不为这个语法词性另造一条近重复 LearningItem。"
+    },
+    {
+      "entryId": "ent_that",
+      "word": "that",
+      "skeletonId": "skel_that_conjunction",
+      "partOfSpeech": "conjunction",
+      "reason": "与已建立的基础义项共用同一核心含义；首版单词卡不为这个语法词性另造一条近重复 LearningItem。"
+    },
+    {
+      "entryId": "ent_that",
+      "word": "that",
+      "skeletonId": "skel_that_pronoun",
+      "partOfSpeech": "pronoun",
+      "reason": "与已建立的基础义项共用同一核心含义；首版单词卡不为这个语法词性另造一条近重复 LearningItem。"
+    },
+    {
+      "entryId": "ent_these",
+      "word": "these",
+      "skeletonId": "skel_these_pronoun",
+      "partOfSpeech": "pronoun",
+      "reason": "与已建立的基础义项共用同一核心含义；首版单词卡不为这个语法词性另造一条近重复 LearningItem。"
+    },
+    {
+      "entryId": "ent_this",
+      "word": "this",
+      "skeletonId": "skel_this_pronoun",
+      "partOfSpeech": "pronoun",
+      "reason": "与已建立的基础义项共用同一核心含义；首版单词卡不为这个语法词性另造一条近重复 LearningItem。"
+    },
+    {
+      "entryId": "ent_those",
+      "word": "those",
+      "skeletonId": "skel_those_pronoun",
+      "partOfSpeech": "pronoun",
+      "reason": "与已建立的基础义项共用同一核心含义；首版单词卡不为这个语法词性另造一条近重复 LearningItem。"
+    },
+    {
+      "entryId": "ent_today",
+      "word": "today",
+      "skeletonId": "skel_today_noun",
+      "partOfSpeech": "noun",
+      "reason": "与已建立的基础义项共用同一核心含义；首版单词卡不为这个语法词性另造一条近重复 LearningItem。"
+    },
+    {
+      "entryId": "ent_tomorrow",
+      "word": "tomorrow",
+      "skeletonId": "skel_tomorrow_noun",
+      "partOfSpeech": "noun",
+      "reason": "与已建立的基础义项共用同一核心含义；首版单词卡不为这个语法词性另造一条近重复 LearningItem。"
+    },
+    {
+      "entryId": "ent_tonight",
+      "word": "tonight",
+      "skeletonId": "skel_tonight_noun",
+      "partOfSpeech": "noun",
+      "reason": "与已建立的基础义项共用同一核心含义；首版单词卡不为这个语法词性另造一条近重复 LearningItem。"
+    },
+    {
+      "entryId": "ent_uniform",
+      "word": "uniform",
+      "skeletonId": "skel_uniform_adjective",
+      "partOfSpeech": "adjective",
+      "reason": "这是次要或专门用法，现有来源只证明词性而不足以要求首版独立教学；保留证据供后续扩展。"
+    },
+    {
+      "entryId": "ent_up",
+      "word": "up",
+      "skeletonId": "skel_up_preposition",
+      "partOfSpeech": "preposition",
+      "reason": "与已建立的基础义项共用同一核心含义；首版单词卡不为这个语法词性另造一条近重复 LearningItem。"
+    },
+    {
+      "entryId": "ent_wake",
+      "word": "wake",
+      "skeletonId": "skel_wake_noun",
+      "partOfSpeech": "noun",
+      "reason": "该词性的候选属于口语化、非常用或超出 A1–A2 首版单词教学范围；保留来源 skeleton，不另建义项。"
+    },
+    {
+      "entryId": "ent_weekly",
+      "word": "weekly",
+      "skeletonId": "skel_weekly_adverb",
+      "partOfSpeech": "adverb",
+      "reason": "与已建立的基础义项共用同一核心含义；首版单词卡不为这个语法词性另造一条近重复 LearningItem。"
+    },
+    {
+      "entryId": "ent_west",
+      "word": "west",
+      "skeletonId": "skel_west_adjective",
+      "partOfSpeech": "adjective",
+      "reason": "与已建立的基础义项共用同一核心含义；首版单词卡不为这个语法词性另造一条近重复 LearningItem。"
+    },
+    {
+      "entryId": "ent_west",
+      "word": "west",
+      "skeletonId": "skel_west_adverb",
+      "partOfSpeech": "adverb",
+      "reason": "与已建立的基础义项共用同一核心含义；首版单词卡不为这个语法词性另造一条近重复 LearningItem。"
+    },
+    {
+      "entryId": "ent_what",
+      "word": "what",
+      "skeletonId": "skel_what_determiner",
+      "partOfSpeech": "determiner",
+      "reason": "与已建立的基础义项共用同一核心含义；首版单词卡不为这个语法词性另造一条近重复 LearningItem。"
+    },
+    {
+      "entryId": "ent_when",
+      "word": "when",
+      "skeletonId": "skel_when_conjunction",
+      "partOfSpeech": "conjunction",
+      "reason": "与已建立的基础义项共用同一核心含义；首版单词卡不为这个语法词性另造一条近重复 LearningItem。"
+    },
+    {
+      "entryId": "ent_where",
+      "word": "where",
+      "skeletonId": "skel_where_conjunction",
+      "partOfSpeech": "conjunction",
+      "reason": "与已建立的基础义项共用同一核心含义；首版单词卡不为这个语法词性另造一条近重复 LearningItem。"
+    },
+    {
+      "entryId": "ent_which",
+      "word": "which",
+      "skeletonId": "skel_which_pronoun",
+      "partOfSpeech": "pronoun",
+      "reason": "与已建立的基础义项共用同一核心含义；首版单词卡不为这个语法词性另造一条近重复 LearningItem。"
+    },
+    {
+      "entryId": "ent_whose",
+      "word": "whose",
+      "skeletonId": "skel_whose_pronoun",
+      "partOfSpeech": "pronoun",
+      "reason": "与已建立的基础义项共用同一核心含义；首版单词卡不为这个语法词性另造一条近重复 LearningItem。"
+    }
+  ],
+  "pronunciation": [
+    {
+      "entryId": "ent_good-looking",
+      "reason": "Golden pronunciation needs learner display IPA"
+    },
+    {
+      "entryId": "ent_grandchild",
+      "reason": "Canonical Britfone pronunciation unavailable"
+    },
+    {
+      "entryId": "ent_granddaughter",
+      "reason": "Canonical Britfone pronunciation unavailable"
+    },
+    {
+      "entryId": "ent_grandparent",
+      "reason": "Canonical Britfone pronunciation unavailable"
+    },
+    {
+      "entryId": "ent_grilled",
+      "reason": "Canonical Britfone pronunciation unavailable"
+    },
+    {
+      "entryId": "ent_half-price",
+      "reason": "Canonical Britfone pronunciation unavailable"
+    },
+    {
+      "entryId": "ent_hamburger",
+      "reason": "Canonical Britfone pronunciation unavailable"
+    },
+    {
+      "entryId": "ent_headphone",
+      "reason": "Canonical Britfone pronunciation unavailable"
+    },
+    {
+      "entryId": "ent_headteacher",
+      "reason": "Canonical Britfone pronunciation unavailable"
+    },
+    {
+      "entryId": "ent_id",
+      "reason": "Canonical Britfone pronunciation unavailable"
+    },
+    {
+      "entryId": "ent_kilogram",
+      "reason": "Canonical Britfone pronunciation unavailable"
+    },
+    {
+      "entryId": "ent_mr",
+      "reason": "Canonical Britfone pronunciation unavailable"
+    },
+    {
+      "entryId": "ent_mrs",
+      "reason": "Canonical Britfone pronunciation unavailable"
+    },
+    {
+      "entryId": "ent_ms",
+      "reason": "Canonical Britfone pronunciation unavailable"
+    },
+    {
+      "entryId": "ent_napkin",
+      "reason": "Canonical Britfone pronunciation unavailable"
+    },
+    {
+      "entryId": "ent_orphan",
+      "reason": "Canonical Britfone pronunciation unavailable"
+    },
+    {
+      "entryId": "ent_pm",
+      "reason": "Canonical Britfone pronunciation unavailable"
+    },
+    {
+      "entryId": "ent_pc",
+      "reason": "Canonical Britfone pronunciation unavailable"
+    },
+    {
+      "entryId": "ent_playground",
+      "reason": "Canonical Britfone pronunciation unavailable"
+    },
+    {
+      "entryId": "ent_policewoman",
+      "reason": "Canonical Britfone pronunciation unavailable"
+    },
+    {
+      "entryId": "ent_punctuation",
+      "reason": "Canonical Britfone pronunciation unavailable"
+    },
+    {
+      "entryId": "ent_raincoat",
+      "reason": "Canonical Britfone pronunciation unavailable"
+    },
+    {
+      "entryId": "ent_receptionist",
+      "reason": "Canonical Britfone pronunciation unavailable"
+    },
+    {
+      "entryId": "ent_recycle",
+      "reason": "Canonical Britfone pronunciation unavailable"
+    },
+    {
+      "entryId": "ent_schoolchild",
+      "reason": "Canonical Britfone pronunciation unavailable"
+    },
+    {
+      "entryId": "ent_schoolwork",
+      "reason": "Canonical Britfone pronunciation unavailable"
+    },
+    {
+      "entryId": "ent_seaside",
+      "reason": "Canonical Britfone pronunciation unavailable"
+    },
+    {
+      "entryId": "ent_sightseeing",
+      "reason": "Canonical Britfone pronunciation unavailable"
+    },
+    {
+      "entryId": "ent_skateboarding",
+      "reason": "Canonical Britfone pronunciation unavailable"
+    },
+    {
+      "entryId": "ent_snowboarding",
+      "reason": "Canonical Britfone pronunciation unavailable"
+    },
+    {
+      "entryId": "ent_stomachache",
+      "reason": "Canonical Britfone pronunciation unavailable"
+    },
+    {
+      "entryId": "ent_sweater",
+      "reason": "Canonical Britfone pronunciation unavailable"
+    },
+    {
+      "entryId": "ent_swimsuit",
+      "reason": "Canonical Britfone pronunciation unavailable"
+    },
+    {
+      "entryId": "ent_thunderstorm",
+      "reason": "Canonical Britfone pronunciation unavailable"
+    },
+    {
+      "entryId": "ent_toothache",
+      "reason": "Canonical Britfone pronunciation unavailable"
+    },
+    {
+      "entryId": "ent_toothbrush",
+      "reason": "Canonical Britfone pronunciation unavailable"
+    },
+    {
+      "entryId": "ent_tv",
+      "reason": "Canonical Britfone pronunciation unavailable"
+    },
+    {
+      "entryId": "ent_unhealthy",
+      "reason": "Canonical Britfone pronunciation unavailable"
+    },
+    {
+      "entryId": "ent_use",
+      "reason": "Additional Britfone variants need usage review"
+    },
+    {
+      "entryId": "ent_waitress",
+      "reason": "Canonical Britfone pronunciation unavailable"
+    },
+    {
+      "entryId": "ent_washing-up",
+      "reason": "Canonical Britfone pronunciation unavailable"
+    },
+    {
+      "entryId": "ent_weekday",
+      "reason": "Canonical Britfone pronunciation unavailable"
+    },
+    {
+      "entryId": "ent_yoghurt",
+      "reason": "Canonical Britfone pronunciation unavailable"
+    }
+  ],
+  "variantAdjudications": [
+    {
+      "entryId": "ent_government",
+      "word": "government",
+      "decision": "accepted",
+      "reason": "Britfone phonetic alternates retained for the same V1 teaching sense; no exclusive context asserted."
+    },
+    {
+      "entryId": "ent_gradually",
+      "word": "gradually",
+      "decision": "accepted",
+      "reason": "Britfone phonetic alternates retained for the same V1 teaching sense; no exclusive context asserted."
+    },
+    {
+      "entryId": "ent_graduate",
+      "word": "graduate",
+      "decision": "accepted",
+      "reason": "Primary graduate verb; alternate belongs to noun/adjective."
+    },
+    {
+      "entryId": "ent_grandfather",
+      "word": "grandfather",
+      "decision": "accepted",
+      "reason": "Britfone phonetic alternates retained for the same V1 teaching sense; no exclusive context asserted."
+    },
+    {
+      "entryId": "ent_grandma",
+      "word": "grandma",
+      "decision": "accepted",
+      "reason": "Britfone phonetic alternates retained for the same V1 teaching sense; no exclusive context asserted."
+    },
+    {
+      "entryId": "ent_grandmother",
+      "word": "grandmother",
+      "decision": "accepted",
+      "reason": "Britfone phonetic alternates retained for the same V1 teaching sense; no exclusive context asserted."
+    },
+    {
+      "entryId": "ent_grandpa",
+      "word": "grandpa",
+      "decision": "accepted",
+      "reason": "Britfone phonetic alternates retained for the same V1 teaching sense; no exclusive context asserted."
+    },
+    {
+      "entryId": "ent_grandson",
+      "word": "grandson",
+      "decision": "accepted",
+      "reason": "Britfone phonetic alternates retained for the same V1 teaching sense; no exclusive context asserted."
+    },
+    {
+      "entryId": "ent_have",
+      "word": "have",
+      "decision": "accepted",
+      "reason": "Britfone strong/weak or context forms retained; existing primary display stays."
+    },
+    {
+      "entryId": "ent_hello",
+      "word": "hello",
+      "decision": "accepted",
+      "reason": "Britfone phonetic alternates retained for the same V1 teaching sense; no exclusive context asserted."
+    },
+    {
+      "entryId": "ent_him",
+      "word": "him",
+      "decision": "accepted",
+      "reason": "Britfone strong/weak or context forms retained; existing primary display stays."
+    },
+    {
+      "entryId": "ent_history",
+      "word": "history",
+      "decision": "accepted",
+      "reason": "Britfone phonetic alternates retained for the same V1 teaching sense; no exclusive context asserted."
+    },
+    {
+      "entryId": "ent_hundred",
+      "word": "hundred",
+      "decision": "accepted",
+      "reason": "Britfone phonetic alternates retained for the same V1 teaching sense; no exclusive context asserted."
+    },
+    {
+      "entryId": "ent_interest",
+      "word": "interest",
+      "decision": "accepted",
+      "reason": "Britfone phonetic alternates retained for the same V1 teaching sense; no exclusive context asserted."
+    },
+    {
+      "entryId": "ent_interested",
+      "word": "interested",
+      "decision": "accepted",
+      "reason": "Britfone phonetic alternates retained for the same V1 teaching sense; no exclusive context asserted."
+    },
+    {
+      "entryId": "ent_interesting",
+      "word": "interesting",
+      "decision": "accepted",
+      "reason": "Britfone phonetic alternates retained for the same V1 teaching sense; no exclusive context asserted."
+    },
+    {
+      "entryId": "ent_into",
+      "word": "into",
+      "decision": "accepted",
+      "reason": "Britfone strong/weak or context forms retained; existing primary display stays."
+    },
+    {
+      "entryId": "ent_jewellery",
+      "word": "jewellery",
+      "decision": "accepted",
+      "reason": "Britfone phonetic alternates retained for the same V1 teaching sense; no exclusive context asserted."
+    },
+    {
+      "entryId": "ent_job",
+      "word": "job",
+      "decision": "accepted",
+      "reason": "Primary common noun /dZOb/; the alternate is a distinct proper-name reading, outside the taught sense."
+    },
+    {
+      "entryId": "ent_july",
+      "word": "July",
+      "decision": "accepted",
+      "reason": "Britfone phonetic alternates retained for the same V1 teaching sense; no exclusive context asserted."
+    },
+    {
+      "entryId": "ent_just",
+      "word": "just",
+      "decision": "accepted",
+      "reason": "Britfone strong/weak or context forms retained; existing primary display stays."
+    },
+    {
+      "entryId": "ent_kilometre",
+      "word": "kilometre",
+      "decision": "accepted",
+      "reason": "Britfone phonetic alternates retained for the same V1 teaching sense; no exclusive context asserted."
+    },
+    {
+      "entryId": "ent_landscape",
+      "word": "landscape",
+      "decision": "accepted",
+      "reason": "Britfone phonetic alternates retained for the same V1 teaching sense; no exclusive context asserted."
+    },
+    {
+      "entryId": "ent_lawyer",
+      "word": "lawyer",
+      "decision": "accepted",
+      "reason": "Britfone phonetic alternates retained for the same V1 teaching sense; no exclusive context asserted."
+    },
+    {
+      "entryId": "ent_lead",
+      "word": "lead",
+      "decision": "accepted",
+      "reason": "Primary leadership noun /li:d/; /led/ belongs to metal sense."
+    },
+    {
+      "entryId": "ent_leisure",
+      "word": "leisure",
+      "decision": "accepted",
+      "reason": "Britfone phonetic alternates retained for the same V1 teaching sense; no exclusive context asserted."
+    },
+    {
+      "entryId": "ent_live",
+      "word": "live",
+      "decision": "accepted",
+      "reason": "Primary live verb /lIv/; /laIv/ belongs to adjective."
+    },
+    {
+      "entryId": "ent_minute",
+      "word": "minute",
+      "decision": "accepted",
+      "reason": "Primary minute noun; alternate belongs to adjective."
+    },
+    {
+      "entryId": "ent_monday",
+      "word": "Monday",
+      "decision": "accepted",
+      "reason": "Britfone phonetic alternates retained for the same V1 teaching sense; no exclusive context asserted."
+    },
+    {
+      "entryId": "ent_national",
+      "word": "national",
+      "decision": "accepted",
+      "reason": "Britfone phonetic alternates retained for the same V1 teaching sense; no exclusive context asserted."
+    },
+    {
+      "entryId": "ent_natural",
+      "word": "natural",
+      "decision": "accepted",
+      "reason": "Britfone phonetic alternates retained for the same V1 teaching sense; no exclusive context asserted."
+    },
+    {
+      "entryId": "ent_nice",
+      "word": "nice",
+      "decision": "accepted",
+      "reason": "Primary adjective /naIs/; the alternate is a distinct proper-name reading, outside the taught sense."
+    },
+    {
+      "entryId": "ent_nobody",
+      "word": "nobody",
+      "decision": "accepted",
+      "reason": "Britfone phonetic alternates retained for the same V1 teaching sense; no exclusive context asserted."
+    },
+    {
+      "entryId": "ent_of",
+      "word": "of",
+      "decision": "accepted",
+      "reason": "Britfone strong/weak or context forms retained; existing primary display stays."
+    },
+    {
+      "entryId": "ent_often",
+      "word": "often",
+      "decision": "accepted",
+      "reason": "Britfone phonetic alternates retained for the same V1 teaching sense; no exclusive context asserted."
+    },
+    {
+      "entryId": "ent_opera",
+      "word": "opera",
+      "decision": "accepted",
+      "reason": "Britfone phonetic alternates retained for the same V1 teaching sense; no exclusive context asserted."
+    },
+    {
+      "entryId": "ent_opposite",
+      "word": "opposite",
+      "decision": "accepted",
+      "reason": "Britfone phonetic alternates retained for the same V1 teaching sense; no exclusive context asserted."
+    },
+    {
+      "entryId": "ent_perfect",
+      "word": "perfect",
+      "decision": "accepted",
+      "reason": "Primary perfect adjective; alternate stress belongs to verb."
+    },
+    {
+      "entryId": "ent_perfume",
+      "word": "perfume",
+      "decision": "accepted",
+      "reason": "Primary perfume noun; alternate stress belongs to verb."
+    },
+    {
+      "entryId": "ent_poor",
+      "word": "poor",
+      "decision": "accepted",
+      "reason": "Britfone phonetic alternates retained for the same V1 teaching sense; no exclusive context asserted."
+    },
+    {
+      "entryId": "ent_portrait",
+      "word": "portrait",
+      "decision": "accepted",
+      "reason": "Britfone phonetic alternates retained for the same V1 teaching sense; no exclusive context asserted."
+    },
+    {
+      "entryId": "ent_present",
+      "word": "present",
+      "decision": "accepted",
+      "reason": "Primary present noun; alternate stress belongs to verb."
+    },
+    {
+      "entryId": "ent_produce",
+      "word": "produce",
+      "decision": "accepted",
+      "reason": "Primary produce verb; alternate stress belongs to noun."
+    },
+    {
+      "entryId": "ent_quarter",
+      "word": "quarter",
+      "decision": "accepted",
+      "reason": "Britfone phonetic alternates retained for the same V1 teaching sense; no exclusive context asserted."
+    },
+    {
+      "entryId": "ent_reading",
+      "word": "reading",
+      "decision": "accepted",
+      "reason": "Primary reading noun /ri:dIN/; alternate not this sense."
+    },
+    {
+      "entryId": "ent_record",
+      "word": "record",
+      "decision": "accepted",
+      "reason": "Primary stress retained for current item; alternate belongs to another POS."
+    },
+    {
+      "entryId": "ent_research",
+      "word": "research",
+      "decision": "accepted",
+      "reason": "Britfone phonetic alternates retained for the same V1 teaching sense; no exclusive context asserted."
+    },
+    {
+      "entryId": "ent_restaurant",
+      "word": "restaurant",
+      "decision": "accepted",
+      "reason": "Britfone phonetic alternates retained for the same V1 teaching sense; no exclusive context asserted."
+    },
+    {
+      "entryId": "ent_roof",
+      "word": "roof",
+      "decision": "accepted",
+      "reason": "Britfone phonetic alternates retained for the same V1 teaching sense; no exclusive context asserted."
+    },
+    {
+      "entryId": "ent_row",
+      "word": "row",
+      "decision": "accepted",
+      "reason": "Primary row noun /r@U/; alternate belongs to quarrel sense."
+    },
+    {
+      "entryId": "ent_salt",
+      "word": "salt",
+      "decision": "accepted",
+      "reason": "Britfone phonetic alternates retained for the same V1 teaching sense; no exclusive context asserted."
+    },
+    {
+      "entryId": "ent_sandwich",
+      "word": "sandwich",
+      "decision": "accepted",
+      "reason": "Britfone phonetic alternates retained for the same V1 teaching sense; no exclusive context asserted."
+    },
+    {
+      "entryId": "ent_saturday",
+      "word": "Saturday",
+      "decision": "accepted",
+      "reason": "Britfone phonetic alternates retained for the same V1 teaching sense; no exclusive context asserted."
+    },
+    {
+      "entryId": "ent_second",
+      "word": "second",
+      "decision": "accepted",
+      "reason": "Primary ordinal/time unit; alternate stress belongs to verb."
+    },
+    {
+      "entryId": "ent_separate",
+      "word": "separate",
+      "decision": "accepted",
+      "reason": "Primary separate adjective; alternate ending belongs to verb."
+    },
+    {
+      "entryId": "ent_several",
+      "word": "several",
+      "decision": "accepted",
+      "reason": "Britfone phonetic alternates retained for the same V1 teaching sense; no exclusive context asserted."
+    },
+    {
+      "entryId": "ent_shall",
+      "word": "shall",
+      "decision": "accepted",
+      "reason": "Britfone strong/weak or context forms retained; existing primary display stays."
+    },
+    {
+      "entryId": "ent_software",
+      "word": "software",
+      "decision": "accepted",
+      "reason": "Britfone phonetic alternates retained for the same V1 teaching sense; no exclusive context asserted."
+    },
+    {
+      "entryId": "ent_somebody",
+      "word": "somebody",
+      "decision": "accepted",
+      "reason": "Britfone phonetic alternates retained for the same V1 teaching sense; no exclusive context asserted."
+    },
+    {
+      "entryId": "ent_statue",
+      "word": "statue",
+      "decision": "accepted",
+      "reason": "Britfone phonetic alternates retained for the same V1 teaching sense; no exclusive context asserted."
+    },
+    {
+      "entryId": "ent_strength",
+      "word": "strength",
+      "decision": "accepted",
+      "reason": "Britfone phonetic alternates retained for the same V1 teaching sense; no exclusive context asserted."
+    },
+    {
+      "entryId": "ent_subject",
+      "word": "subject",
+      "decision": "accepted",
+      "reason": "Primary subject noun; alternate stress belongs to verb."
+    },
+    {
+      "entryId": "ent_sunday",
+      "word": "Sunday",
+      "decision": "accepted",
+      "reason": "Britfone phonetic alternates retained for the same V1 teaching sense; no exclusive context asserted."
+    },
+    {
+      "entryId": "ent_survey",
+      "word": "survey",
+      "decision": "accepted",
+      "reason": "Primary survey noun; alternate stress belongs to verb."
+    },
+    {
+      "entryId": "ent_tear",
+      "word": "tear",
+      "decision": "accepted",
+      "reason": "Primary tear noun /tI@/; alternate belongs to rip sense."
+    },
+    {
+      "entryId": "ent_temperature",
+      "word": "temperature",
+      "decision": "accepted",
+      "reason": "Britfone phonetic alternates retained for the same V1 teaching sense; no exclusive context asserted."
+    },
+    {
+      "entryId": "ent_than",
+      "word": "than",
+      "decision": "accepted",
+      "reason": "Britfone strong/weak or context forms retained; existing primary display stays."
+    },
+    {
+      "entryId": "ent_that",
+      "word": "that",
+      "decision": "accepted",
+      "reason": "Britfone strong/weak or context forms retained; existing primary display stays."
+    },
+    {
+      "entryId": "ent_the",
+      "word": "the",
+      "decision": "accepted",
+      "reason": "Britfone strong/weak or context forms retained; existing primary display stays."
+    },
+    {
+      "entryId": "ent_them",
+      "word": "them",
+      "decision": "accepted",
+      "reason": "Britfone strong/weak or context forms retained; existing primary display stays."
+    },
+    {
+      "entryId": "ent_themselves",
+      "word": "themselves",
+      "decision": "accepted",
+      "reason": "Britfone phonetic alternates retained for the same V1 teaching sense; no exclusive context asserted."
+    },
+    {
+      "entryId": "ent_thursday",
+      "word": "Thursday",
+      "decision": "accepted",
+      "reason": "Britfone phonetic alternates retained for the same V1 teaching sense; no exclusive context asserted."
+    },
+    {
+      "entryId": "ent_to",
+      "word": "to",
+      "decision": "accepted",
+      "reason": "Primary weak /tə/; Britfone also records /tʊ/ and stressed /tuː/. Usage is not mapped separately to each LearningItem."
+    },
+    {
+      "entryId": "ent_today",
+      "word": "today",
+      "decision": "accepted",
+      "reason": "Britfone phonetic alternates retained for the same V1 teaching sense; no exclusive context asserted."
+    },
+    {
+      "entryId": "ent_towards",
+      "word": "towards",
+      "decision": "accepted",
+      "reason": "Britfone phonetic alternates retained for the same V1 teaching sense; no exclusive context asserted."
+    },
+    {
+      "entryId": "ent_tuesday",
+      "word": "Tuesday",
+      "decision": "accepted",
+      "reason": "Britfone phonetic alternates retained for the same V1 teaching sense; no exclusive context asserted."
+    },
+    {
+      "entryId": "ent_use",
+      "word": "use",
+      "decision": "unresolved",
+      "reason": "Noun /s/ and verb /z/ need item-level pronunciation linkage."
+    },
+    {
+      "entryId": "ent_vacation",
+      "word": "vacation",
+      "decision": "accepted",
+      "reason": "Britfone phonetic alternates retained for the same V1 teaching sense; no exclusive context asserted."
+    },
+    {
+      "entryId": "ent_violent",
+      "word": "violent",
+      "decision": "accepted",
+      "reason": "Britfone phonetic alternates retained for the same V1 teaching sense; no exclusive context asserted."
+    },
+    {
+      "entryId": "ent_wednesday",
+      "word": "Wednesday",
+      "decision": "accepted",
+      "reason": "Britfone phonetic alternates retained for the same V1 teaching sense; no exclusive context asserted."
+    },
+    {
+      "entryId": "ent_will",
+      "word": "will",
+      "decision": "accepted",
+      "reason": "Britfone strong/weak or context forms retained; existing primary display stays."
+    },
+    {
+      "entryId": "ent_wind",
+      "word": "wind",
+      "decision": "accepted",
+      "reason": "Primary wind noun /wInd/; alternate belongs to winding verb."
+    },
+    {
+      "entryId": "ent_windy",
+      "word": "windy",
+      "decision": "accepted",
+      "reason": "Primary windy adjective /wIndi/; alternate belongs to winding sense."
+    },
+    {
+      "entryId": "ent_with",
+      "word": "with",
+      "decision": "accepted",
+      "reason": "Britfone phonetic alternates retained for the same V1 teaching sense; no exclusive context asserted."
+    },
+    {
+      "entryId": "ent_within",
+      "word": "within",
+      "decision": "accepted",
+      "reason": "Britfone phonetic alternates retained for the same V1 teaching sense; no exclusive context asserted."
+    },
+    {
+      "entryId": "ent_without",
+      "word": "without",
+      "decision": "accepted",
+      "reason": "Britfone phonetic alternates retained for the same V1 teaching sense; no exclusive context asserted."
+    },
+    {
+      "entryId": "ent_year",
+      "word": "year",
+      "decision": "accepted",
+      "reason": "Britfone phonetic alternates retained for the same V1 teaching sense; no exclusive context asserted."
+    },
+    {
+      "entryId": "ent_yesterday",
+      "word": "yesterday",
+      "decision": "accepted",
+      "reason": "Britfone phonetic alternates retained for the same V1 teaching sense; no exclusive context asserted."
+    },
+    {
+      "entryId": "ent_you",
+      "word": "you",
+      "decision": "accepted",
+      "reason": "Britfone strong/weak or context forms retained; existing primary display stays."
+    },
+    {
+      "entryId": "ent_your",
+      "word": "your",
+      "decision": "accepted",
+      "reason": "Britfone strong/weak or context forms retained; existing primary display stays."
+    },
+    {
+      "entryId": "ent_yours",
+      "word": "yours",
+      "decision": "accepted",
+      "reason": "Britfone phonetic alternates retained for the same V1 teaching sense; no exclusive context asserted."
+    },
+    {
+      "entryId": "ent_yourself",
+      "word": "yourself",
+      "decision": "accepted",
+      "reason": "Britfone strong/weak or context forms retained; existing primary display stays."
+    }
+  ],
+  "componentQa": [
+    {
+      "entryId": "ent_good-looking",
+      "word": "good-looking",
+      "flags": {
+        "sensePending": false,
+        "chinesePending": false,
+        "examplePending": false,
+        "primaryIpaPending": true,
+        "alternateVariantPending": false,
+        "noFormalSense": false,
+        "missingBritfoneRaw": true,
+        "sourcePending": false,
+        "goldenEditorialPending": false
+      },
+      "pronunciationNote": null,
+      "items": [
+        {
+          "itemId": "itm_good-looking-appearance",
+          "senseReady": true,
+          "chineseReady": true,
+          "exampleReady": true,
+          "sourceReady": true,
+          "primaryIpaReady": false,
+          "coreContentReady": false,
+          "editorialStatus": "reviewed"
+        }
+      ]
+    },
+    {
+      "entryId": "ent_grandchild",
+      "word": "grandchild",
+      "flags": {
+        "sensePending": false,
+        "chinesePending": false,
+        "examplePending": false,
+        "primaryIpaPending": true,
+        "alternateVariantPending": false,
+        "noFormalSense": false,
+        "missingBritfoneRaw": true,
+        "sourcePending": false,
+        "goldenEditorialPending": false
+      },
+      "pronunciationNote": null,
+      "items": [
+        {
+          "itemId": "itm_grandchild-child-of-one-child",
+          "senseReady": true,
+          "chineseReady": true,
+          "exampleReady": true,
+          "sourceReady": true,
+          "primaryIpaReady": false,
+          "coreContentReady": false,
+          "editorialStatus": "draft"
+        }
+      ]
+    },
+    {
+      "entryId": "ent_granddaughter",
+      "word": "granddaughter",
+      "flags": {
+        "sensePending": false,
+        "chinesePending": false,
+        "examplePending": false,
+        "primaryIpaPending": true,
+        "alternateVariantPending": false,
+        "noFormalSense": false,
+        "missingBritfoneRaw": true,
+        "sourcePending": false,
+        "goldenEditorialPending": false
+      },
+      "pronunciationNote": null,
+      "items": [
+        {
+          "itemId": "itm_granddaughter-female-grandchild",
+          "senseReady": true,
+          "chineseReady": true,
+          "exampleReady": true,
+          "sourceReady": true,
+          "primaryIpaReady": false,
+          "coreContentReady": false,
+          "editorialStatus": "draft"
+        }
+      ]
+    },
+    {
+      "entryId": "ent_grandparent",
+      "word": "grandparent",
+      "flags": {
+        "sensePending": false,
+        "chinesePending": false,
+        "examplePending": false,
+        "primaryIpaPending": true,
+        "alternateVariantPending": false,
+        "noFormalSense": false,
+        "missingBritfoneRaw": true,
+        "sourcePending": false,
+        "goldenEditorialPending": false
+      },
+      "pronunciationNote": null,
+      "items": [
+        {
+          "itemId": "itm_grandparent-parent-of-parent",
+          "senseReady": true,
+          "chineseReady": true,
+          "exampleReady": true,
+          "sourceReady": true,
+          "primaryIpaReady": false,
+          "coreContentReady": false,
+          "editorialStatus": "draft"
+        }
+      ]
+    },
+    {
+      "entryId": "ent_grilled",
+      "word": "grilled",
+      "flags": {
+        "sensePending": false,
+        "chinesePending": false,
+        "examplePending": false,
+        "primaryIpaPending": true,
+        "alternateVariantPending": false,
+        "noFormalSense": false,
+        "missingBritfoneRaw": true,
+        "sourcePending": false,
+        "goldenEditorialPending": false
+      },
+      "pronunciationNote": null,
+      "items": [
+        {
+          "itemId": "itm_grilled-cooked-on-grill",
+          "senseReady": true,
+          "chineseReady": true,
+          "exampleReady": true,
+          "sourceReady": true,
+          "primaryIpaReady": false,
+          "coreContentReady": false,
+          "editorialStatus": "draft"
+        }
+      ]
+    },
+    {
+      "entryId": "ent_half-price",
+      "word": "half-price",
+      "flags": {
+        "sensePending": false,
+        "chinesePending": false,
+        "examplePending": false,
+        "primaryIpaPending": true,
+        "alternateVariantPending": false,
+        "noFormalSense": false,
+        "missingBritfoneRaw": true,
+        "sourcePending": false,
+        "goldenEditorialPending": false
+      },
+      "pronunciationNote": null,
+      "items": [
+        {
+          "itemId": "itm_half-price-half-the-price",
+          "senseReady": true,
+          "chineseReady": true,
+          "exampleReady": true,
+          "sourceReady": true,
+          "primaryIpaReady": false,
+          "coreContentReady": false,
+          "editorialStatus": "draft"
+        }
+      ]
+    },
+    {
+      "entryId": "ent_hamburger",
+      "word": "hamburger",
+      "flags": {
+        "sensePending": false,
+        "chinesePending": false,
+        "examplePending": false,
+        "primaryIpaPending": true,
+        "alternateVariantPending": false,
+        "noFormalSense": false,
+        "missingBritfoneRaw": true,
+        "sourcePending": false,
+        "goldenEditorialPending": false
+      },
+      "pronunciationNote": null,
+      "items": [
+        {
+          "itemId": "itm_hamburger-sandwich",
+          "senseReady": true,
+          "chineseReady": true,
+          "exampleReady": true,
+          "sourceReady": true,
+          "primaryIpaReady": false,
+          "coreContentReady": false,
+          "editorialStatus": "draft"
+        }
+      ]
+    },
+    {
+      "entryId": "ent_headphone",
+      "word": "headphone",
+      "flags": {
+        "sensePending": false,
+        "chinesePending": false,
+        "examplePending": false,
+        "primaryIpaPending": true,
+        "alternateVariantPending": false,
+        "noFormalSense": false,
+        "missingBritfoneRaw": true,
+        "sourcePending": false,
+        "goldenEditorialPending": false
+      },
+      "pronunciationNote": null,
+      "items": [
+        {
+          "itemId": "itm_headphone-ear-listening-device",
+          "senseReady": true,
+          "chineseReady": true,
+          "exampleReady": true,
+          "sourceReady": true,
+          "primaryIpaReady": false,
+          "coreContentReady": false,
+          "editorialStatus": "draft"
+        }
+      ]
+    },
+    {
+      "entryId": "ent_headteacher",
+      "word": "headteacher",
+      "flags": {
+        "sensePending": false,
+        "chinesePending": false,
+        "examplePending": false,
+        "primaryIpaPending": true,
+        "alternateVariantPending": false,
+        "noFormalSense": false,
+        "missingBritfoneRaw": true,
+        "sourcePending": false,
+        "goldenEditorialPending": false
+      },
+      "pronunciationNote": null,
+      "items": [
+        {
+          "itemId": "itm_headteacher-school-leader",
+          "senseReady": true,
+          "chineseReady": true,
+          "exampleReady": true,
+          "sourceReady": true,
+          "primaryIpaReady": false,
+          "coreContentReady": false,
+          "editorialStatus": "draft"
+        }
+      ]
+    },
+    {
+      "entryId": "ent_id",
+      "word": "ID",
+      "flags": {
+        "sensePending": false,
+        "chinesePending": false,
+        "examplePending": false,
+        "primaryIpaPending": true,
+        "alternateVariantPending": false,
+        "noFormalSense": false,
+        "missingBritfoneRaw": true,
+        "sourcePending": false,
+        "goldenEditorialPending": false
+      },
+      "pronunciationNote": null,
+      "items": [
+        {
+          "itemId": "itm_id-identity-document",
+          "senseReady": true,
+          "chineseReady": true,
+          "exampleReady": true,
+          "sourceReady": true,
+          "primaryIpaReady": false,
+          "coreContentReady": false,
+          "editorialStatus": "draft"
+        }
+      ]
+    },
+    {
+      "entryId": "ent_kilogram",
+      "word": "kilogram",
+      "flags": {
+        "sensePending": false,
+        "chinesePending": false,
+        "examplePending": false,
+        "primaryIpaPending": true,
+        "alternateVariantPending": false,
+        "noFormalSense": false,
+        "missingBritfoneRaw": true,
+        "sourcePending": false,
+        "goldenEditorialPending": false
+      },
+      "pronunciationNote": null,
+      "items": [
+        {
+          "itemId": "itm_kilogram-weight-unit",
+          "senseReady": true,
+          "chineseReady": true,
+          "exampleReady": true,
+          "sourceReady": true,
+          "primaryIpaReady": false,
+          "coreContentReady": false,
+          "editorialStatus": "draft"
+        }
+      ]
+    },
+    {
+      "entryId": "ent_mr",
+      "word": "Mr.",
+      "flags": {
+        "sensePending": false,
+        "chinesePending": false,
+        "examplePending": false,
+        "primaryIpaPending": true,
+        "alternateVariantPending": false,
+        "noFormalSense": false,
+        "missingBritfoneRaw": true,
+        "sourcePending": false,
+        "goldenEditorialPending": false
+      },
+      "pronunciationNote": null,
+      "items": [
+        {
+          "itemId": "itm_mr-male-title",
+          "senseReady": true,
+          "chineseReady": true,
+          "exampleReady": true,
+          "sourceReady": true,
+          "primaryIpaReady": false,
+          "coreContentReady": false,
+          "editorialStatus": "draft"
+        }
+      ]
+    },
+    {
+      "entryId": "ent_mrs",
+      "word": "Mrs.",
+      "flags": {
+        "sensePending": false,
+        "chinesePending": false,
+        "examplePending": false,
+        "primaryIpaPending": true,
+        "alternateVariantPending": false,
+        "noFormalSense": false,
+        "missingBritfoneRaw": true,
+        "sourcePending": false,
+        "goldenEditorialPending": false
+      },
+      "pronunciationNote": null,
+      "items": [
+        {
+          "itemId": "itm_mrs-married-woman-title",
+          "senseReady": true,
+          "chineseReady": true,
+          "exampleReady": true,
+          "sourceReady": true,
+          "primaryIpaReady": false,
+          "coreContentReady": false,
+          "editorialStatus": "draft"
+        }
+      ]
+    },
+    {
+      "entryId": "ent_ms",
+      "word": "Ms.",
+      "flags": {
+        "sensePending": false,
+        "chinesePending": false,
+        "examplePending": false,
+        "primaryIpaPending": true,
+        "alternateVariantPending": false,
+        "noFormalSense": false,
+        "missingBritfoneRaw": true,
+        "sourcePending": false,
+        "goldenEditorialPending": false
+      },
+      "pronunciationNote": null,
+      "items": [
+        {
+          "itemId": "itm_ms-female-title",
+          "senseReady": true,
+          "chineseReady": true,
+          "exampleReady": true,
+          "sourceReady": true,
+          "primaryIpaReady": false,
+          "coreContentReady": false,
+          "editorialStatus": "draft"
+        }
+      ]
+    },
+    {
+      "entryId": "ent_napkin",
+      "word": "napkin",
+      "flags": {
+        "sensePending": false,
+        "chinesePending": false,
+        "examplePending": false,
+        "primaryIpaPending": true,
+        "alternateVariantPending": false,
+        "noFormalSense": false,
+        "missingBritfoneRaw": true,
+        "sourcePending": false,
+        "goldenEditorialPending": false
+      },
+      "pronunciationNote": null,
+      "items": [
+        {
+          "itemId": "itm_napkin-cloth-or-paper-for-eating",
+          "senseReady": true,
+          "chineseReady": true,
+          "exampleReady": true,
+          "sourceReady": true,
+          "primaryIpaReady": false,
+          "coreContentReady": false,
+          "editorialStatus": "draft"
+        }
+      ]
+    },
+    {
+      "entryId": "ent_orphan",
+      "word": "orphan",
+      "flags": {
+        "sensePending": false,
+        "chinesePending": false,
+        "examplePending": false,
+        "primaryIpaPending": true,
+        "alternateVariantPending": false,
+        "noFormalSense": false,
+        "missingBritfoneRaw": true,
+        "sourcePending": false,
+        "goldenEditorialPending": false
+      },
+      "pronunciationNote": null,
+      "items": [
+        {
+          "itemId": "itm_orphan-child-without-parents",
+          "senseReady": true,
+          "chineseReady": true,
+          "exampleReady": true,
+          "sourceReady": true,
+          "primaryIpaReady": false,
+          "coreContentReady": false,
+          "editorialStatus": "draft"
+        }
+      ]
+    },
+    {
+      "entryId": "ent_pm",
+      "word": "p.m.",
+      "flags": {
+        "sensePending": false,
+        "chinesePending": false,
+        "examplePending": false,
+        "primaryIpaPending": true,
+        "alternateVariantPending": false,
+        "noFormalSense": false,
+        "missingBritfoneRaw": true,
+        "sourcePending": false,
+        "goldenEditorialPending": false
+      },
+      "pronunciationNote": null,
+      "items": [
+        {
+          "itemId": "itm_pm-afternoon-time",
+          "senseReady": true,
+          "chineseReady": true,
+          "exampleReady": true,
+          "sourceReady": true,
+          "primaryIpaReady": false,
+          "coreContentReady": false,
+          "editorialStatus": "draft"
+        }
+      ]
+    },
+    {
+      "entryId": "ent_pardon",
+      "word": "pardon",
+      "flags": {
+        "sensePending": true,
+        "chinesePending": false,
+        "examplePending": false,
+        "primaryIpaPending": false,
+        "alternateVariantPending": false,
+        "noFormalSense": true,
+        "missingBritfoneRaw": false,
+        "sourcePending": false,
+        "goldenEditorialPending": false
+      },
+      "pronunciationNote": null,
+      "items": []
+    },
+    {
+      "entryId": "ent_pc",
+      "word": "PC",
+      "flags": {
+        "sensePending": false,
+        "chinesePending": false,
+        "examplePending": false,
+        "primaryIpaPending": true,
+        "alternateVariantPending": false,
+        "noFormalSense": false,
+        "missingBritfoneRaw": true,
+        "sourcePending": false,
+        "goldenEditorialPending": false
+      },
+      "pronunciationNote": null,
+      "items": [
+        {
+          "itemId": "itm_pc-personal-computer",
+          "senseReady": true,
+          "chineseReady": true,
+          "exampleReady": true,
+          "sourceReady": true,
+          "primaryIpaReady": false,
+          "coreContentReady": false,
+          "editorialStatus": "draft"
+        }
+      ]
+    },
+    {
+      "entryId": "ent_playground",
+      "word": "playground",
+      "flags": {
+        "sensePending": false,
+        "chinesePending": false,
+        "examplePending": false,
+        "primaryIpaPending": true,
+        "alternateVariantPending": false,
+        "noFormalSense": false,
+        "missingBritfoneRaw": true,
+        "sourcePending": false,
+        "goldenEditorialPending": false
+      },
+      "pronunciationNote": null,
+      "items": [
+        {
+          "itemId": "itm_playground-place-for-children-to-play",
+          "senseReady": true,
+          "chineseReady": true,
+          "exampleReady": true,
+          "sourceReady": true,
+          "primaryIpaReady": false,
+          "coreContentReady": false,
+          "editorialStatus": "draft"
+        }
+      ]
+    },
+    {
+      "entryId": "ent_policewoman",
+      "word": "policewoman",
+      "flags": {
+        "sensePending": false,
+        "chinesePending": false,
+        "examplePending": false,
+        "primaryIpaPending": true,
+        "alternateVariantPending": false,
+        "noFormalSense": false,
+        "missingBritfoneRaw": true,
+        "sourcePending": false,
+        "goldenEditorialPending": false
+      },
+      "pronunciationNote": null,
+      "items": [
+        {
+          "itemId": "itm_policewoman-female-police-officer",
+          "senseReady": true,
+          "chineseReady": true,
+          "exampleReady": true,
+          "sourceReady": true,
+          "primaryIpaReady": false,
+          "coreContentReady": false,
+          "editorialStatus": "draft"
+        }
+      ]
+    },
+    {
+      "entryId": "ent_punctuation",
+      "word": "punctuation",
+      "flags": {
+        "sensePending": false,
+        "chinesePending": false,
+        "examplePending": false,
+        "primaryIpaPending": true,
+        "alternateVariantPending": false,
+        "noFormalSense": false,
+        "missingBritfoneRaw": true,
+        "sourcePending": false,
+        "goldenEditorialPending": false
+      },
+      "pronunciationNote": null,
+      "items": [
+        {
+          "itemId": "itm_punctuation-writing-marks",
+          "senseReady": true,
+          "chineseReady": true,
+          "exampleReady": true,
+          "sourceReady": true,
+          "primaryIpaReady": false,
+          "coreContentReady": false,
+          "editorialStatus": "draft"
+        }
+      ]
+    },
+    {
+      "entryId": "ent_raincoat",
+      "word": "raincoat",
+      "flags": {
+        "sensePending": false,
+        "chinesePending": false,
+        "examplePending": false,
+        "primaryIpaPending": true,
+        "alternateVariantPending": false,
+        "noFormalSense": false,
+        "missingBritfoneRaw": true,
+        "sourcePending": false,
+        "goldenEditorialPending": false
+      },
+      "pronunciationNote": null,
+      "items": [
+        {
+          "itemId": "itm_raincoat-coat-for-rain",
+          "senseReady": true,
+          "chineseReady": true,
+          "exampleReady": true,
+          "sourceReady": true,
+          "primaryIpaReady": false,
+          "coreContentReady": false,
+          "editorialStatus": "draft"
+        }
+      ]
+    },
+    {
+      "entryId": "ent_receptionist",
+      "word": "receptionist",
+      "flags": {
+        "sensePending": false,
+        "chinesePending": false,
+        "examplePending": false,
+        "primaryIpaPending": true,
+        "alternateVariantPending": false,
+        "noFormalSense": false,
+        "missingBritfoneRaw": true,
+        "sourcePending": false,
+        "goldenEditorialPending": false
+      },
+      "pronunciationNote": null,
+      "items": [
+        {
+          "itemId": "itm_receptionist-person-at-front-desk",
+          "senseReady": true,
+          "chineseReady": true,
+          "exampleReady": true,
+          "sourceReady": true,
+          "primaryIpaReady": false,
+          "coreContentReady": false,
+          "editorialStatus": "draft"
+        }
+      ]
+    },
+    {
+      "entryId": "ent_recycle",
+      "word": "recycle",
+      "flags": {
+        "sensePending": false,
+        "chinesePending": false,
+        "examplePending": false,
+        "primaryIpaPending": true,
+        "alternateVariantPending": false,
+        "noFormalSense": false,
+        "missingBritfoneRaw": true,
+        "sourcePending": false,
+        "goldenEditorialPending": false
+      },
+      "pronunciationNote": null,
+      "items": [
+        {
+          "itemId": "itm_recycle-use-material-again",
+          "senseReady": true,
+          "chineseReady": true,
+          "exampleReady": true,
+          "sourceReady": true,
+          "primaryIpaReady": false,
+          "coreContentReady": false,
+          "editorialStatus": "draft"
+        }
+      ]
+    },
+    {
+      "entryId": "ent_right",
+      "word": "right",
+      "flags": {
+        "sensePending": true,
+        "chinesePending": false,
+        "examplePending": false,
+        "primaryIpaPending": false,
+        "alternateVariantPending": false,
+        "noFormalSense": false,
+        "missingBritfoneRaw": false,
+        "sourcePending": false,
+        "goldenEditorialPending": true
+      },
+      "pronunciationNote": null,
+      "items": [
+        {
+          "itemId": "itm_right-correct",
+          "senseReady": true,
+          "chineseReady": true,
+          "exampleReady": true,
+          "sourceReady": true,
+          "primaryIpaReady": true,
+          "coreContentReady": true,
+          "editorialStatus": "reviewed"
+        },
+        {
+          "itemId": "itm_right-direction",
+          "senseReady": true,
+          "chineseReady": true,
+          "exampleReady": true,
+          "sourceReady": true,
+          "primaryIpaReady": true,
+          "coreContentReady": true,
+          "editorialStatus": "draft"
+        }
+      ]
+    },
+    {
+      "entryId": "ent_schoolchild",
+      "word": "schoolchild",
+      "flags": {
+        "sensePending": false,
+        "chinesePending": false,
+        "examplePending": false,
+        "primaryIpaPending": true,
+        "alternateVariantPending": false,
+        "noFormalSense": false,
+        "missingBritfoneRaw": true,
+        "sourcePending": false,
+        "goldenEditorialPending": false
+      },
+      "pronunciationNote": null,
+      "items": [
+        {
+          "itemId": "itm_schoolchild-child-at-school",
+          "senseReady": true,
+          "chineseReady": true,
+          "exampleReady": true,
+          "sourceReady": true,
+          "primaryIpaReady": false,
+          "coreContentReady": false,
+          "editorialStatus": "draft"
+        }
+      ]
+    },
+    {
+      "entryId": "ent_schoolwork",
+      "word": "schoolwork",
+      "flags": {
+        "sensePending": false,
+        "chinesePending": false,
+        "examplePending": false,
+        "primaryIpaPending": true,
+        "alternateVariantPending": false,
+        "noFormalSense": false,
+        "missingBritfoneRaw": true,
+        "sourcePending": false,
+        "goldenEditorialPending": false
+      },
+      "pronunciationNote": null,
+      "items": [
+        {
+          "itemId": "itm_schoolwork-work-for-school",
+          "senseReady": true,
+          "chineseReady": true,
+          "exampleReady": true,
+          "sourceReady": true,
+          "primaryIpaReady": false,
+          "coreContentReady": false,
+          "editorialStatus": "draft"
+        }
+      ]
+    },
+    {
+      "entryId": "ent_seaside",
+      "word": "seaside",
+      "flags": {
+        "sensePending": false,
+        "chinesePending": false,
+        "examplePending": false,
+        "primaryIpaPending": true,
+        "alternateVariantPending": false,
+        "noFormalSense": false,
+        "missingBritfoneRaw": true,
+        "sourcePending": false,
+        "goldenEditorialPending": false
+      },
+      "pronunciationNote": null,
+      "items": [
+        {
+          "itemId": "itm_seaside-place-by-sea",
+          "senseReady": true,
+          "chineseReady": true,
+          "exampleReady": true,
+          "sourceReady": true,
+          "primaryIpaReady": false,
+          "coreContentReady": false,
+          "editorialStatus": "draft"
+        }
+      ]
+    },
+    {
+      "entryId": "ent_sightseeing",
+      "word": "sightseeing",
+      "flags": {
+        "sensePending": false,
+        "chinesePending": false,
+        "examplePending": false,
+        "primaryIpaPending": true,
+        "alternateVariantPending": false,
+        "noFormalSense": false,
+        "missingBritfoneRaw": true,
+        "sourcePending": false,
+        "goldenEditorialPending": false
+      },
+      "pronunciationNote": null,
+      "items": [
+        {
+          "itemId": "itm_sightseeing-visiting-places",
+          "senseReady": true,
+          "chineseReady": true,
+          "exampleReady": true,
+          "sourceReady": true,
+          "primaryIpaReady": false,
+          "coreContentReady": false,
+          "editorialStatus": "draft"
+        }
+      ]
+    },
+    {
+      "entryId": "ent_skateboarding",
+      "word": "skateboarding",
+      "flags": {
+        "sensePending": false,
+        "chinesePending": false,
+        "examplePending": false,
+        "primaryIpaPending": true,
+        "alternateVariantPending": false,
+        "noFormalSense": false,
+        "missingBritfoneRaw": true,
+        "sourcePending": false,
+        "goldenEditorialPending": false
+      },
+      "pronunciationNote": null,
+      "items": [
+        {
+          "itemId": "itm_skateboarding-riding-skateboard",
+          "senseReady": true,
+          "chineseReady": true,
+          "exampleReady": true,
+          "sourceReady": true,
+          "primaryIpaReady": false,
+          "coreContentReady": false,
+          "editorialStatus": "draft"
+        }
+      ]
+    },
+    {
+      "entryId": "ent_snowboarding",
+      "word": "snowboarding",
+      "flags": {
+        "sensePending": false,
+        "chinesePending": false,
+        "examplePending": false,
+        "primaryIpaPending": true,
+        "alternateVariantPending": false,
+        "noFormalSense": false,
+        "missingBritfoneRaw": true,
+        "sourcePending": false,
+        "goldenEditorialPending": false
+      },
+      "pronunciationNote": null,
+      "items": [
+        {
+          "itemId": "itm_snowboarding-sport-on-snowboard",
+          "senseReady": true,
+          "chineseReady": true,
+          "exampleReady": true,
+          "sourceReady": true,
+          "primaryIpaReady": false,
+          "coreContentReady": false,
+          "editorialStatus": "draft"
+        }
+      ]
+    },
+    {
+      "entryId": "ent_spread",
+      "word": "spread",
+      "flags": {
+        "sensePending": true,
+        "chinesePending": false,
+        "examplePending": false,
+        "primaryIpaPending": false,
+        "alternateVariantPending": false,
+        "noFormalSense": true,
+        "missingBritfoneRaw": false,
+        "sourcePending": false,
+        "goldenEditorialPending": false
+      },
+      "pronunciationNote": null,
+      "items": []
+    },
+    {
+      "entryId": "ent_stomachache",
+      "word": "stomachache",
+      "flags": {
+        "sensePending": false,
+        "chinesePending": false,
+        "examplePending": false,
+        "primaryIpaPending": true,
+        "alternateVariantPending": false,
+        "noFormalSense": false,
+        "missingBritfoneRaw": true,
+        "sourcePending": false,
+        "goldenEditorialPending": false
+      },
+      "pronunciationNote": null,
+      "items": [
+        {
+          "itemId": "itm_stomachache-pain-in-stomach",
+          "senseReady": true,
+          "chineseReady": true,
+          "exampleReady": true,
+          "sourceReady": true,
+          "primaryIpaReady": false,
+          "coreContentReady": false,
+          "editorialStatus": "draft"
+        }
+      ]
+    },
+    {
+      "entryId": "ent_sweater",
+      "word": "sweater",
+      "flags": {
+        "sensePending": false,
+        "chinesePending": false,
+        "examplePending": false,
+        "primaryIpaPending": true,
+        "alternateVariantPending": false,
+        "noFormalSense": false,
+        "missingBritfoneRaw": true,
+        "sourcePending": false,
+        "goldenEditorialPending": false
+      },
+      "pronunciationNote": null,
+      "items": [
+        {
+          "itemId": "itm_sweater-warm-upper-clothing",
+          "senseReady": true,
+          "chineseReady": true,
+          "exampleReady": true,
+          "sourceReady": true,
+          "primaryIpaReady": false,
+          "coreContentReady": false,
+          "editorialStatus": "draft"
+        }
+      ]
+    },
+    {
+      "entryId": "ent_swimsuit",
+      "word": "swimsuit",
+      "flags": {
+        "sensePending": false,
+        "chinesePending": false,
+        "examplePending": false,
+        "primaryIpaPending": true,
+        "alternateVariantPending": false,
+        "noFormalSense": false,
+        "missingBritfoneRaw": true,
+        "sourcePending": false,
+        "goldenEditorialPending": false
+      },
+      "pronunciationNote": null,
+      "items": [
+        {
+          "itemId": "itm_swimsuit-clothing-for-swimming",
+          "senseReady": true,
+          "chineseReady": true,
+          "exampleReady": true,
+          "sourceReady": true,
+          "primaryIpaReady": false,
+          "coreContentReady": false,
+          "editorialStatus": "draft"
+        }
+      ]
+    },
+    {
+      "entryId": "ent_thunderstorm",
+      "word": "thunderstorm",
+      "flags": {
+        "sensePending": false,
+        "chinesePending": false,
+        "examplePending": false,
+        "primaryIpaPending": true,
+        "alternateVariantPending": false,
+        "noFormalSense": false,
+        "missingBritfoneRaw": true,
+        "sourcePending": false,
+        "goldenEditorialPending": false
+      },
+      "pronunciationNote": null,
+      "items": [
+        {
+          "itemId": "itm_thunderstorm-storm-with-thunder",
+          "senseReady": true,
+          "chineseReady": true,
+          "exampleReady": true,
+          "sourceReady": true,
+          "primaryIpaReady": false,
+          "coreContentReady": false,
+          "editorialStatus": "draft"
+        }
+      ]
+    },
+    {
+      "entryId": "ent_to",
+      "word": "to",
+      "flags": {
+        "sensePending": false,
+        "chinesePending": false,
+        "examplePending": false,
+        "primaryIpaPending": false,
+        "alternateVariantPending": false,
+        "noFormalSense": false,
+        "missingBritfoneRaw": false,
+        "sourcePending": false,
+        "goldenEditorialPending": false
+      },
+      "pronunciationNote": "常规弱读 /tə/；Britfone 另收 /tʊ/ 与重读 /tuː/，具体语境未逐项绑定。",
+      "items": [
+        {
+          "itemId": "itm_to-towards-place",
+          "senseReady": true,
+          "chineseReady": true,
+          "exampleReady": true,
+          "sourceReady": true,
+          "primaryIpaReady": true,
+          "coreContentReady": true,
+          "editorialStatus": "draft"
+        },
+        {
+          "itemId": "itm_to-before-verb",
+          "senseReady": true,
+          "chineseReady": true,
+          "exampleReady": true,
+          "sourceReady": true,
+          "primaryIpaReady": true,
+          "coreContentReady": true,
+          "editorialStatus": "draft"
+        }
+      ]
+    },
+    {
+      "entryId": "ent_toothache",
+      "word": "toothache",
+      "flags": {
+        "sensePending": false,
+        "chinesePending": false,
+        "examplePending": false,
+        "primaryIpaPending": true,
+        "alternateVariantPending": false,
+        "noFormalSense": false,
+        "missingBritfoneRaw": true,
+        "sourcePending": false,
+        "goldenEditorialPending": false
+      },
+      "pronunciationNote": null,
+      "items": [
+        {
+          "itemId": "itm_toothache-pain-in-tooth",
+          "senseReady": true,
+          "chineseReady": true,
+          "exampleReady": true,
+          "sourceReady": true,
+          "primaryIpaReady": false,
+          "coreContentReady": false,
+          "editorialStatus": "draft"
+        }
+      ]
+    },
+    {
+      "entryId": "ent_toothbrush",
+      "word": "toothbrush",
+      "flags": {
+        "sensePending": false,
+        "chinesePending": false,
+        "examplePending": false,
+        "primaryIpaPending": true,
+        "alternateVariantPending": false,
+        "noFormalSense": false,
+        "missingBritfoneRaw": true,
+        "sourcePending": false,
+        "goldenEditorialPending": false
+      },
+      "pronunciationNote": null,
+      "items": [
+        {
+          "itemId": "itm_toothbrush-brush-for-teeth",
+          "senseReady": true,
+          "chineseReady": true,
+          "exampleReady": true,
+          "sourceReady": true,
+          "primaryIpaReady": false,
+          "coreContentReady": false,
+          "editorialStatus": "draft"
+        }
+      ]
+    },
+    {
+      "entryId": "ent_tv",
+      "word": "TV",
+      "flags": {
+        "sensePending": false,
+        "chinesePending": false,
+        "examplePending": false,
+        "primaryIpaPending": true,
+        "alternateVariantPending": false,
+        "noFormalSense": false,
+        "missingBritfoneRaw": true,
+        "sourcePending": false,
+        "goldenEditorialPending": false
+      },
+      "pronunciationNote": null,
+      "items": [
+        {
+          "itemId": "itm_tv-television",
+          "senseReady": true,
+          "chineseReady": true,
+          "exampleReady": true,
+          "sourceReady": true,
+          "primaryIpaReady": false,
+          "coreContentReady": false,
+          "editorialStatus": "draft"
+        }
+      ]
+    },
+    {
+      "entryId": "ent_underline",
+      "word": "underline",
+      "flags": {
+        "sensePending": true,
+        "chinesePending": false,
+        "examplePending": false,
+        "primaryIpaPending": false,
+        "alternateVariantPending": false,
+        "noFormalSense": true,
+        "missingBritfoneRaw": false,
+        "sourcePending": false,
+        "goldenEditorialPending": false
+      },
+      "pronunciationNote": null,
+      "items": []
+    },
+    {
+      "entryId": "ent_unhealthy",
+      "word": "unhealthy",
+      "flags": {
+        "sensePending": false,
+        "chinesePending": false,
+        "examplePending": false,
+        "primaryIpaPending": true,
+        "alternateVariantPending": false,
+        "noFormalSense": false,
+        "missingBritfoneRaw": true,
+        "sourcePending": false,
+        "goldenEditorialPending": false
+      },
+      "pronunciationNote": null,
+      "items": [
+        {
+          "itemId": "itm_unhealthy-bad-for-health",
+          "senseReady": true,
+          "chineseReady": true,
+          "exampleReady": true,
+          "sourceReady": true,
+          "primaryIpaReady": false,
+          "coreContentReady": false,
+          "editorialStatus": "draft"
+        }
+      ]
+    },
+    {
+      "entryId": "ent_use",
+      "word": "use",
+      "flags": {
+        "sensePending": true,
+        "chinesePending": false,
+        "examplePending": false,
+        "primaryIpaPending": false,
+        "alternateVariantPending": true,
+        "noFormalSense": false,
+        "missingBritfoneRaw": false,
+        "sourcePending": false,
+        "goldenEditorialPending": false
+      },
+      "pronunciationNote": "Noun /s/ and verb /z/ need item-level pronunciation linkage.",
+      "items": [
+        {
+          "itemId": "itm_use-purpose-or-act-of-using",
+          "senseReady": true,
+          "chineseReady": true,
+          "exampleReady": true,
+          "sourceReady": true,
+          "primaryIpaReady": true,
+          "coreContentReady": true,
+          "editorialStatus": "draft"
+        }
+      ]
+    },
+    {
+      "entryId": "ent_waitress",
+      "word": "waitress",
+      "flags": {
+        "sensePending": false,
+        "chinesePending": false,
+        "examplePending": false,
+        "primaryIpaPending": true,
+        "alternateVariantPending": false,
+        "noFormalSense": false,
+        "missingBritfoneRaw": true,
+        "sourcePending": false,
+        "goldenEditorialPending": false
+      },
+      "pronunciationNote": null,
+      "items": [
+        {
+          "itemId": "itm_waitress-female-restaurant-worker",
+          "senseReady": true,
+          "chineseReady": true,
+          "exampleReady": true,
+          "sourceReady": true,
+          "primaryIpaReady": false,
+          "coreContentReady": false,
+          "editorialStatus": "draft"
+        }
+      ]
+    },
+    {
+      "entryId": "ent_wake",
+      "word": "wake",
+      "flags": {
+        "sensePending": false,
+        "chinesePending": false,
+        "examplePending": false,
+        "primaryIpaPending": false,
+        "alternateVariantPending": false,
+        "noFormalSense": true,
+        "missingBritfoneRaw": false,
+        "sourcePending": false,
+        "goldenEditorialPending": false
+      },
+      "pronunciationNote": null,
+      "items": []
+    },
+    {
+      "entryId": "ent_washing-up",
+      "word": "washing-up",
+      "flags": {
+        "sensePending": false,
+        "chinesePending": false,
+        "examplePending": false,
+        "primaryIpaPending": true,
+        "alternateVariantPending": false,
+        "noFormalSense": false,
+        "missingBritfoneRaw": true,
+        "sourcePending": false,
+        "goldenEditorialPending": false
+      },
+      "pronunciationNote": null,
+      "items": [
+        {
+          "itemId": "itm_washing-up-washing-dishes",
+          "senseReady": true,
+          "chineseReady": true,
+          "exampleReady": true,
+          "sourceReady": true,
+          "primaryIpaReady": false,
+          "coreContentReady": false,
+          "editorialStatus": "draft"
+        }
+      ]
+    },
+    {
+      "entryId": "ent_weekday",
+      "word": "weekday",
+      "flags": {
+        "sensePending": false,
+        "chinesePending": false,
+        "examplePending": false,
+        "primaryIpaPending": true,
+        "alternateVariantPending": false,
+        "noFormalSense": false,
+        "missingBritfoneRaw": true,
+        "sourcePending": false,
+        "goldenEditorialPending": false
+      },
+      "pronunciationNote": null,
+      "items": [
+        {
+          "itemId": "itm_weekday-day-from-monday-to-friday",
+          "senseReady": true,
+          "chineseReady": true,
+          "exampleReady": true,
+          "sourceReady": true,
+          "primaryIpaReady": false,
+          "coreContentReady": false,
+          "editorialStatus": "draft"
+        }
+      ]
+    },
+    {
+      "entryId": "ent_yoghurt",
+      "word": "yoghurt",
+      "flags": {
+        "sensePending": false,
+        "chinesePending": false,
+        "examplePending": false,
+        "primaryIpaPending": true,
+        "alternateVariantPending": false,
+        "noFormalSense": false,
+        "missingBritfoneRaw": true,
+        "sourcePending": false,
+        "goldenEditorialPending": false
+      },
+      "pronunciationNote": null,
+      "items": [
+        {
+          "itemId": "itm_yoghurt-cultured-milk-food",
+          "senseReady": true,
+          "chineseReady": true,
+          "exampleReady": true,
+          "sourceReady": true,
+          "primaryIpaReady": false,
+          "coreContentReady": false,
+          "editorialStatus": "draft"
+        }
+      ]
+    }
+  ]
+}

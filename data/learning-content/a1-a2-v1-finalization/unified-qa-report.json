@@ -1,0 +1,228 @@
+{
+  "version": "a1-a2-formal-content-v1-final",
+  "totals": {
+    "entries": 2481,
+    "learningItems": 2688,
+    "examples": 2688,
+    "sourceEvidenceRecords": 12489
+  },
+  "categories": {
+    "coreWords": {
+      "catalogVersions": [
+        "core-batch-1-editorial-v1",
+        "core-batch-2-editorial-v1",
+        "core-batch-3-editorial-v1"
+      ],
+      "entries": 2081,
+      "learningItems": 2265,
+      "examples": 2265,
+      "sourceEvidenceRecords": 11229,
+      "statusCounts": {
+        "entries": {
+          "draft": 2055,
+          "reviewed": 26,
+          "published": 0,
+          "retired": 0
+        },
+        "learningItems": {
+          "draft": 2234,
+          "reviewed": 31,
+          "published": 0,
+          "retired": 0
+        },
+        "examples": {
+          "draft": 2250,
+          "reviewed": 15,
+          "published": 0,
+          "retired": 0
+        }
+      },
+      "cefrLevels": {
+        "A1": 1090,
+        "A2": 1175
+      },
+      "entryItemsMissing": 6,
+      "itemsMissingExamples": 0,
+      "sourceEvidenceVersions": {
+        "britfone@3.0.1": 2206,
+        "cefr-j@1.6": 2282,
+        "ngsl-spoken@1.2": 19,
+        "ngsl@1.2": 29,
+        "project@a1-a2-golden-pilot-2026-09-30-v2": 74,
+        "project@core-batch-1-editorial-v1": 959,
+        "project@core-batch-2-editorial-v1": 1583,
+        "project@core-batch-3-editorial-v1": 3995,
+        "tatoeba@2026-09-26": 82
+      },
+      "exampleSources": {
+        "project": 2186,
+        "tatoeba": 79
+      },
+      "frozenSelectionCount": 2081
+    },
+    "phrases": {
+      "catalogVersions": [
+        "a1-a2-phrase-content-v1-draft"
+      ],
+      "entries": 250,
+      "learningItems": 272,
+      "examples": 272,
+      "sourceEvidenceRecords": 806,
+      "statusCounts": {
+        "entries": {
+          "draft": 244,
+          "reviewed": 6,
+          "published": 0,
+          "retired": 0
+        },
+        "learningItems": {
+          "draft": 266,
+          "reviewed": 6,
+          "published": 0,
+          "retired": 0
+        },
+        "examples": {
+          "draft": 266,
+          "reviewed": 6,
+          "published": 0,
+          "retired": 0
+        }
+      },
+      "cefrLevels": {
+        "A1": 77,
+        "A2": 195
+      },
+      "entryItemsMissing": 0,
+      "itemsMissingExamples": 0,
+      "sourceEvidenceVersions": {
+        "cefr-j@1.6": 6,
+        "project@a1-a2-golden-pilot-2026-09-30-v2": 18,
+        "project@a1-a2-phrase-content-v1-draft": 776,
+        "tatoeba@2026-09-26": 6
+      },
+      "exampleSources": {
+        "tatoeba": 6,
+        "project": 266
+      },
+      "frozenSelectionCount": 250
+    },
+    "expressions": {
+      "catalogVersions": [
+        "a1-a2-expression-content-v1-draft"
+      ],
+      "entries": 150,
+      "learningItems": 151,
+      "examples": 151,
+      "sourceEvidenceRecords": 454,
+      "statusCounts": {
+        "entries": {
+          "draft": 149,
+          "reviewed": 1,
+          "published": 0,
+          "retired": 0
+        },
+        "learningItems": {
+          "draft": 150,
+          "reviewed": 1,
+          "published": 0,
+          "retired": 0
+        },
+        "examples": {
+          "draft": 150,
+          "reviewed": 1,
+          "published": 0,
+          "retired": 0
+        }
+      },
+      "cefrLevels": {
+        "A1": 71,
+        "A2": 80
+      },
+      "entryItemsMissing": 0,
+      "itemsMissingExamples": 0,
+      "sourceEvidenceVersions": {
+        "cefr-j@1.6": 1,
+        "project@a1-a2-expression-content-v1-draft": 449,
+        "project@a1-a2-golden-pilot-2026-09-30-v2": 3,
+        "tatoeba@2026-09-26": 1
+      },
+      "exampleSources": {
+        "tatoeba": 1,
+        "project": 150
+      },
+      "frozenSelectionCount": 150
+    }
+  },
+  "expectedCountsVerified": {
+    "coreWords": true,
+    "phrases": true,
+    "expressions": true,
+    "combined": true
+  },
+  "globalStatusCounts": {
+    "entries": {
+      "draft": 2448,
+      "reviewed": 33,
+      "published": 0,
+      "retired": 0
+    },
+    "items": {
+      "draft": 2650,
+      "reviewed": 38,
+      "published": 0,
+      "retired": 0
+    },
+    "examples": {
+      "draft": 2666,
+      "reviewed": 22,
+      "published": 0,
+      "retired": 0
+    }
+  },
+  "structuralIntegrity": {
+    "globalDuplicateIds": 0,
+    "withinCatalogDuplicates": [],
+    "danglingReferences": [],
+    "sourceConflicts": [],
+    "unexplainedCrossKindOverlaps": [],
+    "intentionalCrossKindOverlaps": [
+      {
+        "normalizedText": "hello",
+        "records": [
+          {
+            "kind": "word",
+            "id": "ent_hello",
+            "text": "hello"
+          },
+          {
+            "kind": "expression",
+            "id": "ent_expr-hello",
+            "text": "Hello."
+          }
+        ],
+        "decision": "intentional-distinct-instructional-units",
+        "reason": "hello 单词在句中作词项；Hello. 是独立问候语。"
+      }
+    ]
+  },
+  "contentChecks": {
+    "completeLearningItems": 2688,
+    "itemsWithoutExample": 0,
+    "englishChinesePairsPresent": 2688,
+    "coreWordsFinalizationPartition": {
+      "complete": 2009,
+      "completeWithSourceLimitation": 61,
+      "unresolvedEditorial": 10,
+      "editoriallyExcludedFromV1": 1
+    },
+    "phrasesContentComplete": 250,
+    "expressionsContentComplete": 150,
+    "confirmedExpressionIssuesRepairedInI3": 8
+  },
+  "repositoryValidation": {
+    "method": "Existing createContentRepository with combined, unmodified category catalogs and includeUnpublished for audit only.",
+    "automatedTest": "tests/a1-a2-content-finalization.spec.ts"
+  },
+  "sourceAndStatusSummary": "source-status-summary.json",
+  "knownLimitations": "known-limitations.json"
+}

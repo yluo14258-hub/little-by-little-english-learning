@@ -1,0 +1,728 @@
+{
+  "version": "core-batch-1-editorial-v1",
+  "skeletons": [],
+  "excludedSkeletons": [
+    {
+      "entryId": "ent_bad",
+      "word": "bad",
+      "skeletonId": "skel_bad_adverb",
+      "partOfSpeech": "adverb",
+      "reason": "该词性的候选属于口语化、非常用或超出 A1–A2 首版单词教学范围；保留来源 skeleton，不另建义项。"
+    },
+    {
+      "entryId": "ent_being",
+      "word": "being",
+      "skeletonId": "skel_being_verb",
+      "partOfSpeech": "verb",
+      "reason": "候选是另一词形、大小写形式或词性标注问题，不应在当前拼写的 Entry 下另建独立义项。"
+    }
+  ],
+  "pronunciation": [
+    {
+      "entryId": "ent_am-time",
+      "reason": "Canonical Britfone pronunciation unavailable"
+    },
+    {
+      "entryId": "ent_armchair",
+      "reason": "Canonical Britfone pronunciation unavailable"
+    },
+    {
+      "entryId": "ent_blackboard",
+      "reason": "Canonical Britfone pronunciation unavailable"
+    },
+    {
+      "entryId": "ent_bookcase",
+      "reason": "Canonical Britfone pronunciation unavailable"
+    },
+    {
+      "entryId": "ent_bookshelf",
+      "reason": "Canonical Britfone pronunciation unavailable"
+    },
+    {
+      "entryId": "ent_bookshop",
+      "reason": "Canonical Britfone pronunciation unavailable"
+    },
+    {
+      "entryId": "ent_burger",
+      "reason": "Canonical Britfone pronunciation unavailable"
+    },
+    {
+      "entryId": "ent_businesswoman",
+      "reason": "Canonical Britfone pronunciation unavailable"
+    },
+    {
+      "entryId": "ent_cafeteria",
+      "reason": "Canonical Britfone pronunciation unavailable"
+    }
+  ],
+  "variantAdjudications": [
+    {
+      "entryId": "ent_additional",
+      "word": "additional",
+      "decision": "accepted",
+      "reason": "Britfone phonetic alternates retained for the same V1 teaching sense; no exclusive context asserted."
+    },
+    {
+      "entryId": "ent_adult",
+      "word": "adult",
+      "decision": "accepted",
+      "reason": "Britfone phonetic alternates retained for the same V1 teaching sense; no exclusive context asserted."
+    },
+    {
+      "entryId": "ent_advertisement",
+      "word": "advertisement",
+      "decision": "accepted",
+      "reason": "Britfone phonetic alternates retained for the same V1 teaching sense; no exclusive context asserted."
+    },
+    {
+      "entryId": "ent_again",
+      "word": "again",
+      "decision": "accepted",
+      "reason": "Britfone phonetic alternates retained for the same V1 teaching sense; no exclusive context asserted."
+    },
+    {
+      "entryId": "ent_against",
+      "word": "against",
+      "decision": "accepted",
+      "reason": "Britfone phonetic alternates retained for the same V1 teaching sense; no exclusive context asserted."
+    },
+    {
+      "entryId": "ent_always",
+      "word": "always",
+      "decision": "accepted",
+      "reason": "Britfone phonetic alternates retained for the same V1 teaching sense; no exclusive context asserted."
+    },
+    {
+      "entryId": "ent_anxious",
+      "word": "anxious",
+      "decision": "accepted",
+      "reason": "Britfone phonetic alternates retained for the same V1 teaching sense; no exclusive context asserted."
+    },
+    {
+      "entryId": "ent_anybody",
+      "word": "anybody",
+      "decision": "accepted",
+      "reason": "Britfone phonetic alternates retained for the same V1 teaching sense; no exclusive context asserted."
+    },
+    {
+      "entryId": "ent_anyone",
+      "word": "anyone",
+      "decision": "accepted",
+      "reason": "Britfone phonetic alternates retained for the same V1 teaching sense; no exclusive context asserted."
+    },
+    {
+      "entryId": "ent_appropriate",
+      "word": "appropriate",
+      "decision": "accepted",
+      "reason": "Primary adjective; alternate ending belongs to the verb."
+    },
+    {
+      "entryId": "ent_association",
+      "word": "association",
+      "decision": "accepted",
+      "reason": "Britfone phonetic alternates retained for the same V1 teaching sense; no exclusive context asserted."
+    },
+    {
+      "entryId": "ent_average",
+      "word": "average",
+      "decision": "accepted",
+      "reason": "Britfone phonetic alternates retained for the same V1 teaching sense; no exclusive context asserted."
+    },
+    {
+      "entryId": "ent_businessman",
+      "word": "businessman",
+      "decision": "accepted",
+      "reason": "Britfone phonetic alternates retained for the same V1 teaching sense; no exclusive context asserted."
+    },
+    {
+      "entryId": "ent_camera",
+      "word": "camera",
+      "decision": "accepted",
+      "reason": "Britfone phonetic alternates retained for the same V1 teaching sense; no exclusive context asserted."
+    }
+  ],
+  "componentQa": [
+    {
+      "entryId": "ent_a",
+      "word": "a",
+      "flags": {
+        "sensePending": false,
+        "chinesePending": false,
+        "examplePending": false,
+        "primaryIpaPending": false,
+        "alternateVariantPending": false,
+        "noFormalSense": false,
+        "missingBritfoneRaw": false,
+        "sourcePending": false,
+        "goldenEditorialPending": false
+      },
+      "pronunciationNote": "常规弱读 /ə/；强调时强读 /eɪ/。",
+      "items": [
+        {
+          "itemId": "itm_a-indefinite-article",
+          "senseReady": true,
+          "chineseReady": true,
+          "exampleReady": true,
+          "sourceReady": true,
+          "primaryIpaReady": true,
+          "coreContentReady": true,
+          "editorialStatus": "draft"
+        }
+      ]
+    },
+    {
+      "entryId": "ent_am-time",
+      "word": "a.m.",
+      "flags": {
+        "sensePending": false,
+        "chinesePending": false,
+        "examplePending": false,
+        "primaryIpaPending": true,
+        "alternateVariantPending": false,
+        "noFormalSense": false,
+        "missingBritfoneRaw": true,
+        "sourcePending": false,
+        "goldenEditorialPending": false
+      },
+      "pronunciationNote": null,
+      "items": [
+        {
+          "itemId": "itm_am-time-before-noon",
+          "senseReady": true,
+          "chineseReady": true,
+          "exampleReady": true,
+          "sourceReady": true,
+          "primaryIpaReady": false,
+          "coreContentReady": false,
+          "editorialStatus": "draft"
+        }
+      ]
+    },
+    {
+      "entryId": "ent_ability",
+      "word": "ability",
+      "flags": {
+        "sensePending": false,
+        "chinesePending": false,
+        "examplePending": false,
+        "primaryIpaPending": false,
+        "alternateVariantPending": false,
+        "noFormalSense": false,
+        "missingBritfoneRaw": false,
+        "sourcePending": false,
+        "goldenEditorialPending": false
+      },
+      "pronunciationNote": null,
+      "items": [
+        {
+          "itemId": "itm_ability-capacity",
+          "senseReady": true,
+          "chineseReady": true,
+          "exampleReady": true,
+          "sourceReady": true,
+          "primaryIpaReady": true,
+          "coreContentReady": true,
+          "editorialStatus": "draft"
+        }
+      ]
+    },
+    {
+      "entryId": "ent_adult",
+      "word": "adult",
+      "flags": {
+        "sensePending": false,
+        "chinesePending": false,
+        "examplePending": false,
+        "primaryIpaPending": false,
+        "alternateVariantPending": false,
+        "noFormalSense": false,
+        "missingBritfoneRaw": false,
+        "sourcePending": false,
+        "goldenEditorialPending": false
+      },
+      "pronunciationNote": "Britfone phonetic alternates retained for the same V1 teaching sense; no exclusive context asserted.",
+      "items": [
+        {
+          "itemId": "itm_adult-grown-person",
+          "senseReady": true,
+          "chineseReady": true,
+          "exampleReady": true,
+          "sourceReady": true,
+          "primaryIpaReady": true,
+          "coreContentReady": true,
+          "editorialStatus": "draft"
+        },
+        {
+          "itemId": "itm_adult-for-grown-people",
+          "senseReady": true,
+          "chineseReady": true,
+          "exampleReady": true,
+          "sourceReady": true,
+          "primaryIpaReady": true,
+          "coreContentReady": true,
+          "editorialStatus": "draft"
+        }
+      ]
+    },
+    {
+      "entryId": "ent_an",
+      "word": "an",
+      "flags": {
+        "sensePending": false,
+        "chinesePending": false,
+        "examplePending": false,
+        "primaryIpaPending": false,
+        "alternateVariantPending": false,
+        "noFormalSense": false,
+        "missingBritfoneRaw": false,
+        "sourcePending": false,
+        "goldenEditorialPending": false
+      },
+      "pronunciationNote": "常规弱读 /ən/；强调时强读 /æn/。",
+      "items": [
+        {
+          "itemId": "itm_an-indefinite-article",
+          "senseReady": true,
+          "chineseReady": true,
+          "exampleReady": true,
+          "sourceReady": true,
+          "primaryIpaReady": true,
+          "coreContentReady": true,
+          "editorialStatus": "draft"
+        }
+      ]
+    },
+    {
+      "entryId": "ent_appropriate",
+      "word": "appropriate",
+      "flags": {
+        "sensePending": false,
+        "chinesePending": false,
+        "examplePending": false,
+        "primaryIpaPending": false,
+        "alternateVariantPending": false,
+        "noFormalSense": false,
+        "missingBritfoneRaw": false,
+        "sourcePending": false,
+        "goldenEditorialPending": false
+      },
+      "pronunciationNote": "Primary adjective; alternate ending belongs to the verb.",
+      "items": [
+        {
+          "itemId": "itm_appropriate-suitable",
+          "senseReady": true,
+          "chineseReady": true,
+          "exampleReady": true,
+          "sourceReady": true,
+          "primaryIpaReady": true,
+          "coreContentReady": true,
+          "editorialStatus": "draft"
+        }
+      ]
+    },
+    {
+      "entryId": "ent_armchair",
+      "word": "armchair",
+      "flags": {
+        "sensePending": false,
+        "chinesePending": false,
+        "examplePending": false,
+        "primaryIpaPending": true,
+        "alternateVariantPending": false,
+        "noFormalSense": false,
+        "missingBritfoneRaw": true,
+        "sourcePending": false,
+        "goldenEditorialPending": false
+      },
+      "pronunciationNote": null,
+      "items": [
+        {
+          "itemId": "itm_armchair-chair-with-arms",
+          "senseReady": true,
+          "chineseReady": true,
+          "exampleReady": true,
+          "sourceReady": true,
+          "primaryIpaReady": false,
+          "coreContentReady": false,
+          "editorialStatus": "draft"
+        }
+      ]
+    },
+    {
+      "entryId": "ent_average",
+      "word": "average",
+      "flags": {
+        "sensePending": false,
+        "chinesePending": false,
+        "examplePending": false,
+        "primaryIpaPending": false,
+        "alternateVariantPending": false,
+        "noFormalSense": false,
+        "missingBritfoneRaw": false,
+        "sourcePending": false,
+        "goldenEditorialPending": false
+      },
+      "pronunciationNote": "Britfone phonetic alternates retained for the same V1 teaching sense; no exclusive context asserted.",
+      "items": [
+        {
+          "itemId": "itm_average-typical-amount",
+          "senseReady": true,
+          "chineseReady": true,
+          "exampleReady": true,
+          "sourceReady": true,
+          "primaryIpaReady": true,
+          "coreContentReady": true,
+          "editorialStatus": "draft"
+        },
+        {
+          "itemId": "itm_average-typical",
+          "senseReady": true,
+          "chineseReady": true,
+          "exampleReady": true,
+          "sourceReady": true,
+          "primaryIpaReady": true,
+          "coreContentReady": true,
+          "editorialStatus": "draft"
+        }
+      ]
+    },
+    {
+      "entryId": "ent_bank",
+      "word": "bank",
+      "flags": {
+        "sensePending": false,
+        "chinesePending": false,
+        "examplePending": false,
+        "primaryIpaPending": false,
+        "alternateVariantPending": false,
+        "noFormalSense": false,
+        "missingBritfoneRaw": false,
+        "sourcePending": false,
+        "goldenEditorialPending": true
+      },
+      "pronunciationNote": null,
+      "items": [
+        {
+          "itemId": "itm_bank-institution",
+          "senseReady": true,
+          "chineseReady": true,
+          "exampleReady": true,
+          "sourceReady": true,
+          "primaryIpaReady": true,
+          "coreContentReady": true,
+          "editorialStatus": "reviewed"
+        },
+        {
+          "itemId": "itm_bank-deposit",
+          "senseReady": true,
+          "chineseReady": true,
+          "exampleReady": true,
+          "sourceReady": true,
+          "primaryIpaReady": true,
+          "coreContentReady": true,
+          "editorialStatus": "draft"
+        }
+      ]
+    },
+    {
+      "entryId": "ent_be",
+      "word": "be",
+      "flags": {
+        "sensePending": false,
+        "chinesePending": false,
+        "examplePending": false,
+        "primaryIpaPending": false,
+        "alternateVariantPending": false,
+        "noFormalSense": false,
+        "missingBritfoneRaw": false,
+        "sourcePending": false,
+        "goldenEditorialPending": false
+      },
+      "pronunciationNote": "基础形式主展示 /biː/，弱读 /bɪ/；am、is、are、was、were、been 为关联词形，本批不作独立课程。",
+      "items": [
+        {
+          "itemId": "itm_be-exist-or-be",
+          "senseReady": true,
+          "chineseReady": true,
+          "exampleReady": true,
+          "sourceReady": true,
+          "primaryIpaReady": true,
+          "coreContentReady": true,
+          "editorialStatus": "draft"
+        }
+      ]
+    },
+    {
+      "entryId": "ent_bear",
+      "word": "bear",
+      "flags": {
+        "sensePending": false,
+        "chinesePending": false,
+        "examplePending": false,
+        "primaryIpaPending": false,
+        "alternateVariantPending": false,
+        "noFormalSense": false,
+        "missingBritfoneRaw": false,
+        "sourcePending": false,
+        "goldenEditorialPending": false
+      },
+      "pronunciationNote": null,
+      "items": [
+        {
+          "itemId": "itm_bear-animal",
+          "senseReady": true,
+          "chineseReady": true,
+          "exampleReady": true,
+          "sourceReady": true,
+          "primaryIpaReady": true,
+          "coreContentReady": true,
+          "editorialStatus": "draft"
+        },
+        {
+          "itemId": "itm_bear-tolerate",
+          "senseReady": true,
+          "chineseReady": true,
+          "exampleReady": true,
+          "sourceReady": true,
+          "primaryIpaReady": true,
+          "coreContentReady": true,
+          "editorialStatus": "draft"
+        }
+      ]
+    },
+    {
+      "entryId": "ent_blackboard",
+      "word": "blackboard",
+      "flags": {
+        "sensePending": false,
+        "chinesePending": false,
+        "examplePending": false,
+        "primaryIpaPending": true,
+        "alternateVariantPending": false,
+        "noFormalSense": false,
+        "missingBritfoneRaw": true,
+        "sourcePending": false,
+        "goldenEditorialPending": false
+      },
+      "pronunciationNote": null,
+      "items": [
+        {
+          "itemId": "itm_blackboard-writing-board",
+          "senseReady": true,
+          "chineseReady": true,
+          "exampleReady": true,
+          "sourceReady": true,
+          "primaryIpaReady": false,
+          "coreContentReady": false,
+          "editorialStatus": "draft"
+        }
+      ]
+    },
+    {
+      "entryId": "ent_bookcase",
+      "word": "bookcase",
+      "flags": {
+        "sensePending": false,
+        "chinesePending": false,
+        "examplePending": false,
+        "primaryIpaPending": true,
+        "alternateVariantPending": false,
+        "noFormalSense": false,
+        "missingBritfoneRaw": true,
+        "sourcePending": false,
+        "goldenEditorialPending": false
+      },
+      "pronunciationNote": null,
+      "items": [
+        {
+          "itemId": "itm_bookcase-book-furniture",
+          "senseReady": true,
+          "chineseReady": true,
+          "exampleReady": true,
+          "sourceReady": true,
+          "primaryIpaReady": false,
+          "coreContentReady": false,
+          "editorialStatus": "draft"
+        }
+      ]
+    },
+    {
+      "entryId": "ent_bookshelf",
+      "word": "bookshelf",
+      "flags": {
+        "sensePending": false,
+        "chinesePending": false,
+        "examplePending": false,
+        "primaryIpaPending": true,
+        "alternateVariantPending": false,
+        "noFormalSense": false,
+        "missingBritfoneRaw": true,
+        "sourcePending": false,
+        "goldenEditorialPending": false
+      },
+      "pronunciationNote": null,
+      "items": [
+        {
+          "itemId": "itm_bookshelf-book-shelf",
+          "senseReady": true,
+          "chineseReady": true,
+          "exampleReady": true,
+          "sourceReady": true,
+          "primaryIpaReady": false,
+          "coreContentReady": false,
+          "editorialStatus": "draft"
+        }
+      ]
+    },
+    {
+      "entryId": "ent_bookshop",
+      "word": "bookshop",
+      "flags": {
+        "sensePending": false,
+        "chinesePending": false,
+        "examplePending": false,
+        "primaryIpaPending": true,
+        "alternateVariantPending": false,
+        "noFormalSense": false,
+        "missingBritfoneRaw": true,
+        "sourcePending": false,
+        "goldenEditorialPending": false
+      },
+      "pronunciationNote": null,
+      "items": [
+        {
+          "itemId": "itm_bookshop-book-store",
+          "senseReady": true,
+          "chineseReady": true,
+          "exampleReady": true,
+          "sourceReady": true,
+          "primaryIpaReady": false,
+          "coreContentReady": false,
+          "editorialStatus": "draft"
+        }
+      ]
+    },
+    {
+      "entryId": "ent_burger",
+      "word": "burger",
+      "flags": {
+        "sensePending": false,
+        "chinesePending": false,
+        "examplePending": false,
+        "primaryIpaPending": true,
+        "alternateVariantPending": false,
+        "noFormalSense": false,
+        "missingBritfoneRaw": true,
+        "sourcePending": false,
+        "goldenEditorialPending": false
+      },
+      "pronunciationNote": null,
+      "items": [
+        {
+          "itemId": "itm_burger-sandwich",
+          "senseReady": true,
+          "chineseReady": true,
+          "exampleReady": true,
+          "sourceReady": true,
+          "primaryIpaReady": false,
+          "coreContentReady": false,
+          "editorialStatus": "draft"
+        }
+      ]
+    },
+    {
+      "entryId": "ent_businesswoman",
+      "word": "businesswoman",
+      "flags": {
+        "sensePending": false,
+        "chinesePending": false,
+        "examplePending": false,
+        "primaryIpaPending": true,
+        "alternateVariantPending": false,
+        "noFormalSense": false,
+        "missingBritfoneRaw": true,
+        "sourcePending": false,
+        "goldenEditorialPending": false
+      },
+      "pronunciationNote": null,
+      "items": [
+        {
+          "itemId": "itm_businesswoman-woman-in-business",
+          "senseReady": true,
+          "chineseReady": true,
+          "exampleReady": true,
+          "sourceReady": true,
+          "primaryIpaReady": false,
+          "coreContentReady": false,
+          "editorialStatus": "draft"
+        }
+      ]
+    },
+    {
+      "entryId": "ent_cafeteria",
+      "word": "cafeteria",
+      "flags": {
+        "sensePending": false,
+        "chinesePending": false,
+        "examplePending": false,
+        "primaryIpaPending": true,
+        "alternateVariantPending": false,
+        "noFormalSense": false,
+        "missingBritfoneRaw": true,
+        "sourcePending": false,
+        "goldenEditorialPending": false
+      },
+      "pronunciationNote": null,
+      "items": [
+        {
+          "itemId": "itm_cafeteria-self-service-restaurant",
+          "senseReady": true,
+          "chineseReady": true,
+          "exampleReady": true,
+          "sourceReady": true,
+          "primaryIpaReady": false,
+          "coreContentReady": false,
+          "editorialStatus": "draft"
+        }
+      ]
+    },
+    {
+      "entryId": "ent_can",
+      "word": "can",
+      "flags": {
+        "sensePending": false,
+        "chinesePending": false,
+        "examplePending": false,
+        "primaryIpaPending": false,
+        "alternateVariantPending": false,
+        "noFormalSense": false,
+        "missingBritfoneRaw": false,
+        "sourcePending": false,
+        "goldenEditorialPending": false
+      },
+      "pronunciationNote": "情态动词非重读时 /kən/、强调时 /kæn/；容器名词只用 /kæn/。",
+      "items": [
+        {
+          "itemId": "itm_can-able",
+          "senseReady": true,
+          "chineseReady": true,
+          "exampleReady": true,
+          "sourceReady": true,
+          "primaryIpaReady": true,
+          "coreContentReady": true,
+          "editorialStatus": "reviewed"
+        },
+        {
+          "itemId": "itm_can-container",
+          "senseReady": true,
+          "chineseReady": true,
+          "exampleReady": true,
+          "sourceReady": true,
+          "primaryIpaReady": true,
+          "coreContentReady": true,
+          "editorialStatus": "reviewed"
+        }
+      ]
+    }
+  ]
+}

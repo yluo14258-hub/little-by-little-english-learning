@@ -1,0 +1,15 @@
+{
+  "compilerOptions": {
+    "target": "ES2022",
+    "module": "CommonJS",
+    "moduleResolution": "Node",
+    "esModuleInterop": true,
+    "resolveJsonModule": true,
+    "strict": true,
+    "skipLibCheck": true,
+    "types": ["node"],
+    "rootDir": ".",
+    "outDir": "/tmp/english-content-tests"
+  },
+  "include": ["tests/content.spec.ts", "tests/core-word-selection.spec.ts", "tests/core-word-finalization.spec.ts", "tests/core-content-integration.spec.ts", "tests/core-content-finalization.spec.ts", "tests/vertical-slice.spec.ts", "tests/vocabulary-repository.spec.ts", "tests/spelling-hint.spec.ts", "tests/spelling-progression.spec.ts", "tests/batch1.spec.ts", "tests/batch2.spec.ts", "tests/batch3.spec.ts", "tests/phrase-list.spec.ts", "tests/phrase-content.spec.ts", "tests/expression-list.spec.ts", "tests/expression-content.spec.ts", "tests/a1-a2-content-finalization.spec.ts", "tests/learning-state.spec.ts", "lib/daily-flow.ts", "lib/content/**/*.ts", "lib/learning-state/**/*.ts", "lib/vocabulary/**/*.ts", "scripts/import-learning-content.ts", "scripts/dry-run-learning-content.ts", "scripts/select-core-words.ts", "scripts/finalize-core-words.ts", "scripts/integrate-core-content.ts", "data/learning-content/v1.json"]
+}

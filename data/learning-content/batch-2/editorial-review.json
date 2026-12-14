@@ -1,0 +1,650 @@
+{
+  "version": "core-batch-2-editorial-v1",
+  "skeletons": [
+    {
+      "entryId": "ent_close",
+      "word": "close",
+      "skeletonId": "skel_close_verb",
+      "partOfSpeech": "verb",
+      "reason": "Source POS alone cannot confirm a specific A1–A2 teaching sense"
+    },
+    {
+      "entryId": "ent_dig",
+      "word": "dig",
+      "skeletonId": "skel_dig_noun",
+      "partOfSpeech": "noun",
+      "reason": "Source POS alone cannot confirm a specific A1–A2 teaching sense"
+    },
+    {
+      "entryId": "ent_float",
+      "word": "float",
+      "skeletonId": "skel_float_noun",
+      "partOfSpeech": "noun",
+      "reason": "Source POS alone cannot confirm a specific A1–A2 teaching sense"
+    }
+  ],
+  "excludedSkeletons": [
+    {
+      "entryId": "ent_cream",
+      "word": "cream",
+      "skeletonId": "skel_cream_adjective",
+      "partOfSpeech": "adjective",
+      "reason": "这是次要或专门用法，现有来源只证明词性而不足以要求首版独立教学；保留证据供后续扩展。"
+    },
+    {
+      "entryId": "ent_for",
+      "word": "for",
+      "skeletonId": "skel_for_conjunction",
+      "partOfSpeech": "conjunction",
+      "reason": "这是次要或专门用法，现有来源只证明词性而不足以要求首版独立教学；保留证据供后续扩展。"
+    }
+  ],
+  "pronunciation": [
+    {
+      "entryId": "ent_cd",
+      "reason": "Canonical Britfone pronunciation unavailable"
+    },
+    {
+      "entryId": "ent_centimetre",
+      "reason": "Canonical Britfone pronunciation unavailable"
+    },
+    {
+      "entryId": "ent_chilli",
+      "reason": "Canonical Britfone pronunciation unavailable"
+    },
+    {
+      "entryId": "ent_classmate",
+      "reason": "Canonical Britfone pronunciation unavailable"
+    },
+    {
+      "entryId": "ent_close",
+      "reason": "Additional Britfone variants need usage review"
+    },
+    {
+      "entryId": "ent_cola",
+      "reason": "Canonical Britfone pronunciation unavailable"
+    },
+    {
+      "entryId": "ent_contact",
+      "reason": "Additional Britfone variants need usage review"
+    },
+    {
+      "entryId": "ent_drugstore",
+      "reason": "Canonical Britfone pronunciation unavailable"
+    },
+    {
+      "entryId": "ent_dvd",
+      "reason": "Canonical Britfone pronunciation unavailable"
+    },
+    {
+      "entryId": "ent_earring",
+      "reason": "Canonical Britfone pronunciation unavailable"
+    },
+    {
+      "entryId": "ent_escalator",
+      "reason": "Canonical Britfone pronunciation unavailable"
+    },
+    {
+      "entryId": "ent_footballer",
+      "reason": "Canonical Britfone pronunciation unavailable"
+    }
+  ],
+  "variantAdjudications": [
+    {
+      "entryId": "ent_chocolate",
+      "word": "chocolate",
+      "decision": "accepted",
+      "reason": "Britfone phonetic alternates retained for the same V1 teaching sense; no exclusive context asserted."
+    },
+    {
+      "entryId": "ent_close",
+      "word": "close",
+      "decision": "unresolved",
+      "reason": "Adjective /s/ and verb /z/ need item-level pronunciation linkage."
+    },
+    {
+      "entryId": "ent_clothes",
+      "word": "clothes",
+      "decision": "accepted",
+      "reason": "Britfone phonetic alternates retained for the same V1 teaching sense; no exclusive context asserted."
+    },
+    {
+      "entryId": "ent_concert",
+      "word": "concert",
+      "decision": "accepted",
+      "reason": "Primary concert noun; alternate stress belongs to another use."
+    },
+    {
+      "entryId": "ent_contact",
+      "word": "contact",
+      "decision": "unresolved",
+      "reason": "Noun and verb stress variants need item-level confirmation."
+    },
+    {
+      "entryId": "ent_contest",
+      "word": "contest",
+      "decision": "accepted",
+      "reason": "Primary contest noun; alternate stress belongs to the verb."
+    },
+    {
+      "entryId": "ent_contrast",
+      "word": "contrast",
+      "decision": "accepted",
+      "reason": "Primary contrast noun; alternate stress belongs to the verb."
+    },
+    {
+      "entryId": "ent_desert",
+      "word": "desert",
+      "decision": "accepted",
+      "reason": "Primary desert noun; alternate stress belongs to the verb."
+    },
+    {
+      "entryId": "ent_difference",
+      "word": "difference",
+      "decision": "accepted",
+      "reason": "Britfone phonetic alternates retained for the same V1 teaching sense; no exclusive context asserted."
+    },
+    {
+      "entryId": "ent_different",
+      "word": "different",
+      "decision": "accepted",
+      "reason": "Britfone phonetic alternates retained for the same V1 teaching sense; no exclusive context asserted."
+    },
+    {
+      "entryId": "ent_direct",
+      "word": "direct",
+      "decision": "accepted",
+      "reason": "Britfone phonetic alternates retained for the same V1 teaching sense; no exclusive context asserted."
+    },
+    {
+      "entryId": "ent_direction",
+      "word": "direction",
+      "decision": "accepted",
+      "reason": "Britfone phonetic alternates retained for the same V1 teaching sense; no exclusive context asserted."
+    },
+    {
+      "entryId": "ent_director",
+      "word": "director",
+      "decision": "accepted",
+      "reason": "Britfone phonetic alternates retained for the same V1 teaching sense; no exclusive context asserted."
+    },
+    {
+      "entryId": "ent_either",
+      "word": "either",
+      "decision": "accepted",
+      "reason": "Britfone phonetic alternates retained for the same V1 teaching sense; no exclusive context asserted."
+    },
+    {
+      "entryId": "ent_elementary",
+      "word": "elementary",
+      "decision": "accepted",
+      "reason": "Britfone phonetic alternates retained for the same V1 teaching sense; no exclusive context asserted."
+    },
+    {
+      "entryId": "ent_empty",
+      "word": "empty",
+      "decision": "accepted",
+      "reason": "Britfone phonetic alternates retained for the same V1 teaching sense; no exclusive context asserted."
+    },
+    {
+      "entryId": "ent_encourage",
+      "word": "encourage",
+      "decision": "accepted",
+      "reason": "Britfone phonetic alternates retained for the same V1 teaching sense; no exclusive context asserted."
+    },
+    {
+      "entryId": "ent_enjoy",
+      "word": "enjoy",
+      "decision": "accepted",
+      "reason": "Britfone phonetic alternates retained for the same V1 teaching sense; no exclusive context asserted."
+    },
+    {
+      "entryId": "ent_especially",
+      "word": "especially",
+      "decision": "accepted",
+      "reason": "Britfone phonetic alternates retained for the same V1 teaching sense; no exclusive context asserted."
+    },
+    {
+      "entryId": "ent_every",
+      "word": "every",
+      "decision": "accepted",
+      "reason": "Britfone phonetic alternates retained for the same V1 teaching sense; no exclusive context asserted."
+    },
+    {
+      "entryId": "ent_excuse",
+      "word": "excuse",
+      "decision": "accepted",
+      "reason": "Primary excuse noun /s/; /z/ belongs to the verb."
+    },
+    {
+      "entryId": "ent_extremely",
+      "word": "extremely",
+      "decision": "accepted",
+      "reason": "Britfone phonetic alternates retained for the same V1 teaching sense; no exclusive context asserted."
+    },
+    {
+      "entryId": "ent_family",
+      "word": "family",
+      "decision": "accepted",
+      "reason": "Britfone phonetic alternates retained for the same V1 teaching sense; no exclusive context asserted."
+    },
+    {
+      "entryId": "ent_february",
+      "word": "February",
+      "decision": "accepted",
+      "reason": "Britfone phonetic alternates retained for the same V1 teaching sense; no exclusive context asserted."
+    },
+    {
+      "entryId": "ent_for",
+      "word": "for",
+      "decision": "accepted",
+      "reason": "Britfone strong/weak or context forms retained; existing primary display stays."
+    },
+    {
+      "entryId": "ent_fortune",
+      "word": "fortune",
+      "decision": "accepted",
+      "reason": "Britfone phonetic alternates retained for the same V1 teaching sense; no exclusive context asserted."
+    },
+    {
+      "entryId": "ent_friday",
+      "word": "Friday",
+      "decision": "accepted",
+      "reason": "Britfone phonetic alternates retained for the same V1 teaching sense; no exclusive context asserted."
+    },
+    {
+      "entryId": "ent_friendship",
+      "word": "friendship",
+      "decision": "accepted",
+      "reason": "Britfone phonetic alternates retained for the same V1 teaching sense; no exclusive context asserted."
+    },
+    {
+      "entryId": "ent_garage",
+      "word": "garage",
+      "decision": "accepted",
+      "reason": "Britfone phonetic alternates retained for the same V1 teaching sense; no exclusive context asserted."
+    }
+  ],
+  "componentQa": [
+    {
+      "entryId": "ent_cd",
+      "word": "CD",
+      "flags": {
+        "sensePending": false,
+        "chinesePending": false,
+        "examplePending": false,
+        "primaryIpaPending": true,
+        "alternateVariantPending": false,
+        "noFormalSense": false,
+        "missingBritfoneRaw": true,
+        "sourcePending": false,
+        "goldenEditorialPending": false
+      },
+      "pronunciationNote": null,
+      "items": [
+        {
+          "itemId": "itm_cd-disc",
+          "senseReady": true,
+          "chineseReady": true,
+          "exampleReady": true,
+          "sourceReady": true,
+          "primaryIpaReady": false,
+          "coreContentReady": false,
+          "editorialStatus": "draft"
+        }
+      ]
+    },
+    {
+      "entryId": "ent_centimetre",
+      "word": "centimetre",
+      "flags": {
+        "sensePending": false,
+        "chinesePending": false,
+        "examplePending": false,
+        "primaryIpaPending": true,
+        "alternateVariantPending": false,
+        "noFormalSense": false,
+        "missingBritfoneRaw": true,
+        "sourcePending": false,
+        "goldenEditorialPending": false
+      },
+      "pronunciationNote": null,
+      "items": [
+        {
+          "itemId": "itm_centimetre-length-unit",
+          "senseReady": true,
+          "chineseReady": true,
+          "exampleReady": true,
+          "sourceReady": true,
+          "primaryIpaReady": false,
+          "coreContentReady": false,
+          "editorialStatus": "draft"
+        }
+      ]
+    },
+    {
+      "entryId": "ent_chilli",
+      "word": "chilli",
+      "flags": {
+        "sensePending": false,
+        "chinesePending": false,
+        "examplePending": false,
+        "primaryIpaPending": true,
+        "alternateVariantPending": false,
+        "noFormalSense": false,
+        "missingBritfoneRaw": true,
+        "sourcePending": false,
+        "goldenEditorialPending": false
+      },
+      "pronunciationNote": null,
+      "items": [
+        {
+          "itemId": "itm_chilli-hot-pepper",
+          "senseReady": true,
+          "chineseReady": true,
+          "exampleReady": true,
+          "sourceReady": true,
+          "primaryIpaReady": false,
+          "coreContentReady": false,
+          "editorialStatus": "draft"
+        }
+      ]
+    },
+    {
+      "entryId": "ent_classmate",
+      "word": "classmate",
+      "flags": {
+        "sensePending": false,
+        "chinesePending": false,
+        "examplePending": false,
+        "primaryIpaPending": true,
+        "alternateVariantPending": false,
+        "noFormalSense": false,
+        "missingBritfoneRaw": true,
+        "sourcePending": false,
+        "goldenEditorialPending": false
+      },
+      "pronunciationNote": null,
+      "items": [
+        {
+          "itemId": "itm_classmate-fellow-student",
+          "senseReady": true,
+          "chineseReady": true,
+          "exampleReady": true,
+          "sourceReady": true,
+          "primaryIpaReady": false,
+          "coreContentReady": false,
+          "editorialStatus": "draft"
+        }
+      ]
+    },
+    {
+      "entryId": "ent_close",
+      "word": "close",
+      "flags": {
+        "sensePending": true,
+        "chinesePending": false,
+        "examplePending": false,
+        "primaryIpaPending": false,
+        "alternateVariantPending": true,
+        "noFormalSense": false,
+        "missingBritfoneRaw": false,
+        "sourcePending": false,
+        "goldenEditorialPending": false
+      },
+      "pronunciationNote": "形容词采用 /kləʊs/；动词候选 /kləʊz/，动词义项待审核。",
+      "items": [
+        {
+          "itemId": "itm_close-near",
+          "senseReady": true,
+          "chineseReady": true,
+          "exampleReady": true,
+          "sourceReady": true,
+          "primaryIpaReady": true,
+          "coreContentReady": true,
+          "editorialStatus": "draft"
+        }
+      ]
+    },
+    {
+      "entryId": "ent_cola",
+      "word": "cola",
+      "flags": {
+        "sensePending": false,
+        "chinesePending": false,
+        "examplePending": false,
+        "primaryIpaPending": true,
+        "alternateVariantPending": false,
+        "noFormalSense": false,
+        "missingBritfoneRaw": true,
+        "sourcePending": false,
+        "goldenEditorialPending": false
+      },
+      "pronunciationNote": null,
+      "items": [
+        {
+          "itemId": "itm_cola-soft-drink",
+          "senseReady": true,
+          "chineseReady": true,
+          "exampleReady": true,
+          "sourceReady": true,
+          "primaryIpaReady": false,
+          "coreContentReady": false,
+          "editorialStatus": "draft"
+        }
+      ]
+    },
+    {
+      "entryId": "ent_contact",
+      "word": "contact",
+      "flags": {
+        "sensePending": false,
+        "chinesePending": false,
+        "examplePending": false,
+        "primaryIpaPending": false,
+        "alternateVariantPending": true,
+        "noFormalSense": false,
+        "missingBritfoneRaw": false,
+        "sourcePending": false,
+        "goldenEditorialPending": false
+      },
+      "pronunciationNote": "名词采用首音节重读变体；动词候选为末音节重读，义项发音关联待审核。",
+      "items": [
+        {
+          "itemId": "itm_contact-communication",
+          "senseReady": true,
+          "chineseReady": true,
+          "exampleReady": true,
+          "sourceReady": true,
+          "primaryIpaReady": true,
+          "coreContentReady": true,
+          "editorialStatus": "draft"
+        },
+        {
+          "itemId": "itm_contact-get-in-touch",
+          "senseReady": true,
+          "chineseReady": true,
+          "exampleReady": true,
+          "sourceReady": true,
+          "primaryIpaReady": true,
+          "coreContentReady": true,
+          "editorialStatus": "draft"
+        }
+      ]
+    },
+    {
+      "entryId": "ent_dig",
+      "word": "dig",
+      "flags": {
+        "sensePending": true,
+        "chinesePending": false,
+        "examplePending": false,
+        "primaryIpaPending": false,
+        "alternateVariantPending": false,
+        "noFormalSense": true,
+        "missingBritfoneRaw": false,
+        "sourcePending": false,
+        "goldenEditorialPending": false
+      },
+      "pronunciationNote": null,
+      "items": []
+    },
+    {
+      "entryId": "ent_drugstore",
+      "word": "drugstore",
+      "flags": {
+        "sensePending": false,
+        "chinesePending": false,
+        "examplePending": false,
+        "primaryIpaPending": true,
+        "alternateVariantPending": false,
+        "noFormalSense": false,
+        "missingBritfoneRaw": true,
+        "sourcePending": false,
+        "goldenEditorialPending": false
+      },
+      "pronunciationNote": null,
+      "items": [
+        {
+          "itemId": "itm_drugstore-medicine-shop",
+          "senseReady": true,
+          "chineseReady": true,
+          "exampleReady": true,
+          "sourceReady": true,
+          "primaryIpaReady": false,
+          "coreContentReady": false,
+          "editorialStatus": "draft"
+        }
+      ]
+    },
+    {
+      "entryId": "ent_dvd",
+      "word": "DVD",
+      "flags": {
+        "sensePending": false,
+        "chinesePending": false,
+        "examplePending": false,
+        "primaryIpaPending": true,
+        "alternateVariantPending": false,
+        "noFormalSense": false,
+        "missingBritfoneRaw": true,
+        "sourcePending": false,
+        "goldenEditorialPending": false
+      },
+      "pronunciationNote": null,
+      "items": [
+        {
+          "itemId": "itm_dvd-video-disc",
+          "senseReady": true,
+          "chineseReady": true,
+          "exampleReady": true,
+          "sourceReady": true,
+          "primaryIpaReady": false,
+          "coreContentReady": false,
+          "editorialStatus": "draft"
+        }
+      ]
+    },
+    {
+      "entryId": "ent_earring",
+      "word": "earring",
+      "flags": {
+        "sensePending": false,
+        "chinesePending": false,
+        "examplePending": false,
+        "primaryIpaPending": true,
+        "alternateVariantPending": false,
+        "noFormalSense": false,
+        "missingBritfoneRaw": true,
+        "sourcePending": false,
+        "goldenEditorialPending": false
+      },
+      "pronunciationNote": null,
+      "items": [
+        {
+          "itemId": "itm_earring-ear-jewellery",
+          "senseReady": true,
+          "chineseReady": true,
+          "exampleReady": true,
+          "sourceReady": true,
+          "primaryIpaReady": false,
+          "coreContentReady": false,
+          "editorialStatus": "draft"
+        }
+      ]
+    },
+    {
+      "entryId": "ent_escalator",
+      "word": "escalator",
+      "flags": {
+        "sensePending": false,
+        "chinesePending": false,
+        "examplePending": false,
+        "primaryIpaPending": true,
+        "alternateVariantPending": false,
+        "noFormalSense": false,
+        "missingBritfoneRaw": true,
+        "sourcePending": false,
+        "goldenEditorialPending": false
+      },
+      "pronunciationNote": null,
+      "items": [
+        {
+          "itemId": "itm_escalator-moving-stairs",
+          "senseReady": true,
+          "chineseReady": true,
+          "exampleReady": true,
+          "sourceReady": true,
+          "primaryIpaReady": false,
+          "coreContentReady": false,
+          "editorialStatus": "draft"
+        }
+      ]
+    },
+    {
+      "entryId": "ent_float",
+      "word": "float",
+      "flags": {
+        "sensePending": true,
+        "chinesePending": false,
+        "examplePending": false,
+        "primaryIpaPending": false,
+        "alternateVariantPending": false,
+        "noFormalSense": true,
+        "missingBritfoneRaw": false,
+        "sourcePending": false,
+        "goldenEditorialPending": false
+      },
+      "pronunciationNote": null,
+      "items": []
+    },
+    {
+      "entryId": "ent_footballer",
+      "word": "footballer",
+      "flags": {
+        "sensePending": false,
+        "chinesePending": false,
+        "examplePending": false,
+        "primaryIpaPending": true,
+        "alternateVariantPending": false,
+        "noFormalSense": false,
+        "missingBritfoneRaw": true,
+        "sourcePending": false,
+        "goldenEditorialPending": false
+      },
+      "pronunciationNote": null,
+      "items": [
+        {
+          "itemId": "itm_footballer-football-player",
+          "senseReady": true,
+          "chineseReady": true,
+          "exampleReady": true,
+          "sourceReady": true,
+          "primaryIpaReady": false,
+          "coreContentReady": false,
+          "editorialStatus": "draft"
+        }
+      ]
+    }
+  ]
+}

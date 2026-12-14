@@ -1,0 +1,151 @@
+expression	senseKey	primaryZh	englishExample	chineseExample	toneNoteZh	responseEnglish	responseChinese
+Hello.	main	你好。	Hello. Is this seat free?	你好。这个座位有人吗？	∅	∅	∅
+How are you?	main	你好吗？	How are you? It's good to see you.	你好吗？很高兴见到你。	∅	I'm fine, thanks.	我很好，谢谢。
+Nice to meet you.	main	很高兴认识你。	Nice to meet you. I'm Alex.	很高兴认识你。我叫亚历克斯。	∅	Nice to meet you too.	我也很高兴认识你。
+Thank you.	main	谢谢你。	Thank you. That was very kind of you.	谢谢你。你真好。	∅	You're welcome.	不客气。
+You're welcome.	main	不客气。	You're welcome. I'm happy to help.	不客气，我很乐意帮忙。	∅	∅	∅
+Excuse me.	attention	打扰一下。	Excuse me, where is the station?	打扰一下，车站在哪里？	用于礼貌引起注意，不等于正式道歉。	∅	∅
+Excuse me.	passing	借过一下。	Excuse me, can I get past?	借过一下，我能过去吗？	在人群中请求让路，语气应温和。	∅	∅
+I'm sorry.	main	对不起。	I'm sorry. I made a mistake.	对不起，我弄错了。	此处用于为自己的错误道歉。	That's all right.	没关系。
+Yes, please.	main	好的，谢谢。	Yes, please. I'd like some water.	好的，谢谢。我想要些水。	用于接受对方提供的东西或帮助。	∅	∅
+No, thank you.	main	不用了，谢谢。	No, thank you. I'm fine.	不用了，谢谢。我这样就好。	礼貌拒绝提议，不表示生气。	∅	∅
+Can you help me?	main	你能帮我吗？	Can you help me? I can't find my bag.	你能帮我吗？我找不到包了。	直接自然；向陌生人求助时可用更礼貌的 Could 形式。	Sure. What do you need?	当然。你需要什么帮助？
+Could you help me, please?	main	请问你能帮我一下吗？	Could you help me, please? I'm lost.	请问你能帮我一下吗？我迷路了。	比 Can you help me? 更委婉，仍要注意语气和场合。	Of course. What do you need?	当然可以。你需要什么帮助？
+I don't understand.	main	我不明白。	I don't understand. Could you explain it?	我不明白。你能解释一下吗？	直接说明理解困难；语气平和即可。	∅	∅
+Could you say that again?	main	你能再说一遍吗？	Could you say that again? I didn't hear the last word.	你能再说一遍吗？我没听清最后一个词。	用于没听清时请求重复，不暗示对方说错了。	Of course.	当然可以。
+Could you speak more slowly?	main	你能说慢一点吗？	Could you speak more slowly? I'm still learning English.	你能说慢一点吗？我还在学英语。	礼貌请求调整语速，不是批评对方。	Of course.	当然可以。
+What does that mean?	main	那是什么意思？	What does that mean? I don't know this word.	那是什么意思？我不认识这个词。	询问词语或刚说的话的含义。	∅	∅
+How do you spell that?	main	那个怎么拼？	How do you spell that? I want to write it down.	那个怎么拼？我想把它写下来。	∅	∅	∅
+Where is the toilet?	main	洗手间在哪里？	Excuse me, where is the toilet?	打扰一下，洗手间在哪里？	英式英语里 toilet 是直接、常见的说法。	∅	∅
+How much is this?	main	这个多少钱？	How much is this? I can't see the price.	这个多少钱？我没看到标价。	∅	It's five pounds.	五英镑。
+How do I get there?	main	我怎么去那里？	How do I get there? Can I walk?	我怎么去那里？走路能到吗？	先要有双方都知道的目的地。	∅	∅
+Good afternoon.	main	下午好。	Good afternoon. How can I help you?	下午好。有什么可以帮您？	下午见面时使用，比 Hello 更正式一些。	∅	∅
+Good evening.	main	晚上好。	Good evening. Welcome to our hotel.	晚上好，欢迎来到我们酒店。	晚上见面时问候；Good night 通常用于告别。	∅	∅
+I'm fine, thanks.	main	我很好，谢谢。	I'm fine, thanks. How are you?	我很好，谢谢。你呢？	回应 How are you?，具体情况也可如实回答。	∅	∅
+What's your name?	main	你叫什么名字？	What's your name? I'm Alex.	你叫什么名字？我叫亚历克斯。	直接问姓名；正式场合可使用更委婉问法。	∅	∅
+Where are you from?	main	你来自哪里？	Where are you from? I'm from China.	你来自哪里？我来自中国。	用于初步了解背景，避免在不合适场合追问。	∅	∅
+See you later.	main	回头见。	See you later. I'll meet you at six.	回头见。我们六点见。	通常表示预计还会见面。	∅	∅
+Goodbye.	main	再见。	Goodbye. Have a good trip.	再见，祝你旅途愉快。	∅	∅	∅
+Have a good day.	main	祝你今天愉快。	Have a good day. See you tomorrow.	祝你今天愉快。明天见。	友好的告别语，不必理解为整天都要陪伴对方。	∅	∅
+Good to see you again.	main	很高兴又见到你。	Good to see you again. How have you been?	很高兴又见到你。近来怎么样？	∅	You too.	我也是。
+How have you been?	main	你近来怎么样？	How have you been? It's been a while.	你近来怎么样？好久不见了。	常用于隔了一段时间再见面。	∅	∅
+How was your weekend?	main	你周末过得怎么样？	How was your weekend? Did you go anywhere?	你周末过得怎么样？去哪里了吗？	∅	It was lovely, thanks.	挺好的，谢谢。
+That's all right.	main	没关系。	That's all right. It was only a small mistake.	没关系，只是个小失误。	这里用于接受道歉。	∅	∅
+No problem.	main	没问题。	No problem. I can do that now.	没问题，我现在就能做。	口语中回应请求；较正式场合可换更正式说法。	∅	∅
+Congratulations!	main	恭喜你！	Congratulations! You did a great job.	恭喜你！你做得很好。	∅	Thank you!	谢谢！
+Happy birthday!	main	生日快乐！	Happy birthday! I hope you have a lovely day.	生日快乐！祝你今天过得开心。	∅	Thank you!	谢谢！
+Take care.	main	保重。	Take care. Let me know when you get home.	保重。到家后告诉我一声。	表达关心的告别语。	∅	∅
+Would you like to join us?	main	你愿意和我们一起吗？	Would you like to join us? We're going for a walk.	你愿意和我们一起吗？我们要去散步。	礼貌邀请，不强迫对方答应。	I'd love to.	我很乐意。
+Thanks for inviting me.	main	谢谢你邀请我。	Thanks for inviting me. I had a lovely time.	谢谢你邀请我，我玩得很开心。	∅	I'm glad you had a good time.	你玩得开心就好。
+Sorry, I can't make it.	main	抱歉，我去不了。	Sorry, I can't make it. I have to work tonight.	抱歉，我去不了。我今晚得工作。	用于婉拒已提到的活动，不必说明具体原因。	∅	∅
+Maybe another time.	main	改天吧。	Maybe another time. I can't go tonight.	改天吧，我今晚去不了。	委婉拒绝当前邀请或建议；不承诺以后一定会见面。	No worries.	没关系。
+I'll let you know.	main	我回头告诉你。	I'll let you know when I've made a decision.	我决定后告诉你。	暂时没有答复，不表示已经同意。	∅	∅
+It was nice talking to you.	main	很高兴和你聊天。	It was nice talking to you. See you soon.	很高兴和你聊天。回头见。	结束交谈时使用。	It was nice talking to you too.	我也很高兴和你聊天。
+Good night.	main	晚安。	Good night. Sleep well.	晚安，睡个好觉。	睡前或夜间告别，不作为一般晚间见面问候。	∅	∅
+What do you mean?	main	你是什么意思？	What do you mean? I'm not sure I understand.	你是什么意思？我不太明白。	用于请求解释，但语气较直接；不当语气可能像在质疑对方。	∅	∅
+Could you write it down?	main	你能把它写下来吗？	Could you write it down? I don't want to forget it.	你能把它写下来吗？我不想忘记。	请对方把信息写下，而不只是重复说。	∅	∅
+Can I ask you something?	main	我能问你件事吗？	Can I ask you something? It's about the meeting.	我能问你件事吗？是关于会议的。	∅	Of course.	当然可以。
+Could you show me?	main	你能示范给我看看吗？	Could you show me? I've never used this machine before.	你能示范给我看看吗？我以前没用过这台机器。	用于请对方演示具体物品的操作方法。	∅	∅
+Could you explain that?	main	你能解释一下吗？	Could you explain that? I missed the first part.	你能解释一下吗？我没听到前半段。	∅	Of course.	当然可以。
+Just a moment, please.	main	请稍等一下。	Just a moment, please. I'll check for you.	请稍等一下，我帮你查一下。	用于让对方等候；不宜在紧急情况随意拖延。	∅	∅
+Let me check.	main	我查一下。	Let me check. I don't want to give you the wrong time.	我查一下，免得把时间告诉错了。	暂缓答复并核实信息。	∅	∅
+Is that right?	main	是这样吗？	Is that right? The shop closes at six?	是这样吗？商店六点关门？	用于核对刚听到的事实。	∅	∅
+Did I get that right?	main	我理解对了吗？	Did I get that right? We meet at six?	我理解对了吗？我们六点见？	核对自己是否听懂；和 Is that right? 的事实确认不同。	∅	∅
+Could you check this for me?	main	你能帮我核对一下吗？	Could you check this for me? I may have the wrong address.	你能帮我核对一下吗？地址可能是我写错了。	∅	Sure.	当然。
+I'm not sure I understand.	main	我不太确定自己听懂了。	I'm not sure I understand. Could you give me an example?	我不太确定自己听懂了。你能举个例子吗？	比 I don't understand. 更委婉。	∅	∅
+Could you give me a hand?	main	你能搭把手吗？	Could you give me a hand? This box is heavy.	你能搭把手吗？这个箱子很重。	口语化但自然；这里指实际帮忙。	Sure.	可以。
+Do you speak English?	main	你会说英语吗？	Do you speak English? I need some help.	你会说英语吗？我需要一点帮助。	向陌生人发问时注意语气。	∅	∅
+I speak a little English.	main	我会说一点英语。	I speak a little English. Please speak slowly.	我会说一点英语。请说慢一点。	说明能力有限，不等于完全不会。	∅	∅
+I need a doctor.	main	我需要医生。	I need a doctor. I feel very ill.	我需要医生，我很不舒服。	紧急求助应直接明确。	∅	∅
+Can you hear me?	main	你能听见我说话吗？	Can you hear me? The line is very quiet.	你能听见我说话吗？通话声音很小。	用于通话音量或连接问题。	Yes, I can hear you.	能，我听得见。
+Could you repeat the last part?	main	你能重复一下最后那部分吗？	Could you repeat the last part? I missed the time.	你能重复一下最后那部分吗？我没听清时间。	只请求重复末尾信息，不要求整段重说。	∅	∅
+Can I pay by card?	main	我可以刷卡付款吗？	Can I pay by card? I don't have any cash.	我可以刷卡付款吗？我没带现金。	∅	Yes, of course.	可以，当然。
+Do you take cash?	main	你们收现金吗？	Do you take cash? I don't have a card with me.	你们收现金吗？我没带卡。	∅	Yes, we do.	收的。
+I'm just looking, thanks.	main	我只是看看，谢谢。	I'm just looking, thanks. I'll ask if I need help.	我只是看看，谢谢。需要帮忙我会再问。	礼貌告诉店员暂时不需要帮助。	∅	∅
+Can I try this on?	main	我可以试穿这个吗？	Can I try this on? I'm not sure about the size.	我可以试穿这个吗？我不确定尺码。	用于衣物等可以试穿的商品。	∅	∅
+Where are the changing rooms?	main	试衣间在哪里？	Where are the changing rooms? I'd like to try this on.	试衣间在哪里？我想试穿一下。	英式英语里 changing rooms 常用于商店试衣间。	∅	∅
+Do you have this in a smaller size?	main	这个有小一号的吗？	Do you have this in a smaller size? This one is too big.	这个有小一号的吗？这件太大了。	this 指双方正在看的商品。	∅	∅
+Can I exchange this?	main	这个可以换吗？	Can I exchange this? It doesn't fit.	这个可以换吗？尺寸不合适。	询问换货，不等于要求退款。	∅	∅
+Could I have a receipt, please?	main	可以给我一张收据吗？	Could I have a receipt, please? I need it for work.	可以给我一张收据吗？工作上要用。	∅	Of course.	当然可以。
+Is there a discount?	main	有折扣吗？	Is there a discount? The price on the sign looks different.	有折扣吗？牌子上的价格好像不一样。	直接询问优惠；不要预设一定有折扣。	∅	∅
+I'd like to return this.	main	我想把这个退掉。	I'd like to return this. It doesn't work.	我想把这个退掉。它不能用。	到店说明退货意图；能否退款取决于具体规则。	∅	∅
+Can I get a refund?	main	我可以退款吗？	Can I get a refund? This item is broken.	我可以退款吗？这件商品坏了。	明确问能否退钱，与换货不同。	∅	∅
+Does this come with a guarantee?	main	这件商品有质量保证吗？	I'm thinking of buying this washing machine. Does this come with a guarantee?	我想买这台洗衣机。它有质量保证吗？	询问商品附带的保障；具体是否涵盖保修及期限，应看实际条款。	∅	∅
+Can you deliver it?	main	你们能送货吗？	Can you deliver it? I can't carry it home.	你们能送货吗？我没法把它搬回家。	it 指已选定的商品。	∅	∅
+Which size should I get?	main	我应该买哪个尺码？	Which size should I get? This one feels too tight.	我应该买哪个尺码？这件穿着太紧了。	向店员寻求尺码建议。	∅	∅
+Could I have the menu, please?	main	请给我看一下菜单，好吗？	Could I have the menu, please? I'm ready to choose.	请给我看一下菜单，好吗？我准备点餐了。	∅	Of course. Here you are.	当然，给您。
+I'd like a coffee, please.	main	请给我一杯咖啡。	I'd like a coffee, please.	请给我一杯咖啡。	礼貌点单；饮品可按实际需要替换。	∅	∅
+Could I have some water, please?	main	请给我一些水，好吗？	Could I have some water, please? I'm thirsty.	请给我一些水，好吗？我有点渴。	∅	Of course.	当然可以。
+Can I order now?	main	我现在可以点餐吗？	Can I order now? I'm ready.	我现在可以点餐吗？我准备好了。	∅	Yes, go ahead.	可以，请点。
+Can I have the bill, please?	main	可以给我账单吗？	Can I have the bill, please? We're ready to leave.	可以给我账单吗？我们准备走了。	英式餐厅常用 bill。	∅	∅
+Could we have a table for two?	main	请问能安排两人桌吗？	Could we have a table for two? We haven't booked.	请问能安排两人桌吗？我们没有预订。	∅	Yes, this way, please.	可以，这边请。
+I have a reservation.	main	我订了位。	I have a reservation. It's for seven o'clock.	我订了位，是七点的。	在餐厅报到时说；酒店场景可用 booking。	∅	∅
+Do you have any vegetarian options?	main	你们有素食可以选吗？	Do you have any vegetarian options? I don't eat meat.	你们有素食可以选吗？我不吃肉。	询问菜单选择，不代表已确认无蛋奶。	∅	∅
+Does this contain nuts?	main	这道菜含坚果吗？	Does this contain nuts? I have a nut allergy.	这道菜含坚果吗？我对坚果过敏。	涉及过敏时仍需与店员确认具体配料。	∅	∅
+I'm allergic to peanuts.	main	我对花生过敏。	I'm allergic to peanuts. Please check the ingredients.	我对花生过敏，请核对配料。	明确告知过敏情况，不能只靠菜名判断。	∅	∅
+Could you recommend something?	main	你能推荐一道菜吗？	Could you recommend something? I haven't eaten here before.	你能推荐一道菜吗？我以前没来过这里。	在餐厅语境下 something 指餐食。	∅	∅
+Could you make it less spicy?	main	这道菜能做得不那么辣吗？	Could you make it less spicy? I can't eat very hot food.	这道菜能做得不那么辣吗？我吃不了太辣的。	it 指正在点的菜；是否能调整需店员确认。	∅	∅
+Can we pay separately?	main	我们能分开付款吗？	Can we pay separately? We ordered different meals.	我们能分开付款吗？我们点了不同的餐。	∅	Yes, that's fine.	可以，没问题。
+Could I have this to take away?	main	这个可以打包带走吗？	Could I have this to take away? I'm in a hurry.	这个可以打包带走吗？我赶时间。	点餐时提出外带请求；英式英语常用 take away 表示外带。	∅	∅
+Is service included?	main	账单里包含服务费吗？	Is service included? I can't see it on the bill.	账单里包含服务费吗？我在账单上没看到。	餐厅结账时询问服务费，不要理解为是否有人服务。	∅	∅
+Where is the nearest station?	main	最近的车站在哪里？	Excuse me, where is the nearest station?	打扰一下，最近的车站在哪里？	∅	It's just around the corner.	就在拐角那边。
+Is it far from here?	main	离这里远吗？	Is it far from here? Can I walk there?	离这里远吗？我能走过去吗？	it 指先前提到的目的地。	∅	∅
+One ticket, please.	main	请给我一张票。	One ticket, please. To Oxford.	请给我一张去牛津的票。	买票时需补充目的地或票种。	∅	∅
+What time does it leave?	main	它几点出发？	What time does it leave? I don't want to miss it.	它几点出发？我不想错过。	it 指已谈到的车次或交通工具。	∅	∅
+Where can I buy a ticket?	main	我在哪里可以买票？	Where can I buy a ticket? Is there a machine here?	我在哪里可以买票？这里有售票机吗？	∅	Over there, by the entrance.	在那边入口旁。
+Is this the right bus for the city centre?	main	这辆公交车去市中心吗？	Is this the right bus for the city centre?	这辆公交车去市中心吗？	上车前确认方向，right 表示是否搭对车。	∅	∅
+Which platform does the train leave from?	main	这趟火车从哪个站台出发？	Which platform does the train leave from? I can't see it on the board.	这趟火车从哪个站台出发？我在电子牌上没看到。	英式火车站常用 platform。	∅	∅
+When is the next train?	main	下一班火车是什么时候？	When is the next train? I missed this one.	下一班火车是什么时候？我错过了这班。	∅	At half past six.	六点半。
+Where should I get off?	main	我应该在哪一站下车？	Where should I get off? I need the museum.	我应该在哪一站下车？我要去博物馆。	用于乘车途中确认下车站。	∅	∅
+Does this train stop at Oxford?	main	这趟火车在牛津停吗？	Does this train stop at Oxford? I need to get off there.	这趟火车在牛津停吗？我要在那里下车。	确认经停站，不能只凭方向判断。	∅	∅
+Is there a direct train?	main	有直达火车吗？	Is there a direct train? I'd rather not change.	有直达火车吗？我不太想换乘。	direct 表示无需换乘。	∅	∅
+How long does it take?	main	需要多久？	How long does it take? I have to be there by five.	需要多久？我得在五点前到。	需有明确的行程作上下文。	∅	∅
+Could you show me on the map?	main	你能在地图上指给我看吗？	Could you show me on the map? I'm not sure where it is.	你能在地图上指给我看吗？我不确定它在哪里。	∅	Of course. It's here.	当然，在这里。
+Which way is the city centre?	main	去市中心该往哪边走？	Which way is the city centre? I'm on foot.	去市中心该往哪边走？我是步行的。	询问大致方向，不要求完整路线。	∅	∅
+Could you call a taxi for me?	main	你能帮我叫辆出租车吗？	Could you call a taxi for me? I have a lot of bags.	你能帮我叫辆出租车吗？我有很多行李。	∅	Of course.	当然可以。
+I think I'm lost.	main	我好像迷路了。	I think I'm lost. Could you help me?	我好像迷路了。你能帮我吗？	委婉说明自己找不到路。	∅	∅
+Can I use this ticket on the bus?	main	这张票可以坐公交车吗？	"Can I use this ticket on the bus? It says ""day ticket""."	这张票可以坐公交车吗？上面写着“日票”。	不同交通系统票种规则可能不同，应实际确认。	∅	∅
+I have a booking.	main	我订了房间。	I have a booking. It's under the name Chen.	我订了房间，登记的名字是陈。	酒店前台报到时使用。	∅	∅
+Do you have a room available?	main	你们还有空房吗？	Do you have a room available for tonight?	你们今晚还有空房吗？	没有提前预订时询问。	∅	∅
+Can I check in now?	main	我现在可以办理入住吗？	Can I check in now? I have a booking.	我现在可以办理入住吗？我订了房间。	询问此刻能否入住；区别于提前入住请求。	∅	∅
+What time is check-out?	main	几点退房？	What time is check-out tomorrow?	明天几点退房？	询问酒店规定的退房时间。	∅	∅
+Is breakfast included?	main	房费包含早餐吗？	Is breakfast included in the room price?	房费包含早餐吗？	询问住宿费用包含的服务。	∅	∅
+What's the Wi-Fi password?	main	无线网络密码是什么？	What's the Wi-Fi password? I can't find it in the room.	无线网络密码是什么？我在房间里没找到。	∅	It's on your room card.	写在你的房卡上。
+Could I check in early?	main	我能提前入住吗？	Could I check in early? My train arrives in the morning.	我能提前入住吗？我的火车早上到。	提前入住取决于酒店是否有空房。	∅	∅
+Could I leave my bags here?	main	我能把行李暂时寄放在这里吗？	Could I leave my bags here until this afternoon?	我能把行李寄放在这里，下午来取吗？	提出暂存行李的请求，需得到店方同意。	∅	∅
+The shower isn't working.	main	淋浴设备坏了。	The shower isn't working. Could someone take a look?	淋浴设备坏了。能请人来看一下吗？	向酒店报告故障，不等于要求立即换房。	∅	∅
+Could I have another key?	main	能再给我一把钥匙吗？	Could I have another key? My partner needs one.	能再给我一把钥匙吗？我的伴侣也需要一把。	key 可以指房门钥匙或房卡，依酒店实际情况。	∅	∅
+Are you free tomorrow?	main	你明天有空吗？	Are you free tomorrow? We could meet for coffee.	你明天有空吗？我们可以一起喝杯咖啡。	先确认对方是否有时间，不等于已约定。	∅	∅
+What time shall we meet?	main	我们几点见面？	We both finish work at five. What time shall we meet?	我们俩都五点下班。我们几点见面？	英式英语中自然的商量说法；shall we 用于提议。A1 仍是项目编辑建议，不是来源认证。	Let's meet at six.	我们六点见吧。
+Let's meet at six.	main	我们六点见吧。	Let's meet at six outside the station.	我们六点在车站外见吧。	提出具体时间地点，需对方同意。	∅	∅
+What time works for you?	main	你几点方便？	What time works for you? I'm free after lunch.	你几点方便？我午饭后有空。	询问对方合适时间，非字面上的“工作”。	∅	∅
+Could we meet on Friday instead?	main	我们能改在星期五见吗？	Could we meet on Friday instead? I can't come on Thursday.	我们能改在星期五见吗？我星期四来不了。	用于改变已经谈好的时间。	∅	∅
+I need to cancel my appointment.	main	我需要取消预约。	I need to cancel my appointment. I'm ill today.	我需要取消预约。我今天病了。	应尽早通知对方；不自动表示已取消成功。	∅	∅
+Could we arrange another time?	main	我们能另约个时间吗？	Could we arrange another time? Friday is difficult for me.	我们能另约个时间吗？星期五我不方便。	礼貌提出改约；尚未确定新的时间。	∅	∅
+Sorry, I'm running late.	main	抱歉，我要迟到了。	Sorry, I'm running late. I'll be there soon.	抱歉，我要迟到了。我很快就到。	提前告知对方，不把 soon 当作确定到达时间。	∅	∅
+I'll be there in ten minutes.	main	我十分钟后到。	I'll be there in ten minutes. I'm on the bus now.	我十分钟后到。我现在在公交车上。	只有预计十分钟内能到时才这样说。	∅	∅
+Does Tuesday work for you?	main	星期二你方便吗？	Does Tuesday work for you? We could meet then.	星期二你方便吗？我们可以那天见。	询问日期是否合适，不是“星期二工作吗”。	∅	∅
+That sounds good.	main	听起来不错。	That sounds good. Let's do it.	听起来不错。那就这样吧。	对提议表示认可。	∅	∅
+I'm not sure.	main	我还不确定。	I'm not sure. I need to check my diary.	我还不确定，得看一下日程。	暂时没有结论，不等于拒绝。	∅	∅
+I think so.	main	我想是的。	I think so, but I'm not completely sure.	我想是的，但不完全确定。	表达有保留的肯定，不等于百分之百确定。	∅	∅
+I don't think so.	main	我想不是。	I don't think so. The shop closed early yesterday.	我想不是。昨天那家店提前关门了。	委婉表达不太确定的否定。	∅	∅
+What do you think?	main	你怎么看？	What do you think? Is this a good idea?	你怎么看？这主意好吗？	请对方说出自己的看法。	∅	∅
+That's a good idea.	main	这是个好主意。	That's a good idea. We can go together.	这是个好主意。我们可以一起去。	∅	Thanks.	谢谢。
+I agree.	main	我同意。	I agree. We should leave early.	我同意。我们应该早点出发。	直接表示赞同，不等于承诺执行。	∅	∅
+I'm not sure about that.	main	对此我不太确定。	I'm not sure about that. Can we check first?	对此我不太确定。我们能先核实一下吗？	委婉保留意见，语气通常比直接反对柔和。	∅	∅
+I see what you mean.	main	我明白你的意思。	I see what you mean, but I have a different idea.	我明白你的意思，但我有另一个想法。	表示理解观点，不一定表示同意。	∅	∅
+I'd prefer tea.	main	我更想喝茶。	I'd prefer tea, please. I don't want coffee.	我更想喝茶，谢谢。我不想喝咖啡。	表达两种选择之间的偏好，较委婉。	∅	∅
+I need a break.	main	我需要休息一下。	I need a break. I've been working all morning.	我需要休息一下。我忙了一上午。	直接说明自身需要，不等于已经获准离开。	∅	∅
+That works for me.	main	这样安排我可以。	That works for me. Let's meet on Tuesday.	这样安排我可以。我们星期二见吧。	表示某时间或方案对自己可行。	∅	∅
+Could you send me the details?	main	你能把详细信息发给我吗？	Could you send me the details by email?	你能通过邮件把详细信息发给我吗？	工作请求中应说明需要哪些资料。	∅	∅
+Did you get my email?	main	你收到我的邮件了吗？	Did you get my email? I sent it yesterday.	你收到我的邮件了吗？我昨天发的。	核对是否收到，不应无端指责对方未回复。	∅	∅
+Could we have a quick call?	main	我们能简短通个电话吗？	Could we have a quick call this afternoon?	我们今天下午能简短通个电话吗？	提出通话建议，仍需双方确认时间。	∅	∅
+Could you give me an update?	main	你能告诉我最新进展吗？	Could you give me an update on the order?	你能告诉我订单的最新进展吗？	礼貌询问进展，最好说明具体事项。	∅	∅
+Is the meeting still on?	main	会议还照常举行吗？	Is the meeting still on? I haven't seen a new time.	会议还照常举行吗？我没看到新的时间通知。	确认先前已安排的会议是否继续。	∅	∅
+When do you need it?	main	你什么时候需要？	When do you need it? I can send it tomorrow.	你什么时候需要？我明天可以发给你。	it 指双方已谈到的材料或任务。	∅	∅
+I'll get back to you.	main	我稍后再回复你。	I'll get back to you after I check the details.	我核对详情后再回复你。	表示之后回复；必要时应另给明确时间。	∅	∅
+Sorry for the delay.	main	抱歉耽搁了。	Sorry for the delay. Here's the file you asked for.	抱歉耽搁了。这是你要的文件。	用于回复或交付延迟，不要把它当作原因说明。	∅	∅
+Thanks for your help.	main	谢谢你的帮助。	Thanks for your help. I can finish it now.	谢谢你的帮助。我现在能完成了。	完成协作后道谢。	∅	∅
+Is there anything else you need?	main	你还需要别的吗？	Is there anything else you need before I leave?	我离开前你还需要别的吗？	主动确认是否还有需求，不应代替具体交接。	∅	∅
+Could you confirm the time?	main	你能确认一下时间吗？	Could you confirm the time of the meeting?	你能确认一下会议时间吗？	核对约定时间，避免单凭自己猜测。	∅	∅
+I'll check and let you know.	main	我核实后告诉你。	I'll check and let you know this afternoon.	我核实后今天下午告诉你。	先核查再答复，比 I'll let you know 多一项核实动作。	∅	∅

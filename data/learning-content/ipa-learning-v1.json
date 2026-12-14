@@ -1,0 +1,82 @@
+{
+  "schemaVersion": 1,
+  "inventoryReference": "British Council Sounds Right; classification reference only",
+  "inventoryReferenceUrl": "https://learnenglish.britishcouncil.org/apps/learnenglish-sounds-right",
+  "britfoneSourceUrl": "https://github.com/JoseLlarena/Britfone",
+  "britfoneLicense": "MIT",
+  "britfoneAttribution": "Britfone by Jose Llarena, copyright 2017",
+  "units": [
+    {
+      "phonemeId": "ph-vowel-ash",
+      "symbol": "/æ/",
+      "category": "monophthong",
+      "order": 1,
+      "explanationZh": "嘴巴张开一些，舌头靠前，发音短促；可从 bank 中间的元音观察。",
+      "example": { "entryId": "ent_bank", "learningItemId": "itm_bank-institution" },
+      "britfoneRecordId": "1228",
+      "britfoneVersion": "3.0.1",
+      "phonemeAudio": "unavailable",
+      "status": "draft"
+    },
+    {
+      "phonemeId": "ph-vowel-open-o",
+      "symbol": "/ɔː/",
+      "category": "monophthong",
+      "order": 2,
+      "explanationZh": "这是长元音，嘴唇略圆、舌位偏后；注意水 water 中的长元音。",
+      "example": { "entryId": "ent_water", "learningItemId": "itm_water-liquid" },
+      "britfoneRecordId": "15698",
+      "britfoneVersion": "3.0.1",
+      "phonemeAudio": "unavailable",
+      "status": "draft"
+    },
+    {
+      "phonemeId": "ph-diphthong-eye",
+      "symbol": "/aɪ/",
+      "category": "diphthong",
+      "order": 3,
+      "explanationZh": "从较开的 /a/ 滑向 /ɪ/，两个部分连成一个音；可在 light 中听到。",
+      "example": { "entryId": "ent_light", "learningItemId": "itm_light-illumination" },
+      "britfoneRecordId": "8396",
+      "britfoneVersion": "3.0.1",
+      "phonemeAudio": "unavailable",
+      "status": "draft"
+    },
+    {
+      "phonemeId": "ph-consonant-eng",
+      "symbol": "/ŋ/",
+      "category": "consonant",
+      "order": 4,
+      "explanationZh": "舌后部抬起，气流从鼻腔通过；在 bank 中它后面接的是 /k/，不要把 /ŋ/ 与 /n/ 混淆。",
+      "example": { "entryId": "ent_bank", "learningItemId": "itm_bank-institution" },
+      "britfoneRecordId": "1228",
+      "britfoneVersion": "3.0.1",
+      "phonemeAudio": "unavailable",
+      "status": "draft"
+    },
+    {
+      "phonemeId": "ph-consonant-tesh",
+      "symbol": "/tʃ/",
+      "category": "consonant",
+      "order": 5,
+      "explanationZh": "先短暂阻住气流，再释放成摩擦音；这是一个连在一起的辅音。",
+      "example": { "entryId": "ent_watch", "learningItemId": "itm_watch-timepiece" },
+      "britfoneRecordId": "15694",
+      "britfoneVersion": "3.0.1",
+      "phonemeAudio": "unavailable",
+      "status": "draft"
+    },
+    {
+      "phonemeId": "ph-consonant-vee",
+      "symbol": "/v/",
+      "category": "consonant",
+      "order": 6,
+      "explanationZh": "上齿轻触下唇，声带振动并持续送气；可在 advice 的中间听到。",
+      "example": { "entryId": "ent_advice", "learningItemId": "itm_advice-guidance" },
+      "britfoneRecordId": "284",
+      "britfoneVersion": "3.0.1",
+      "phonemeAudio": "unavailable",
+      "status": "draft"
+    }
+  ]
+}

@@ -1,0 +1,222 @@
+{
+  "version": "core-content-full-course-qa-v1",
+  "curriculumPositions": [
+    1,
+    2081
+  ],
+  "totals": {
+    "coreWords": 2081,
+    "underlyingEntries": 2098,
+    "formalEntries": 2081,
+    "skeletons": 2349,
+    "learningItems": 2265,
+    "chineseMeanings": 2265,
+    "displayIpaEntries": 2020,
+    "examples": 2265,
+    "fullyCompleteCoreWords": 2009,
+    "needsReviewCoreWords": 72,
+    "noFormalSense": 6,
+    "sensePending": 8,
+    "chinesePending": 0,
+    "examplePending": 0,
+    "primaryIpaPending": 61,
+    "alternateVariantPending": 3,
+    "missingBritfoneRaw": 61,
+    "sourcePending": 0,
+    "goldenEditorialPending": 2,
+    "tatoebaExamples": 79,
+    "projectAuthoredExamples": 2186
+  },
+  "statusCounts": {
+    "entries": {
+      "draft": 2055,
+      "reviewed": 26
+    },
+    "items": {
+      "draft": 2234,
+      "reviewed": 31
+    },
+    "examples": {
+      "draft": 2250,
+      "reviewed": 15
+    }
+  },
+  "duplicates": {
+    "entries": 0,
+    "learningItems": 0,
+    "examples": 0,
+    "evidence": 0,
+    "entrySensePairs": 0
+  },
+  "sourceConflicts": 0,
+  "stableIdConflicts": 0,
+  "metrics": {
+    "coreWordDenominator": {
+      "coreWords": {
+        "count": 2081,
+        "percent": 100.0,
+        "denominator": 2081
+      },
+      "underlyingEntries": {
+        "count": 2098,
+        "percent": 100.8,
+        "denominator": 2081
+      },
+      "formalEntries": {
+        "count": 2081,
+        "percent": 100.0,
+        "denominator": 2081
+      },
+      "skeletons": {
+        "count": 2349,
+        "percent": 112.9,
+        "denominator": 2081
+      },
+      "learningItems": {
+        "count": 2265,
+        "percent": 108.8,
+        "denominator": 2081
+      },
+      "chineseMeanings": {
+        "count": 2265,
+        "percent": 108.8,
+        "denominator": 2081
+      },
+      "displayIpaEntries": {
+        "count": 2020,
+        "percent": 97.1,
+        "denominator": 2081
+      },
+      "examples": {
+        "count": 2265,
+        "percent": 108.8,
+        "denominator": 2081
+      },
+      "fullyCompleteCoreWords": {
+        "count": 2009,
+        "percent": 96.5,
+        "denominator": 2081
+      },
+      "needsReviewCoreWords": {
+        "count": 72,
+        "percent": 3.5,
+        "denominator": 2081
+      },
+      "noFormalSense": {
+        "count": 6,
+        "percent": 0.3,
+        "denominator": 2081
+      },
+      "sensePending": {
+        "count": 8,
+        "percent": 0.4,
+        "denominator": 2081
+      },
+      "chinesePending": {
+        "count": 0,
+        "percent": 0.0,
+        "denominator": 2081
+      },
+      "examplePending": {
+        "count": 0,
+        "percent": 0.0,
+        "denominator": 2081
+      },
+      "primaryIpaPending": {
+        "count": 61,
+        "percent": 2.9,
+        "denominator": 2081
+      },
+      "alternateVariantPending": {
+        "count": 3,
+        "percent": 0.1,
+        "denominator": 2081
+      },
+      "missingBritfoneRaw": {
+        "count": 61,
+        "percent": 2.9,
+        "denominator": 2081
+      },
+      "sourcePending": {
+        "count": 0,
+        "percent": 0.0,
+        "denominator": 2081
+      },
+      "goldenEditorialPending": {
+        "count": 2,
+        "percent": 0.1,
+        "denominator": 2081
+      }
+    },
+    "exampleSources": {
+      "tatoebaExamples": {
+        "count": 79,
+        "percent": 3.5,
+        "denominator": 2265
+      },
+      "projectAuthoredExamples": {
+        "count": 2186,
+        "percent": 96.5,
+        "denominator": 2265
+      }
+    },
+    "status": {
+      "entries": {
+        "draft": {
+          "count": 2055,
+          "percent": 98.8,
+          "denominator": 2081
+        },
+        "reviewed": {
+          "count": 26,
+          "percent": 1.2,
+          "denominator": 2081
+        }
+      },
+      "items": {
+        "draft": {
+          "count": 2234,
+          "percent": 98.6,
+          "denominator": 2265
+        },
+        "reviewed": {
+          "count": 31,
+          "percent": 1.4,
+          "denominator": 2265
+        }
+      },
+      "examples": {
+        "draft": {
+          "count": 2250,
+          "percent": 99.3,
+          "denominator": 2265
+        },
+        "reviewed": {
+          "count": 15,
+          "percent": 0.7,
+          "denominator": 2265
+        }
+      }
+    }
+  },
+  "batchInputsSha256": {
+    "batch1": {
+      "scope.json": "a84cd7f0d83a798acd5216e1a015f9e1cfa928a481fe6a3d1e1721130196df26",
+      "catalog.json": "33fd54ddda1f194a013c3c7435a57644bdfaedaff6fbd3f5324fd2fc4a2dd413",
+      "qa-report.json": "7e5b688517120488982576adaedb71f5761b3e0382b4a25c299b187ea71be22f",
+      "editorial-review.json": "c5a00882223f783c32b2b4d609a3e752432bb7a37096ac3deb15c614d5145f58"
+    },
+    "batch2": {
+      "scope.json": "08f2b39dda0609efd701ff23b4e433b45fbe86c61bc69b392929b014b2b1da12",
+      "catalog.json": "ac8e1fa5dcd74f22e1fa82707f1f129f5df30be2410731da22aacc470dbf47e0",
+      "qa-report.json": "951a12e7846ffc35d94b8feee21c367b624a3e10e386898a9d51ea8c767aedbc",
+      "editorial-review.json": "be8bc13dd85b8aa55aa2080ff99220690f3d297e272aec5dfce202b66b803bf6"
+    },
+    "batch3": {
+      "scope.json": "8d9d1cd46043a2704d47145c63343cb51f5aacde3d3dad3f7e5af89bec47a437",
+      "catalog.json": "75e9bec3ed7e6a067b9a4b02d088ea0cf148bd20be5d820ab8642e87d9e16b1c",
+      "qa-report.json": "54de5376f799351c0862385adfaeeacad115765aa75fe417866b9b281a412414",
+      "editorial-review.json": "3a41f8cfcd78439b4bf3ca9bb99fcd8342c309efda7c0951e9f0ca08926f3d5f"
+    }
+  }
+}

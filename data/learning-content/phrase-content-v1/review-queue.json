@@ -1,0 +1,2227 @@
+{
+  "version": "a1-a2-phrase-content-v1-draft",
+  "humanReviewPending": [
+    {
+      "order": 1,
+      "phraseId": "ent_get-up",
+      "text": "get up",
+      "itemIds": [
+        "itm_get-up-main"
+      ],
+      "reasonZh": "新增正式教材草稿，中文义项与例句尚待人工验收。"
+    },
+    {
+      "order": 2,
+      "phraseId": "ent_ask-for-help",
+      "text": "ask for help",
+      "itemIds": [
+        "itm_ask-for-help-main"
+      ],
+      "reasonZh": "新增正式教材草稿，中文义项与例句尚待人工验收。"
+    },
+    {
+      "order": 4,
+      "phraseId": "ent_on-the-left",
+      "text": "on the left",
+      "itemIds": [
+        "itm_on-the-left-main"
+      ],
+      "reasonZh": "新增正式教材草稿，中文义项与例句尚待人工验收。"
+    },
+    {
+      "order": 6,
+      "phraseId": "ent_look-for",
+      "text": "look for",
+      "itemIds": [
+        "itm_look-for-main"
+      ],
+      "reasonZh": "新增正式教材草稿，中文义项与例句尚待人工验收。"
+    },
+    {
+      "order": 7,
+      "phraseId": "ent_in-front-of",
+      "text": "in front of",
+      "itemIds": [
+        "itm_in-front-of-main"
+      ],
+      "reasonZh": "新增正式教材草稿，中文义项与例句尚待人工验收。"
+    },
+    {
+      "order": 8,
+      "phraseId": "ent_wake-up",
+      "text": "wake up",
+      "itemIds": [
+        "itm_wake-up-main"
+      ],
+      "reasonZh": "新增正式教材草稿，中文义项与例句尚待人工验收。"
+    },
+    {
+      "order": 9,
+      "phraseId": "ent_get-back",
+      "text": "get back",
+      "itemIds": [
+        "itm_get-back-main",
+        "itm_get-back-recover"
+      ],
+      "reasonZh": "新增正式教材草稿，中文义项与例句尚待人工验收。"
+    },
+    {
+      "order": 10,
+      "phraseId": "ent_take-a-shower",
+      "text": "take a shower",
+      "itemIds": [
+        "itm_take-a-shower-main"
+      ],
+      "reasonZh": "新增正式教材草稿，中文义项与例句尚待人工验收。"
+    },
+    {
+      "order": 11,
+      "phraseId": "ent_would-like-to",
+      "text": "would like to",
+      "itemIds": [
+        "itm_would-like-to-main"
+      ],
+      "reasonZh": "新增正式教材草稿，中文义项与例句尚待人工验收。"
+    },
+    {
+      "order": 12,
+      "phraseId": "ent_on-time",
+      "text": "on time",
+      "itemIds": [
+        "itm_on-time-main"
+      ],
+      "reasonZh": "新增正式教材草稿，中文义项与例句尚待人工验收。"
+    },
+    {
+      "order": 14,
+      "phraseId": "ent_look-at",
+      "text": "look at",
+      "itemIds": [
+        "itm_look-at-main"
+      ],
+      "reasonZh": "新增正式教材草稿，中文义项与例句尚待人工验收。"
+    },
+    {
+      "order": 16,
+      "phraseId": "ent_sit-down",
+      "text": "sit down",
+      "itemIds": [
+        "itm_sit-down-main"
+      ],
+      "reasonZh": "新增正式教材草稿，中文义项与例句尚待人工验收。"
+    },
+    {
+      "order": 17,
+      "phraseId": "ent_stand-up",
+      "text": "stand up",
+      "itemIds": [
+        "itm_stand-up-main"
+      ],
+      "reasonZh": "新增正式教材草稿，中文义项与例句尚待人工验收。"
+    },
+    {
+      "order": 18,
+      "phraseId": "ent_take-care-of",
+      "text": "take care of",
+      "itemIds": [
+        "itm_take-care-of-main"
+      ],
+      "reasonZh": "新增正式教材草稿，中文义项与例句尚待人工验收。"
+    },
+    {
+      "order": 19,
+      "phraseId": "ent_have-got",
+      "text": "have got",
+      "itemIds": [
+        "itm_have-got-main"
+      ],
+      "reasonZh": "新增正式教材草稿，中文义项与例句尚待人工验收。"
+    },
+    {
+      "order": 20,
+      "phraseId": "ent_on-the-right",
+      "text": "on the right",
+      "itemIds": [
+        "itm_on-the-right-main"
+      ],
+      "reasonZh": "新增正式教材草稿，中文义项与例句尚待人工验收。"
+    },
+    {
+      "order": 22,
+      "phraseId": "ent_come-from",
+      "text": "come from",
+      "itemIds": [
+        "itm_come-from-main"
+      ],
+      "reasonZh": "新增正式教材草稿，中文义项与例句尚待人工验收。"
+    },
+    {
+      "order": 23,
+      "phraseId": "ent_come-in",
+      "text": "come in",
+      "itemIds": [
+        "itm_come-in-main"
+      ],
+      "reasonZh": "新增正式教材草稿，中文义项与例句尚待人工验收。"
+    },
+    {
+      "order": 24,
+      "phraseId": "ent_as-soon-as",
+      "text": "as soon as",
+      "itemIds": [
+        "itm_as-soon-as-main"
+      ],
+      "reasonZh": "新增正式教材草稿，中文义项与例句尚待人工验收。"
+    },
+    {
+      "order": 25,
+      "phraseId": "ent_go-out",
+      "text": "go out",
+      "itemIds": [
+        "itm_go-out-main",
+        "itm_go-out-lights"
+      ],
+      "reasonZh": "新增正式教材草稿，中文义项与例句尚待人工验收。"
+    },
+    {
+      "order": 26,
+      "phraseId": "ent_have-breakfast",
+      "text": "have breakfast",
+      "itemIds": [
+        "itm_have-breakfast-main"
+      ],
+      "reasonZh": "新增正式教材草稿，中文义项与例句尚待人工验收。"
+    },
+    {
+      "order": 27,
+      "phraseId": "ent_be-able-to",
+      "text": "be able to",
+      "itemIds": [
+        "itm_be-able-to-main"
+      ],
+      "reasonZh": "新增正式教材草稿，中文义项与例句尚待人工验收。"
+    },
+    {
+      "order": 28,
+      "phraseId": "ent_at-home",
+      "text": "at home",
+      "itemIds": [
+        "itm_at-home-main"
+      ],
+      "reasonZh": "新增正式教材草稿，中文义项与例句尚待人工验收。"
+    },
+    {
+      "order": 29,
+      "phraseId": "ent_train-station",
+      "text": "train station",
+      "itemIds": [
+        "itm_train-station-main"
+      ],
+      "reasonZh": "新增正式教材草稿，中文义项与例句尚待人工验收。"
+    },
+    {
+      "order": 30,
+      "phraseId": "ent_look-after",
+      "text": "look after",
+      "itemIds": [
+        "itm_look-after-main"
+      ],
+      "reasonZh": "新增正式教材草稿，中文义项与例句尚待人工验收。"
+    },
+    {
+      "order": 31,
+      "phraseId": "ent_come-back",
+      "text": "come back",
+      "itemIds": [
+        "itm_come-back-main"
+      ],
+      "reasonZh": "新增正式教材草稿，中文义项与例句尚待人工验收。"
+    },
+    {
+      "order": 32,
+      "phraseId": "ent_go-back",
+      "text": "go back",
+      "itemIds": [
+        "itm_go-back-main"
+      ],
+      "reasonZh": "新增正式教材草稿，中文义项与例句尚待人工验收。"
+    },
+    {
+      "order": 33,
+      "phraseId": "ent_slow-down",
+      "text": "slow down",
+      "itemIds": [
+        "itm_slow-down-main"
+      ],
+      "reasonZh": "新增正式教材草稿，中文义项与例句尚待人工验收。"
+    },
+    {
+      "order": 34,
+      "phraseId": "ent_go-shopping",
+      "text": "go shopping",
+      "itemIds": [
+        "itm_go-shopping-main"
+      ],
+      "reasonZh": "新增正式教材草稿，中文义项与例句尚待人工验收。"
+    },
+    {
+      "order": 35,
+      "phraseId": "ent_there-is",
+      "text": "there is",
+      "itemIds": [
+        "itm_there-is-main"
+      ],
+      "reasonZh": "新增正式教材草稿，中文义项与例句尚待人工验收。"
+    },
+    {
+      "order": 36,
+      "phraseId": "ent_in-time",
+      "text": "in time",
+      "itemIds": [
+        "itm_in-time-main"
+      ],
+      "reasonZh": "新增正式教材草稿，中文义项与例句尚待人工验收。"
+    },
+    {
+      "order": 37,
+      "phraseId": "ent_phone-number",
+      "text": "phone number",
+      "itemIds": [
+        "itm_phone-number-main"
+      ],
+      "reasonZh": "新增正式教材草稿，中文义项与例句尚待人工验收。"
+    },
+    {
+      "order": 38,
+      "phraseId": "ent_wait-for",
+      "text": "wait for",
+      "itemIds": [
+        "itm_wait-for-main"
+      ],
+      "reasonZh": "新增正式教材草稿，中文义项与例句尚待人工验收。"
+    },
+    {
+      "order": 39,
+      "phraseId": "ent_because-of",
+      "text": "because of",
+      "itemIds": [
+        "itm_because-of-main"
+      ],
+      "reasonZh": "新增正式教材草稿，中文义项与例句尚待人工验收。"
+    },
+    {
+      "order": 40,
+      "phraseId": "ent_hurry-up",
+      "text": "hurry up",
+      "itemIds": [
+        "itm_hurry-up-main"
+      ],
+      "reasonZh": "新增正式教材草稿，中文义项与例句尚待人工验收。"
+    },
+    {
+      "order": 41,
+      "phraseId": "ent_turn-on",
+      "text": "turn on",
+      "itemIds": [
+        "itm_turn-on-main"
+      ],
+      "reasonZh": "新增正式教材草稿，中文义项与例句尚待人工验收。"
+    },
+    {
+      "order": 42,
+      "phraseId": "ent_make-a-mistake",
+      "text": "make a mistake",
+      "itemIds": [
+        "itm_make-a-mistake-main"
+      ],
+      "reasonZh": "新增正式教材草稿，中文义项与例句尚待人工验收。"
+    },
+    {
+      "order": 43,
+      "phraseId": "ent_how-much",
+      "text": "how much",
+      "itemIds": [
+        "itm_how-much-main"
+      ],
+      "reasonZh": "新增正式教材草稿，中文义项与例句尚待人工验收。"
+    },
+    {
+      "order": 44,
+      "phraseId": "ent_at-work",
+      "text": "at work",
+      "itemIds": [
+        "itm_at-work-main"
+      ],
+      "reasonZh": "新增正式教材草稿，中文义项与例句尚待人工验收。"
+    },
+    {
+      "order": 46,
+      "phraseId": "ent_talk-about",
+      "text": "talk about",
+      "itemIds": [
+        "itm_talk-about-main"
+      ],
+      "reasonZh": "新增正式教材草稿，中文义项与例句尚待人工验收。"
+    },
+    {
+      "order": 47,
+      "phraseId": "ent_turn-off",
+      "text": "turn off",
+      "itemIds": [
+        "itm_turn-off-main"
+      ],
+      "reasonZh": "新增正式教材草稿，中文义项与例句尚待人工验收。"
+    },
+    {
+      "order": 48,
+      "phraseId": "ent_even-though",
+      "text": "even though",
+      "itemIds": [
+        "itm_even-though-main"
+      ],
+      "reasonZh": "新增正式教材草稿，中文义项与例句尚待人工验收。"
+    },
+    {
+      "order": 49,
+      "phraseId": "ent_put-on",
+      "text": "put on",
+      "itemIds": [
+        "itm_put-on-main",
+        "itm_put-on-music"
+      ],
+      "reasonZh": "新增正式教材草稿，中文义项与例句尚待人工验收。"
+    },
+    {
+      "order": 50,
+      "phraseId": "ent_go-for-a-walk",
+      "text": "go for a walk",
+      "itemIds": [
+        "itm_go-for-a-walk-main"
+      ],
+      "reasonZh": "新增正式教材草稿，中文义项与例句尚待人工验收。"
+    },
+    {
+      "order": 51,
+      "phraseId": "ent_in-order-to",
+      "text": "in order to",
+      "itemIds": [
+        "itm_in-order-to-main"
+      ],
+      "reasonZh": "新增正式教材草稿，中文义项与例句尚待人工验收。"
+    },
+    {
+      "order": 52,
+      "phraseId": "ent_at-school",
+      "text": "at school",
+      "itemIds": [
+        "itm_at-school-main"
+      ],
+      "reasonZh": "新增正式教材草稿，中文义项与例句尚待人工验收。"
+    },
+    {
+      "order": 53,
+      "phraseId": "ent_first-name",
+      "text": "first name",
+      "itemIds": [
+        "itm_first-name-main"
+      ],
+      "reasonZh": "新增正式教材草稿，中文义项与例句尚待人工验收。"
+    },
+    {
+      "order": 54,
+      "phraseId": "ent_ask-for",
+      "text": "ask for",
+      "itemIds": [
+        "itm_ask-for-main"
+      ],
+      "reasonZh": "新增正式教材草稿，中文义项与例句尚待人工验收。"
+    },
+    {
+      "order": 55,
+      "phraseId": "ent_go-to-bed",
+      "text": "go to bed",
+      "itemIds": [
+        "itm_go-to-bed-main"
+      ],
+      "reasonZh": "新增正式教材草稿，中文义项与例句尚待人工验收。"
+    },
+    {
+      "order": 56,
+      "phraseId": "ent_get-dressed",
+      "text": "get dressed",
+      "itemIds": [
+        "itm_get-dressed-main"
+      ],
+      "reasonZh": "新增正式教材草稿，中文义项与例句尚待人工验收。"
+    },
+    {
+      "order": 57,
+      "phraseId": "ent_take-off",
+      "text": "take off",
+      "itemIds": [
+        "itm_take-off-clothing",
+        "itm_take-off-aircraft"
+      ],
+      "reasonZh": "新增正式教材草稿，中文义项与例句尚待人工验收。"
+    },
+    {
+      "order": 58,
+      "phraseId": "ent_make-friends",
+      "text": "make friends",
+      "itemIds": [
+        "itm_make-friends-main"
+      ],
+      "reasonZh": "新增正式教材草稿，中文义项与例句尚待人工验收。"
+    },
+    {
+      "order": 59,
+      "phraseId": "ent_how-many",
+      "text": "how many",
+      "itemIds": [
+        "itm_how-many-main"
+      ],
+      "reasonZh": "新增正式教材草稿，中文义项与例句尚待人工验收。"
+    },
+    {
+      "order": 60,
+      "phraseId": "ent_at-the-moment",
+      "text": "at the moment",
+      "itemIds": [
+        "itm_at-the-moment-main"
+      ],
+      "reasonZh": "新增正式教材草稿，中文义项与例句尚待人工验收。"
+    },
+    {
+      "order": 61,
+      "phraseId": "ent_last-name",
+      "text": "last name",
+      "itemIds": [
+        "itm_last-name-main"
+      ],
+      "reasonZh": "新增正式教材草稿，中文义项与例句尚待人工验收。"
+    },
+    {
+      "order": 62,
+      "phraseId": "ent_think-about",
+      "text": "think about",
+      "itemIds": [
+        "itm_think-about-main"
+      ],
+      "reasonZh": "新增正式教材草稿，中文义项与例句尚待人工验收。"
+    },
+    {
+      "order": 63,
+      "phraseId": "ent_instead-of",
+      "text": "instead of",
+      "itemIds": [
+        "itm_instead-of-main"
+      ],
+      "reasonZh": "新增正式教材草稿，中文义项与例句尚待人工验收。"
+    },
+    {
+      "order": 64,
+      "phraseId": "ent_have-a-good-time",
+      "text": "have a good time",
+      "itemIds": [
+        "itm_have-a-good-time-main"
+      ],
+      "reasonZh": "新增正式教材草稿，中文义项与例句尚待人工验收。"
+    },
+    {
+      "order": 65,
+      "phraseId": "ent_have-fun",
+      "text": "have fun",
+      "itemIds": [
+        "itm_have-fun-main"
+      ],
+      "reasonZh": "新增正式教材草稿，中文义项与例句尚待人工验收。"
+    },
+    {
+      "order": 66,
+      "phraseId": "ent_have-a-look",
+      "text": "have a look",
+      "itemIds": [
+        "itm_have-a-look-main"
+      ],
+      "reasonZh": "新增正式教材草稿，中文义项与例句尚待人工验收。"
+    },
+    {
+      "order": 67,
+      "phraseId": "ent_what-time",
+      "text": "what time",
+      "itemIds": [
+        "itm_what-time-main"
+      ],
+      "reasonZh": "新增正式教材草稿，中文义项与例句尚待人工验收。"
+    },
+    {
+      "order": 68,
+      "phraseId": "ent_on-holiday",
+      "text": "on holiday",
+      "itemIds": [
+        "itm_on-holiday-main"
+      ],
+      "reasonZh": "新增正式教材草稿，中文义项与例句尚待人工验收。"
+    },
+    {
+      "order": 69,
+      "phraseId": "ent_bus-station",
+      "text": "bus station",
+      "itemIds": [
+        "itm_bus-station-main"
+      ],
+      "reasonZh": "新增正式教材草稿，中文义项与例句尚待人工验收。"
+    },
+    {
+      "order": 70,
+      "phraseId": "ent_listen-to",
+      "text": "listen to",
+      "itemIds": [
+        "itm_listen-to-main"
+      ],
+      "reasonZh": "新增正式教材草稿，中文义项与例句尚待人工验收。"
+    },
+    {
+      "order": 71,
+      "phraseId": "ent_feel-sick",
+      "text": "feel sick",
+      "itemIds": [
+        "itm_feel-sick-main"
+      ],
+      "reasonZh": "新增正式教材草稿，中文义项与例句尚待人工验收。"
+    },
+    {
+      "order": 72,
+      "phraseId": "ent_so-that",
+      "text": "so that",
+      "itemIds": [
+        "itm_so-that-main"
+      ],
+      "reasonZh": "新增正式教材草稿，中文义项与例句尚待人工验收。"
+    },
+    {
+      "order": 73,
+      "phraseId": "ent_get-well",
+      "text": "get well",
+      "itemIds": [
+        "itm_get-well-main"
+      ],
+      "reasonZh": "新增正式教材草稿，中文义项与例句尚待人工验收。"
+    },
+    {
+      "order": 74,
+      "phraseId": "ent_get-lost",
+      "text": "get lost",
+      "itemIds": [
+        "itm_get-lost-main"
+      ],
+      "reasonZh": "新增正式教材草稿，中文义项与例句尚待人工验收。"
+    },
+    {
+      "order": 75,
+      "phraseId": "ent_used-to",
+      "text": "used to",
+      "itemIds": [
+        "itm_used-to-main"
+      ],
+      "reasonZh": "新增正式教材草稿，中文义项与例句尚待人工验收。"
+    },
+    {
+      "order": 76,
+      "phraseId": "ent_right-now",
+      "text": "right now",
+      "itemIds": [
+        "itm_right-now-main"
+      ],
+      "reasonZh": "新增正式教材草稿，中文义项与例句尚待人工验收。"
+    },
+    {
+      "order": 77,
+      "phraseId": "ent_mobile-phone",
+      "text": "mobile phone",
+      "itemIds": [
+        "itm_mobile-phone-main"
+      ],
+      "reasonZh": "新增正式教材草稿，中文义项与例句尚待人工验收。"
+    },
+    {
+      "order": 78,
+      "phraseId": "ent_look-forward-to",
+      "text": "look forward to",
+      "itemIds": [
+        "itm_look-forward-to-main"
+      ],
+      "reasonZh": "新增正式教材草稿，中文义项与例句尚待人工验收。"
+    },
+    {
+      "order": 79,
+      "phraseId": "ent_be-good-at",
+      "text": "be good at",
+      "itemIds": [
+        "itm_be-good-at-main"
+      ],
+      "reasonZh": "新增正式教材草稿，中文义项与例句尚待人工验收。"
+    },
+    {
+      "order": 80,
+      "phraseId": "ent_be-late-for",
+      "text": "be late for",
+      "itemIds": [
+        "itm_be-late-for-main"
+      ],
+      "reasonZh": "新增正式教材草稿，中文义项与例句尚待人工验收。"
+    },
+    {
+      "order": 81,
+      "phraseId": "ent_try-on",
+      "text": "try on",
+      "itemIds": [
+        "itm_try-on-main"
+      ],
+      "reasonZh": "新增正式教材草稿，中文义项与例句尚待人工验收。"
+    },
+    {
+      "order": 82,
+      "phraseId": "ent_how-long",
+      "text": "how long",
+      "itemIds": [
+        "itm_how-long-duration",
+        "itm_how-long-length"
+      ],
+      "reasonZh": "新增正式教材草稿，中文义项与例句尚待人工验收。"
+    },
+    {
+      "order": 83,
+      "phraseId": "ent_a-lot-of",
+      "text": "a lot of",
+      "itemIds": [
+        "itm_a-lot-of-main"
+      ],
+      "reasonZh": "新增正式教材草稿，中文义项与例句尚待人工验收。"
+    },
+    {
+      "order": 84,
+      "phraseId": "ent_at-first",
+      "text": "at first",
+      "itemIds": [
+        "itm_at-first-main"
+      ],
+      "reasonZh": "新增正式教材草稿，中文义项与例句尚待人工验收。"
+    },
+    {
+      "order": 85,
+      "phraseId": "ent_phone-call",
+      "text": "phone call",
+      "itemIds": [
+        "itm_phone-call-main"
+      ],
+      "reasonZh": "新增正式教材草稿，中文义项与例句尚待人工验收。"
+    },
+    {
+      "order": 86,
+      "phraseId": "ent_speak-to",
+      "text": "speak to",
+      "itemIds": [
+        "itm_speak-to-main"
+      ],
+      "reasonZh": "新增正式教材草稿，中文义项与例句尚待人工验收。"
+    },
+    {
+      "order": 87,
+      "phraseId": "ent_out-of",
+      "text": "out of",
+      "itemIds": [
+        "itm_out-of-main",
+        "itm_out-of-without"
+      ],
+      "reasonZh": "新增正式教材草稿，中文义项与例句尚待人工验收。"
+    },
+    {
+      "order": 88,
+      "phraseId": "ent_a-little",
+      "text": "a little",
+      "itemIds": [
+        "itm_a-little-amount",
+        "itm_a-little-degree"
+      ],
+      "reasonZh": "新增正式教材草稿，中文义项与例句尚待人工验收。"
+    },
+    {
+      "order": 89,
+      "phraseId": "ent_a-few",
+      "text": "a few",
+      "itemIds": [
+        "itm_a-few-main"
+      ],
+      "reasonZh": "新增正式教材草稿，中文义项与例句尚待人工验收。"
+    },
+    {
+      "order": 90,
+      "phraseId": "ent_have-a-rest",
+      "text": "have a rest",
+      "itemIds": [
+        "itm_have-a-rest-main"
+      ],
+      "reasonZh": "新增正式教材草稿，中文义项与例句尚待人工验收。"
+    },
+    {
+      "order": 91,
+      "phraseId": "ent_a-pair-of",
+      "text": "a pair of",
+      "itemIds": [
+        "itm_a-pair-of-main"
+      ],
+      "reasonZh": "新增正式教材草稿，中文义项与例句尚待人工验收。"
+    },
+    {
+      "order": 92,
+      "phraseId": "ent_in-the-morning",
+      "text": "in the morning",
+      "itemIds": [
+        "itm_in-the-morning-main"
+      ],
+      "reasonZh": "新增正式教材草稿，中文义项与例句尚待人工验收。"
+    },
+    {
+      "order": 93,
+      "phraseId": "ent_email-address",
+      "text": "email address",
+      "itemIds": [
+        "itm_email-address-main"
+      ],
+      "reasonZh": "新增正式教材草稿，中文义项与例句尚待人工验收。"
+    },
+    {
+      "order": 94,
+      "phraseId": "ent_a-piece-of",
+      "text": "a piece of",
+      "itemIds": [
+        "itm_a-piece-of-main"
+      ],
+      "reasonZh": "新增正式教材草稿，中文义项与例句尚待人工验收。"
+    },
+    {
+      "order": 95,
+      "phraseId": "ent_be-going-to",
+      "text": "be going to",
+      "itemIds": [
+        "itm_be-going-to-main"
+      ],
+      "reasonZh": "新增正式教材草稿，中文义项与例句尚待人工验收。"
+    },
+    {
+      "order": 96,
+      "phraseId": "ent_as-long-as",
+      "text": "as long as",
+      "itemIds": [
+        "itm_as-long-as-main"
+      ],
+      "reasonZh": "新增正式教材草稿，中文义项与例句尚待人工验收。"
+    },
+    {
+      "order": 97,
+      "phraseId": "ent_at-night",
+      "text": "at night",
+      "itemIds": [
+        "itm_at-night-main"
+      ],
+      "reasonZh": "新增正式教材草稿，中文义项与例句尚待人工验收。"
+    },
+    {
+      "order": 98,
+      "phraseId": "ent_all-day",
+      "text": "all day",
+      "itemIds": [
+        "itm_all-day-main"
+      ],
+      "reasonZh": "新增正式教材草稿，中文义项与例句尚待人工验收。"
+    },
+    {
+      "order": 99,
+      "phraseId": "ent_have-got-to",
+      "text": "have got to",
+      "itemIds": [
+        "itm_have-got-to-main"
+      ],
+      "reasonZh": "新增正式教材草稿，中文义项与例句尚待人工验收。"
+    },
+    {
+      "order": 100,
+      "phraseId": "ent_every-day",
+      "text": "every day",
+      "itemIds": [
+        "itm_every-day-main"
+      ],
+      "reasonZh": "新增正式教材草稿，中文义项与例句尚待人工验收。"
+    },
+    {
+      "order": 101,
+      "phraseId": "ent_once-a-week",
+      "text": "once a week",
+      "itemIds": [
+        "itm_once-a-week-main"
+      ],
+      "reasonZh": "新增正式教材草稿，中文义项与例句尚待人工验收。"
+    },
+    {
+      "order": 102,
+      "phraseId": "ent_hear-from",
+      "text": "hear from",
+      "itemIds": [
+        "itm_hear-from-main"
+      ],
+      "reasonZh": "新增正式教材草稿，中文义项与例句尚待人工验收。"
+    },
+    {
+      "order": 103,
+      "phraseId": "ent_one-day",
+      "text": "one day",
+      "itemIds": [
+        "itm_one-day-main"
+      ],
+      "reasonZh": "新增正式教材草稿，中文义项与例句尚待人工验收。"
+    },
+    {
+      "order": 104,
+      "phraseId": "ent_of-course",
+      "text": "of course",
+      "itemIds": [
+        "itm_of-course-main"
+      ],
+      "reasonZh": "新增正式教材草稿，中文义项与例句尚待人工验收。"
+    },
+    {
+      "order": 105,
+      "phraseId": "ent_look-up",
+      "text": "look up",
+      "itemIds": [
+        "itm_look-up-main"
+      ],
+      "reasonZh": "新增正式教材草稿，中文义项与例句尚待人工验收。"
+    },
+    {
+      "order": 106,
+      "phraseId": "ent_on-foot",
+      "text": "on foot",
+      "itemIds": [
+        "itm_on-foot-main"
+      ],
+      "reasonZh": "新增正式教材草稿，中文义项与例句尚待人工验收。"
+    },
+    {
+      "order": 107,
+      "phraseId": "ent_how-often",
+      "text": "how often",
+      "itemIds": [
+        "itm_how-often-main"
+      ],
+      "reasonZh": "新增正式教材草稿，中文义项与例句尚待人工验收。"
+    },
+    {
+      "order": 108,
+      "phraseId": "ent_in-the-end",
+      "text": "in the end",
+      "itemIds": [
+        "itm_in-the-end-main"
+      ],
+      "reasonZh": "新增正式教材草稿，中文义项与例句尚待人工验收。"
+    },
+    {
+      "order": 109,
+      "phraseId": "ent_cash-machine",
+      "text": "cash machine",
+      "itemIds": [
+        "itm_cash-machine-main"
+      ],
+      "reasonZh": "新增正式教材草稿，中文义项与例句尚待人工验收。"
+    },
+    {
+      "order": 110,
+      "phraseId": "ent_look-out-for",
+      "text": "look out for",
+      "itemIds": [
+        "itm_look-out-for-notice",
+        "itm_look-out-for-danger"
+      ],
+      "reasonZh": "新增正式教材草稿，中文义项与例句尚待人工验收。"
+    },
+    {
+      "order": 111,
+      "phraseId": "ent_away-from",
+      "text": "away from",
+      "itemIds": [
+        "itm_away-from-main"
+      ],
+      "reasonZh": "新增正式教材草稿，中文义项与例句尚待人工验收。"
+    },
+    {
+      "order": 112,
+      "phraseId": "ent_as-well-as",
+      "text": "as well as",
+      "itemIds": [
+        "itm_as-well-as-main"
+      ],
+      "reasonZh": "新增正式教材草稿，中文义项与例句尚待人工验收。"
+    },
+    {
+      "order": 113,
+      "phraseId": "ent_look-around",
+      "text": "look around",
+      "itemIds": [
+        "itm_look-around-main"
+      ],
+      "reasonZh": "新增正式教材草稿，中文义项与例句尚待人工验收。"
+    },
+    {
+      "order": 114,
+      "phraseId": "ent_take-a-break",
+      "text": "take a break",
+      "itemIds": [
+        "itm_take-a-break-main"
+      ],
+      "reasonZh": "新增正式教材草稿，中文义项与例句尚待人工验收。"
+    },
+    {
+      "order": 115,
+      "phraseId": "ent_what-kind-of",
+      "text": "what kind of",
+      "itemIds": [
+        "itm_what-kind-of-main"
+      ],
+      "reasonZh": "新增正式教材草稿，中文义项与例句尚待人工验收。"
+    },
+    {
+      "order": 116,
+      "phraseId": "ent_for-now",
+      "text": "for now",
+      "itemIds": [
+        "itm_for-now-main"
+      ],
+      "reasonZh": "新增正式教材草稿，中文义项与例句尚待人工验收。"
+    },
+    {
+      "order": 117,
+      "phraseId": "ent_shopping-centre",
+      "text": "shopping centre",
+      "itemIds": [
+        "itm_shopping-centre-main"
+      ],
+      "reasonZh": "新增正式教材草稿，中文义项与例句尚待人工验收。"
+    },
+    {
+      "order": 118,
+      "phraseId": "ent_across-from",
+      "text": "across from",
+      "itemIds": [
+        "itm_across-from-main"
+      ],
+      "reasonZh": "新增正式教材草稿，中文义项与例句尚待人工验收。"
+    },
+    {
+      "order": 119,
+      "phraseId": "ent_close-to",
+      "text": "close to",
+      "itemIds": [
+        "itm_close-to-main"
+      ],
+      "reasonZh": "新增正式教材草稿，中文义项与例句尚待人工验收。"
+    },
+    {
+      "order": 120,
+      "phraseId": "ent_find-out",
+      "text": "find out",
+      "itemIds": [
+        "itm_find-out-main"
+      ],
+      "reasonZh": "新增正式教材草稿，中文义项与例句尚待人工验收。"
+    },
+    {
+      "order": 121,
+      "phraseId": "ent_pick-up",
+      "text": "pick up",
+      "itemIds": [
+        "itm_pick-up-lift",
+        "itm_pick-up-collect-person"
+      ],
+      "reasonZh": "新增正式教材草稿，中文义项与例句尚待人工验收。"
+    },
+    {
+      "order": 122,
+      "phraseId": "ent_go-for-a-run",
+      "text": "go for a run",
+      "itemIds": [
+        "itm_go-for-a-run-main"
+      ],
+      "reasonZh": "新增正式教材草稿，中文义项与例句尚待人工验收。"
+    },
+    {
+      "order": 123,
+      "phraseId": "ent_too-much",
+      "text": "too much",
+      "itemIds": [
+        "itm_too-much-main"
+      ],
+      "reasonZh": "新增正式教材草稿，中文义项与例句尚待人工验收。"
+    },
+    {
+      "order": 124,
+      "phraseId": "ent_from-now-on",
+      "text": "from now on",
+      "itemIds": [
+        "itm_from-now-on-main"
+      ],
+      "reasonZh": "新增正式教材草稿，中文义项与例句尚待人工验收。"
+    },
+    {
+      "order": 125,
+      "phraseId": "ent_city-centre",
+      "text": "city centre",
+      "itemIds": [
+        "itm_city-centre-main"
+      ],
+      "reasonZh": "新增正式教材草稿，中文义项与例句尚待人工验收。"
+    },
+    {
+      "order": 126,
+      "phraseId": "ent_far-from",
+      "text": "far from",
+      "itemIds": [
+        "itm_far-from-main"
+      ],
+      "reasonZh": "新增正式教材草稿，中文义项与例句尚待人工验收。"
+    },
+    {
+      "order": 127,
+      "phraseId": "ent_in-the-middle-of",
+      "text": "in the middle of",
+      "itemIds": [
+        "itm_in-the-middle-of-main"
+      ],
+      "reasonZh": "新增正式教材草稿，中文义项与例句尚待人工验收。"
+    },
+    {
+      "order": 128,
+      "phraseId": "ent_put-down",
+      "text": "put down",
+      "itemIds": [
+        "itm_put-down-main"
+      ],
+      "reasonZh": "新增正式教材草稿，中文义项与例句尚待人工验收。"
+    },
+    {
+      "order": 129,
+      "phraseId": "ent_give-back",
+      "text": "give back",
+      "itemIds": [
+        "itm_give-back-main"
+      ],
+      "reasonZh": "新增正式教材草稿，中文义项与例句尚待人工验收。"
+    },
+    {
+      "order": 130,
+      "phraseId": "ent_do-the-dishes",
+      "text": "do the dishes",
+      "itemIds": [
+        "itm_do-the-dishes-main"
+      ],
+      "reasonZh": "新增正式教材草稿，中文义项与例句尚待人工验收。"
+    },
+    {
+      "order": 131,
+      "phraseId": "ent_too-many",
+      "text": "too many",
+      "itemIds": [
+        "itm_too-many-main"
+      ],
+      "reasonZh": "新增正式教材草稿，中文义项与例句尚待人工验收。"
+    },
+    {
+      "order": 132,
+      "phraseId": "ent_from-time-to-time",
+      "text": "from time to time",
+      "itemIds": [
+        "itm_from-time-to-time-main"
+      ],
+      "reasonZh": "新增正式教材草稿，中文义项与例句尚待人工验收。"
+    },
+    {
+      "order": 133,
+      "phraseId": "ent_traffic-light",
+      "text": "traffic light",
+      "itemIds": [
+        "itm_traffic-light-main"
+      ],
+      "reasonZh": "新增正式教材草稿，中文义项与例句尚待人工验收。"
+    },
+    {
+      "order": 134,
+      "phraseId": "ent_at-the-end-of",
+      "text": "at the end of",
+      "itemIds": [
+        "itm_at-the-end-of-main"
+      ],
+      "reasonZh": "新增正式教材草稿，中文义项与例句尚待人工验收。"
+    },
+    {
+      "order": 135,
+      "phraseId": "ent_at-the-beginning-of",
+      "text": "at the beginning of",
+      "itemIds": [
+        "itm_at-the-beginning-of-main"
+      ],
+      "reasonZh": "新增正式教材草稿，中文义项与例句尚待人工验收。"
+    },
+    {
+      "order": 136,
+      "phraseId": "ent_come-out",
+      "text": "come out",
+      "itemIds": [
+        "itm_come-out-main",
+        "itm_come-out-published"
+      ],
+      "reasonZh": "新增正式教材草稿，中文义项与例句尚待人工验收。"
+    },
+    {
+      "order": 137,
+      "phraseId": "ent_get-in",
+      "text": "get in",
+      "itemIds": [
+        "itm_get-in-main",
+        "itm_get-in-arrive"
+      ],
+      "reasonZh": "新增正式教材草稿，中文义项与例句尚待人工验收。"
+    },
+    {
+      "order": 138,
+      "phraseId": "ent_do-the-washing",
+      "text": "do the washing",
+      "itemIds": [
+        "itm_do-the-washing-main"
+      ],
+      "reasonZh": "新增正式教材草稿，中文义项与例句尚待人工验收。"
+    },
+    {
+      "order": 139,
+      "phraseId": "ent_at-least",
+      "text": "at least",
+      "itemIds": [
+        "itm_at-least-main"
+      ],
+      "reasonZh": "新增正式教材草稿，中文义项与例句尚待人工验收。"
+    },
+    {
+      "order": 140,
+      "phraseId": "ent_at-most",
+      "text": "at most",
+      "itemIds": [
+        "itm_at-most-main"
+      ],
+      "reasonZh": "新增正式教材草稿，中文义项与例句尚待人工验收。"
+    },
+    {
+      "order": 141,
+      "phraseId": "ent_car-park",
+      "text": "car park",
+      "itemIds": [
+        "itm_car-park-main"
+      ],
+      "reasonZh": "新增正式教材草稿，中文义项与例句尚待人工验收。"
+    },
+    {
+      "order": 142,
+      "phraseId": "ent_on-top-of",
+      "text": "on top of",
+      "itemIds": [
+        "itm_on-top-of-main"
+      ],
+      "reasonZh": "新增正式教材草稿，中文义项与例句尚待人工验收。"
+    },
+    {
+      "order": 143,
+      "phraseId": "ent_according-to",
+      "text": "according to",
+      "itemIds": [
+        "itm_according-to-main"
+      ],
+      "reasonZh": "新增正式教材草稿，中文义项与例句尚待人工验收。"
+    },
+    {
+      "order": 144,
+      "phraseId": "ent_get-out",
+      "text": "get out",
+      "itemIds": [
+        "itm_get-out-main"
+      ],
+      "reasonZh": "新增正式教材草稿，中文义项与例句尚待人工验收。"
+    },
+    {
+      "order": 145,
+      "phraseId": "ent_get-on",
+      "text": "get on",
+      "itemIds": [
+        "itm_get-on-main"
+      ],
+      "reasonZh": "新增正式教材草稿，中文义项与例句尚待人工验收。"
+    },
+    {
+      "order": 146,
+      "phraseId": "ent_make-the-bed",
+      "text": "make the bed",
+      "itemIds": [
+        "itm_make-the-bed-main"
+      ],
+      "reasonZh": "新增正式教材草稿，中文义项与例句尚待人工验收。"
+    },
+    {
+      "order": 147,
+      "phraseId": "ent_for-example",
+      "text": "for example",
+      "itemIds": [
+        "itm_for-example-main"
+      ],
+      "reasonZh": "新增正式教材草稿，中文义项与例句尚待人工验收。"
+    },
+    {
+      "order": 148,
+      "phraseId": "ent_as-usual",
+      "text": "as usual",
+      "itemIds": [
+        "itm_as-usual-main"
+      ],
+      "reasonZh": "新增正式教材草稿，中文义项与例句尚待人工验收。"
+    },
+    {
+      "order": 149,
+      "phraseId": "ent_boarding-pass",
+      "text": "boarding pass",
+      "itemIds": [
+        "itm_boarding-pass-main"
+      ],
+      "reasonZh": "新增正式教材草稿，中文义项与例句尚待人工验收。"
+    },
+    {
+      "order": 150,
+      "phraseId": "ent_up-to",
+      "text": "up to",
+      "itemIds": [
+        "itm_up-to-maximum",
+        "itm_up-to-decision"
+      ],
+      "reasonZh": "新增正式教材草稿，中文义项与例句尚待人工验收。"
+    },
+    {
+      "order": 151,
+      "phraseId": "ent_in-addition-to",
+      "text": "in addition to",
+      "itemIds": [
+        "itm_in-addition-to-main"
+      ],
+      "reasonZh": "新增正式教材草稿，中文义项与例句尚待人工验收。"
+    },
+    {
+      "order": 152,
+      "phraseId": "ent_get-off",
+      "text": "get off",
+      "itemIds": [
+        "itm_get-off-main"
+      ],
+      "reasonZh": "新增正式教材草稿，中文义项与例句尚待人工验收。"
+    },
+    {
+      "order": 153,
+      "phraseId": "ent_come-over",
+      "text": "come over",
+      "itemIds": [
+        "itm_come-over-main"
+      ],
+      "reasonZh": "新增正式教材草稿，中文义项与例句尚待人工验收。"
+    },
+    {
+      "order": 154,
+      "phraseId": "ent_make-a-phone-call",
+      "text": "make a phone call",
+      "itemIds": [
+        "itm_make-a-phone-call-main"
+      ],
+      "reasonZh": "新增正式教材草稿，中文义项与例句尚待人工验收。"
+    },
+    {
+      "order": 155,
+      "phraseId": "ent_by-the-way",
+      "text": "by the way",
+      "itemIds": [
+        "itm_by-the-way-main"
+      ],
+      "reasonZh": "新增正式教材草稿，中文义项与例句尚待人工验收。"
+    },
+    {
+      "order": 156,
+      "phraseId": "ent_in-fact",
+      "text": "in fact",
+      "itemIds": [
+        "itm_in-fact-main"
+      ],
+      "reasonZh": "新增正式教材草稿，中文义项与例句尚待人工验收。"
+    },
+    {
+      "order": 157,
+      "phraseId": "ent_seat-belt",
+      "text": "seat belt",
+      "itemIds": [
+        "itm_seat-belt-main"
+      ],
+      "reasonZh": "新增正式教材草稿，中文义项与例句尚待人工验收。"
+    },
+    {
+      "order": 158,
+      "phraseId": "ent_in-case-of",
+      "text": "in case of",
+      "itemIds": [
+        "itm_in-case-of-main"
+      ],
+      "reasonZh": "新增正式教材草稿，中文义项与例句尚待人工验收。"
+    },
+    {
+      "order": 159,
+      "phraseId": "ent_in-need-of",
+      "text": "in need of",
+      "itemIds": [
+        "itm_in-need-of-main"
+      ],
+      "reasonZh": "新增正式教材草稿，中文义项与例句尚待人工验收。"
+    },
+    {
+      "order": 160,
+      "phraseId": "ent_go-away",
+      "text": "go away",
+      "itemIds": [
+        "itm_go-away-main"
+      ],
+      "reasonZh": "新增正式教材草稿，中文义项与例句尚待人工验收。"
+    },
+    {
+      "order": 161,
+      "phraseId": "ent_go-on",
+      "text": "go on",
+      "itemIds": [
+        "itm_go-on-continue",
+        "itm_go-on-happen"
+      ],
+      "reasonZh": "新增正式教材草稿，中文义项与例句尚待人工验收。"
+    },
+    {
+      "order": 162,
+      "phraseId": "ent_leave-a-message",
+      "text": "leave a message",
+      "itemIds": [
+        "itm_leave-a-message-main"
+      ],
+      "reasonZh": "新增正式教材草稿，中文义项与例句尚待人工验收。"
+    },
+    {
+      "order": 163,
+      "phraseId": "ent_by-hand",
+      "text": "by hand",
+      "itemIds": [
+        "itm_by-hand-main"
+      ],
+      "reasonZh": "新增正式教材草稿，中文义项与例句尚待人工验收。"
+    },
+    {
+      "order": 164,
+      "phraseId": "ent_by-mistake",
+      "text": "by mistake",
+      "itemIds": [
+        "itm_by-mistake-main"
+      ],
+      "reasonZh": "新增正式教材草稿，中文义项与例句尚待人工验收。"
+    },
+    {
+      "order": 165,
+      "phraseId": "ent_customer-service",
+      "text": "customer service",
+      "itemIds": [
+        "itm_customer-service-main"
+      ],
+      "reasonZh": "新增正式教材草稿，中文义项与例句尚待人工验收。"
+    },
+    {
+      "order": 166,
+      "phraseId": "ent_go-ahead",
+      "text": "go ahead",
+      "itemIds": [
+        "itm_go-ahead-main"
+      ],
+      "reasonZh": "新增正式教材草稿，中文义项与例句尚待人工验收。"
+    },
+    {
+      "order": 167,
+      "phraseId": "ent_give-up",
+      "text": "give up",
+      "itemIds": [
+        "itm_give-up-main"
+      ],
+      "reasonZh": "新增正式教材草稿，中文义项与例句尚待人工验收。"
+    },
+    {
+      "order": 168,
+      "phraseId": "ent_carry-on",
+      "text": "carry on",
+      "itemIds": [
+        "itm_carry-on-main"
+      ],
+      "reasonZh": "新增正式教材草稿，中文义项与例句尚待人工验收。"
+    },
+    {
+      "order": 169,
+      "phraseId": "ent_keep-on",
+      "text": "keep on",
+      "itemIds": [
+        "itm_keep-on-main"
+      ],
+      "reasonZh": "新增正式教材草稿，中文义项与例句尚待人工验收。"
+    },
+    {
+      "order": 170,
+      "phraseId": "ent_keep-in-touch",
+      "text": "keep in touch",
+      "itemIds": [
+        "itm_keep-in-touch-main"
+      ],
+      "reasonZh": "新增正式教材草稿，中文义项与例句尚待人工验收。"
+    },
+    {
+      "order": 171,
+      "phraseId": "ent_in-person",
+      "text": "in person",
+      "itemIds": [
+        "itm_in-person-main"
+      ],
+      "reasonZh": "新增正式教材草稿，中文义项与例句尚待人工验收。"
+    },
+    {
+      "order": 172,
+      "phraseId": "ent_face-to-face",
+      "text": "face to face",
+      "itemIds": [
+        "itm_face-to-face-main"
+      ],
+      "reasonZh": "新增正式教材草稿，中文义项与例句尚待人工验收。"
+    },
+    {
+      "order": 173,
+      "phraseId": "ent_opening-hours",
+      "text": "opening hours",
+      "itemIds": [
+        "itm_opening-hours-main"
+      ],
+      "reasonZh": "新增正式教材草稿，中文义项与例句尚待人工验收。"
+    },
+    {
+      "order": 174,
+      "phraseId": "ent_hold-on",
+      "text": "hold on",
+      "itemIds": [
+        "itm_hold-on-main"
+      ],
+      "reasonZh": "新增正式教材草稿，中文义项与例句尚待人工验收。"
+    },
+    {
+      "order": 175,
+      "phraseId": "ent_write-down",
+      "text": "write down",
+      "itemIds": [
+        "itm_write-down-main"
+      ],
+      "reasonZh": "新增正式教材草稿，中文义项与例句尚待人工验收。"
+    },
+    {
+      "order": 176,
+      "phraseId": "ent_fill-in",
+      "text": "fill in",
+      "itemIds": [
+        "itm_fill-in-main"
+      ],
+      "reasonZh": "新增正式教材草稿，中文义项与例句尚待人工验收。"
+    },
+    {
+      "order": 177,
+      "phraseId": "ent_check-in",
+      "text": "check in",
+      "itemIds": [
+        "itm_check-in-main"
+      ],
+      "reasonZh": "新增正式教材草稿，中文义项与例句尚待人工验收。"
+    },
+    {
+      "order": 178,
+      "phraseId": "ent_get-in-touch-with",
+      "text": "get in touch with",
+      "itemIds": [
+        "itm_get-in-touch-with-main"
+      ],
+      "reasonZh": "新增正式教材草稿，中文义项与例句尚待人工验收。"
+    },
+    {
+      "order": 179,
+      "phraseId": "ent_side-by-side",
+      "text": "side by side",
+      "itemIds": [
+        "itm_side-by-side-main"
+      ],
+      "reasonZh": "新增正式教材草稿，中文义项与例句尚待人工验收。"
+    },
+    {
+      "order": 180,
+      "phraseId": "ent_on-sale",
+      "text": "on sale",
+      "itemIds": [
+        "itm_on-sale-main"
+      ],
+      "reasonZh": "新增正式教材草稿，中文义项与例句尚待人工验收。"
+    },
+    {
+      "order": 181,
+      "phraseId": "ent_public-transport",
+      "text": "public transport",
+      "itemIds": [
+        "itm_public-transport-main"
+      ],
+      "reasonZh": "新增正式教材草稿，中文义项与例句尚待人工验收。"
+    },
+    {
+      "order": 182,
+      "phraseId": "ent_check-out",
+      "text": "check out",
+      "itemIds": [
+        "itm_check-out-hotel",
+        "itm_check-out-inspect"
+      ],
+      "reasonZh": "新增正式教材草稿，中文义项与例句尚待人工验收。"
+    },
+    {
+      "order": 183,
+      "phraseId": "ent_set-off",
+      "text": "set off",
+      "itemIds": [
+        "itm_set-off-main"
+      ],
+      "reasonZh": "新增正式教材草稿，中文义项与例句尚待人工验收。"
+    },
+    {
+      "order": 184,
+      "phraseId": "ent_run-out-of",
+      "text": "run out of",
+      "itemIds": [
+        "itm_run-out-of-main"
+      ],
+      "reasonZh": "新增正式教材草稿，中文义项与例句尚待人工验收。"
+    },
+    {
+      "order": 185,
+      "phraseId": "ent_come-across",
+      "text": "come across",
+      "itemIds": [
+        "itm_come-across-main"
+      ],
+      "reasonZh": "新增正式教材草稿，中文义项与例句尚待人工验收。"
+    },
+    {
+      "order": 186,
+      "phraseId": "ent_spend-time-with",
+      "text": "spend time with",
+      "itemIds": [
+        "itm_spend-time-with-main"
+      ],
+      "reasonZh": "新增正式教材草稿，中文义项与例句尚待人工验收。"
+    },
+    {
+      "order": 187,
+      "phraseId": "ent_out-of-order",
+      "text": "out of order",
+      "itemIds": [
+        "itm_out-of-order-main"
+      ],
+      "reasonZh": "新增正式教材草稿，中文义项与例句尚待人工验收。"
+    },
+    {
+      "order": 188,
+      "phraseId": "ent_no-longer",
+      "text": "no longer",
+      "itemIds": [
+        "itm_no-longer-main"
+      ],
+      "reasonZh": "新增正式教材草稿，中文义项与例句尚待人工验收。"
+    },
+    {
+      "order": 189,
+      "phraseId": "ent_run-into",
+      "text": "run into",
+      "itemIds": [
+        "itm_run-into-main",
+        "itm_run-into-collision"
+      ],
+      "reasonZh": "新增正式教材草稿，中文义项与例句尚待人工验收。"
+    },
+    {
+      "order": 190,
+      "phraseId": "ent_make-up-verb-phrase",
+      "text": "make up",
+      "itemIds": [
+        "itm_make-up-verb-phrase-invent",
+        "itm_make-up-verb-phrase-reconcile"
+      ],
+      "reasonZh": "新增正式教材草稿，中文义项与例句尚待人工验收。"
+    },
+    {
+      "order": 191,
+      "phraseId": "ent_work-out",
+      "text": "work out",
+      "itemIds": [
+        "itm_work-out-solve",
+        "itm_work-out-exercise"
+      ],
+      "reasonZh": "新增正式教材草稿，中文义项与例句尚待人工验收。"
+    },
+    {
+      "order": 192,
+      "phraseId": "ent_turn-around",
+      "text": "turn around",
+      "itemIds": [
+        "itm_turn-around-main"
+      ],
+      "reasonZh": "新增正式教材草稿，中文义项与例句尚待人工验收。"
+    },
+    {
+      "order": 193,
+      "phraseId": "ent_turn-back",
+      "text": "turn back",
+      "itemIds": [
+        "itm_turn-back-main"
+      ],
+      "reasonZh": "新增正式教材草稿，中文义项与例句尚待人工验收。"
+    },
+    {
+      "order": 194,
+      "phraseId": "ent_catch-a-cold",
+      "text": "catch a cold",
+      "itemIds": [
+        "itm_catch-a-cold-main"
+      ],
+      "reasonZh": "新增正式教材草稿，中文义项与例句尚待人工验收。"
+    },
+    {
+      "order": 195,
+      "phraseId": "ent_on-the-way",
+      "text": "on the way",
+      "itemIds": [
+        "itm_on-the-way-main"
+      ],
+      "reasonZh": "新增正式教材草稿，中文义项与例句尚待人工验收。"
+    },
+    {
+      "order": 196,
+      "phraseId": "ent_in-a-hurry",
+      "text": "in a hurry",
+      "itemIds": [
+        "itm_in-a-hurry-main"
+      ],
+      "reasonZh": "新增正式教材草稿，中文义项与例句尚待人工验收。"
+    },
+    {
+      "order": 197,
+      "phraseId": "ent_bring-back",
+      "text": "bring back",
+      "itemIds": [
+        "itm_bring-back-main"
+      ],
+      "reasonZh": "新增正式教材草稿，中文义项与例句尚待人工验收。"
+    },
+    {
+      "order": 198,
+      "phraseId": "ent_take-back",
+      "text": "take back",
+      "itemIds": [
+        "itm_take-back-return-item",
+        "itm_take-back-retract"
+      ],
+      "reasonZh": "新增正式教材草稿，中文义项与例句尚待人工验收。"
+    },
+    {
+      "order": 199,
+      "phraseId": "ent_put-away",
+      "text": "put away",
+      "itemIds": [
+        "itm_put-away-main"
+      ],
+      "reasonZh": "新增正式教材草稿，中文义项与例句尚待人工验收。"
+    },
+    {
+      "order": 200,
+      "phraseId": "ent_throw-away",
+      "text": "throw away",
+      "itemIds": [
+        "itm_throw-away-main"
+      ],
+      "reasonZh": "新增正式教材草稿，中文义项与例句尚待人工验收。"
+    },
+    {
+      "order": 201,
+      "phraseId": "ent_take-out",
+      "text": "take out",
+      "itemIds": [
+        "itm_take-out-main"
+      ],
+      "reasonZh": "新增正式教材草稿，中文义项与例句尚待人工验收。"
+    },
+    {
+      "order": 202,
+      "phraseId": "ent_make-a-reservation",
+      "text": "make a reservation",
+      "itemIds": [
+        "itm_make-a-reservation-main"
+      ],
+      "reasonZh": "新增正式教材草稿，中文义项与例句尚待人工验收。"
+    },
+    {
+      "order": 203,
+      "phraseId": "ent_in-advance",
+      "text": "in advance",
+      "itemIds": [
+        "itm_in-advance-main"
+      ],
+      "reasonZh": "新增正式教材草稿，中文义项与例句尚待人工验收。"
+    },
+    {
+      "order": 204,
+      "phraseId": "ent_for-a-while",
+      "text": "for a while",
+      "itemIds": [
+        "itm_for-a-while-main"
+      ],
+      "reasonZh": "新增正式教材草稿，中文义项与例句尚待人工验收。"
+    },
+    {
+      "order": 205,
+      "phraseId": "ent_put-back",
+      "text": "put back",
+      "itemIds": [
+        "itm_put-back-main"
+      ],
+      "reasonZh": "新增正式教材草稿，中文义项与例句尚待人工验收。"
+    },
+    {
+      "order": 206,
+      "phraseId": "ent_hang-up",
+      "text": "hang up",
+      "itemIds": [
+        "itm_hang-up-clothing",
+        "itm_hang-up-main"
+      ],
+      "reasonZh": "新增正式教材草稿，中文义项与例句尚待人工验收。"
+    },
+    {
+      "order": 207,
+      "phraseId": "ent_call-back",
+      "text": "call back",
+      "itemIds": [
+        "itm_call-back-main"
+      ],
+      "reasonZh": "新增正式教材草稿，中文义项与例句尚待人工验收。"
+    },
+    {
+      "order": 208,
+      "phraseId": "ent_call-off",
+      "text": "call off",
+      "itemIds": [
+        "itm_call-off-main"
+      ],
+      "reasonZh": "新增正式教材草稿，中文义项与例句尚待人工验收。"
+    },
+    {
+      "order": 209,
+      "phraseId": "ent_show-up",
+      "text": "show up",
+      "itemIds": [
+        "itm_show-up-main"
+      ],
+      "reasonZh": "新增正式教材草稿，中文义项与例句尚待人工验收。"
+    },
+    {
+      "order": 210,
+      "phraseId": "ent_pay-by-card",
+      "text": "pay by card",
+      "itemIds": [
+        "itm_pay-by-card-main"
+      ],
+      "reasonZh": "新增正式教材草稿，中文义项与例句尚待人工验收。"
+    },
+    {
+      "order": 211,
+      "phraseId": "ent_at-the-same-time",
+      "text": "at the same time",
+      "itemIds": [
+        "itm_at-the-same-time-main"
+      ],
+      "reasonZh": "新增正式教材草稿，中文义项与例句尚待人工验收。"
+    },
+    {
+      "order": 212,
+      "phraseId": "ent_first-of-all",
+      "text": "first of all",
+      "itemIds": [
+        "itm_first-of-all-main"
+      ],
+      "reasonZh": "新增正式教材草稿，中文义项与例句尚待人工验收。"
+    },
+    {
+      "order": 213,
+      "phraseId": "ent_grow-up",
+      "text": "grow up",
+      "itemIds": [
+        "itm_grow-up-main"
+      ],
+      "reasonZh": "新增正式教材草稿，中文义项与例句尚待人工验收。"
+    },
+    {
+      "order": 214,
+      "phraseId": "ent_move-in",
+      "text": "move in",
+      "itemIds": [
+        "itm_move-in-main"
+      ],
+      "reasonZh": "新增正式教材草稿，中文义项与例句尚待人工验收。"
+    },
+    {
+      "order": 215,
+      "phraseId": "ent_move-out",
+      "text": "move out",
+      "itemIds": [
+        "itm_move-out-main"
+      ],
+      "reasonZh": "新增正式教材草稿，中文义项与例句尚待人工验收。"
+    },
+    {
+      "order": 216,
+      "phraseId": "ent_break-down",
+      "text": "break down",
+      "itemIds": [
+        "itm_break-down-main"
+      ],
+      "reasonZh": "新增正式教材草稿，中文义项与例句尚待人工验收。"
+    },
+    {
+      "order": 217,
+      "phraseId": "ent_break-up",
+      "text": "break up",
+      "itemIds": [
+        "itm_break-up-main"
+      ],
+      "reasonZh": "新增正式教材草稿，中文义项与例句尚待人工验收。"
+    },
+    {
+      "order": 218,
+      "phraseId": "ent_pay-in-cash",
+      "text": "pay in cash",
+      "itemIds": [
+        "itm_pay-in-cash-main"
+      ],
+      "reasonZh": "新增正式教材草稿，中文义项与例句尚待人工验收。"
+    },
+    {
+      "order": 219,
+      "phraseId": "ent_by-oneself",
+      "text": "by oneself",
+      "itemIds": [
+        "itm_by-oneself-main"
+      ],
+      "reasonZh": "新增正式教材草稿，中文义项与例句尚待人工验收。"
+    },
+    {
+      "order": 220,
+      "phraseId": "ent_cut-down-on",
+      "text": "cut down on",
+      "itemIds": [
+        "itm_cut-down-on-main"
+      ],
+      "reasonZh": "新增正式教材草稿，中文义项与例句尚待人工验收。"
+    },
+    {
+      "order": 221,
+      "phraseId": "ent_turn-up",
+      "text": "turn up",
+      "itemIds": [
+        "itm_turn-up-volume",
+        "itm_turn-up-appear"
+      ],
+      "reasonZh": "新增正式教材草稿，中文义项与例句尚待人工验收。"
+    },
+    {
+      "order": 222,
+      "phraseId": "ent_turn-down",
+      "text": "turn down",
+      "itemIds": [
+        "itm_turn-down-volume",
+        "itm_turn-down-reject"
+      ],
+      "reasonZh": "新增正式教材草稿，中文义项与例句尚待人工验收。"
+    },
+    {
+      "order": 223,
+      "phraseId": "ent_get-on-with",
+      "text": "get on with",
+      "itemIds": [
+        "itm_get-on-with-main"
+      ],
+      "reasonZh": "新增正式教材草稿，中文义项与例句尚待人工验收。"
+    },
+    {
+      "order": 224,
+      "phraseId": "ent_get-together",
+      "text": "get together",
+      "itemIds": [
+        "itm_get-together-main"
+      ],
+      "reasonZh": "新增正式教材草稿，中文义项与例句尚待人工验收。"
+    },
+    {
+      "order": 225,
+      "phraseId": "ent_eat-out",
+      "text": "eat out",
+      "itemIds": [
+        "itm_eat-out-main"
+      ],
+      "reasonZh": "新增正式教材草稿，中文义项与例句尚待人工验收。"
+    },
+    {
+      "order": 226,
+      "phraseId": "ent_ask-for-directions",
+      "text": "ask for directions",
+      "itemIds": [
+        "itm_ask-for-directions-main"
+      ],
+      "reasonZh": "新增正式教材草稿，中文义项与例句尚待人工验收。"
+    },
+    {
+      "order": 227,
+      "phraseId": "ent_take-away",
+      "text": "take away",
+      "itemIds": [
+        "itm_take-away-food",
+        "itm_take-away-remove"
+      ],
+      "reasonZh": "新增正式教材草稿，中文义项与例句尚待人工验收。"
+    },
+    {
+      "order": 228,
+      "phraseId": "ent_come-along",
+      "text": "come along",
+      "itemIds": [
+        "itm_come-along-main"
+      ],
+      "reasonZh": "新增正式教材草稿，中文义项与例句尚待人工验收。"
+    },
+    {
+      "order": 229,
+      "phraseId": "ent_fall-down",
+      "text": "fall down",
+      "itemIds": [
+        "itm_fall-down-main"
+      ],
+      "reasonZh": "新增正式教材草稿，中文义项与例句尚待人工验收。"
+    },
+    {
+      "order": 230,
+      "phraseId": "ent_make-a-decision",
+      "text": "make a decision",
+      "itemIds": [
+        "itm_make-a-decision-main"
+      ],
+      "reasonZh": "新增正式教材草稿，中文义项与例句尚待人工验收。"
+    },
+    {
+      "order": 231,
+      "phraseId": "ent_make-a-plan",
+      "text": "make a plan",
+      "itemIds": [
+        "itm_make-a-plan-main"
+      ],
+      "reasonZh": "新增正式教材草稿，中文义项与例句尚待人工验收。"
+    },
+    {
+      "order": 232,
+      "phraseId": "ent_make-a-choice",
+      "text": "make a choice",
+      "itemIds": [
+        "itm_make-a-choice-main"
+      ],
+      "reasonZh": "新增正式教材草稿，中文义项与例句尚待人工验收。"
+    },
+    {
+      "order": 233,
+      "phraseId": "ent_make-sure",
+      "text": "make sure",
+      "itemIds": [
+        "itm_make-sure-main"
+      ],
+      "reasonZh": "新增正式教材草稿，中文义项与例句尚待人工验收。"
+    },
+    {
+      "order": 234,
+      "phraseId": "ent_pay-attention-to",
+      "text": "pay attention to",
+      "itemIds": [
+        "itm_pay-attention-to-main"
+      ],
+      "reasonZh": "新增正式教材草稿，中文义项与例句尚待人工验收。"
+    },
+    {
+      "order": 235,
+      "phraseId": "ent_take-part-in",
+      "text": "take part in",
+      "itemIds": [
+        "itm_take-part-in-main"
+      ],
+      "reasonZh": "新增正式教材草稿，中文义项与例句尚待人工验收。"
+    },
+    {
+      "order": 236,
+      "phraseId": "ent_keep-a-promise",
+      "text": "keep a promise",
+      "itemIds": [
+        "itm_keep-a-promise-main"
+      ],
+      "reasonZh": "新增正式教材草稿，中文义项与例句尚待人工验收。"
+    },
+    {
+      "order": 237,
+      "phraseId": "ent_make-an-appointment",
+      "text": "make an appointment",
+      "itemIds": [
+        "itm_make-an-appointment-main"
+      ],
+      "reasonZh": "新增正式教材草稿，中文义项与例句尚待人工验收。"
+    },
+    {
+      "order": 238,
+      "phraseId": "ent_make-progress",
+      "text": "make progress",
+      "itemIds": [
+        "itm_make-progress-main"
+      ],
+      "reasonZh": "新增正式教材草稿，中文义项与例句尚待人工验收。"
+    },
+    {
+      "order": 239,
+      "phraseId": "ent_get-ready-for",
+      "text": "get ready for",
+      "itemIds": [
+        "itm_get-ready-for-main"
+      ],
+      "reasonZh": "新增正式教材草稿，中文义项与例句尚待人工验收。"
+    },
+    {
+      "order": 240,
+      "phraseId": "ent_be-interested-in",
+      "text": "be interested in",
+      "itemIds": [
+        "itm_be-interested-in-main"
+      ],
+      "reasonZh": "新增正式教材草稿，中文义项与例句尚待人工验收。"
+    },
+    {
+      "order": 241,
+      "phraseId": "ent_be-afraid-of",
+      "text": "be afraid of",
+      "itemIds": [
+        "itm_be-afraid-of-main"
+      ],
+      "reasonZh": "新增正式教材草稿，中文义项与例句尚待人工验收。"
+    },
+    {
+      "order": 242,
+      "phraseId": "ent_be-proud-of",
+      "text": "be proud of",
+      "itemIds": [
+        "itm_be-proud-of-main"
+      ],
+      "reasonZh": "新增正式教材草稿，中文义项与例句尚待人工验收。"
+    },
+    {
+      "order": 243,
+      "phraseId": "ent_be-different-from",
+      "text": "be different from",
+      "itemIds": [
+        "itm_be-different-from-main"
+      ],
+      "reasonZh": "新增正式教材草稿，中文义项与例句尚待人工验收。"
+    },
+    {
+      "order": 244,
+      "phraseId": "ent_be-worried-about",
+      "text": "be worried about",
+      "itemIds": [
+        "itm_be-worried-about-main"
+      ],
+      "reasonZh": "新增正式教材草稿，中文义项与例句尚待人工验收。"
+    },
+    {
+      "order": 245,
+      "phraseId": "ent_be-ready-to",
+      "text": "be ready to",
+      "itemIds": [
+        "itm_be-ready-to-main"
+      ],
+      "reasonZh": "新增正式教材草稿，中文义项与例句尚待人工验收。"
+    },
+    {
+      "order": 246,
+      "phraseId": "ent_take-turns",
+      "text": "take turns",
+      "itemIds": [
+        "itm_take-turns-main"
+      ],
+      "reasonZh": "新增正式教材草稿，中文义项与例句尚待人工验收。"
+    },
+    {
+      "order": 247,
+      "phraseId": "ent_take-a-seat",
+      "text": "take a seat",
+      "itemIds": [
+        "itm_take-a-seat-main"
+      ],
+      "reasonZh": "新增正式教材草稿，中文义项与例句尚待人工验收。"
+    },
+    {
+      "order": 248,
+      "phraseId": "ent_make-sense",
+      "text": "make sense",
+      "itemIds": [
+        "itm_make-sense-main"
+      ],
+      "reasonZh": "新增正式教材草稿，中文义项与例句尚待人工验收。"
+    },
+    {
+      "order": 249,
+      "phraseId": "ent_take-place",
+      "text": "take place",
+      "itemIds": [
+        "itm_take-place-main"
+      ],
+      "reasonZh": "新增正式教材草稿，中文义项与例句尚待人工验收。"
+    },
+    {
+      "order": 250,
+      "phraseId": "ent_have-no-idea",
+      "text": "have no idea",
+      "itemIds": [
+        "itm_have-no-idea-main"
+      ],
+      "reasonZh": "新增正式教材草稿，中文义项与例句尚待人工验收。"
+    }
+  ],
+  "sensePending": [],
+  "chinesePending": [],
+  "examplePending": [],
+  "teachingIssuesPending": []
+}

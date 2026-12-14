@@ -1,0 +1,357 @@
+{
+  "version": "core-word-selection-v1",
+  "rawA1A2Records": 2577,
+  "excludedMultiwordRecords": 53,
+  "excludedMultiwordHeadwords": 52,
+  "excludedCliticRecords": 3,
+  "uniqueWordEntries": 2251,
+  "slashHeadwordGroups": 52,
+  "automaticVariantGroups": 42,
+  "reviewVariantGroups": 10,
+  "aliasForms": 55,
+  "crossRecordVariantMerges": 5,
+  "multiPosEntries": 250,
+  "tiers": {
+    "core": 1980,
+    "boundary": 242,
+    "deferred": 29
+  },
+  "levels": {
+    "core": {
+      "A1": 1042,
+      "A2": 938
+    },
+    "boundary": {
+      "A1": 6,
+      "A2": 236
+    },
+    "deferred": {
+      "A1": 0,
+      "A2": 29
+    }
+  },
+  "pos": {
+    "core": {
+      "adjective": 285,
+      "adverb": 173,
+      "auxiliary": 10,
+      "conjunction": 18,
+      "determiner": 41,
+      "infinitive-marker": 1,
+      "interjection": 2,
+      "noun": 1250,
+      "numeral": 30,
+      "preposition": 47,
+      "pronoun": 69,
+      "verb": 321
+    },
+    "boundary": {
+      "adjective": 96,
+      "adverb": 19,
+      "interjection": 1,
+      "noun": 97,
+      "verb": 32
+    },
+    "deferred": {
+      "adjective": 9,
+      "adverb": 4,
+      "noun": 14,
+      "verb": 2
+    }
+  },
+  "ngsl": {
+    "matched": 1547,
+    "percent": 68.73
+  },
+  "ngslSpoken": {
+    "matched": 656,
+    "percent": 29.14
+  },
+  "topicDistribution": [
+    {
+      "topic": "Free time, entertainment",
+      "core": 147,
+      "boundary": 4,
+      "deferred": 0,
+      "total": 151
+    },
+    {
+      "topic": "Personal identification",
+      "core": 132,
+      "boundary": 2,
+      "deferred": 0,
+      "total": 134
+    },
+    {
+      "topic": "Shopping",
+      "core": 112,
+      "boundary": 0,
+      "deferred": 0,
+      "total": 112
+    },
+    {
+      "topic": "Objects and rooms",
+      "core": 108,
+      "boundary": 0,
+      "deferred": 0,
+      "total": 108
+    },
+    {
+      "topic": "House and home, environment",
+      "core": 99,
+      "boundary": 0,
+      "deferred": 0,
+      "total": 99
+    },
+    {
+      "topic": "Food and drink",
+      "core": 93,
+      "boundary": 0,
+      "deferred": 0,
+      "total": 93
+    },
+    {
+      "topic": "Things in the town, shops and shopping",
+      "core": 75,
+      "boundary": 0,
+      "deferred": 0,
+      "total": 75
+    },
+    {
+      "topic": "Education",
+      "core": 67,
+      "boundary": 2,
+      "deferred": 0,
+      "total": 69
+    },
+    {
+      "topic": "Work and jobs",
+      "core": 57,
+      "boundary": 2,
+      "deferred": 0,
+      "total": 59
+    },
+    {
+      "topic": "Hobbies and pastimes",
+      "core": 51,
+      "boundary": 3,
+      "deferred": 0,
+      "total": 54
+    },
+    {
+      "topic": "Travel",
+      "core": 46,
+      "boundary": 1,
+      "deferred": 0,
+      "total": 47
+    },
+    {
+      "topic": "Health and body care",
+      "core": 37,
+      "boundary": 0,
+      "deferred": 0,
+      "total": 37
+    },
+    {
+      "topic": "Relations with other people",
+      "core": 37,
+      "boundary": 2,
+      "deferred": 0,
+      "total": 39
+    },
+    {
+      "topic": "Family life",
+      "core": 35,
+      "boundary": 0,
+      "deferred": 0,
+      "total": 35
+    },
+    {
+      "topic": "Services",
+      "core": 34,
+      "boundary": 0,
+      "deferred": 0,
+      "total": 34
+    },
+    {
+      "topic": "Travel and services vocab",
+      "core": 34,
+      "boundary": 0,
+      "deferred": 0,
+      "total": 34
+    },
+    {
+      "topic": "Nationalities and countries",
+      "core": 28,
+      "boundary": 0,
+      "deferred": 0,
+      "total": 28
+    },
+    {
+      "topic": "News, lifestyles and current affairs",
+      "core": 28,
+      "boundary": 1,
+      "deferred": 0,
+      "total": 29
+    },
+    {
+      "topic": "Personal information",
+      "core": 26,
+      "boundary": 0,
+      "deferred": 0,
+      "total": 26
+    },
+    {
+      "topic": "Clothes",
+      "core": 23,
+      "boundary": 0,
+      "deferred": 0,
+      "total": 23
+    },
+    {
+      "topic": "Leisure activities",
+      "core": 22,
+      "boundary": 0,
+      "deferred": 0,
+      "total": 22
+    },
+    {
+      "topic": "Places",
+      "core": 21,
+      "boundary": 0,
+      "deferred": 0,
+      "total": 21
+    },
+    {
+      "topic": "Language",
+      "core": 19,
+      "boundary": 0,
+      "deferred": 0,
+      "total": 19
+    },
+    {
+      "topic": "Ways of travelling",
+      "core": 17,
+      "boundary": 0,
+      "deferred": 0,
+      "total": 17
+    },
+    {
+      "topic": "Weather",
+      "core": 15,
+      "boundary": 0,
+      "deferred": 0,
+      "total": 15
+    },
+    {
+      "topic": "Books and literature",
+      "core": 14,
+      "boundary": 1,
+      "deferred": 0,
+      "total": 15
+    },
+    {
+      "topic": "Media",
+      "core": 13,
+      "boundary": 1,
+      "deferred": 0,
+      "total": 14
+    },
+    {
+      "topic": "Daily life",
+      "core": 12,
+      "boundary": 0,
+      "deferred": 0,
+      "total": 12
+    },
+    {
+      "topic": "Colours",
+      "core": 9,
+      "boundary": 0,
+      "deferred": 0,
+      "total": 9
+    },
+    {
+      "topic": "Collocation",
+      "core": 7,
+      "boundary": 0,
+      "deferred": 0,
+      "total": 7
+    },
+    {
+      "topic": "Arts",
+      "core": 5,
+      "boundary": 1,
+      "deferred": 0,
+      "total": 6
+    },
+    {
+      "topic": "Holidays",
+      "core": 4,
+      "boundary": 0,
+      "deferred": 0,
+      "total": 4
+    },
+    {
+      "topic": "Film",
+      "core": 2,
+      "boundary": 0,
+      "deferred": 0,
+      "total": 2
+    },
+    {
+      "topic": "Adjectives: personality, description, feelings",
+      "core": 1,
+      "boundary": 0,
+      "deferred": 0,
+      "total": 1
+    },
+    {
+      "topic": "Hobbies and lifestyles",
+      "core": 1,
+      "boundary": 0,
+      "deferred": 0,
+      "total": 1
+    },
+    {
+      "topic": "Technical and legal language",
+      "core": 1,
+      "boundary": 0,
+      "deferred": 0,
+      "total": 1
+    }
+  ],
+  "topicCoverageWarnings": [],
+  "coreWithoutTopicEvidence": 1082,
+  "coreFunctionWords": 292,
+  "goldenEntries": {
+    "retained": 26,
+    "core": 25,
+    "boundary": 1,
+    "deferred": 0
+  },
+  "exceptions": {
+    "reviewVariants": [
+      "a.m.",
+      "doctor",
+      "hip-hop",
+      "license",
+      "mommy",
+      "penfriend",
+      "practice",
+      "programme",
+      "shorts",
+      "story"
+    ],
+    "deferredA1": [],
+    "deferredFunctionWords": []
+  },
+  "sourceChecksums": {
+    "cefrJ": "5555784518322ea1078fb48e9b2b43fc9267d287011fc1e4328c8faf4085e80b",
+    "ngsl": "2098bab8955a120a9766c6282a51d7d578c6cb0a7d946600d2ffb73ba25a0b44",
+    "ngslSpoken": "07708940c50a07cac4f507fd1e87bdd50081d7b87713a66a99beb3c8c4d11ac8"
+  },
+  "sourceAnomalies": [
+    "NGSL-Spoken row 407 has an invalid rank and was excluded"
+  ]
+}

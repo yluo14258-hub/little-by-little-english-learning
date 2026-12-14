@@ -1,0 +1,53 @@
+{
+  "version": "a1-a2-expression-content-v1-draft",
+  "expressionsProcessed": 150,
+  "formalEntries": 150,
+  "learningItems": 151,
+  "chineseMeanings": 151,
+  "englishExamples": 151,
+  "chineseExamples": 151,
+  "goldenReused": 1,
+  "multiSenseExpressions": 1,
+  "newExpressionEntries": 149,
+  "projectAuthoredExamples": 150,
+  "tatoebaAdoptedExamples": 1,
+  "projectAuthoredOptionalResponses": 38,
+  "contentComplete": 150,
+  "contentCompletePercent": 100.0,
+  "completeLearningItems": 151,
+  "scenesComplete": 150,
+  "toneMetadataCompleteItems": 151,
+  "twoFunctionExpressions": 1,
+  "duplicateExpressions": 0,
+  "duplicateIds": 0,
+  "phraseIdConflicts": 0,
+  "dataLinkErrors": 0,
+  "confirmedMeaningExampleMismatches": 0,
+  "confirmedEnglishNaturalnessIssues": 0,
+  "confirmedChineseTranslationIssues": 0,
+  "confirmedIssuesRepairedThisPass": 8,
+  "unresolvedTeachingIssues": [],
+  "humanReviewPendingEntries": 149,
+  "status": {
+    "entries": {
+      "reviewed": 1,
+      "draft": 149
+    },
+    "learningItems": {
+      "reviewed": 1,
+      "draft": 150
+    },
+    "examples": {
+      "reviewed": 1,
+      "draft": 150
+    }
+  },
+  "sourceLimitations": {
+    "projectEditorialCEFRLevels": 149,
+    "newExpressionsWithoutVerifiedWholeUtteranceIPA": 149,
+    "unreviewedTatoebaExactPointersNotAdopted": 7,
+    "note": "No independent expression frequency ranking. Seven Tatoeba pointers are not example approvals or level evidence."
+  },
+  "reviewMethod": "All 150 entries and 151 items received one editorial pass plus reproducible structural checks; new draft content is not human-approved.",
+  "repositoryScope": "Draft repository remains separate from published learning-page repositories."
+}

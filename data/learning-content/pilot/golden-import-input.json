@@ -1,0 +1,23 @@
+{
+  "plan": "golden-plan.json",
+  "output": "golden-catalog.json",
+  "sources": {
+    "cefrJ": { "path": "cefr-j-selected.csv", "version": "1.6" },
+    "ngsl": {
+      "path": "ngsl-selected.csv",
+      "version": "1.2",
+      "columns": { "word": "Lemma", "rank": "SFI Rank" }
+    },
+    "ngslSpoken": {
+      "path": "ngsl-spoken-selected.csv",
+      "version": "1.2",
+      "columns": { "word": "Lemma", "rank": "Rank" }
+    },
+    "britfone": { "path": "britfone-selected.csv", "version": "3.0.1" },
+    "tatoeba": {
+      "sentences": "tatoeba-sentences.tsv",
+      "links": "tatoeba-links.tsv",
+      "version": "2026-09-26"
+    }
+  }
+}

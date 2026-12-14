@@ -1,0 +1,133 @@
+phrase	englishSentenceId	sourceVersion	surfaceFormConfirmed	senseFit	decision	reasonCode	reviewReasonZh
+get up	20090	2026-09-26	yes	yes	not-adopted	project-example-preferred	候选词面与基础用法相符；项目自写例句对本义项更直接、短小，未采用该候选。
+have to	1887384	2026-09-26	yes	not-used	not-adopted	golden-preserved	原有 Golden 已审核例句保持不变；H1 词面候选不再另行替换。
+on the left	542530	2026-09-26	yes	yes	not-adopted	project-example-preferred	候选词面与基础用法相符；项目自写例句对本义项更直接、短小，未采用该候选。
+ice cream	3825531	2026-09-26	yes	not-used	not-adopted	golden-preserved	原有 Golden 已审核例句保持不变；H1 词面候选不再另行替换。
+in front of	264764	2026-09-26	yes	yes	not-adopted	traditional-translation	候选中文含繁体字，不直接用作大陆简体中文正式例句；改用项目自写例句。
+wake up	7798499	2026-09-26	yes	no	not-adopted	sense-mismatch	候选句中的词组用于另一具体义项或不同结构，不能对应当前教学例句。
+get back	1418642	2026-09-26	yes	no	not-adopted	sense-mismatch	候选句中的词组用于另一具体义项或不同结构，不能对应当前教学例句。
+take a shower	53048	2026-09-26	yes	yes	not-adopted	project-example-preferred	候选词面与基础用法相符；项目自写例句对本义项更直接、短小，未采用该候选。
+would like to	1981	2026-09-26	yes	yes	not-adopted	level-or-context	候选句式、词汇、语境或文体不适合首版 A1–A2 教学，改用更直接的项目例句。
+on time	8640281	2026-09-26	yes	yes	not-adopted	project-example-preferred	候选词面与基础用法相符；项目自写例句对本义项更直接、短小，未采用该候选。
+credit card	2819451	2026-09-26	yes	not-used	not-adopted	golden-preserved	原有 Golden 已审核例句保持不变；H1 词面候选不再另行替换。
+look at	2648989	2026-09-26	yes	yes	not-adopted	project-example-preferred	候选词面与基础用法相符；项目自写例句对本义项更直接、短小，未采用该候选。
+next to	4761620	2026-09-26	yes	not-used	not-adopted	golden-preserved	原有 Golden 已审核例句保持不变；H1 词面候选不再另行替换。
+sit down	2991410	2026-09-26	yes	yes	not-adopted	project-example-preferred	候选词面与基础用法相符；项目自写例句对本义项更直接、短小，未采用该候选。
+stand up	1142337	2026-09-26	yes	yes	not-adopted	traditional-translation	候选中文含繁体字，不直接用作大陆简体中文正式例句；改用项目自写例句。
+take care of	64257	2026-09-26	yes	yes	not-adopted	project-example-preferred	候选词面与基础用法相符；项目自写例句对本义项更直接、短小，未采用该候选。
+on the right	17344	2026-09-26	yes	no	not-adopted	sense-mismatch	候选句中的词组用于另一具体义项或不同结构，不能对应当前教学例句。
+come from	781118	2026-09-26	yes	yes	not-adopted	project-example-preferred	候选词面与基础用法相符；项目自写例句对本义项更直接、短小，未采用该候选。
+come in	456355	2026-09-26	yes	yes	not-adopted	traditional-translation	候选中文含繁体字，不直接用作大陆简体中文正式例句；改用项目自写例句。
+go out	256630	2026-09-26	yes	yes	not-adopted	project-example-preferred	候选词面与基础用法相符；项目自写例句对本义项更直接、短小，未采用该候选。
+be able to	3343070	2026-09-26	yes	yes	not-adopted	project-example-preferred	候选词面与基础用法相符；项目自写例句对本义项更直接、短小，未采用该候选。
+at home	29049	2026-09-26	yes	yes	not-adopted	project-example-preferred	候选词面与基础用法相符；项目自写例句对本义项更直接、短小，未采用该候选。
+train station	4048962	2026-09-26	yes	yes	not-adopted	project-example-preferred	候选词面与基础用法相符；项目自写例句对本义项更直接、短小，未采用该候选。
+look after	3736938	2026-09-26	yes	yes	not-adopted	project-example-preferred	候选词面与基础用法相符；项目自写例句对本义项更直接、短小，未采用该候选。
+come back	6851140	2026-09-26	yes	yes	not-adopted	project-example-preferred	候选词面与基础用法相符；项目自写例句对本义项更直接、短小，未采用该候选。
+go back	12491795	2026-09-26	yes	yes	not-adopted	project-example-preferred	候选词面与基础用法相符；项目自写例句对本义项更直接、短小，未采用该候选。
+slow down	3311883	2026-09-26	yes	yes	not-adopted	traditional-translation	候选中文含繁体字，不直接用作大陆简体中文正式例句；改用项目自写例句。
+there is	3349419	2026-09-26	yes	no	not-adopted	translation-mismatch	候选中文与英文的当前用法不够一致，改用项目自写的准确例句。
+phone number	466624	2026-09-26	yes	yes	not-adopted	project-example-preferred	候选词面与基础用法相符；项目自写例句对本义项更直接、短小，未采用该候选。
+wait for	2262019	2026-09-26	yes	yes	not-adopted	project-example-preferred	候选词面与基础用法相符；项目自写例句对本义项更直接、短小，未采用该候选。
+because of	4728310	2026-09-26	yes	yes	not-adopted	traditional-translation	候选中文含繁体字，不直接用作大陆简体中文正式例句；改用项目自写例句。
+hurry up	13596064	2026-09-26	yes	yes	not-adopted	traditional-translation	候选中文含繁体字，不直接用作大陆简体中文正式例句；改用项目自写例句。
+turn on	1180903	2026-09-26	yes	yes	not-adopted	project-example-preferred	候选词面与基础用法相符；项目自写例句对本义项更直接、短小，未采用该候选。
+how much	2418	2026-09-26	yes	yes	not-adopted	project-example-preferred	候选词面与基础用法相符；项目自写例句对本义项更直接、短小，未采用该候选。
+at work	7808539	2026-09-26	yes	yes	not-adopted	project-example-preferred	候选词面与基础用法相符；项目自写例句对本义项更直接、短小，未采用该候选。
+post office	1477098	2026-09-26	yes	not-used	not-adopted	golden-preserved	原有 Golden 已审核例句保持不变；H1 词面候选不再另行替换。
+talk about	12899429	2026-09-26	yes	yes	not-adopted	project-example-preferred	候选词面与基础用法相符；项目自写例句对本义项更直接、短小，未采用该候选。
+turn off	39148	2026-09-26	yes	yes	not-adopted	project-example-preferred	候选词面与基础用法相符；项目自写例句对本义项更直接、短小，未采用该候选。
+even though	3967858	2026-09-26	yes	yes	not-adopted	project-example-preferred	候选词面与基础用法相符；项目自写例句对本义项更直接、短小，未采用该候选。
+put on	4736859	2026-09-26	yes	yes	not-adopted	project-example-preferred	候选词面与基础用法相符；项目自写例句对本义项更直接、短小，未采用该候选。
+go for a walk	277788	2026-09-26	yes	yes	not-adopted	level-or-context	候选句式、词汇、语境或文体不适合首版 A1–A2 教学，改用更直接的项目例句。
+in order to	3430441	2026-09-26	yes	yes	not-adopted	level-or-context	候选句式、词汇、语境或文体不适合首版 A1–A2 教学，改用更直接的项目例句。
+at school	2648800	2026-09-26	yes	yes	not-adopted	project-example-preferred	候选词面与基础用法相符；项目自写例句对本义项更直接、短小，未采用该候选。
+go to bed	66131	2026-09-26	yes	yes	not-adopted	traditional-translation	候选中文含繁体字，不直接用作大陆简体中文正式例句；改用项目自写例句。
+take off	4466781	2026-09-26	yes	yes	not-adopted	project-example-preferred	候选词面与基础用法相符；项目自写例句对本义项更直接、短小，未采用该候选。
+make friends	8509016	2026-09-26	yes	yes	not-adopted	level-or-context	候选句式、词汇、语境或文体不适合首版 A1–A2 教学，改用更直接的项目例句。
+how many	11291141	2026-09-26	yes	yes	not-adopted	level-or-context	候选句式、词汇、语境或文体不适合首版 A1–A2 教学，改用更直接的项目例句。
+last name	70511	2026-09-26	yes	yes	not-adopted	traditional-translation	候选中文含繁体字，不直接用作大陆简体中文正式例句；改用项目自写例句。
+think about	813902	2026-09-26	yes	yes	not-adopted	project-example-preferred	候选词面与基础用法相符；项目自写例句对本义项更直接、短小，未采用该候选。
+instead of	7808540	2026-09-26	yes	no	not-adopted	translation-mismatch	候选中文与英文的当前用法不够一致，改用项目自写的准确例句。
+have a look	266871	2026-09-26	yes	yes	not-adopted	project-example-preferred	候选词面与基础用法相符；项目自写例句对本义项更直接、短小，未采用该候选。
+what time	24573	2026-09-26	yes	yes	not-adopted	traditional-translation	候选中文含繁体字，不直接用作大陆简体中文正式例句；改用项目自写例句。
+on holiday	10189287	2026-09-26	yes	yes	not-adopted	project-example-preferred	候选词面与基础用法相符；项目自写例句对本义项更直接、短小，未采用该候选。
+listen to	2648779	2026-09-26	yes	yes	not-adopted	traditional-translation	候选中文含繁体字，不直接用作大陆简体中文正式例句；改用项目自写例句。
+feel sick	68753	2026-09-26	yes	yes	not-adopted	level-or-context	候选句式、词汇、语境或文体不适合首版 A1–A2 教学，改用更直接的项目例句。
+used to	396743	2026-09-26	yes	no	not-adopted	sense-mismatch	候选句中的词组用于另一具体义项或不同结构，不能对应当前教学例句。
+right now	241640	2026-09-26	yes	yes	not-adopted	project-example-preferred	候选词面与基础用法相符；项目自写例句对本义项更直接、短小，未采用该候选。
+look forward to	1565471	2026-09-26	yes	yes	not-adopted	project-example-preferred	候选词面与基础用法相符；项目自写例句对本义项更直接、短小，未采用该候选。
+try on	61040	2026-09-26	yes	yes	not-adopted	traditional-translation	候选中文含繁体字，不直接用作大陆简体中文正式例句；改用项目自写例句。
+how long	57822	2026-09-26	yes	yes	not-adopted	traditional-translation	候选中文含繁体字，不直接用作大陆简体中文正式例句；改用项目自写例句。
+a lot of	10612638	2026-09-26	yes	yes	not-adopted	traditional-translation	候选中文含繁体字，不直接用作大陆简体中文正式例句；改用项目自写例句。
+at first	456157	2026-09-26	yes	no	not-adopted	sense-mismatch	候选句中的词组用于另一具体义项或不同结构，不能对应当前教学例句。
+out of	2263479	2026-09-26	yes	no	not-adopted	sense-mismatch	候选句中的词组用于另一具体义项或不同结构，不能对应当前教学例句。
+a little	1034563	2026-09-26	yes	yes	not-adopted	project-example-preferred	候选词面与基础用法相符；项目自写例句对本义项更直接、短小，未采用该候选。
+a few	13055117	2026-09-26	yes	yes	not-adopted	traditional-translation	候选中文含繁体字，不直接用作大陆简体中文正式例句；改用项目自写例句。
+a pair of	762643	2026-09-26	yes	yes	not-adopted	project-example-preferred	候选词面与基础用法相符；项目自写例句对本义项更直接、短小，未采用该候选。
+a piece of	21259	2026-09-26	yes	no	not-adopted	sense-mismatch	候选句中的词组用于另一具体义项或不同结构，不能对应当前教学例句。
+at night	5856386	2026-09-26	yes	yes	not-adopted	project-example-preferred	候选词面与基础用法相符；项目自写例句对本义项更直接、短小，未采用该候选。
+all day	12846246	2026-09-26	yes	yes	not-adopted	project-example-preferred	候选词面与基础用法相符；项目自写例句对本义项更直接、短小，未采用该候选。
+every day	261849	2026-09-26	yes	yes	not-adopted	project-example-preferred	候选词面与基础用法相符；项目自写例句对本义项更直接、短小，未采用该候选。
+once a week	248851	2026-09-26	yes	yes	not-adopted	project-example-preferred	候选词面与基础用法相符；项目自写例句对本义项更直接、短小，未采用该候选。
+of course	1644796	2026-09-26	yes	yes	not-adopted	traditional-translation	候选中文含繁体字，不直接用作大陆简体中文正式例句；改用项目自写例句。
+on foot	1937753	2026-09-26	yes	yes	not-adopted	traditional-translation	候选中文含繁体字，不直接用作大陆简体中文正式例句；改用项目自写例句。
+look out for	18962	2026-09-26	yes	yes	not-adopted	project-example-preferred	候选词面与基础用法相符；项目自写例句对本义项更直接、短小，未采用该候选。
+away from	25539	2026-09-26	yes	yes	not-adopted	project-example-preferred	候选词面与基础用法相符；项目自写例句对本义项更直接、短小，未采用该候选。
+what kind of	4671700	2026-09-26	yes	yes	not-adopted	project-example-preferred	候选词面与基础用法相符；项目自写例句对本义项更直接、短小，未采用该候选。
+for now	13050178	2026-09-26	yes	yes	not-adopted	traditional-translation	候选中文含繁体字，不直接用作大陆简体中文正式例句；改用项目自写例句。
+across from	19901	2026-09-26	yes	yes	not-adopted	traditional-translation	候选中文含繁体字，不直接用作大陆简体中文正式例句；改用项目自写例句。
+close to	288618	2026-09-26	yes	no	not-adopted	sense-mismatch	候选句中的词组用于另一具体义项或不同结构，不能对应当前教学例句。
+pick up	2891805	2026-09-26	yes	no	not-adopted	sense-mismatch	候选句中的词组用于另一具体义项或不同结构，不能对应当前教学例句。
+too much	953366	2026-09-26	yes	yes	not-adopted	project-example-preferred	候选词面与基础用法相符；项目自写例句对本义项更直接、短小，未采用该候选。
+far from	287309	2026-09-26	yes	no	not-adopted	sense-mismatch	候选句中的词组用于另一具体义项或不同结构，不能对应当前教学例句。
+in the middle of	2541869	2026-09-26	yes	no	not-adopted	sense-mismatch	候选句中的词组用于另一具体义项或不同结构，不能对应当前教学例句。
+do the dishes	244971	2026-09-26	yes	yes	not-adopted	project-example-preferred	候选词面与基础用法相符；项目自写例句对本义项更直接、短小，未采用该候选。
+come out	72709	2026-09-26	yes	no	not-adopted	sense-mismatch	候选句中的词组用于另一具体义项或不同结构，不能对应当前教学例句。
+get in	1839425	2026-09-26	yes	yes	not-adopted	project-example-preferred	候选词面与基础用法相符；项目自写例句对本义项更直接、短小，未采用该候选。
+at least	252278	2026-09-26	yes	yes	not-adopted	project-example-preferred	候选词面与基础用法相符；项目自写例句对本义项更直接、短小，未采用该候选。
+on top of	7843036	2026-09-26	yes	yes	not-adopted	traditional-translation	候选中文含繁体字，不直接用作大陆简体中文正式例句；改用项目自写例句。
+according to	4555693	2026-09-26	yes	yes	not-adopted	level-or-context	候选句式、词汇、语境或文体不适合首版 A1–A2 教学，改用更直接的项目例句。
+get out	33985	2026-09-26	yes	no	not-adopted	sense-mismatch	候选句中的词组用于另一具体义项或不同结构，不能对应当前教学例句。
+get on	1256569	2026-09-26	yes	no	not-adopted	sense-mismatch	候选句中的词组用于另一具体义项或不同结构，不能对应当前教学例句。
+as usual	4769360	2026-09-26	yes	yes	not-adopted	project-example-preferred	候选词面与基础用法相符；项目自写例句对本义项更直接、短小，未采用该候选。
+up to	237713	2026-09-26	yes	yes	not-adopted	project-example-preferred	候选词面与基础用法相符；项目自写例句对本义项更直接、短小，未采用该候选。
+in addition to	26336	2026-09-26	yes	yes	not-adopted	traditional-translation	候选中文含繁体字，不直接用作大陆简体中文正式例句；改用项目自写例句。
+get off	1934830	2026-09-26	yes	no	not-adopted	sense-mismatch	候选句中的词组用于另一具体义项或不同结构，不能对应当前教学例句。
+come over	2173923	2026-09-26	yes	yes	not-adopted	project-example-preferred	候选词面与基础用法相符；项目自写例句对本义项更直接、短小，未采用该候选。
+in fact	500237	2026-09-26	yes	no	not-adopted	translation-mismatch	候选中文与英文的当前用法不够一致，改用项目自写的准确例句。
+seat belt	53900	2026-09-26	yes	yes	not-adopted	project-example-preferred	候选词面与基础用法相符；项目自写例句对本义项更直接、短小，未采用该候选。
+in case of	18801	2026-09-26	yes	yes	not-adopted	level-or-context	候选句式、词汇、语境或文体不适合首版 A1–A2 教学，改用更直接的项目例句。
+in need of	248896	2026-09-26	yes	yes	not-adopted	project-example-preferred	候选词面与基础用法相符；项目自写例句对本义项更直接、短小，未采用该候选。
+go away	323447	2026-09-26	yes	no	not-adopted	sense-mismatch	候选句中的词组用于另一具体义项或不同结构，不能对应当前教学例句。
+go on	301261	2026-09-26	yes	no	not-adopted	sense-mismatch	候选句中的词组用于另一具体义项或不同结构，不能对应当前教学例句。
+by hand	10140640	2026-09-26	yes	yes	not-adopted	level-or-context	候选句式、词汇、语境或文体不适合首版 A1–A2 教学，改用更直接的项目例句。
+customer service	12076561	2026-09-26	yes	yes	not-adopted	traditional-translation	候选中文含繁体字，不直接用作大陆简体中文正式例句；改用项目自写例句。
+give up	20606	2026-09-26	yes	yes	not-adopted	project-example-preferred	候选词面与基础用法相符；项目自写例句对本义项更直接、短小，未采用该候选。
+carry on	69361	2026-09-26	yes	yes	not-adopted	project-example-preferred	候选词面与基础用法相符；项目自写例句对本义项更直接、短小，未采用该候选。
+in person	317728	2026-09-26	yes	yes	not-adopted	project-example-preferred	候选词面与基础用法相符；项目自写例句对本义项更直接、短小，未采用该候选。
+fill in	2665970	2026-09-26	yes	yes	not-adopted	project-example-preferred	候选词面与基础用法相符；项目自写例句对本义项更直接、短小，未采用该候选。
+get in touch with	52262	2026-09-26	yes	yes	not-adopted	level-or-context	候选句式、词汇、语境或文体不适合首版 A1–A2 教学，改用更直接的项目例句。
+side by side	270981	2026-09-26	yes	yes	not-adopted	level-or-context	候选句式、词汇、语境或文体不适合首版 A1–A2 教学，改用更直接的项目例句。
+on sale	323540	2026-09-26	yes	yes	not-adopted	level-or-context	候选句式、词汇、语境或文体不适合首版 A1–A2 教学，改用更直接的项目例句。
+set off	8637427	2026-09-26	yes	yes	not-adopted	level-or-context	候选句式、词汇、语境或文体不适合首版 A1–A2 教学，改用更直接的项目例句。
+run out of	3310189	2026-09-26	yes	yes	not-adopted	traditional-translation	候选中文含繁体字，不直接用作大陆简体中文正式例句；改用项目自写例句。
+no longer	2542966	2026-09-26	yes	yes	not-adopted	project-example-preferred	候选词面与基础用法相符；项目自写例句对本义项更直接、短小，未采用该候选。
+run into	1445689	2026-09-26	yes	yes	not-adopted	traditional-translation	候选中文含繁体字，不直接用作大陆简体中文正式例句；改用项目自写例句。
+make up	603584	2026-09-26	yes	yes	not-adopted	project-example-preferred	候选词面与基础用法相符；项目自写例句对本义项更直接、短小，未采用该候选。
+catch a cold	319742	2026-09-26	yes	yes	not-adopted	project-example-preferred	候选词面与基础用法相符；项目自写例句对本义项更直接、短小，未采用该候选。
+on the way	13816475	2026-09-26	yes	yes	not-adopted	project-example-preferred	候选词面与基础用法相符；项目自写例句对本义项更直接、短小，未采用该候选。
+in a hurry	262958	2026-09-26	yes	yes	not-adopted	traditional-translation	候选中文含繁体字，不直接用作大陆简体中文正式例句；改用项目自写例句。
+throw away	59199	2026-09-26	yes	yes	not-adopted	traditional-translation	候选中文含繁体字，不直接用作大陆简体中文正式例句；改用项目自写例句。
+take out	3667566	2026-09-26	yes	yes	not-adopted	project-example-preferred	候选词面与基础用法相符；项目自写例句对本义项更直接、短小，未采用该候选。
+for a while	379611	2026-09-26	yes	yes	not-adopted	project-example-preferred	候选词面与基础用法相符；项目自写例句对本义项更直接、短小，未采用该候选。
+at the same time	2301964	2026-09-26	yes	yes	not-adopted	traditional-translation	候选中文含繁体字，不直接用作大陆简体中文正式例句；改用项目自写例句。
+grow up	2210747	2026-09-26	yes	no	not-adopted	sense-mismatch	候选句中的词组用于另一具体义项或不同结构，不能对应当前教学例句。
+break up	809936	2026-09-26	yes	yes	not-adopted	project-example-preferred	候选词面与基础用法相符；项目自写例句对本义项更直接、短小，未采用该候选。
+pay in cash	707178	2026-09-26	yes	yes	not-adopted	project-example-preferred	候选词面与基础用法相符；项目自写例句对本义项更直接、短小，未采用该候选。
+turn up	39214	2026-09-26	yes	yes	not-adopted	project-example-preferred	候选词面与基础用法相符；项目自写例句对本义项更直接、短小，未采用该候选。
+eat out	253131	2026-09-26	yes	yes	not-adopted	traditional-translation	候选中文含繁体字，不直接用作大陆简体中文正式例句；改用项目自写例句。
+come along	249620	2026-09-26	yes	yes	not-adopted	project-example-preferred	候选词面与基础用法相符；项目自写例句对本义项更直接、短小，未采用该候选。
+pay attention to	2628657	2026-09-26	yes	yes	not-adopted	level-or-context	候选句式、词汇、语境或文体不适合首版 A1–A2 教学，改用更直接的项目例句。
+make sense	1569130	2026-09-26	yes	yes	not-adopted	project-example-preferred	候选词面与基础用法相符；项目自写例句对本义项更直接、短小，未采用该候选。
+have no idea	273786	2026-09-26	yes	yes	not-adopted	project-example-preferred	候选词面与基础用法相符；项目自写例句对本义项更直接、短小，未采用该候选。

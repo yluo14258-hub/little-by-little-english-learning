@@ -1,0 +1,20 @@
+{
+  "contentVersion": "a1-a2-golden-pilot-2026-09-30-v2",
+  "reviewedLearningItems": 38,
+  "draftLearningItems": {
+    "itm_bank-deposit": "CEFR-J confirms bank as an A2 verb, but the source does not confirm the selected deposit-money sense; add a sense-specific example before review.",
+    "itm_right-direction": "CEFR-J confirms right as an A1 adverb, but the source does not distinguish directional from other adverb uses; add a sense-specific example before review."
+  },
+  "meaningCorrections": {
+    "itm_can-container": {
+      "approvedPrimaryZh": "罐；罐子",
+      "decision": "2026-10-04 user-directed correction of the reviewed container teaching wording; stable ID and reviewed status retained",
+      "exampleStatus": "pending; no example added"
+    }
+  },
+  "exampleReview": {
+    "verbatimTatoebaPairs": 14,
+    "translationAdaptedByProject": 5,
+    "projectAdaptedOrAuthored": 3
+  }
+}

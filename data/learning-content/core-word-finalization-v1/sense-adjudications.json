@@ -1,0 +1,35 @@
+{
+  "version": "core-word-finalization-v1",
+  "excludedFromIndependentV1Items": [
+    {
+      "reason": "该词性的候选属于口语化、非常用或超出 A1–A2 首版单词教学范围；保留来源 skeleton，不另建义项。",
+      "targets": ["bad|adverb", "good|adverb", "real|adverb", "sure|adverb", "wake|noun"]
+    },
+    {
+      "reason": "候选是另一词形、大小写形式或词性标注问题，不应在当前拼写的 Entry 下另建独立义项。",
+      "targets": ["being|verb", "IT|pronoun", "its|pronoun", "latter|adverb", "may|noun", "Miss|verb", "practice|verb"]
+    },
+    {
+      "reason": "与已建立的基础义项共用同一核心含义；首版单词卡不为这个语法词性另造一条近重复 LearningItem。",
+      "targets": [
+        "half|determiner", "half|pronoun", "in|adverb", "last|pronoun", "left|adverb",
+        "less|adverb", "less|pronoun", "lot|adverb", "lot|pronoun", "many|pronoun",
+        "more|pronoun", "most|adverb", "most|pronoun", "much|adverb", "much|pronoun",
+        "next|adverb", "no|adverb", "north|adjective", "north|adverb", "off|adverb",
+        "okay|adverb", "on|adverb", "one|determiner", "one|pronoun", "other|pronoun",
+        "over|adverb", "own|pronoun", "past|adverb", "same|adverb", "same|pronoun",
+        "second|pronoun", "several|pronoun", "some|pronoun", "south|adjective", "south|adverb",
+        "such|pronoun", "than|conjunction", "that|conjunction", "that|pronoun",
+        "these|pronoun", "this|pronoun", "those|pronoun", "today|noun", "tomorrow|noun",
+        "tonight|noun", "up|preposition", "weekly|adverb", "west|adjective", "west|adverb",
+        "what|determiner", "when|conjunction", "where|conjunction", "which|pronoun", "whose|pronoun"
+      ]
+    },
+    {
+      "reason": "这是次要或专门用法，现有来源只证明词性而不足以要求首版独立教学；保留证据供后续扩展。",
+      "targets": ["cream|adjective", "for|conjunction", "half-price|adverb", "hold|noun",
+                  "mobile|adjective", "only|adjective", "senior|noun", "short|adverb",
+                  "still|adjective", "uniform|adjective"]
+    }
+  ]
+}

@@ -1,0 +1,2181 @@
+{
+  "version": "a1-a2-phrase-content-v1-draft",
+  "items": [
+    {
+      "itemId": "itm_ice-cream-dessert",
+      "phraseId": "ent_ice-cream",
+      "phraseType": "compound-noun",
+      "senseKey": "dessert",
+      "usageNoteZh": "作名词，指这种冷冻甜点。",
+      "realizedForm": "ice cream"
+    },
+    {
+      "itemId": "itm_bus-stop-place",
+      "phraseId": "ent_bus-stop",
+      "phraseType": "compound-noun",
+      "senseKey": "place",
+      "usageNoteZh": "作名词，指公交车停靠的地点。",
+      "realizedForm": "bus stop"
+    },
+    {
+      "itemId": "itm_credit-card-payment",
+      "phraseId": "ent_credit-card",
+      "phraseType": "compound-noun",
+      "senseKey": "payment",
+      "usageNoteZh": "作名词，指可用于付款的信用卡。",
+      "realizedForm": "credit card"
+    },
+    {
+      "itemId": "itm_next-to-position",
+      "phraseId": "ent_next-to",
+      "phraseType": "preposition",
+      "senseKey": "position",
+      "usageNoteZh": "后接名词或代词，表示紧挨着的位置。",
+      "realizedForm": "next to"
+    },
+    {
+      "itemId": "itm_have-to-necessity",
+      "phraseId": "ent_have-to",
+      "phraseType": "grammar",
+      "senseKey": "necessity",
+      "usageNoteZh": "后接动词原形，表达必须做某事。",
+      "realizedForm": "have to"
+    },
+    {
+      "itemId": "itm_post-office-place",
+      "phraseId": "ent_post-office",
+      "phraseType": "compound-noun",
+      "senseKey": "place",
+      "usageNoteZh": "作名词，指办理邮政业务的场所。",
+      "realizedForm": "post office"
+    },
+    {
+      "itemId": "itm_get-up-main",
+      "phraseId": "ent_get-up",
+      "phraseType": "phrasal-verb",
+      "senseKey": "main",
+      "usageNoteZh": "动词与小品词构成整体用法；例句保留其正确的宾语位置。",
+      "realizedForm": "get up"
+    },
+    {
+      "itemId": "itm_ask-for-help-main",
+      "phraseId": "ent_ask-for-help",
+      "phraseType": "collocation",
+      "senseKey": "main",
+      "usageNoteZh": "作为固定搭配整体使用，结合例句理解宾语或语境。",
+      "realizedForm": "ask for help"
+    },
+    {
+      "itemId": "itm_on-the-left-main",
+      "phraseId": "ent_on-the-left",
+      "phraseType": "adverbial",
+      "senseKey": "main",
+      "usageNoteZh": "作时间、地点、方式或话语状语，结合例句理解位置。",
+      "realizedForm": "on the left"
+    },
+    {
+      "itemId": "itm_look-for-main",
+      "phraseId": "ent_look-for",
+      "phraseType": "prepositional-verb",
+      "senseKey": "main",
+      "usageNoteZh": "动词与介词共同构成搭配；介词后接使用对象。",
+      "realizedForm": "look for"
+    },
+    {
+      "itemId": "itm_in-front-of-main",
+      "phraseId": "ent_in-front-of",
+      "phraseType": "preposition",
+      "senseKey": "main",
+      "usageNoteZh": "作介词词组，后接名词或代词。",
+      "realizedForm": "in front of"
+    },
+    {
+      "itemId": "itm_wake-up-main",
+      "phraseId": "ent_wake-up",
+      "phraseType": "phrasal-verb",
+      "senseKey": "main",
+      "usageNoteZh": "动词与小品词构成整体用法；例句保留其正确的宾语位置。",
+      "realizedForm": "wake up"
+    },
+    {
+      "itemId": "itm_get-back-main",
+      "phraseId": "ent_get-back",
+      "phraseType": "phrasal-verb",
+      "senseKey": "main",
+      "usageNoteZh": "人从外出或旅程中返回。",
+      "realizedForm": "get back"
+    },
+    {
+      "itemId": "itm_get-back-recover",
+      "phraseId": "ent_get-back",
+      "phraseType": "phrasal-verb",
+      "senseKey": "recover",
+      "usageNoteZh": "拿回先前失去或借出的物品。",
+      "realizedForm": "get back"
+    },
+    {
+      "itemId": "itm_take-a-shower-main",
+      "phraseId": "ent_take-a-shower",
+      "phraseType": "collocation",
+      "senseKey": "main",
+      "usageNoteZh": "作为固定搭配整体使用，结合例句理解宾语或语境。",
+      "realizedForm": "take a shower"
+    },
+    {
+      "itemId": "itm_would-like-to-main",
+      "phraseId": "ent_would-like-to",
+      "phraseType": "grammar",
+      "senseKey": "main",
+      "usageNoteZh": "后接动词原形；用于礼貌表达想做的事。",
+      "realizedForm": "would like to"
+    },
+    {
+      "itemId": "itm_on-time-main",
+      "phraseId": "ent_on-time",
+      "phraseType": "adverbial",
+      "senseKey": "main",
+      "usageNoteZh": "作时间、地点、方式或话语状语，结合例句理解位置。",
+      "realizedForm": "on time"
+    },
+    {
+      "itemId": "itm_look-at-main",
+      "phraseId": "ent_look-at",
+      "phraseType": "prepositional-verb",
+      "senseKey": "main",
+      "usageNoteZh": "动词与介词共同构成搭配；介词后接使用对象。",
+      "realizedForm": "look at"
+    },
+    {
+      "itemId": "itm_sit-down-main",
+      "phraseId": "ent_sit-down",
+      "phraseType": "phrasal-verb",
+      "senseKey": "main",
+      "usageNoteZh": "动词与小品词构成整体用法；例句保留其正确的宾语位置。",
+      "realizedForm": "sit down"
+    },
+    {
+      "itemId": "itm_stand-up-main",
+      "phraseId": "ent_stand-up",
+      "phraseType": "phrasal-verb",
+      "senseKey": "main",
+      "usageNoteZh": "动词与小品词构成整体用法；例句保留其正确的宾语位置。",
+      "realizedForm": "stand up"
+    },
+    {
+      "itemId": "itm_take-care-of-main",
+      "phraseId": "ent_take-care-of",
+      "phraseType": "collocation",
+      "senseKey": "main",
+      "usageNoteZh": "作为固定搭配整体使用，结合例句理解宾语或语境。",
+      "realizedForm": "take care of"
+    },
+    {
+      "itemId": "itm_have-got-main",
+      "phraseId": "ent_have-got",
+      "phraseType": "grammar",
+      "senseKey": "main",
+      "usageNoteZh": "作为固定语法结构整体学习，结合例句掌握后续成分。",
+      "realizedForm": "have got"
+    },
+    {
+      "itemId": "itm_on-the-right-main",
+      "phraseId": "ent_on-the-right",
+      "phraseType": "adverbial",
+      "senseKey": "main",
+      "usageNoteZh": "作时间、地点、方式或话语状语，结合例句理解位置。",
+      "realizedForm": "on the right"
+    },
+    {
+      "itemId": "itm_come-from-main",
+      "phraseId": "ent_come-from",
+      "phraseType": "prepositional-verb",
+      "senseKey": "main",
+      "usageNoteZh": "动词与介词共同构成搭配；介词后接使用对象。",
+      "realizedForm": "come from"
+    },
+    {
+      "itemId": "itm_come-in-main",
+      "phraseId": "ent_come-in",
+      "phraseType": "phrasal-verb",
+      "senseKey": "main",
+      "usageNoteZh": "动词与小品词构成整体用法；例句保留其正确的宾语位置。",
+      "realizedForm": "come in"
+    },
+    {
+      "itemId": "itm_as-soon-as-main",
+      "phraseId": "ent_as-soon-as",
+      "phraseType": "conjunction",
+      "senseKey": "main",
+      "usageNoteZh": "连接句子或并列成分，结合例句理解关系。",
+      "realizedForm": "as soon as"
+    },
+    {
+      "itemId": "itm_go-out-main",
+      "phraseId": "ent_go-out",
+      "phraseType": "phrasal-verb",
+      "senseKey": "main",
+      "usageNoteZh": "人离开家或与朋友外出。",
+      "realizedForm": "go out"
+    },
+    {
+      "itemId": "itm_go-out-lights",
+      "phraseId": "ent_go-out",
+      "phraseType": "phrasal-verb",
+      "senseKey": "lights",
+      "usageNoteZh": "灯或火停止发光。",
+      "realizedForm": "went out"
+    },
+    {
+      "itemId": "itm_have-breakfast-main",
+      "phraseId": "ent_have-breakfast",
+      "phraseType": "collocation",
+      "senseKey": "main",
+      "usageNoteZh": "作为固定搭配整体使用，结合例句理解宾语或语境。",
+      "realizedForm": "have breakfast"
+    },
+    {
+      "itemId": "itm_be-able-to-main",
+      "phraseId": "ent_be-able-to",
+      "phraseType": "grammar",
+      "senseKey": "main",
+      "usageNoteZh": "后接动词原形；be 随主语和时态变化。",
+      "realizedForm": "be able to"
+    },
+    {
+      "itemId": "itm_at-home-main",
+      "phraseId": "ent_at-home",
+      "phraseType": "adverbial",
+      "senseKey": "main",
+      "usageNoteZh": "作时间、地点、方式或话语状语，结合例句理解位置。",
+      "realizedForm": "at home"
+    },
+    {
+      "itemId": "itm_train-station-main",
+      "phraseId": "ent_train-station",
+      "phraseType": "compound-noun",
+      "senseKey": "main",
+      "usageNoteZh": "整体作名词，不把其中词语逐个替换。",
+      "realizedForm": "train station"
+    },
+    {
+      "itemId": "itm_look-after-main",
+      "phraseId": "ent_look-after",
+      "phraseType": "prepositional-verb",
+      "senseKey": "main",
+      "usageNoteZh": "动词与介词共同构成搭配；介词后接使用对象。",
+      "realizedForm": "look after"
+    },
+    {
+      "itemId": "itm_come-back-main",
+      "phraseId": "ent_come-back",
+      "phraseType": "phrasal-verb",
+      "senseKey": "main",
+      "usageNoteZh": "动词与小品词构成整体用法；例句保留其正确的宾语位置。",
+      "realizedForm": "come back"
+    },
+    {
+      "itemId": "itm_go-back-main",
+      "phraseId": "ent_go-back",
+      "phraseType": "phrasal-verb",
+      "senseKey": "main",
+      "usageNoteZh": "动词与小品词构成整体用法；例句保留其正确的宾语位置。",
+      "realizedForm": "go back"
+    },
+    {
+      "itemId": "itm_slow-down-main",
+      "phraseId": "ent_slow-down",
+      "phraseType": "phrasal-verb",
+      "senseKey": "main",
+      "usageNoteZh": "动词与小品词构成整体用法；例句保留其正确的宾语位置。",
+      "realizedForm": "slow down"
+    },
+    {
+      "itemId": "itm_go-shopping-main",
+      "phraseId": "ent_go-shopping",
+      "phraseType": "collocation",
+      "senseKey": "main",
+      "usageNoteZh": "作为固定搭配整体使用，结合例句理解宾语或语境。",
+      "realizedForm": "go shopping"
+    },
+    {
+      "itemId": "itm_there-is-main",
+      "phraseId": "ent_there-is",
+      "phraseType": "grammar",
+      "senseKey": "main",
+      "usageNoteZh": "后接单数可数名词或不可数名词，表示某处有某物。",
+      "realizedForm": "there is"
+    },
+    {
+      "itemId": "itm_in-time-main",
+      "phraseId": "ent_in-time",
+      "phraseType": "adverbial",
+      "senseKey": "main",
+      "usageNoteZh": "作时间、地点、方式或话语状语，结合例句理解位置。",
+      "realizedForm": "in time"
+    },
+    {
+      "itemId": "itm_phone-number-main",
+      "phraseId": "ent_phone-number",
+      "phraseType": "compound-noun",
+      "senseKey": "main",
+      "usageNoteZh": "整体作名词，不把其中词语逐个替换。",
+      "realizedForm": "phone number"
+    },
+    {
+      "itemId": "itm_wait-for-main",
+      "phraseId": "ent_wait-for",
+      "phraseType": "prepositional-verb",
+      "senseKey": "main",
+      "usageNoteZh": "动词与介词共同构成搭配；介词后接使用对象。",
+      "realizedForm": "wait for"
+    },
+    {
+      "itemId": "itm_because-of-main",
+      "phraseId": "ent_because-of",
+      "phraseType": "preposition",
+      "senseKey": "main",
+      "usageNoteZh": "作介词词组，后接名词或代词。",
+      "realizedForm": "because of"
+    },
+    {
+      "itemId": "itm_hurry-up-main",
+      "phraseId": "ent_hurry-up",
+      "phraseType": "phrasal-verb",
+      "senseKey": "main",
+      "usageNoteZh": "动词与小品词构成整体用法；例句保留其正确的宾语位置。",
+      "realizedForm": "hurry up"
+    },
+    {
+      "itemId": "itm_turn-on-main",
+      "phraseId": "ent_turn-on",
+      "phraseType": "phrasal-verb",
+      "senseKey": "main",
+      "usageNoteZh": "动词与小品词构成整体用法；例句保留其正确的宾语位置。",
+      "realizedForm": "turn on"
+    },
+    {
+      "itemId": "itm_make-a-mistake-main",
+      "phraseId": "ent_make-a-mistake",
+      "phraseType": "collocation",
+      "senseKey": "main",
+      "usageNoteZh": "作为固定搭配整体使用，结合例句理解宾语或语境。",
+      "realizedForm": "make a mistake"
+    },
+    {
+      "itemId": "itm_how-much-main",
+      "phraseId": "ent_how-much",
+      "phraseType": "grammar",
+      "senseKey": "main",
+      "usageNoteZh": "作为固定语法结构整体学习，结合例句掌握后续成分。",
+      "realizedForm": "how much"
+    },
+    {
+      "itemId": "itm_at-work-main",
+      "phraseId": "ent_at-work",
+      "phraseType": "adverbial",
+      "senseKey": "main",
+      "usageNoteZh": "作时间、地点、方式或话语状语，结合例句理解位置。",
+      "realizedForm": "at work"
+    },
+    {
+      "itemId": "itm_talk-about-main",
+      "phraseId": "ent_talk-about",
+      "phraseType": "prepositional-verb",
+      "senseKey": "main",
+      "usageNoteZh": "动词与介词共同构成搭配；介词后接使用对象。",
+      "realizedForm": "talk about"
+    },
+    {
+      "itemId": "itm_turn-off-main",
+      "phraseId": "ent_turn-off",
+      "phraseType": "phrasal-verb",
+      "senseKey": "main",
+      "usageNoteZh": "动词与小品词构成整体用法；例句保留其正确的宾语位置。",
+      "realizedForm": "turn off"
+    },
+    {
+      "itemId": "itm_even-though-main",
+      "phraseId": "ent_even-though",
+      "phraseType": "conjunction",
+      "senseKey": "main",
+      "usageNoteZh": "连接句子或并列成分，结合例句理解关系。",
+      "realizedForm": "even though"
+    },
+    {
+      "itemId": "itm_put-on-main",
+      "phraseId": "ent_put-on",
+      "phraseType": "phrasal-verb",
+      "senseKey": "main",
+      "usageNoteZh": "将衣物穿到身上。",
+      "realizedForm": "put on"
+    },
+    {
+      "itemId": "itm_put-on-music",
+      "phraseId": "ent_put-on",
+      "phraseType": "phrasal-verb",
+      "senseKey": "music",
+      "usageNoteZh": "打开设备播放音乐。",
+      "realizedForm": "put on"
+    },
+    {
+      "itemId": "itm_go-for-a-walk-main",
+      "phraseId": "ent_go-for-a-walk",
+      "phraseType": "collocation",
+      "senseKey": "main",
+      "usageNoteZh": "作为固定搭配整体使用，结合例句理解宾语或语境。",
+      "realizedForm": "go for a walk"
+    },
+    {
+      "itemId": "itm_in-order-to-main",
+      "phraseId": "ent_in-order-to",
+      "phraseType": "grammar",
+      "senseKey": "main",
+      "usageNoteZh": "作为固定语法结构整体学习，结合例句掌握后续成分。",
+      "realizedForm": "in order to"
+    },
+    {
+      "itemId": "itm_at-school-main",
+      "phraseId": "ent_at-school",
+      "phraseType": "adverbial",
+      "senseKey": "main",
+      "usageNoteZh": "作时间、地点、方式或话语状语，结合例句理解位置。",
+      "realizedForm": "at school"
+    },
+    {
+      "itemId": "itm_first-name-main",
+      "phraseId": "ent_first-name",
+      "phraseType": "compound-noun",
+      "senseKey": "main",
+      "usageNoteZh": "整体作名词，不把其中词语逐个替换。",
+      "realizedForm": "first name"
+    },
+    {
+      "itemId": "itm_ask-for-main",
+      "phraseId": "ent_ask-for",
+      "phraseType": "prepositional-verb",
+      "senseKey": "main",
+      "usageNoteZh": "动词与介词共同构成搭配；介词后接使用对象。",
+      "realizedForm": "ask for"
+    },
+    {
+      "itemId": "itm_go-to-bed-main",
+      "phraseId": "ent_go-to-bed",
+      "phraseType": "collocation",
+      "senseKey": "main",
+      "usageNoteZh": "作为固定搭配整体使用，结合例句理解宾语或语境。",
+      "realizedForm": "go to bed"
+    },
+    {
+      "itemId": "itm_get-dressed-main",
+      "phraseId": "ent_get-dressed",
+      "phraseType": "collocation",
+      "senseKey": "main",
+      "usageNoteZh": "作为固定搭配整体使用，结合例句理解宾语或语境。",
+      "realizedForm": "get dressed"
+    },
+    {
+      "itemId": "itm_take-off-clothing",
+      "phraseId": "ent_take-off",
+      "phraseType": "phrasal-verb",
+      "senseKey": "clothing",
+      "usageNoteZh": "脱下衣物；可分离，代词作宾语时用 take them off。",
+      "realizedForm": "take off"
+    },
+    {
+      "itemId": "itm_take-off-aircraft",
+      "phraseId": "ent_take-off",
+      "phraseType": "phrasal-verb",
+      "senseKey": "aircraft",
+      "usageNoteZh": "飞机离开地面起飞；此义不接宾语。",
+      "realizedForm": "take off"
+    },
+    {
+      "itemId": "itm_make-friends-main",
+      "phraseId": "ent_make-friends",
+      "phraseType": "collocation",
+      "senseKey": "main",
+      "usageNoteZh": "作为固定搭配整体使用，结合例句理解宾语或语境。",
+      "realizedForm": "make friends"
+    },
+    {
+      "itemId": "itm_how-many-main",
+      "phraseId": "ent_how-many",
+      "phraseType": "grammar",
+      "senseKey": "main",
+      "usageNoteZh": "作为固定语法结构整体学习，结合例句掌握后续成分。",
+      "realizedForm": "how many"
+    },
+    {
+      "itemId": "itm_at-the-moment-main",
+      "phraseId": "ent_at-the-moment",
+      "phraseType": "adverbial",
+      "senseKey": "main",
+      "usageNoteZh": "作时间、地点、方式或话语状语，结合例句理解位置。",
+      "realizedForm": "at the moment"
+    },
+    {
+      "itemId": "itm_last-name-main",
+      "phraseId": "ent_last-name",
+      "phraseType": "compound-noun",
+      "senseKey": "main",
+      "usageNoteZh": "整体作名词，不把其中词语逐个替换。",
+      "realizedForm": "last name"
+    },
+    {
+      "itemId": "itm_think-about-main",
+      "phraseId": "ent_think-about",
+      "phraseType": "prepositional-verb",
+      "senseKey": "main",
+      "usageNoteZh": "动词与介词共同构成搭配；介词后接使用对象。",
+      "realizedForm": "think about"
+    },
+    {
+      "itemId": "itm_instead-of-main",
+      "phraseId": "ent_instead-of",
+      "phraseType": "preposition",
+      "senseKey": "main",
+      "usageNoteZh": "作介词词组，后接名词或代词。",
+      "realizedForm": "instead of"
+    },
+    {
+      "itemId": "itm_have-a-good-time-main",
+      "phraseId": "ent_have-a-good-time",
+      "phraseType": "collocation",
+      "senseKey": "main",
+      "usageNoteZh": "作为固定搭配整体使用，结合例句理解宾语或语境。",
+      "realizedForm": "have a good time"
+    },
+    {
+      "itemId": "itm_have-fun-main",
+      "phraseId": "ent_have-fun",
+      "phraseType": "collocation",
+      "senseKey": "main",
+      "usageNoteZh": "作为固定搭配整体使用，结合例句理解宾语或语境。",
+      "realizedForm": "have fun"
+    },
+    {
+      "itemId": "itm_have-a-look-main",
+      "phraseId": "ent_have-a-look",
+      "phraseType": "collocation",
+      "senseKey": "main",
+      "usageNoteZh": "作为固定搭配整体使用，结合例句理解宾语或语境。",
+      "realizedForm": "have a look"
+    },
+    {
+      "itemId": "itm_what-time-main",
+      "phraseId": "ent_what-time",
+      "phraseType": "grammar",
+      "senseKey": "main",
+      "usageNoteZh": "作为固定语法结构整体学习，结合例句掌握后续成分。",
+      "realizedForm": "what time"
+    },
+    {
+      "itemId": "itm_on-holiday-main",
+      "phraseId": "ent_on-holiday",
+      "phraseType": "adverbial",
+      "senseKey": "main",
+      "usageNoteZh": "作时间、地点、方式或话语状语，结合例句理解位置。",
+      "realizedForm": "on holiday"
+    },
+    {
+      "itemId": "itm_bus-station-main",
+      "phraseId": "ent_bus-station",
+      "phraseType": "compound-noun",
+      "senseKey": "main",
+      "usageNoteZh": "整体作名词，不把其中词语逐个替换。",
+      "realizedForm": "bus station"
+    },
+    {
+      "itemId": "itm_listen-to-main",
+      "phraseId": "ent_listen-to",
+      "phraseType": "prepositional-verb",
+      "senseKey": "main",
+      "usageNoteZh": "动词与介词共同构成搭配；介词后接使用对象。",
+      "realizedForm": "listen to"
+    },
+    {
+      "itemId": "itm_feel-sick-main",
+      "phraseId": "ent_feel-sick",
+      "phraseType": "collocation",
+      "senseKey": "main",
+      "usageNoteZh": "作为固定搭配整体使用，结合例句理解宾语或语境。",
+      "realizedForm": "feel sick"
+    },
+    {
+      "itemId": "itm_so-that-main",
+      "phraseId": "ent_so-that",
+      "phraseType": "conjunction",
+      "senseKey": "main",
+      "usageNoteZh": "连接句子或并列成分，结合例句理解关系。",
+      "realizedForm": "so that"
+    },
+    {
+      "itemId": "itm_get-well-main",
+      "phraseId": "ent_get-well",
+      "phraseType": "collocation",
+      "senseKey": "main",
+      "usageNoteZh": "作为固定搭配整体使用，结合例句理解宾语或语境。",
+      "realizedForm": "get well"
+    },
+    {
+      "itemId": "itm_get-lost-main",
+      "phraseId": "ent_get-lost",
+      "phraseType": "collocation",
+      "senseKey": "main",
+      "usageNoteZh": "作为固定搭配整体使用，结合例句理解宾语或语境。",
+      "realizedForm": "get lost"
+    },
+    {
+      "itemId": "itm_used-to-main",
+      "phraseId": "ent_used-to",
+      "phraseType": "grammar",
+      "senseKey": "main",
+      "usageNoteZh": "后接动词原形，描述过去的习惯或状态。",
+      "realizedForm": "used to"
+    },
+    {
+      "itemId": "itm_right-now-main",
+      "phraseId": "ent_right-now",
+      "phraseType": "adverbial",
+      "senseKey": "main",
+      "usageNoteZh": "作时间、地点、方式或话语状语，结合例句理解位置。",
+      "realizedForm": "right now"
+    },
+    {
+      "itemId": "itm_mobile-phone-main",
+      "phraseId": "ent_mobile-phone",
+      "phraseType": "compound-noun",
+      "senseKey": "main",
+      "usageNoteZh": "整体作名词，不把其中词语逐个替换。",
+      "realizedForm": "mobile phone"
+    },
+    {
+      "itemId": "itm_look-forward-to-main",
+      "phraseId": "ent_look-forward-to",
+      "phraseType": "prepositional-verb",
+      "senseKey": "main",
+      "usageNoteZh": "to 是介词，后接名词或动词-ing 形式，不直接接动词原形。",
+      "realizedForm": "look forward to"
+    },
+    {
+      "itemId": "itm_be-good-at-main",
+      "phraseId": "ent_be-good-at",
+      "phraseType": "collocation",
+      "senseKey": "main",
+      "usageNoteZh": "作为固定搭配整体使用，结合例句理解宾语或语境。",
+      "realizedForm": "be good at"
+    },
+    {
+      "itemId": "itm_be-late-for-main",
+      "phraseId": "ent_be-late-for",
+      "phraseType": "collocation",
+      "senseKey": "main",
+      "usageNoteZh": "for 后接学校、工作、会议等迟到的目标。",
+      "realizedForm": "be late for"
+    },
+    {
+      "itemId": "itm_try-on-main",
+      "phraseId": "ent_try-on",
+      "phraseType": "phrasal-verb",
+      "senseKey": "main",
+      "usageNoteZh": "动词与小品词构成整体用法；例句保留其正确的宾语位置。",
+      "realizedForm": "try on"
+    },
+    {
+      "itemId": "itm_how-long-duration",
+      "phraseId": "ent_how-long",
+      "phraseType": "grammar",
+      "senseKey": "duration",
+      "usageNoteZh": "询问事情持续多久。",
+      "realizedForm": "how long"
+    },
+    {
+      "itemId": "itm_how-long-length",
+      "phraseId": "ent_how-long",
+      "phraseType": "grammar",
+      "senseKey": "length",
+      "usageNoteZh": "询问物体有多长。",
+      "realizedForm": "how long"
+    },
+    {
+      "itemId": "itm_a-lot-of-main",
+      "phraseId": "ent_a-lot-of",
+      "phraseType": "grammar",
+      "senseKey": "main",
+      "usageNoteZh": "作为固定语法结构整体学习，结合例句掌握后续成分。",
+      "realizedForm": "a lot of"
+    },
+    {
+      "itemId": "itm_at-first-main",
+      "phraseId": "ent_at-first",
+      "phraseType": "adverbial",
+      "senseKey": "main",
+      "usageNoteZh": "作时间、地点、方式或话语状语，结合例句理解位置。",
+      "realizedForm": "at first"
+    },
+    {
+      "itemId": "itm_phone-call-main",
+      "phraseId": "ent_phone-call",
+      "phraseType": "compound-noun",
+      "senseKey": "main",
+      "usageNoteZh": "整体作名词，不把其中词语逐个替换。",
+      "realizedForm": "phone call"
+    },
+    {
+      "itemId": "itm_speak-to-main",
+      "phraseId": "ent_speak-to",
+      "phraseType": "prepositional-verb",
+      "senseKey": "main",
+      "usageNoteZh": "动词与介词共同构成搭配；介词后接使用对象。",
+      "realizedForm": "speak to"
+    },
+    {
+      "itemId": "itm_out-of-main",
+      "phraseId": "ent_out-of",
+      "phraseType": "preposition",
+      "senseKey": "main",
+      "usageNoteZh": "表示物品从某个容器内部出来。",
+      "realizedForm": "out of"
+    },
+    {
+      "itemId": "itm_out-of-without",
+      "phraseId": "ent_out-of",
+      "phraseType": "preposition",
+      "senseKey": "without",
+      "usageNoteZh": "表示某物已经用完或没有存货。",
+      "realizedForm": "out of"
+    },
+    {
+      "itemId": "itm_a-little-amount",
+      "phraseId": "ent_a-little",
+      "phraseType": "grammar",
+      "senseKey": "amount",
+      "usageNoteZh": "放在不可数名词前，表示少量。",
+      "realizedForm": "a little"
+    },
+    {
+      "itemId": "itm_a-little-degree",
+      "phraseId": "ent_a-little",
+      "phraseType": "grammar",
+      "senseKey": "degree",
+      "usageNoteZh": "放在形容词前，表示程度略微。",
+      "realizedForm": "a little"
+    },
+    {
+      "itemId": "itm_a-few-main",
+      "phraseId": "ent_a-few",
+      "phraseType": "grammar",
+      "senseKey": "main",
+      "usageNoteZh": "后接可数名词复数。",
+      "realizedForm": "a few"
+    },
+    {
+      "itemId": "itm_have-a-rest-main",
+      "phraseId": "ent_have-a-rest",
+      "phraseType": "collocation",
+      "senseKey": "main",
+      "usageNoteZh": "作为固定搭配整体使用，结合例句理解宾语或语境。",
+      "realizedForm": "have a rest"
+    },
+    {
+      "itemId": "itm_a-pair-of-main",
+      "phraseId": "ent_a-pair-of",
+      "phraseType": "grammar",
+      "senseKey": "main",
+      "usageNoteZh": "后接常成对使用的名词。",
+      "realizedForm": "a pair of"
+    },
+    {
+      "itemId": "itm_in-the-morning-main",
+      "phraseId": "ent_in-the-morning",
+      "phraseType": "adverbial",
+      "senseKey": "main",
+      "usageNoteZh": "作时间、地点、方式或话语状语，结合例句理解位置。",
+      "realizedForm": "in the morning"
+    },
+    {
+      "itemId": "itm_email-address-main",
+      "phraseId": "ent_email-address",
+      "phraseType": "compound-noun",
+      "senseKey": "main",
+      "usageNoteZh": "整体作名词，不把其中词语逐个替换。",
+      "realizedForm": "email address"
+    },
+    {
+      "itemId": "itm_a-piece-of-main",
+      "phraseId": "ent_a-piece-of",
+      "phraseType": "grammar",
+      "senseKey": "main",
+      "usageNoteZh": "后接不可数名词，表达一份、一块等。",
+      "realizedForm": "a piece of"
+    },
+    {
+      "itemId": "itm_be-going-to-main",
+      "phraseId": "ent_be-going-to",
+      "phraseType": "grammar",
+      "senseKey": "main",
+      "usageNoteZh": "后接动词原形；be 随主语变化，表达计划。",
+      "realizedForm": "am going to"
+    },
+    {
+      "itemId": "itm_as-long-as-main",
+      "phraseId": "ent_as-long-as",
+      "phraseType": "conjunction",
+      "senseKey": "main",
+      "usageNoteZh": "连接句子或并列成分，结合例句理解关系。",
+      "realizedForm": "as long as"
+    },
+    {
+      "itemId": "itm_at-night-main",
+      "phraseId": "ent_at-night",
+      "phraseType": "adverbial",
+      "senseKey": "main",
+      "usageNoteZh": "作时间、地点、方式或话语状语，结合例句理解位置。",
+      "realizedForm": "at night"
+    },
+    {
+      "itemId": "itm_all-day-main",
+      "phraseId": "ent_all-day",
+      "phraseType": "adverbial",
+      "senseKey": "main",
+      "usageNoteZh": "作时间、地点、方式或话语状语，结合例句理解位置。",
+      "realizedForm": "all day"
+    },
+    {
+      "itemId": "itm_have-got-to-main",
+      "phraseId": "ent_have-got-to",
+      "phraseType": "grammar",
+      "senseKey": "main",
+      "usageNoteZh": "后接动词原形；口语中表达必须。",
+      "realizedForm": "have got to"
+    },
+    {
+      "itemId": "itm_every-day-main",
+      "phraseId": "ent_every-day",
+      "phraseType": "adverbial",
+      "senseKey": "main",
+      "usageNoteZh": "作时间、地点、方式或话语状语，结合例句理解位置。",
+      "realizedForm": "every day"
+    },
+    {
+      "itemId": "itm_once-a-week-main",
+      "phraseId": "ent_once-a-week",
+      "phraseType": "adverbial",
+      "senseKey": "main",
+      "usageNoteZh": "作时间、地点、方式或话语状语，结合例句理解位置。",
+      "realizedForm": "once a week"
+    },
+    {
+      "itemId": "itm_hear-from-main",
+      "phraseId": "ent_hear-from",
+      "phraseType": "prepositional-verb",
+      "senseKey": "main",
+      "usageNoteZh": "动词与介词共同构成搭配；介词后接使用对象。",
+      "realizedForm": "hear from"
+    },
+    {
+      "itemId": "itm_one-day-main",
+      "phraseId": "ent_one-day",
+      "phraseType": "adverbial",
+      "senseKey": "main",
+      "usageNoteZh": "作时间、地点、方式或话语状语，结合例句理解位置。",
+      "realizedForm": "one day"
+    },
+    {
+      "itemId": "itm_of-course-main",
+      "phraseId": "ent_of-course",
+      "phraseType": "adverbial",
+      "senseKey": "main",
+      "usageNoteZh": "作时间、地点、方式或话语状语，结合例句理解位置。",
+      "realizedForm": "of course"
+    },
+    {
+      "itemId": "itm_look-up-main",
+      "phraseId": "ent_look-up",
+      "phraseType": "phrasal-verb",
+      "senseKey": "main",
+      "usageNoteZh": "动词与小品词构成整体用法；例句保留其正确的宾语位置。",
+      "realizedForm": "look up"
+    },
+    {
+      "itemId": "itm_on-foot-main",
+      "phraseId": "ent_on-foot",
+      "phraseType": "adverbial",
+      "senseKey": "main",
+      "usageNoteZh": "作时间、地点、方式或话语状语，结合例句理解位置。",
+      "realizedForm": "on foot"
+    },
+    {
+      "itemId": "itm_how-often-main",
+      "phraseId": "ent_how-often",
+      "phraseType": "grammar",
+      "senseKey": "main",
+      "usageNoteZh": "作为固定语法结构整体学习，结合例句掌握后续成分。",
+      "realizedForm": "how often"
+    },
+    {
+      "itemId": "itm_in-the-end-main",
+      "phraseId": "ent_in-the-end",
+      "phraseType": "adverbial",
+      "senseKey": "main",
+      "usageNoteZh": "作时间、地点、方式或话语状语，结合例句理解位置。",
+      "realizedForm": "in the end"
+    },
+    {
+      "itemId": "itm_cash-machine-main",
+      "phraseId": "ent_cash-machine",
+      "phraseType": "compound-noun",
+      "senseKey": "main",
+      "usageNoteZh": "整体作名词，不把其中词语逐个替换。",
+      "realizedForm": "cash machine"
+    },
+    {
+      "itemId": "itm_look-out-for-notice",
+      "phraseId": "ent_look-out-for",
+      "phraseType": "prepositional-verb",
+      "senseKey": "notice",
+      "usageNoteZh": "留意寻找某个目标。",
+      "realizedForm": "look out for"
+    },
+    {
+      "itemId": "itm_look-out-for-danger",
+      "phraseId": "ent_look-out-for",
+      "phraseType": "prepositional-verb",
+      "senseKey": "danger",
+      "usageNoteZh": "提醒留意可能遇到的危险。",
+      "realizedForm": "look out for"
+    },
+    {
+      "itemId": "itm_away-from-main",
+      "phraseId": "ent_away-from",
+      "phraseType": "preposition",
+      "senseKey": "main",
+      "usageNoteZh": "作介词词组，后接名词或代词。",
+      "realizedForm": "away from"
+    },
+    {
+      "itemId": "itm_as-well-as-main",
+      "phraseId": "ent_as-well-as",
+      "phraseType": "conjunction",
+      "senseKey": "main",
+      "usageNoteZh": "连接并列的名词或其它同类成分。",
+      "realizedForm": "as well as"
+    },
+    {
+      "itemId": "itm_look-around-main",
+      "phraseId": "ent_look-around",
+      "phraseType": "phrasal-verb",
+      "senseKey": "main",
+      "usageNoteZh": "动词与小品词构成整体用法；例句保留其正确的宾语位置。",
+      "realizedForm": "look around"
+    },
+    {
+      "itemId": "itm_take-a-break-main",
+      "phraseId": "ent_take-a-break",
+      "phraseType": "collocation",
+      "senseKey": "main",
+      "usageNoteZh": "作为固定搭配整体使用，结合例句理解宾语或语境。",
+      "realizedForm": "take a break"
+    },
+    {
+      "itemId": "itm_what-kind-of-main",
+      "phraseId": "ent_what-kind-of",
+      "phraseType": "grammar",
+      "senseKey": "main",
+      "usageNoteZh": "作为固定语法结构整体学习，结合例句掌握后续成分。",
+      "realizedForm": "what kind of"
+    },
+    {
+      "itemId": "itm_for-now-main",
+      "phraseId": "ent_for-now",
+      "phraseType": "adverbial",
+      "senseKey": "main",
+      "usageNoteZh": "作时间、地点、方式或话语状语，结合例句理解位置。",
+      "realizedForm": "for now"
+    },
+    {
+      "itemId": "itm_shopping-centre-main",
+      "phraseId": "ent_shopping-centre",
+      "phraseType": "compound-noun",
+      "senseKey": "main",
+      "usageNoteZh": "整体作名词，不把其中词语逐个替换。",
+      "realizedForm": "shopping centre"
+    },
+    {
+      "itemId": "itm_across-from-main",
+      "phraseId": "ent_across-from",
+      "phraseType": "preposition",
+      "senseKey": "main",
+      "usageNoteZh": "作介词词组，后接名词或代词。",
+      "realizedForm": "across from"
+    },
+    {
+      "itemId": "itm_close-to-main",
+      "phraseId": "ent_close-to",
+      "phraseType": "preposition",
+      "senseKey": "main",
+      "usageNoteZh": "作介词词组，后接名词或代词。",
+      "realizedForm": "close to"
+    },
+    {
+      "itemId": "itm_find-out-main",
+      "phraseId": "ent_find-out",
+      "phraseType": "phrasal-verb",
+      "senseKey": "main",
+      "usageNoteZh": "动词与小品词构成整体用法；例句保留其正确的宾语位置。",
+      "realizedForm": "find out"
+    },
+    {
+      "itemId": "itm_pick-up-lift",
+      "phraseId": "ent_pick-up",
+      "phraseType": "phrasal-verb",
+      "senseKey": "lift",
+      "usageNoteZh": "拿起物品；可分离，代词作宾语时用 pick it up。",
+      "realizedForm": "pick up"
+    },
+    {
+      "itemId": "itm_pick-up-collect-person",
+      "phraseId": "ent_pick-up",
+      "phraseType": "phrasal-verb",
+      "senseKey": "collect-person",
+      "usageNoteZh": "到约定地点接某人；代词作宾语时用 pick them up。",
+      "realizedForm": "pick up"
+    },
+    {
+      "itemId": "itm_go-for-a-run-main",
+      "phraseId": "ent_go-for-a-run",
+      "phraseType": "collocation",
+      "senseKey": "main",
+      "usageNoteZh": "作为固定搭配整体使用，结合例句理解宾语或语境。",
+      "realizedForm": "go for a run"
+    },
+    {
+      "itemId": "itm_too-much-main",
+      "phraseId": "ent_too-much",
+      "phraseType": "grammar",
+      "senseKey": "main",
+      "usageNoteZh": "后接不可数名词，或单独用作过量。",
+      "realizedForm": "too much"
+    },
+    {
+      "itemId": "itm_from-now-on-main",
+      "phraseId": "ent_from-now-on",
+      "phraseType": "adverbial",
+      "senseKey": "main",
+      "usageNoteZh": "作时间、地点、方式或话语状语，结合例句理解位置。",
+      "realizedForm": "from now on"
+    },
+    {
+      "itemId": "itm_city-centre-main",
+      "phraseId": "ent_city-centre",
+      "phraseType": "compound-noun",
+      "senseKey": "main",
+      "usageNoteZh": "整体作名词，不把其中词语逐个替换。",
+      "realizedForm": "city centre"
+    },
+    {
+      "itemId": "itm_far-from-main",
+      "phraseId": "ent_far-from",
+      "phraseType": "preposition",
+      "senseKey": "main",
+      "usageNoteZh": "作介词词组，后接名词或代词。",
+      "realizedForm": "far from"
+    },
+    {
+      "itemId": "itm_in-the-middle-of-main",
+      "phraseId": "ent_in-the-middle-of",
+      "phraseType": "preposition",
+      "senseKey": "main",
+      "usageNoteZh": "作介词词组，后接名词或代词。",
+      "realizedForm": "in the middle of"
+    },
+    {
+      "itemId": "itm_put-down-main",
+      "phraseId": "ent_put-down",
+      "phraseType": "phrasal-verb",
+      "senseKey": "main",
+      "usageNoteZh": "动词与小品词构成整体用法；例句保留其正确的宾语位置。",
+      "realizedForm": "put down"
+    },
+    {
+      "itemId": "itm_give-back-main",
+      "phraseId": "ent_give-back",
+      "phraseType": "phrasal-verb",
+      "senseKey": "main",
+      "usageNoteZh": "动词与小品词构成整体用法；例句保留其正确的宾语位置。",
+      "realizedForm": "give back"
+    },
+    {
+      "itemId": "itm_do-the-dishes-main",
+      "phraseId": "ent_do-the-dishes",
+      "phraseType": "collocation",
+      "senseKey": "main",
+      "usageNoteZh": "作为固定搭配整体使用，结合例句理解宾语或语境。",
+      "realizedForm": "do the dishes"
+    },
+    {
+      "itemId": "itm_too-many-main",
+      "phraseId": "ent_too-many",
+      "phraseType": "grammar",
+      "senseKey": "main",
+      "usageNoteZh": "后接可数名词复数。",
+      "realizedForm": "too many"
+    },
+    {
+      "itemId": "itm_from-time-to-time-main",
+      "phraseId": "ent_from-time-to-time",
+      "phraseType": "adverbial",
+      "senseKey": "main",
+      "usageNoteZh": "作时间、地点、方式或话语状语，结合例句理解位置。",
+      "realizedForm": "from time to time"
+    },
+    {
+      "itemId": "itm_traffic-light-main",
+      "phraseId": "ent_traffic-light",
+      "phraseType": "compound-noun",
+      "senseKey": "main",
+      "usageNoteZh": "整体作名词，不把其中词语逐个替换。",
+      "realizedForm": "traffic light"
+    },
+    {
+      "itemId": "itm_at-the-end-of-main",
+      "phraseId": "ent_at-the-end-of",
+      "phraseType": "preposition",
+      "senseKey": "main",
+      "usageNoteZh": "作介词词组，后接名词或代词。",
+      "realizedForm": "at the end of"
+    },
+    {
+      "itemId": "itm_at-the-beginning-of-main",
+      "phraseId": "ent_at-the-beginning-of",
+      "phraseType": "preposition",
+      "senseKey": "main",
+      "usageNoteZh": "作介词词组，后接名词或代词。",
+      "realizedForm": "at the beginning of"
+    },
+    {
+      "itemId": "itm_come-out-main",
+      "phraseId": "ent_come-out",
+      "phraseType": "phrasal-verb",
+      "senseKey": "main",
+      "usageNoteZh": "太阳等事物出现。",
+      "realizedForm": "come out"
+    },
+    {
+      "itemId": "itm_come-out-published",
+      "phraseId": "ent_come-out",
+      "phraseType": "phrasal-verb",
+      "senseKey": "published",
+      "usageNoteZh": "书籍等作品正式出版。",
+      "realizedForm": "come out"
+    },
+    {
+      "itemId": "itm_get-in-main",
+      "phraseId": "ent_get-in",
+      "phraseType": "phrasal-verb",
+      "senseKey": "main",
+      "usageNoteZh": "进入小汽车等车辆。",
+      "realizedForm": "get in"
+    },
+    {
+      "itemId": "itm_get-in-arrive",
+      "phraseId": "ent_get-in",
+      "phraseType": "phrasal-verb",
+      "senseKey": "arrive",
+      "usageNoteZh": "火车等交通工具到站。",
+      "realizedForm": "get in"
+    },
+    {
+      "itemId": "itm_do-the-washing-main",
+      "phraseId": "ent_do-the-washing",
+      "phraseType": "collocation",
+      "senseKey": "main",
+      "usageNoteZh": "作为固定搭配整体使用，结合例句理解宾语或语境。",
+      "realizedForm": "do the washing"
+    },
+    {
+      "itemId": "itm_at-least-main",
+      "phraseId": "ent_at-least",
+      "phraseType": "adverbial",
+      "senseKey": "main",
+      "usageNoteZh": "作时间、地点、方式或话语状语，结合例句理解位置。",
+      "realizedForm": "at least"
+    },
+    {
+      "itemId": "itm_at-most-main",
+      "phraseId": "ent_at-most",
+      "phraseType": "adverbial",
+      "senseKey": "main",
+      "usageNoteZh": "作时间、地点、方式或话语状语，结合例句理解位置。",
+      "realizedForm": "at most"
+    },
+    {
+      "itemId": "itm_car-park-main",
+      "phraseId": "ent_car-park",
+      "phraseType": "compound-noun",
+      "senseKey": "main",
+      "usageNoteZh": "整体作名词，不把其中词语逐个替换。",
+      "realizedForm": "car park"
+    },
+    {
+      "itemId": "itm_on-top-of-main",
+      "phraseId": "ent_on-top-of",
+      "phraseType": "preposition",
+      "senseKey": "main",
+      "usageNoteZh": "作介词词组，后接名词或代词。",
+      "realizedForm": "on top of"
+    },
+    {
+      "itemId": "itm_according-to-main",
+      "phraseId": "ent_according-to",
+      "phraseType": "preposition",
+      "senseKey": "main",
+      "usageNoteZh": "作介词词组，后接名词或代词。",
+      "realizedForm": "according to"
+    },
+    {
+      "itemId": "itm_get-out-main",
+      "phraseId": "ent_get-out",
+      "phraseType": "phrasal-verb",
+      "senseKey": "main",
+      "usageNoteZh": "动词与小品词构成整体用法；例句保留其正确的宾语位置。",
+      "realizedForm": "get out"
+    },
+    {
+      "itemId": "itm_get-on-main",
+      "phraseId": "ent_get-on",
+      "phraseType": "phrasal-verb",
+      "senseKey": "main",
+      "usageNoteZh": "动词与小品词构成整体用法；例句保留其正确的宾语位置。",
+      "realizedForm": "get on"
+    },
+    {
+      "itemId": "itm_make-the-bed-main",
+      "phraseId": "ent_make-the-bed",
+      "phraseType": "collocation",
+      "senseKey": "main",
+      "usageNoteZh": "作为固定搭配整体使用，结合例句理解宾语或语境。",
+      "realizedForm": "make the bed"
+    },
+    {
+      "itemId": "itm_for-example-main",
+      "phraseId": "ent_for-example",
+      "phraseType": "adverbial",
+      "senseKey": "main",
+      "usageNoteZh": "作时间、地点、方式或话语状语，结合例句理解位置。",
+      "realizedForm": "for example"
+    },
+    {
+      "itemId": "itm_as-usual-main",
+      "phraseId": "ent_as-usual",
+      "phraseType": "adverbial",
+      "senseKey": "main",
+      "usageNoteZh": "作时间、地点、方式或话语状语，结合例句理解位置。",
+      "realizedForm": "as usual"
+    },
+    {
+      "itemId": "itm_boarding-pass-main",
+      "phraseId": "ent_boarding-pass",
+      "phraseType": "compound-noun",
+      "senseKey": "main",
+      "usageNoteZh": "整体作名词，不把其中词语逐个替换。",
+      "realizedForm": "boarding pass"
+    },
+    {
+      "itemId": "itm_up-to-maximum",
+      "phraseId": "ent_up-to",
+      "phraseType": "preposition",
+      "senseKey": "maximum",
+      "usageNoteZh": "放在数字前表示数量上限。",
+      "realizedForm": "up to"
+    },
+    {
+      "itemId": "itm_up-to-decision",
+      "phraseId": "ent_up-to",
+      "phraseType": "preposition",
+      "senseKey": "decision",
+      "usageNoteZh": "用 it's up to someone 表示由该人决定。",
+      "realizedForm": "up to"
+    },
+    {
+      "itemId": "itm_in-addition-to-main",
+      "phraseId": "ent_in-addition-to",
+      "phraseType": "preposition",
+      "senseKey": "main",
+      "usageNoteZh": "作介词词组，后接名词或代词。",
+      "realizedForm": "in addition to"
+    },
+    {
+      "itemId": "itm_get-off-main",
+      "phraseId": "ent_get-off",
+      "phraseType": "phrasal-verb",
+      "senseKey": "main",
+      "usageNoteZh": "动词与小品词构成整体用法；例句保留其正确的宾语位置。",
+      "realizedForm": "get off"
+    },
+    {
+      "itemId": "itm_come-over-main",
+      "phraseId": "ent_come-over",
+      "phraseType": "phrasal-verb",
+      "senseKey": "main",
+      "usageNoteZh": "动词与小品词构成整体用法；例句保留其正确的宾语位置。",
+      "realizedForm": "come over"
+    },
+    {
+      "itemId": "itm_make-a-phone-call-main",
+      "phraseId": "ent_make-a-phone-call",
+      "phraseType": "collocation",
+      "senseKey": "main",
+      "usageNoteZh": "作为固定搭配整体使用，结合例句理解宾语或语境。",
+      "realizedForm": "make a phone call"
+    },
+    {
+      "itemId": "itm_by-the-way-main",
+      "phraseId": "ent_by-the-way",
+      "phraseType": "adverbial",
+      "senseKey": "main",
+      "usageNoteZh": "作时间、地点、方式或话语状语，结合例句理解位置。",
+      "realizedForm": "by the way"
+    },
+    {
+      "itemId": "itm_in-fact-main",
+      "phraseId": "ent_in-fact",
+      "phraseType": "adverbial",
+      "senseKey": "main",
+      "usageNoteZh": "作时间、地点、方式或话语状语，结合例句理解位置。",
+      "realizedForm": "in fact"
+    },
+    {
+      "itemId": "itm_seat-belt-main",
+      "phraseId": "ent_seat-belt",
+      "phraseType": "compound-noun",
+      "senseKey": "main",
+      "usageNoteZh": "整体作名词，不把其中词语逐个替换。",
+      "realizedForm": "seat belt"
+    },
+    {
+      "itemId": "itm_in-case-of-main",
+      "phraseId": "ent_in-case-of",
+      "phraseType": "preposition",
+      "senseKey": "main",
+      "usageNoteZh": "后接名词，表示某种情况发生时。",
+      "realizedForm": "in case of"
+    },
+    {
+      "itemId": "itm_in-need-of-main",
+      "phraseId": "ent_in-need-of",
+      "phraseType": "preposition",
+      "senseKey": "main",
+      "usageNoteZh": "作介词词组，后接名词或代词。",
+      "realizedForm": "in need of"
+    },
+    {
+      "itemId": "itm_go-away-main",
+      "phraseId": "ent_go-away",
+      "phraseType": "phrasal-verb",
+      "senseKey": "main",
+      "usageNoteZh": "动词与小品词构成整体用法；例句保留其正确的宾语位置。",
+      "realizedForm": "go away"
+    },
+    {
+      "itemId": "itm_go-on-continue",
+      "phraseId": "ent_go-on",
+      "phraseType": "phrasal-verb",
+      "senseKey": "continue",
+      "usageNoteZh": "继续说话或做某事。",
+      "realizedForm": "go on"
+    },
+    {
+      "itemId": "itm_go-on-happen",
+      "phraseId": "ent_go-on",
+      "phraseType": "phrasal-verb",
+      "senseKey": "happen",
+      "usageNoteZh": "用 what's going on 询问正在发生的事。",
+      "realizedForm": "going on"
+    },
+    {
+      "itemId": "itm_leave-a-message-main",
+      "phraseId": "ent_leave-a-message",
+      "phraseType": "collocation",
+      "senseKey": "main",
+      "usageNoteZh": "作为固定搭配整体使用，结合例句理解宾语或语境。",
+      "realizedForm": "leave a message"
+    },
+    {
+      "itemId": "itm_by-hand-main",
+      "phraseId": "ent_by-hand",
+      "phraseType": "adverbial",
+      "senseKey": "main",
+      "usageNoteZh": "作时间、地点、方式或话语状语，结合例句理解位置。",
+      "realizedForm": "by hand"
+    },
+    {
+      "itemId": "itm_by-mistake-main",
+      "phraseId": "ent_by-mistake",
+      "phraseType": "adverbial",
+      "senseKey": "main",
+      "usageNoteZh": "作时间、地点、方式或话语状语，结合例句理解位置。",
+      "realizedForm": "by mistake"
+    },
+    {
+      "itemId": "itm_customer-service-main",
+      "phraseId": "ent_customer-service",
+      "phraseType": "compound-noun",
+      "senseKey": "main",
+      "usageNoteZh": "整体作名词，不把其中词语逐个替换。",
+      "realizedForm": "customer service"
+    },
+    {
+      "itemId": "itm_go-ahead-main",
+      "phraseId": "ent_go-ahead",
+      "phraseType": "phrasal-verb",
+      "senseKey": "main",
+      "usageNoteZh": "动词与小品词构成整体用法；例句保留其正确的宾语位置。",
+      "realizedForm": "go ahead"
+    },
+    {
+      "itemId": "itm_give-up-main",
+      "phraseId": "ent_give-up",
+      "phraseType": "phrasal-verb",
+      "senseKey": "main",
+      "usageNoteZh": "动词与小品词构成整体用法；例句保留其正确的宾语位置。",
+      "realizedForm": "give up"
+    },
+    {
+      "itemId": "itm_carry-on-main",
+      "phraseId": "ent_carry-on",
+      "phraseType": "phrasal-verb",
+      "senseKey": "main",
+      "usageNoteZh": "动词与小品词构成整体用法；例句保留其正确的宾语位置。",
+      "realizedForm": "carry on"
+    },
+    {
+      "itemId": "itm_keep-on-main",
+      "phraseId": "ent_keep-on",
+      "phraseType": "phrasal-verb",
+      "senseKey": "main",
+      "usageNoteZh": "动词与小品词构成整体用法；例句保留其正确的宾语位置。",
+      "realizedForm": "keep on"
+    },
+    {
+      "itemId": "itm_keep-in-touch-main",
+      "phraseId": "ent_keep-in-touch",
+      "phraseType": "collocation",
+      "senseKey": "main",
+      "usageNoteZh": "作为固定搭配整体使用，结合例句理解宾语或语境。",
+      "realizedForm": "keep in touch"
+    },
+    {
+      "itemId": "itm_in-person-main",
+      "phraseId": "ent_in-person",
+      "phraseType": "adverbial",
+      "senseKey": "main",
+      "usageNoteZh": "作状语，说明由本人亲自到场或办理。",
+      "realizedForm": "in person"
+    },
+    {
+      "itemId": "itm_face-to-face-main",
+      "phraseId": "ent_face-to-face",
+      "phraseType": "adverbial",
+      "senseKey": "main",
+      "usageNoteZh": "作时间、地点、方式或话语状语，结合例句理解位置。",
+      "realizedForm": "face to face"
+    },
+    {
+      "itemId": "itm_opening-hours-main",
+      "phraseId": "ent_opening-hours",
+      "phraseType": "compound-noun",
+      "senseKey": "main",
+      "usageNoteZh": "整体作名词，不把其中词语逐个替换。",
+      "realizedForm": "opening hours"
+    },
+    {
+      "itemId": "itm_hold-on-main",
+      "phraseId": "ent_hold-on",
+      "phraseType": "phrasal-verb",
+      "senseKey": "main",
+      "usageNoteZh": "动词与小品词构成整体用法；例句保留其正确的宾语位置。",
+      "realizedForm": "hold on"
+    },
+    {
+      "itemId": "itm_write-down-main",
+      "phraseId": "ent_write-down",
+      "phraseType": "phrasal-verb",
+      "senseKey": "main",
+      "usageNoteZh": "动词与小品词构成整体用法；例句保留其正确的宾语位置。",
+      "realizedForm": "write down"
+    },
+    {
+      "itemId": "itm_fill-in-main",
+      "phraseId": "ent_fill-in",
+      "phraseType": "phrasal-verb",
+      "senseKey": "main",
+      "usageNoteZh": "动词与小品词构成整体用法；例句保留其正确的宾语位置。",
+      "realizedForm": "fill in"
+    },
+    {
+      "itemId": "itm_check-in-main",
+      "phraseId": "ent_check-in",
+      "phraseType": "phrasal-verb",
+      "senseKey": "main",
+      "usageNoteZh": "动词与小品词构成整体用法；例句保留其正确的宾语位置。",
+      "realizedForm": "check in"
+    },
+    {
+      "itemId": "itm_get-in-touch-with-main",
+      "phraseId": "ent_get-in-touch-with",
+      "phraseType": "collocation",
+      "senseKey": "main",
+      "usageNoteZh": "作为固定搭配整体使用，结合例句理解宾语或语境。",
+      "realizedForm": "get in touch with"
+    },
+    {
+      "itemId": "itm_side-by-side-main",
+      "phraseId": "ent_side-by-side",
+      "phraseType": "adverbial",
+      "senseKey": "main",
+      "usageNoteZh": "作时间、地点、方式或话语状语，结合例句理解位置。",
+      "realizedForm": "side by side"
+    },
+    {
+      "itemId": "itm_on-sale-main",
+      "phraseId": "ent_on-sale",
+      "phraseType": "adverbial",
+      "senseKey": "main",
+      "usageNoteZh": "作时间、地点、方式或话语状语，结合例句理解位置。",
+      "realizedForm": "on sale"
+    },
+    {
+      "itemId": "itm_public-transport-main",
+      "phraseId": "ent_public-transport",
+      "phraseType": "compound-noun",
+      "senseKey": "main",
+      "usageNoteZh": "整体作名词，不把其中词语逐个替换。",
+      "realizedForm": "public transport"
+    },
+    {
+      "itemId": "itm_check-out-hotel",
+      "phraseId": "ent_check-out",
+      "phraseType": "phrasal-verb",
+      "senseKey": "hotel",
+      "usageNoteZh": "在酒店办理离店手续。",
+      "realizedForm": "check out"
+    },
+    {
+      "itemId": "itm_check-out-inspect",
+      "phraseId": "ent_check-out",
+      "phraseType": "phrasal-verb",
+      "senseKey": "inspect",
+      "usageNoteZh": "去看看或了解某个地方。",
+      "realizedForm": "check out"
+    },
+    {
+      "itemId": "itm_set-off-main",
+      "phraseId": "ent_set-off",
+      "phraseType": "phrasal-verb",
+      "senseKey": "main",
+      "usageNoteZh": "动词与小品词构成整体用法；例句保留其正确的宾语位置。",
+      "realizedForm": "set off"
+    },
+    {
+      "itemId": "itm_run-out-of-main",
+      "phraseId": "ent_run-out-of",
+      "phraseType": "phrasal-verb",
+      "senseKey": "main",
+      "usageNoteZh": "动词与小品词构成整体用法；例句保留其正确的宾语位置。",
+      "realizedForm": "run out of"
+    },
+    {
+      "itemId": "itm_come-across-main",
+      "phraseId": "ent_come-across",
+      "phraseType": "phrasal-verb",
+      "senseKey": "main",
+      "usageNoteZh": "动词与小品词构成整体用法；例句保留其正确的宾语位置。",
+      "realizedForm": "come across"
+    },
+    {
+      "itemId": "itm_spend-time-with-main",
+      "phraseId": "ent_spend-time-with",
+      "phraseType": "collocation",
+      "senseKey": "main",
+      "usageNoteZh": "作为固定搭配整体使用，结合例句理解宾语或语境。",
+      "realizedForm": "spend time with"
+    },
+    {
+      "itemId": "itm_out-of-order-main",
+      "phraseId": "ent_out-of-order",
+      "phraseType": "collocation",
+      "senseKey": "main",
+      "usageNoteZh": "作表语描述机器或设备，常用于 be out of order。",
+      "realizedForm": "out of order"
+    },
+    {
+      "itemId": "itm_no-longer-main",
+      "phraseId": "ent_no-longer",
+      "phraseType": "adverbial",
+      "senseKey": "main",
+      "usageNoteZh": "作时间、地点、方式或话语状语，结合例句理解位置。",
+      "realizedForm": "no longer"
+    },
+    {
+      "itemId": "itm_run-into-main",
+      "phraseId": "ent_run-into",
+      "phraseType": "phrasal-verb",
+      "senseKey": "main",
+      "usageNoteZh": "意外碰见某人。",
+      "realizedForm": "run into"
+    },
+    {
+      "itemId": "itm_run-into-collision",
+      "phraseId": "ent_run-into",
+      "phraseType": "phrasal-verb",
+      "senseKey": "collision",
+      "usageNoteZh": "车辆意外撞上物体。",
+      "realizedForm": "ran into"
+    },
+    {
+      "itemId": "itm_make-up-verb-phrase-invent",
+      "phraseId": "ent_make-up-verb-phrase",
+      "phraseType": "phrasal-verb",
+      "senseKey": "invent",
+      "usageNoteZh": "编造故事；可分离，代词作宾语时用 make it up。",
+      "realizedForm": "make up"
+    },
+    {
+      "itemId": "itm_make-up-verb-phrase-reconcile",
+      "phraseId": "ent_make-up-verb-phrase",
+      "phraseType": "phrasal-verb",
+      "senseKey": "reconcile",
+      "usageNoteZh": "争吵后和好；此义通常不接宾语。",
+      "realizedForm": "make up"
+    },
+    {
+      "itemId": "itm_work-out-solve",
+      "phraseId": "ent_work-out",
+      "phraseType": "phrasal-verb",
+      "senseKey": "solve",
+      "usageNoteZh": "算出答案；可分离，代词作宾语时用 work it out。",
+      "realizedForm": "work out"
+    },
+    {
+      "itemId": "itm_work-out-exercise",
+      "phraseId": "ent_work-out",
+      "phraseType": "phrasal-verb",
+      "senseKey": "exercise",
+      "usageNoteZh": "进行身体锻炼；此义通常不接宾语。",
+      "realizedForm": "work out"
+    },
+    {
+      "itemId": "itm_turn-around-main",
+      "phraseId": "ent_turn-around",
+      "phraseType": "phrasal-verb",
+      "senseKey": "main",
+      "usageNoteZh": "动词与小品词构成整体用法；例句保留其正确的宾语位置。",
+      "realizedForm": "turn around"
+    },
+    {
+      "itemId": "itm_turn-back-main",
+      "phraseId": "ent_turn-back",
+      "phraseType": "phrasal-verb",
+      "senseKey": "main",
+      "usageNoteZh": "动词与小品词构成整体用法；例句保留其正确的宾语位置。",
+      "realizedForm": "turn back"
+    },
+    {
+      "itemId": "itm_catch-a-cold-main",
+      "phraseId": "ent_catch-a-cold",
+      "phraseType": "collocation",
+      "senseKey": "main",
+      "usageNoteZh": "作为固定搭配整体使用，结合例句理解宾语或语境。",
+      "realizedForm": "catch a cold"
+    },
+    {
+      "itemId": "itm_on-the-way-main",
+      "phraseId": "ent_on-the-way",
+      "phraseType": "adverbial",
+      "senseKey": "main",
+      "usageNoteZh": "作时间、地点、方式或话语状语，结合例句理解位置。",
+      "realizedForm": "on the way"
+    },
+    {
+      "itemId": "itm_in-a-hurry-main",
+      "phraseId": "ent_in-a-hurry",
+      "phraseType": "adverbial",
+      "senseKey": "main",
+      "usageNoteZh": "作时间、地点、方式或话语状语，结合例句理解位置。",
+      "realizedForm": "in a hurry"
+    },
+    {
+      "itemId": "itm_bring-back-main",
+      "phraseId": "ent_bring-back",
+      "phraseType": "phrasal-verb",
+      "senseKey": "main",
+      "usageNoteZh": "动词与小品词构成整体用法；例句保留其正确的宾语位置。",
+      "realizedForm": "bring back"
+    },
+    {
+      "itemId": "itm_take-back-return-item",
+      "phraseId": "ent_take-back",
+      "phraseType": "phrasal-verb",
+      "senseKey": "return-item",
+      "usageNoteZh": "把购买的商品退回商店；代词作宾语时用 take it back。",
+      "realizedForm": "take back"
+    },
+    {
+      "itemId": "itm_take-back-retract",
+      "phraseId": "ent_take-back",
+      "phraseType": "phrasal-verb",
+      "senseKey": "retract",
+      "usageNoteZh": "收回先前说过的话；代词作宾语时用 take it back。",
+      "realizedForm": "take back"
+    },
+    {
+      "itemId": "itm_put-away-main",
+      "phraseId": "ent_put-away",
+      "phraseType": "phrasal-verb",
+      "senseKey": "main",
+      "usageNoteZh": "动词与小品词构成整体用法；例句保留其正确的宾语位置。",
+      "realizedForm": "put away"
+    },
+    {
+      "itemId": "itm_throw-away-main",
+      "phraseId": "ent_throw-away",
+      "phraseType": "phrasal-verb",
+      "senseKey": "main",
+      "usageNoteZh": "动词与小品词构成整体用法；例句保留其正确的宾语位置。",
+      "realizedForm": "throw away"
+    },
+    {
+      "itemId": "itm_take-out-main",
+      "phraseId": "ent_take-out",
+      "phraseType": "phrasal-verb",
+      "senseKey": "main",
+      "usageNoteZh": "动词与小品词构成整体用法；例句保留其正确的宾语位置。",
+      "realizedForm": "take out"
+    },
+    {
+      "itemId": "itm_make-a-reservation-main",
+      "phraseId": "ent_make-a-reservation",
+      "phraseType": "collocation",
+      "senseKey": "main",
+      "usageNoteZh": "作为固定搭配整体使用，结合例句理解宾语或语境。",
+      "realizedForm": "make a reservation"
+    },
+    {
+      "itemId": "itm_in-advance-main",
+      "phraseId": "ent_in-advance",
+      "phraseType": "adverbial",
+      "senseKey": "main",
+      "usageNoteZh": "作时间、地点、方式或话语状语，结合例句理解位置。",
+      "realizedForm": "in advance"
+    },
+    {
+      "itemId": "itm_for-a-while-main",
+      "phraseId": "ent_for-a-while",
+      "phraseType": "adverbial",
+      "senseKey": "main",
+      "usageNoteZh": "作时间、地点、方式或话语状语，结合例句理解位置。",
+      "realizedForm": "for a while"
+    },
+    {
+      "itemId": "itm_put-back-main",
+      "phraseId": "ent_put-back",
+      "phraseType": "phrasal-verb",
+      "senseKey": "main",
+      "usageNoteZh": "动词与小品词构成整体用法；例句保留其正确的宾语位置。",
+      "realizedForm": "put back"
+    },
+    {
+      "itemId": "itm_hang-up-clothing",
+      "phraseId": "ent_hang-up",
+      "phraseType": "phrasal-verb",
+      "senseKey": "clothing",
+      "usageNoteZh": "把衣服挂在衣架等位置。",
+      "realizedForm": "hang up"
+    },
+    {
+      "itemId": "itm_hang-up-main",
+      "phraseId": "ent_hang-up",
+      "phraseType": "phrasal-verb",
+      "senseKey": "main",
+      "usageNoteZh": "结束电话通话。",
+      "realizedForm": "hang up"
+    },
+    {
+      "itemId": "itm_call-back-main",
+      "phraseId": "ent_call-back",
+      "phraseType": "phrasal-verb",
+      "senseKey": "main",
+      "usageNoteZh": "动词与小品词构成整体用法；例句保留其正确的宾语位置。",
+      "realizedForm": "call back"
+    },
+    {
+      "itemId": "itm_call-off-main",
+      "phraseId": "ent_call-off",
+      "phraseType": "phrasal-verb",
+      "senseKey": "main",
+      "usageNoteZh": "动词与小品词构成整体用法；例句保留其正确的宾语位置。",
+      "realizedForm": "call off"
+    },
+    {
+      "itemId": "itm_show-up-main",
+      "phraseId": "ent_show-up",
+      "phraseType": "phrasal-verb",
+      "senseKey": "main",
+      "usageNoteZh": "动词与小品词构成整体用法；例句保留其正确的宾语位置。",
+      "realizedForm": "show up"
+    },
+    {
+      "itemId": "itm_pay-by-card-main",
+      "phraseId": "ent_pay-by-card",
+      "phraseType": "collocation",
+      "senseKey": "main",
+      "usageNoteZh": "作为固定搭配整体使用，结合例句理解宾语或语境。",
+      "realizedForm": "pay by card"
+    },
+    {
+      "itemId": "itm_at-the-same-time-main",
+      "phraseId": "ent_at-the-same-time",
+      "phraseType": "adverbial",
+      "senseKey": "main",
+      "usageNoteZh": "作时间、地点、方式或话语状语，结合例句理解位置。",
+      "realizedForm": "at the same time"
+    },
+    {
+      "itemId": "itm_first-of-all-main",
+      "phraseId": "ent_first-of-all",
+      "phraseType": "adverbial",
+      "senseKey": "main",
+      "usageNoteZh": "作时间、地点、方式或话语状语，结合例句理解位置。",
+      "realizedForm": "first of all"
+    },
+    {
+      "itemId": "itm_grow-up-main",
+      "phraseId": "ent_grow-up",
+      "phraseType": "phrasal-verb",
+      "senseKey": "main",
+      "usageNoteZh": "动词与小品词构成整体用法；例句保留其正确的宾语位置。",
+      "realizedForm": "grow up"
+    },
+    {
+      "itemId": "itm_move-in-main",
+      "phraseId": "ent_move-in",
+      "phraseType": "phrasal-verb",
+      "senseKey": "main",
+      "usageNoteZh": "动词与小品词构成整体用法；例句保留其正确的宾语位置。",
+      "realizedForm": "move in"
+    },
+    {
+      "itemId": "itm_move-out-main",
+      "phraseId": "ent_move-out",
+      "phraseType": "phrasal-verb",
+      "senseKey": "main",
+      "usageNoteZh": "动词与小品词构成整体用法；例句保留其正确的宾语位置。",
+      "realizedForm": "move out"
+    },
+    {
+      "itemId": "itm_break-down-main",
+      "phraseId": "ent_break-down",
+      "phraseType": "phrasal-verb",
+      "senseKey": "main",
+      "usageNoteZh": "动词与小品词构成整体用法；例句保留其正确的宾语位置。",
+      "realizedForm": "break down"
+    },
+    {
+      "itemId": "itm_break-up-main",
+      "phraseId": "ent_break-up",
+      "phraseType": "phrasal-verb",
+      "senseKey": "main",
+      "usageNoteZh": "动词与小品词构成整体用法；例句保留其正确的宾语位置。",
+      "realizedForm": "break up"
+    },
+    {
+      "itemId": "itm_pay-in-cash-main",
+      "phraseId": "ent_pay-in-cash",
+      "phraseType": "collocation",
+      "senseKey": "main",
+      "usageNoteZh": "作为固定搭配整体使用，结合例句理解宾语或语境。",
+      "realizedForm": "pay in cash"
+    },
+    {
+      "itemId": "itm_by-oneself-main",
+      "phraseId": "ent_by-oneself",
+      "phraseType": "adverbial",
+      "senseKey": "main",
+      "usageNoteZh": "oneself 随主语变为 myself、yourself 等形式。",
+      "realizedForm": "by myself"
+    },
+    {
+      "itemId": "itm_cut-down-on-main",
+      "phraseId": "ent_cut-down-on",
+      "phraseType": "phrasal-verb",
+      "senseKey": "main",
+      "usageNoteZh": "动词与小品词构成整体用法；例句保留其正确的宾语位置。",
+      "realizedForm": "cut down on"
+    },
+    {
+      "itemId": "itm_turn-up-volume",
+      "phraseId": "ent_turn-up",
+      "phraseType": "phrasal-verb",
+      "senseKey": "volume",
+      "usageNoteZh": "把声音调大。",
+      "realizedForm": "turn up"
+    },
+    {
+      "itemId": "itm_turn-up-appear",
+      "phraseId": "ent_turn-up",
+      "phraseType": "phrasal-verb",
+      "senseKey": "appear",
+      "usageNoteZh": "人出现或到场。",
+      "realizedForm": "turn up"
+    },
+    {
+      "itemId": "itm_turn-down-volume",
+      "phraseId": "ent_turn-down",
+      "phraseType": "phrasal-verb",
+      "senseKey": "volume",
+      "usageNoteZh": "把声音调小。",
+      "realizedForm": "turn down"
+    },
+    {
+      "itemId": "itm_turn-down-reject",
+      "phraseId": "ent_turn-down",
+      "phraseType": "phrasal-verb",
+      "senseKey": "reject",
+      "usageNoteZh": "拒绝别人给出的提议。",
+      "realizedForm": "turn down"
+    },
+    {
+      "itemId": "itm_get-on-with-main",
+      "phraseId": "ent_get-on-with",
+      "phraseType": "phrasal-verb",
+      "senseKey": "main",
+      "usageNoteZh": "动词与小品词构成整体用法；例句保留其正确的宾语位置。",
+      "realizedForm": "get on with"
+    },
+    {
+      "itemId": "itm_get-together-main",
+      "phraseId": "ent_get-together",
+      "phraseType": "phrasal-verb",
+      "senseKey": "main",
+      "usageNoteZh": "动词与小品词构成整体用法；例句保留其正确的宾语位置。",
+      "realizedForm": "get together"
+    },
+    {
+      "itemId": "itm_eat-out-main",
+      "phraseId": "ent_eat-out",
+      "phraseType": "phrasal-verb",
+      "senseKey": "main",
+      "usageNoteZh": "动词与小品词构成整体用法；例句保留其正确的宾语位置。",
+      "realizedForm": "eat out"
+    },
+    {
+      "itemId": "itm_ask-for-directions-main",
+      "phraseId": "ent_ask-for-directions",
+      "phraseType": "collocation",
+      "senseKey": "main",
+      "usageNoteZh": "作为固定搭配整体使用，结合例句理解宾语或语境。",
+      "realizedForm": "ask for directions"
+    },
+    {
+      "itemId": "itm_take-away-food",
+      "phraseId": "ent_take-away",
+      "phraseType": "phrasal-verb",
+      "senseKey": "food",
+      "usageNoteZh": "把餐食打包带走。",
+      "realizedForm": "take away"
+    },
+    {
+      "itemId": "itm_take-away-remove",
+      "phraseId": "ent_take-away",
+      "phraseType": "phrasal-verb",
+      "senseKey": "remove",
+      "usageNoteZh": "把物品从原处拿走。",
+      "realizedForm": "take away"
+    },
+    {
+      "itemId": "itm_come-along-main",
+      "phraseId": "ent_come-along",
+      "phraseType": "phrasal-verb",
+      "senseKey": "main",
+      "usageNoteZh": "动词与小品词构成整体用法；例句保留其正确的宾语位置。",
+      "realizedForm": "come along"
+    },
+    {
+      "itemId": "itm_fall-down-main",
+      "phraseId": "ent_fall-down",
+      "phraseType": "phrasal-verb",
+      "senseKey": "main",
+      "usageNoteZh": "动词与小品词构成整体用法；例句保留其正确的宾语位置。",
+      "realizedForm": "fall down"
+    },
+    {
+      "itemId": "itm_make-a-decision-main",
+      "phraseId": "ent_make-a-decision",
+      "phraseType": "collocation",
+      "senseKey": "main",
+      "usageNoteZh": "作为固定搭配整体使用，结合例句理解宾语或语境。",
+      "realizedForm": "make a decision"
+    },
+    {
+      "itemId": "itm_make-a-plan-main",
+      "phraseId": "ent_make-a-plan",
+      "phraseType": "collocation",
+      "senseKey": "main",
+      "usageNoteZh": "作为固定搭配整体使用，结合例句理解宾语或语境。",
+      "realizedForm": "make a plan"
+    },
+    {
+      "itemId": "itm_make-a-choice-main",
+      "phraseId": "ent_make-a-choice",
+      "phraseType": "collocation",
+      "senseKey": "main",
+      "usageNoteZh": "作为固定搭配整体使用，结合例句理解宾语或语境。",
+      "realizedForm": "make a choice"
+    },
+    {
+      "itemId": "itm_make-sure-main",
+      "phraseId": "ent_make-sure",
+      "phraseType": "collocation",
+      "senseKey": "main",
+      "usageNoteZh": "作为固定搭配整体使用，结合例句理解宾语或语境。",
+      "realizedForm": "make sure"
+    },
+    {
+      "itemId": "itm_pay-attention-to-main",
+      "phraseId": "ent_pay-attention-to",
+      "phraseType": "collocation",
+      "senseKey": "main",
+      "usageNoteZh": "作为固定搭配整体使用，结合例句理解宾语或语境。",
+      "realizedForm": "pay attention to"
+    },
+    {
+      "itemId": "itm_take-part-in-main",
+      "phraseId": "ent_take-part-in",
+      "phraseType": "collocation",
+      "senseKey": "main",
+      "usageNoteZh": "作为固定搭配整体使用，结合例句理解宾语或语境。",
+      "realizedForm": "take part in"
+    },
+    {
+      "itemId": "itm_keep-a-promise-main",
+      "phraseId": "ent_keep-a-promise",
+      "phraseType": "collocation",
+      "senseKey": "main",
+      "usageNoteZh": "作为固定搭配整体使用，结合例句理解宾语或语境。",
+      "realizedForm": "keep a promise"
+    },
+    {
+      "itemId": "itm_make-an-appointment-main",
+      "phraseId": "ent_make-an-appointment",
+      "phraseType": "collocation",
+      "senseKey": "main",
+      "usageNoteZh": "作为固定搭配整体使用，结合例句理解宾语或语境。",
+      "realizedForm": "make an appointment"
+    },
+    {
+      "itemId": "itm_make-progress-main",
+      "phraseId": "ent_make-progress",
+      "phraseType": "collocation",
+      "senseKey": "main",
+      "usageNoteZh": "作为固定搭配整体使用，结合例句理解宾语或语境。",
+      "realizedForm": "make progress"
+    },
+    {
+      "itemId": "itm_get-ready-for-main",
+      "phraseId": "ent_get-ready-for",
+      "phraseType": "collocation",
+      "senseKey": "main",
+      "usageNoteZh": "作为固定搭配整体使用，结合例句理解宾语或语境。",
+      "realizedForm": "get ready for"
+    },
+    {
+      "itemId": "itm_be-interested-in-main",
+      "phraseId": "ent_be-interested-in",
+      "phraseType": "collocation",
+      "senseKey": "main",
+      "usageNoteZh": "作为固定搭配整体使用，结合例句理解宾语或语境。",
+      "realizedForm": "am interested in"
+    },
+    {
+      "itemId": "itm_be-afraid-of-main",
+      "phraseId": "ent_be-afraid-of",
+      "phraseType": "collocation",
+      "senseKey": "main",
+      "usageNoteZh": "作为固定搭配整体使用，结合例句理解宾语或语境。",
+      "realizedForm": "is afraid of"
+    },
+    {
+      "itemId": "itm_be-proud-of-main",
+      "phraseId": "ent_be-proud-of",
+      "phraseType": "collocation",
+      "senseKey": "main",
+      "usageNoteZh": "作为固定搭配整体使用，结合例句理解宾语或语境。",
+      "realizedForm": "be proud of"
+    },
+    {
+      "itemId": "itm_be-different-from-main",
+      "phraseId": "ent_be-different-from",
+      "phraseType": "collocation",
+      "senseKey": "main",
+      "usageNoteZh": "作为固定搭配整体使用，结合例句理解宾语或语境。",
+      "realizedForm": "is different from"
+    },
+    {
+      "itemId": "itm_be-worried-about-main",
+      "phraseId": "ent_be-worried-about",
+      "phraseType": "collocation",
+      "senseKey": "main",
+      "usageNoteZh": "作为固定搭配整体使用，结合例句理解宾语或语境。",
+      "realizedForm": "am worried about"
+    },
+    {
+      "itemId": "itm_be-ready-to-main",
+      "phraseId": "ent_be-ready-to",
+      "phraseType": "collocation",
+      "senseKey": "main",
+      "usageNoteZh": "作为固定搭配整体使用，结合例句理解宾语或语境。",
+      "realizedForm": "be ready to"
+    },
+    {
+      "itemId": "itm_take-turns-main",
+      "phraseId": "ent_take-turns",
+      "phraseType": "collocation",
+      "senseKey": "main",
+      "usageNoteZh": "作为固定搭配整体使用，结合例句理解宾语或语境。",
+      "realizedForm": "take turns"
+    },
+    {
+      "itemId": "itm_take-a-seat-main",
+      "phraseId": "ent_take-a-seat",
+      "phraseType": "collocation",
+      "senseKey": "main",
+      "usageNoteZh": "作为固定搭配整体使用，结合例句理解宾语或语境。",
+      "realizedForm": "take a seat"
+    },
+    {
+      "itemId": "itm_make-sense-main",
+      "phraseId": "ent_make-sense",
+      "phraseType": "collocation",
+      "senseKey": "main",
+      "usageNoteZh": "作为固定搭配整体使用，结合例句理解宾语或语境。",
+      "realizedForm": "make sense"
+    },
+    {
+      "itemId": "itm_take-place-main",
+      "phraseId": "ent_take-place",
+      "phraseType": "collocation",
+      "senseKey": "main",
+      "usageNoteZh": "作为固定搭配整体使用，结合例句理解宾语或语境。",
+      "realizedForm": "take place"
+    },
+    {
+      "itemId": "itm_have-no-idea-main",
+      "phraseId": "ent_have-no-idea",
+      "phraseType": "collocation",
+      "senseKey": "main",
+      "usageNoteZh": "作为固定搭配整体使用，结合例句理解宾语或语境。",
+      "realizedForm": "have no idea"
+    }
+  ]
+}

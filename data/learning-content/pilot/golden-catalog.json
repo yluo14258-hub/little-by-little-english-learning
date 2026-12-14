@@ -1,0 +1,4566 @@
+{
+  "schemaVersion": 1,
+  "contentVersion": "a1-a2-golden-pilot-2026-09-30-v2",
+  "entries": [
+    {
+      "id": "ent_apple",
+      "kind": "word",
+      "text": "apple",
+      "normalizedText": "apple",
+      "status": "reviewed",
+      "pronunciation": {
+        "rawVariants": [
+          {
+            "variant": 1,
+            "ipa": "ˈæ p ə l"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ent_water",
+      "kind": "word",
+      "text": "water",
+      "normalizedText": "water",
+      "status": "reviewed",
+      "pronunciation": {
+        "rawVariants": [
+          {
+            "variant": 1,
+            "ipa": "w ˈɔː t ə"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ent_bank",
+      "kind": "word",
+      "text": "bank",
+      "normalizedText": "bank",
+      "status": "reviewed",
+      "pronunciation": {
+        "rawVariants": [
+          {
+            "variant": 1,
+            "ipa": "b ˈæ ŋ k"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ent_read",
+      "kind": "word",
+      "text": "read",
+      "normalizedText": "read",
+      "status": "reviewed",
+      "pronunciation": {
+        "rawVariants": [
+          {
+            "variant": 1,
+            "ipa": "ɹ ˈiː d",
+            "usage": "primary",
+            "context": "base and present tense"
+          },
+          {
+            "variant": 2,
+            "ipa": "ɹ ˈɛ d",
+            "usage": "inflected",
+            "context": "past tense and past participle"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ent_play",
+      "kind": "word",
+      "text": "play",
+      "normalizedText": "play",
+      "status": "reviewed",
+      "pronunciation": {
+        "rawVariants": [
+          {
+            "variant": 1,
+            "ipa": "p l ˈeɪ"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ent_light",
+      "kind": "word",
+      "text": "light",
+      "normalizedText": "light",
+      "status": "reviewed",
+      "pronunciation": {
+        "rawVariants": [
+          {
+            "variant": 1,
+            "ipa": "l ˈaɪ t"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ent_right",
+      "kind": "word",
+      "text": "right",
+      "normalizedText": "right",
+      "status": "reviewed",
+      "pronunciation": {
+        "rawVariants": [
+          {
+            "variant": 1,
+            "ipa": "ɹ ˈaɪ t"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ent_watch",
+      "kind": "word",
+      "text": "watch",
+      "normalizedText": "watch",
+      "status": "reviewed",
+      "pronunciation": {
+        "rawVariants": [
+          {
+            "variant": 1,
+            "ipa": "w ˈɒ tʃ"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ent_can",
+      "kind": "word",
+      "text": "can",
+      "normalizedText": "can",
+      "status": "reviewed",
+      "pronunciation": {
+        "rawVariants": [
+          {
+            "variant": 1,
+            "ipa": "k ə n",
+            "usage": "weak",
+            "context": "unstressed auxiliary"
+          },
+          {
+            "variant": 2,
+            "ipa": "k ˈæ n",
+            "usage": "primary",
+            "context": "stressed auxiliary or noun"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ent_comfortable",
+      "kind": "word",
+      "text": "comfortable",
+      "normalizedText": "comfortable",
+      "status": "reviewed",
+      "pronunciation": {
+        "rawVariants": [
+          {
+            "variant": 1,
+            "ipa": "k ˈɐ m f t ə b ə l"
+          },
+          {
+            "variant": 2,
+            "ipa": "k ˈɐ m f ə t ə b ə l"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ent_vegetable",
+      "kind": "word",
+      "text": "vegetable",
+      "normalizedText": "vegetable",
+      "status": "reviewed",
+      "pronunciation": {
+        "rawVariants": [
+          {
+            "variant": 1,
+            "ipa": "v ˈɛ dʒ t ə b ə l"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ent_advice",
+      "kind": "word",
+      "text": "advice",
+      "normalizedText": "advice",
+      "status": "reviewed",
+      "pronunciation": {
+        "rawVariants": [
+          {
+            "variant": 1,
+            "ipa": "ə d v ˈaɪ s"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ent_journey",
+      "kind": "word",
+      "text": "journey",
+      "normalizedText": "journey",
+      "status": "reviewed",
+      "pronunciation": {
+        "rawVariants": [
+          {
+            "variant": 1,
+            "ipa": "dʒ ˈɜː n i"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ent_schedule",
+      "kind": "word",
+      "text": "schedule",
+      "normalizedText": "schedule",
+      "status": "reviewed",
+      "pronunciation": {
+        "rawVariants": [
+          {
+            "variant": 1,
+            "ipa": "ʃ ˈɛ dʒ uː l",
+            "usage": "primary",
+            "context": "British English learning candidate"
+          },
+          {
+            "variant": 2,
+            "ipa": "s k ˈɛ dʒ uː l",
+            "usage": "alternate",
+            "context": "other common pronunciation"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ent_travel",
+      "kind": "word",
+      "text": "travel",
+      "normalizedText": "travel",
+      "status": "reviewed",
+      "pronunciation": {
+        "rawVariants": [
+          {
+            "variant": 1,
+            "ipa": "t ɹ ˈæ v ə l"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ent_work",
+      "kind": "word",
+      "text": "work",
+      "normalizedText": "work",
+      "status": "reviewed",
+      "pronunciation": {
+        "rawVariants": [
+          {
+            "variant": 1,
+            "ipa": "w ˈɜː k"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ent_explain",
+      "kind": "word",
+      "text": "explain",
+      "normalizedText": "explain",
+      "status": "reviewed",
+      "pronunciation": {
+        "rawVariants": [
+          {
+            "variant": 1,
+            "ipa": "ɪ k s p l ˈeɪ n"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ent_improve",
+      "kind": "word",
+      "text": "improve",
+      "normalizedText": "improve",
+      "status": "reviewed",
+      "pronunciation": {
+        "rawVariants": [
+          {
+            "variant": 1,
+            "ipa": "ɪ m p ɹ ˈuː v"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ent_decide",
+      "kind": "word",
+      "text": "decide",
+      "normalizedText": "decide",
+      "status": "reviewed",
+      "pronunciation": {
+        "rawVariants": [
+          {
+            "variant": 1,
+            "ipa": "d ɪ s ˈaɪ d"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ent_happy",
+      "kind": "word",
+      "text": "happy",
+      "normalizedText": "happy",
+      "status": "reviewed",
+      "pronunciation": {
+        "rawVariants": [
+          {
+            "variant": 1,
+            "ipa": "h ˈæ p i"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ent_possible",
+      "kind": "word",
+      "text": "possible",
+      "normalizedText": "possible",
+      "status": "reviewed",
+      "pronunciation": {
+        "rawVariants": [
+          {
+            "variant": 1,
+            "ipa": "p ˈɒ s ɪ b ə l"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ent_quickly",
+      "kind": "word",
+      "text": "quickly",
+      "normalizedText": "quickly",
+      "status": "reviewed",
+      "pronunciation": {
+        "rawVariants": [
+          {
+            "variant": 1,
+            "ipa": "k w ˈɪ k l i"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ent_ice-cream",
+      "kind": "phrase",
+      "text": "ice cream",
+      "normalizedText": "ice cream",
+      "status": "reviewed"
+    },
+    {
+      "id": "ent_bus-stop",
+      "kind": "phrase",
+      "text": "bus stop",
+      "normalizedText": "bus stop",
+      "status": "reviewed"
+    },
+    {
+      "id": "ent_credit-card",
+      "kind": "phrase",
+      "text": "credit card",
+      "normalizedText": "credit card",
+      "status": "reviewed"
+    },
+    {
+      "id": "ent_next-to",
+      "kind": "phrase",
+      "text": "next to",
+      "normalizedText": "next to",
+      "status": "reviewed"
+    },
+    {
+      "id": "ent_good-morning",
+      "kind": "expression",
+      "text": "good morning",
+      "normalizedText": "good morning",
+      "status": "reviewed"
+    },
+    {
+      "id": "ent_have-to",
+      "kind": "phrase",
+      "text": "have to",
+      "normalizedText": "have to",
+      "status": "reviewed"
+    },
+    {
+      "id": "ent_post-office",
+      "kind": "phrase",
+      "text": "post office",
+      "normalizedText": "post office",
+      "status": "reviewed"
+    },
+    {
+      "id": "ent_email",
+      "kind": "word",
+      "text": "email",
+      "normalizedText": "email",
+      "status": "reviewed",
+      "pronunciation": {
+        "rawVariants": [
+          {
+            "variant": 1,
+            "ipa": "ˈiː m eɪ l"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ent_colour",
+      "kind": "word",
+      "text": "colour",
+      "normalizedText": "colour",
+      "status": "reviewed",
+      "pronunciation": {
+        "rawVariants": [
+          {
+            "variant": 1,
+            "ipa": "k ˈɐ l ə"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ent_oclock",
+      "kind": "word",
+      "text": "o'clock",
+      "normalizedText": "o'clock",
+      "status": "reviewed",
+      "pronunciation": {
+        "rawVariants": [
+          {
+            "variant": 1,
+            "ipa": "ə k l ˈɒ k"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ent_good-looking",
+      "kind": "word",
+      "text": "good-looking",
+      "normalizedText": "good-looking",
+      "status": "reviewed"
+    }
+  ],
+  "items": [
+    {
+      "id": "itm_apple-fruit",
+      "entryId": "ent_apple",
+      "senseKey": "fruit",
+      "cefrLevel": "A1",
+      "partOfSpeech": "noun",
+      "meaning": {
+        "primaryZh": "苹果"
+      },
+      "priorityScore": 50,
+      "status": "reviewed"
+    },
+    {
+      "id": "itm_water-liquid",
+      "entryId": "ent_water",
+      "senseKey": "liquid",
+      "cefrLevel": "A1",
+      "partOfSpeech": "noun",
+      "meaning": {
+        "primaryZh": "水"
+      },
+      "priorityScore": 33,
+      "status": "reviewed"
+    },
+    {
+      "id": "itm_bank-institution",
+      "entryId": "ent_bank",
+      "senseKey": "financial-institution",
+      "cefrLevel": "A1",
+      "partOfSpeech": "noun",
+      "meaning": {
+        "primaryZh": "银行"
+      },
+      "priorityScore": 26,
+      "status": "reviewed"
+    },
+    {
+      "id": "itm_bank-deposit",
+      "entryId": "ent_bank",
+      "senseKey": "deposit-money",
+      "cefrLevel": "A2",
+      "partOfSpeech": "verb",
+      "meaning": {
+        "primaryZh": "把钱存入银行"
+      },
+      "priorityScore": 26,
+      "status": "draft"
+    },
+    {
+      "id": "itm_read-text",
+      "entryId": "ent_read",
+      "senseKey": "read-text",
+      "cefrLevel": "A1",
+      "partOfSpeech": "verb",
+      "meaning": {
+        "primaryZh": "阅读"
+      },
+      "priorityScore": 40,
+      "status": "reviewed"
+    },
+    {
+      "id": "itm_play-activity",
+      "entryId": "ent_play",
+      "senseKey": "play-activity",
+      "cefrLevel": "A1",
+      "partOfSpeech": "verb",
+      "meaning": {
+        "primaryZh": "玩；参加游戏"
+      },
+      "priorityScore": 41,
+      "status": "reviewed"
+    },
+    {
+      "id": "itm_light-not-heavy",
+      "entryId": "ent_light",
+      "senseKey": "not-heavy",
+      "cefrLevel": "A1",
+      "partOfSpeech": "adjective",
+      "meaning": {
+        "primaryZh": "轻的"
+      },
+      "priorityScore": 31,
+      "status": "reviewed"
+    },
+    {
+      "id": "itm_light-illumination",
+      "entryId": "ent_light",
+      "senseKey": "illumination",
+      "cefrLevel": "A1",
+      "partOfSpeech": "noun",
+      "meaning": {
+        "primaryZh": "光；灯光"
+      },
+      "priorityScore": 31,
+      "status": "reviewed"
+    },
+    {
+      "id": "itm_right-correct",
+      "entryId": "ent_right",
+      "senseKey": "correct",
+      "cefrLevel": "A1",
+      "partOfSpeech": "adjective",
+      "meaning": {
+        "primaryZh": "正确的"
+      },
+      "priorityScore": 52,
+      "status": "reviewed"
+    },
+    {
+      "id": "itm_right-direction",
+      "entryId": "ent_right",
+      "senseKey": "direction",
+      "cefrLevel": "A1",
+      "partOfSpeech": "adverb",
+      "meaning": {
+        "primaryZh": "向右"
+      },
+      "priorityScore": 52,
+      "status": "draft"
+    },
+    {
+      "id": "itm_watch-view",
+      "entryId": "ent_watch",
+      "senseKey": "view",
+      "cefrLevel": "A1",
+      "partOfSpeech": "verb",
+      "meaning": {
+        "primaryZh": "观看"
+      },
+      "priorityScore": 34,
+      "status": "reviewed"
+    },
+    {
+      "id": "itm_watch-timepiece",
+      "entryId": "ent_watch",
+      "senseKey": "timepiece",
+      "cefrLevel": "A1",
+      "partOfSpeech": "noun",
+      "meaning": {
+        "primaryZh": "手表"
+      },
+      "priorityScore": 34,
+      "status": "reviewed"
+    },
+    {
+      "id": "itm_can-able",
+      "entryId": "ent_can",
+      "senseKey": "able",
+      "cefrLevel": "A1",
+      "partOfSpeech": "auxiliary",
+      "meaning": {
+        "primaryZh": "能；会"
+      },
+      "priorityScore": 57,
+      "status": "reviewed"
+    },
+    {
+      "id": "itm_can-container",
+      "entryId": "ent_can",
+      "senseKey": "container",
+      "cefrLevel": "A2",
+      "partOfSpeech": "noun",
+      "meaning": {
+        "primaryZh": "罐；罐子"
+      },
+      "priorityScore": 57,
+      "status": "reviewed"
+    },
+    {
+      "id": "itm_comfortable-at-ease",
+      "entryId": "ent_comfortable",
+      "senseKey": "at-ease",
+      "cefrLevel": "A2",
+      "partOfSpeech": "adjective",
+      "meaning": {
+        "primaryZh": "舒适的"
+      },
+      "priorityScore": 17,
+      "status": "reviewed"
+    },
+    {
+      "id": "itm_vegetable-food",
+      "entryId": "ent_vegetable",
+      "senseKey": "food",
+      "cefrLevel": "A1",
+      "partOfSpeech": "noun",
+      "meaning": {
+        "primaryZh": "蔬菜"
+      },
+      "priorityScore": 11,
+      "status": "reviewed"
+    },
+    {
+      "id": "itm_advice-guidance",
+      "entryId": "ent_advice",
+      "senseKey": "guidance",
+      "cefrLevel": "A2",
+      "partOfSpeech": "noun",
+      "meaning": {
+        "primaryZh": "建议"
+      },
+      "priorityScore": 20,
+      "status": "reviewed"
+    },
+    {
+      "id": "itm_journey-trip",
+      "entryId": "ent_journey",
+      "senseKey": "trip",
+      "cefrLevel": "A2",
+      "partOfSpeech": "noun",
+      "meaning": {
+        "primaryZh": "旅程"
+      },
+      "priorityScore": 15,
+      "status": "reviewed"
+    },
+    {
+      "id": "itm_schedule-plan",
+      "entryId": "ent_schedule",
+      "senseKey": "plan",
+      "cefrLevel": "A2",
+      "partOfSpeech": "noun",
+      "meaning": {
+        "primaryZh": "日程安排"
+      },
+      "priorityScore": 18,
+      "status": "reviewed"
+    },
+    {
+      "id": "itm_travel-trip",
+      "entryId": "ent_travel",
+      "senseKey": "trip",
+      "cefrLevel": "A2",
+      "partOfSpeech": "noun",
+      "meaning": {
+        "primaryZh": "旅行"
+      },
+      "priorityScore": 27,
+      "status": "reviewed"
+    },
+    {
+      "id": "itm_travel-go",
+      "entryId": "ent_travel",
+      "senseKey": "go",
+      "cefrLevel": "A1",
+      "partOfSpeech": "verb",
+      "meaning": {
+        "primaryZh": "旅行"
+      },
+      "priorityScore": 27,
+      "status": "reviewed"
+    },
+    {
+      "id": "itm_work-job",
+      "entryId": "ent_work",
+      "senseKey": "job",
+      "cefrLevel": "A1",
+      "partOfSpeech": "noun",
+      "meaning": {
+        "primaryZh": "工作"
+      },
+      "priorityScore": 51,
+      "status": "reviewed"
+    },
+    {
+      "id": "itm_work-do-job",
+      "entryId": "ent_work",
+      "senseKey": "do-job",
+      "cefrLevel": "A1",
+      "partOfSpeech": "verb",
+      "meaning": {
+        "primaryZh": "工作"
+      },
+      "priorityScore": 51,
+      "status": "reviewed"
+    },
+    {
+      "id": "itm_explain-make-clear",
+      "entryId": "ent_explain",
+      "senseKey": "make-clear",
+      "cefrLevel": "A2",
+      "partOfSpeech": "verb",
+      "meaning": {
+        "primaryZh": "解释"
+      },
+      "priorityScore": 27,
+      "status": "reviewed"
+    },
+    {
+      "id": "itm_improve-get-better",
+      "entryId": "ent_improve",
+      "senseKey": "get-better",
+      "cefrLevel": "A2",
+      "partOfSpeech": "verb",
+      "meaning": {
+        "primaryZh": "改善；提高"
+      },
+      "priorityScore": 28,
+      "status": "reviewed"
+    },
+    {
+      "id": "itm_decide-choose",
+      "entryId": "ent_decide",
+      "senseKey": "choose",
+      "cefrLevel": "A2",
+      "partOfSpeech": "verb",
+      "meaning": {
+        "primaryZh": "决定"
+      },
+      "priorityScore": 32,
+      "status": "reviewed"
+    },
+    {
+      "id": "itm_happy-pleased",
+      "entryId": "ent_happy",
+      "senseKey": "pleased",
+      "cefrLevel": "A1",
+      "partOfSpeech": "adjective",
+      "meaning": {
+        "primaryZh": "高兴的"
+      },
+      "priorityScore": 29,
+      "status": "reviewed"
+    },
+    {
+      "id": "itm_possible-can-happen",
+      "entryId": "ent_possible",
+      "senseKey": "can-happen",
+      "cefrLevel": "A2",
+      "partOfSpeech": "adjective",
+      "meaning": {
+        "primaryZh": "可能的"
+      },
+      "priorityScore": 32,
+      "status": "reviewed"
+    },
+    {
+      "id": "itm_quickly-fast",
+      "entryId": "ent_quickly",
+      "senseKey": "fast",
+      "cefrLevel": "A1",
+      "partOfSpeech": "adverb",
+      "meaning": {
+        "primaryZh": "很快地"
+      },
+      "priorityScore": 23,
+      "status": "reviewed"
+    },
+    {
+      "id": "itm_ice-cream-dessert",
+      "entryId": "ent_ice-cream",
+      "senseKey": "dessert",
+      "cefrLevel": "A1",
+      "partOfSpeech": "noun",
+      "meaning": {
+        "primaryZh": "冰淇淋"
+      },
+      "priorityScore": 50,
+      "status": "reviewed"
+    },
+    {
+      "id": "itm_bus-stop-place",
+      "entryId": "ent_bus-stop",
+      "senseKey": "place",
+      "cefrLevel": "A2",
+      "partOfSpeech": "noun",
+      "meaning": {
+        "primaryZh": "公交车站"
+      },
+      "priorityScore": 50,
+      "status": "reviewed"
+    },
+    {
+      "id": "itm_credit-card-payment",
+      "entryId": "ent_credit-card",
+      "senseKey": "payment",
+      "cefrLevel": "A1",
+      "partOfSpeech": "noun",
+      "meaning": {
+        "primaryZh": "信用卡"
+      },
+      "priorityScore": 50,
+      "status": "reviewed"
+    },
+    {
+      "id": "itm_next-to-position",
+      "entryId": "ent_next-to",
+      "senseKey": "position",
+      "cefrLevel": "A2",
+      "partOfSpeech": "preposition",
+      "meaning": {
+        "primaryZh": "在……旁边"
+      },
+      "priorityScore": 50,
+      "status": "reviewed"
+    },
+    {
+      "id": "itm_good-morning-greeting",
+      "entryId": "ent_good-morning",
+      "senseKey": "greeting",
+      "cefrLevel": "A1",
+      "partOfSpeech": "interjection",
+      "meaning": {
+        "primaryZh": "早上好"
+      },
+      "priorityScore": 50,
+      "status": "reviewed"
+    },
+    {
+      "id": "itm_have-to-necessity",
+      "entryId": "ent_have-to",
+      "senseKey": "necessity",
+      "cefrLevel": "A1",
+      "partOfSpeech": "auxiliary",
+      "meaning": {
+        "primaryZh": "必须；不得不"
+      },
+      "priorityScore": 50,
+      "status": "reviewed"
+    },
+    {
+      "id": "itm_post-office-place",
+      "entryId": "ent_post-office",
+      "senseKey": "place",
+      "cefrLevel": "A2",
+      "partOfSpeech": "noun",
+      "meaning": {
+        "primaryZh": "邮局"
+      },
+      "priorityScore": 50,
+      "status": "reviewed"
+    },
+    {
+      "id": "itm_email-message",
+      "entryId": "ent_email",
+      "senseKey": "message",
+      "cefrLevel": "A1",
+      "partOfSpeech": "noun",
+      "meaning": {
+        "primaryZh": "电子邮件"
+      },
+      "priorityScore": 18,
+      "status": "reviewed"
+    },
+    {
+      "id": "itm_colour-appearance",
+      "entryId": "ent_colour",
+      "senseKey": "appearance",
+      "cefrLevel": "A1",
+      "partOfSpeech": "noun",
+      "meaning": {
+        "primaryZh": "颜色"
+      },
+      "priorityScore": 50,
+      "status": "reviewed"
+    },
+    {
+      "id": "itm_oclock-time",
+      "entryId": "ent_oclock",
+      "senseKey": "time",
+      "cefrLevel": "A1",
+      "partOfSpeech": "adverb",
+      "meaning": {
+        "primaryZh": "……点钟"
+      },
+      "priorityScore": 50,
+      "status": "reviewed"
+    },
+    {
+      "id": "itm_good-looking-appearance",
+      "entryId": "ent_good-looking",
+      "senseKey": "appearance",
+      "cefrLevel": "A2",
+      "partOfSpeech": "adjective",
+      "meaning": {
+        "primaryZh": "好看的"
+      },
+      "priorityScore": 50,
+      "status": "reviewed"
+    }
+  ],
+  "examples": [
+    {
+      "id": "ex_apple-eat",
+      "learningItemId": "itm_apple-fruit",
+      "english": "I eat an apple every day.",
+      "chinese": "我每天吃一个苹果。",
+      "origin": {
+        "source": "project"
+      },
+      "status": "reviewed"
+    },
+    {
+      "id": "ex_water-boil",
+      "learningItemId": "itm_water-liquid",
+      "english": "Boil some water.",
+      "chinese": "烧点水。",
+      "origin": {
+        "source": "tatoeba",
+        "externalSentenceId": "64141",
+        "externalTranslationId": "392263",
+        "translationAdaptedByProject": true
+      },
+      "status": "reviewed"
+    },
+    {
+      "id": "ex_bank-work",
+      "learningItemId": "itm_bank-institution",
+      "english": "I work in a bank.",
+      "chinese": "我在银行工作。",
+      "origin": {
+        "source": "tatoeba",
+        "externalSentenceId": "663084",
+        "externalTranslationId": "333599"
+      },
+      "status": "reviewed"
+    },
+    {
+      "id": "ex_read-this",
+      "learningItemId": "itm_read-text",
+      "english": "Please read this.",
+      "chinese": "请读一下这个。",
+      "origin": {
+        "source": "project"
+      },
+      "status": "reviewed"
+    },
+    {
+      "id": "ex_light-on",
+      "learningItemId": "itm_light-illumination",
+      "english": "The light is on.",
+      "chinese": "灯亮着。",
+      "origin": {
+        "source": "tatoeba",
+        "externalSentenceId": "322968",
+        "externalTranslationId": "1411641"
+      },
+      "status": "reviewed"
+    },
+    {
+      "id": "ex_watch-tv",
+      "learningItemId": "itm_watch-view",
+      "english": "Let's watch TV.",
+      "chinese": "看电视吧。",
+      "origin": {
+        "source": "tatoeba",
+        "externalSentenceId": "39186",
+        "externalTranslationId": "1050439"
+      },
+      "status": "reviewed"
+    },
+    {
+      "id": "ex_watch-wear",
+      "learningItemId": "itm_watch-timepiece",
+      "english": "I wear a watch.",
+      "chinese": "我戴手表。",
+      "origin": {
+        "source": "tatoeba",
+        "externalSentenceId": "8845789",
+        "externalTranslationId": "13860161",
+        "translationAdaptedByProject": true
+      },
+      "status": "reviewed"
+    },
+    {
+      "id": "ex_advice-need",
+      "learningItemId": "itm_advice-guidance",
+      "english": "I need advice.",
+      "chinese": "我需要些建议。",
+      "origin": {
+        "source": "tatoeba",
+        "externalSentenceId": "2245998",
+        "externalTranslationId": "7774791"
+      },
+      "status": "reviewed"
+    },
+    {
+      "id": "ex_journey-pleasant",
+      "learningItemId": "itm_journey-trip",
+      "english": "Have a pleasant journey.",
+      "chinese": "旅途愉快！",
+      "origin": {
+        "source": "tatoeba",
+        "externalSentenceId": "3737299",
+        "externalTranslationId": "6559029"
+      },
+      "status": "reviewed"
+    },
+    {
+      "id": "ex_schedule-show",
+      "learningItemId": "itm_schedule-plan",
+      "english": "Please show me the schedule.",
+      "chinese": "请给我看一下日程安排。",
+      "origin": {
+        "source": "tatoeba",
+        "externalSentenceId": "669956",
+        "externalTranslationId": "2145223",
+        "translationAdaptedByProject": true
+      },
+      "status": "reviewed"
+    },
+    {
+      "id": "ex_decide-let",
+      "learningItemId": "itm_decide-choose",
+      "english": "I'll let you decide.",
+      "chinese": "我让你来决定。",
+      "origin": {
+        "source": "tatoeba",
+        "externalSentenceId": "437969",
+        "externalTranslationId": "427624"
+      },
+      "status": "reviewed"
+    },
+    {
+      "id": "ex_comfortable-chair",
+      "learningItemId": "itm_comfortable-at-ease",
+      "english": "This is a comfortable chair.",
+      "chinese": "这是张舒服的椅子。",
+      "origin": {
+        "source": "tatoeba",
+        "externalSentenceId": "243639",
+        "externalTranslationId": "335033"
+      },
+      "status": "reviewed"
+    },
+    {
+      "id": "ex_ice-cream-want",
+      "learningItemId": "itm_ice-cream-dessert",
+      "english": "I want some ice cream.",
+      "chinese": "我想吃冰淇淋了。",
+      "origin": {
+        "source": "tatoeba",
+        "externalSentenceId": "3825531",
+        "externalTranslationId": "12422345"
+      },
+      "status": "reviewed"
+    },
+    {
+      "id": "ex_bus-stop-where",
+      "learningItemId": "itm_bus-stop-place",
+      "english": "Where's the bus stop?",
+      "chinese": "公交车站在哪里？",
+      "origin": {
+        "source": "tatoeba",
+        "externalSentenceId": "35234",
+        "externalTranslationId": "367848",
+        "translationAdaptedByProject": true
+      },
+      "status": "reviewed"
+    },
+    {
+      "id": "ex_credit-card-use",
+      "learningItemId": "itm_credit-card-payment",
+      "english": "Can I use a credit card?",
+      "chinese": "我可以刷卡吗？",
+      "origin": {
+        "source": "tatoeba",
+        "externalSentenceId": "398976",
+        "externalTranslationId": "399058"
+      },
+      "status": "reviewed"
+    },
+    {
+      "id": "ex_next-to-sit",
+      "learningItemId": "itm_next-to-position",
+      "english": "I sat next to him.",
+      "chinese": "我坐在他旁边。",
+      "origin": {
+        "source": "tatoeba",
+        "externalSentenceId": "505904",
+        "externalTranslationId": "334889"
+      },
+      "status": "reviewed"
+    },
+    {
+      "id": "ex_good-morning-hello",
+      "learningItemId": "itm_good-morning-greeting",
+      "english": "Good morning.",
+      "chinese": "早上好。",
+      "origin": {
+        "source": "tatoeba",
+        "externalSentenceId": "2258234",
+        "externalTranslationId": "2193615"
+      },
+      "status": "reviewed"
+    },
+    {
+      "id": "ex_have-to-go",
+      "learningItemId": "itm_have-to-necessity",
+      "english": "I have to go.",
+      "chinese": "我得走了。",
+      "origin": {
+        "source": "tatoeba",
+        "externalSentenceId": "1887384",
+        "externalTranslationId": "13897396",
+        "translationAdaptedByProject": true
+      },
+      "status": "reviewed"
+    },
+    {
+      "id": "ex_post-office-where",
+      "learningItemId": "itm_post-office-place",
+      "english": "Where's the post office?",
+      "chinese": "邮局在哪儿？",
+      "origin": {
+        "source": "tatoeba",
+        "externalSentenceId": "1477098",
+        "externalTranslationId": "760908"
+      },
+      "status": "reviewed"
+    },
+    {
+      "id": "ex_colour-car",
+      "learningItemId": "itm_colour-appearance",
+      "english": "What colour is your car?",
+      "chinese": "你的车什么颜色？",
+      "origin": {
+        "source": "tatoeba",
+        "externalSentenceId": "5308255",
+        "externalTranslationId": "9961391"
+      },
+      "status": "reviewed"
+    },
+    {
+      "id": "ex_oclock-eight",
+      "learningItemId": "itm_oclock-time",
+      "english": "It's eight o'clock.",
+      "chinese": "现在八点钟。",
+      "origin": {
+        "source": "tatoeba",
+        "externalSentenceId": "2714675",
+        "externalTranslationId": "4265167"
+      },
+      "status": "reviewed"
+    },
+    {
+      "id": "ex_good-looking-man",
+      "learningItemId": "itm_good-looking-appearance",
+      "english": "He's very good-looking.",
+      "chinese": "他长得很好看。",
+      "origin": {
+        "source": "project"
+      },
+      "status": "reviewed"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "ev_apple-entry-project-1",
+      "target": {
+        "kind": "entry",
+        "id": "ent_apple"
+      },
+      "source": "project",
+      "sourceVersion": "a1-a2-golden-pilot-2026-09-30-v2",
+      "recordId": "ent_apple"
+    },
+    {
+      "id": "ev_apple-entry-britfone-1",
+      "target": {
+        "kind": "entry",
+        "id": "ent_apple"
+      },
+      "source": "britfone",
+      "sourceVersion": "3.0.1",
+      "recordId": "751",
+      "metadata": {
+        "rawIpa": "ˈæ p ə l"
+      }
+    },
+    {
+      "id": "ev_water-entry-project-1",
+      "target": {
+        "kind": "entry",
+        "id": "ent_water"
+      },
+      "source": "project",
+      "sourceVersion": "a1-a2-golden-pilot-2026-09-30-v2",
+      "recordId": "ent_water"
+    },
+    {
+      "id": "ev_water-entry-britfone-1",
+      "target": {
+        "kind": "entry",
+        "id": "ent_water"
+      },
+      "source": "britfone",
+      "sourceVersion": "3.0.1",
+      "recordId": "15698",
+      "metadata": {
+        "rawIpa": "w ˈɔː t ə"
+      }
+    },
+    {
+      "id": "ev_bank-entry-project-1",
+      "target": {
+        "kind": "entry",
+        "id": "ent_bank"
+      },
+      "source": "project",
+      "sourceVersion": "a1-a2-golden-pilot-2026-09-30-v2",
+      "recordId": "ent_bank"
+    },
+    {
+      "id": "ev_bank-entry-britfone-1",
+      "target": {
+        "kind": "entry",
+        "id": "ent_bank"
+      },
+      "source": "britfone",
+      "sourceVersion": "3.0.1",
+      "recordId": "1228",
+      "metadata": {
+        "rawIpa": "b ˈæ ŋ k"
+      }
+    },
+    {
+      "id": "ev_read-entry-project-1",
+      "target": {
+        "kind": "entry",
+        "id": "ent_read"
+      },
+      "source": "project",
+      "sourceVersion": "a1-a2-golden-pilot-2026-09-30-v2",
+      "recordId": "ent_read"
+    },
+    {
+      "id": "ev_read-entry-britfone-1",
+      "target": {
+        "kind": "entry",
+        "id": "ent_read"
+      },
+      "source": "britfone",
+      "sourceVersion": "3.0.1",
+      "recordId": "11690",
+      "metadata": {
+        "rawIpa": "ɹ ˈiː d"
+      }
+    },
+    {
+      "id": "ev_read-entry-britfone-2",
+      "target": {
+        "kind": "entry",
+        "id": "ent_read"
+      },
+      "source": "britfone",
+      "sourceVersion": "3.0.1",
+      "recordId": "11691",
+      "metadata": {
+        "rawIpa": "ɹ ˈɛ d"
+      }
+    },
+    {
+      "id": "ev_play-entry-project-1",
+      "target": {
+        "kind": "entry",
+        "id": "ent_play"
+      },
+      "source": "project",
+      "sourceVersion": "a1-a2-golden-pilot-2026-09-30-v2",
+      "recordId": "ent_play"
+    },
+    {
+      "id": "ev_play-entry-britfone-1",
+      "target": {
+        "kind": "entry",
+        "id": "ent_play"
+      },
+      "source": "britfone",
+      "sourceVersion": "3.0.1",
+      "recordId": "10801",
+      "metadata": {
+        "rawIpa": "p l ˈeɪ"
+      }
+    },
+    {
+      "id": "ev_light-entry-project-1",
+      "target": {
+        "kind": "entry",
+        "id": "ent_light"
+      },
+      "source": "project",
+      "sourceVersion": "a1-a2-golden-pilot-2026-09-30-v2",
+      "recordId": "ent_light"
+    },
+    {
+      "id": "ev_light-entry-britfone-1",
+      "target": {
+        "kind": "entry",
+        "id": "ent_light"
+      },
+      "source": "britfone",
+      "sourceVersion": "3.0.1",
+      "recordId": "8396",
+      "metadata": {
+        "rawIpa": "l ˈaɪ t"
+      }
+    },
+    {
+      "id": "ev_right-entry-project-1",
+      "target": {
+        "kind": "entry",
+        "id": "ent_right"
+      },
+      "source": "project",
+      "sourceVersion": "a1-a2-golden-pilot-2026-09-30-v2",
+      "recordId": "ent_right"
+    },
+    {
+      "id": "ev_right-entry-britfone-1",
+      "target": {
+        "kind": "entry",
+        "id": "ent_right"
+      },
+      "source": "britfone",
+      "sourceVersion": "3.0.1",
+      "recordId": "12246",
+      "metadata": {
+        "rawIpa": "ɹ ˈaɪ t"
+      }
+    },
+    {
+      "id": "ev_watch-entry-project-1",
+      "target": {
+        "kind": "entry",
+        "id": "ent_watch"
+      },
+      "source": "project",
+      "sourceVersion": "a1-a2-golden-pilot-2026-09-30-v2",
+      "recordId": "ent_watch"
+    },
+    {
+      "id": "ev_watch-entry-britfone-1",
+      "target": {
+        "kind": "entry",
+        "id": "ent_watch"
+      },
+      "source": "britfone",
+      "sourceVersion": "3.0.1",
+      "recordId": "15694",
+      "metadata": {
+        "rawIpa": "w ˈɒ tʃ"
+      }
+    },
+    {
+      "id": "ev_can-entry-project-1",
+      "target": {
+        "kind": "entry",
+        "id": "ent_can"
+      },
+      "source": "project",
+      "sourceVersion": "a1-a2-golden-pilot-2026-09-30-v2",
+      "recordId": "ent_can"
+    },
+    {
+      "id": "ev_can-entry-britfone-1",
+      "target": {
+        "kind": "entry",
+        "id": "ent_can"
+      },
+      "source": "britfone",
+      "sourceVersion": "3.0.1",
+      "recordId": "2123",
+      "metadata": {
+        "rawIpa": "k ə n"
+      }
+    },
+    {
+      "id": "ev_can-entry-britfone-2",
+      "target": {
+        "kind": "entry",
+        "id": "ent_can"
+      },
+      "source": "britfone",
+      "sourceVersion": "3.0.1",
+      "recordId": "2124",
+      "metadata": {
+        "rawIpa": "k ˈæ n"
+      }
+    },
+    {
+      "id": "ev_comfortable-entry-project-1",
+      "target": {
+        "kind": "entry",
+        "id": "ent_comfortable"
+      },
+      "source": "project",
+      "sourceVersion": "a1-a2-golden-pilot-2026-09-30-v2",
+      "recordId": "ent_comfortable"
+    },
+    {
+      "id": "ev_comfortable-entry-britfone-1",
+      "target": {
+        "kind": "entry",
+        "id": "ent_comfortable"
+      },
+      "source": "britfone",
+      "sourceVersion": "3.0.1",
+      "recordId": "2879",
+      "metadata": {
+        "rawIpa": "k ˈɐ m f t ə b ə l"
+      }
+    },
+    {
+      "id": "ev_comfortable-entry-britfone-2",
+      "target": {
+        "kind": "entry",
+        "id": "ent_comfortable"
+      },
+      "source": "britfone",
+      "sourceVersion": "3.0.1",
+      "recordId": "2880",
+      "metadata": {
+        "rawIpa": "k ˈɐ m f ə t ə b ə l"
+      }
+    },
+    {
+      "id": "ev_vegetable-entry-project-1",
+      "target": {
+        "kind": "entry",
+        "id": "ent_vegetable"
+      },
+      "source": "project",
+      "sourceVersion": "a1-a2-golden-pilot-2026-09-30-v2",
+      "recordId": "ent_vegetable"
+    },
+    {
+      "id": "ev_vegetable-entry-britfone-1",
+      "target": {
+        "kind": "entry",
+        "id": "ent_vegetable"
+      },
+      "source": "britfone",
+      "sourceVersion": "3.0.1",
+      "recordId": "15387",
+      "metadata": {
+        "rawIpa": "v ˈɛ dʒ t ə b ə l"
+      }
+    },
+    {
+      "id": "ev_advice-entry-project-1",
+      "target": {
+        "kind": "entry",
+        "id": "ent_advice"
+      },
+      "source": "project",
+      "sourceVersion": "a1-a2-golden-pilot-2026-09-30-v2",
+      "recordId": "ent_advice"
+    },
+    {
+      "id": "ev_advice-entry-britfone-1",
+      "target": {
+        "kind": "entry",
+        "id": "ent_advice"
+      },
+      "source": "britfone",
+      "sourceVersion": "3.0.1",
+      "recordId": "284",
+      "metadata": {
+        "rawIpa": "ə d v ˈaɪ s"
+      }
+    },
+    {
+      "id": "ev_journey-entry-project-1",
+      "target": {
+        "kind": "entry",
+        "id": "ent_journey"
+      },
+      "source": "project",
+      "sourceVersion": "a1-a2-golden-pilot-2026-09-30-v2",
+      "recordId": "ent_journey"
+    },
+    {
+      "id": "ev_journey-entry-britfone-1",
+      "target": {
+        "kind": "entry",
+        "id": "ent_journey"
+      },
+      "source": "britfone",
+      "sourceVersion": "3.0.1",
+      "recordId": "7877",
+      "metadata": {
+        "rawIpa": "dʒ ˈɜː n i"
+      }
+    },
+    {
+      "id": "ev_schedule-entry-project-1",
+      "target": {
+        "kind": "entry",
+        "id": "ent_schedule"
+      },
+      "source": "project",
+      "sourceVersion": "a1-a2-golden-pilot-2026-09-30-v2",
+      "recordId": "ent_schedule"
+    },
+    {
+      "id": "ev_schedule-entry-britfone-1",
+      "target": {
+        "kind": "entry",
+        "id": "ent_schedule"
+      },
+      "source": "britfone",
+      "sourceVersion": "3.0.1",
+      "recordId": "12601",
+      "metadata": {
+        "rawIpa": "ʃ ˈɛ dʒ uː l"
+      }
+    },
+    {
+      "id": "ev_schedule-entry-britfone-2",
+      "target": {
+        "kind": "entry",
+        "id": "ent_schedule"
+      },
+      "source": "britfone",
+      "sourceVersion": "3.0.1",
+      "recordId": "12602",
+      "metadata": {
+        "rawIpa": "s k ˈɛ dʒ uː l"
+      }
+    },
+    {
+      "id": "ev_travel-entry-project-1",
+      "target": {
+        "kind": "entry",
+        "id": "ent_travel"
+      },
+      "source": "project",
+      "sourceVersion": "a1-a2-golden-pilot-2026-09-30-v2",
+      "recordId": "ent_travel"
+    },
+    {
+      "id": "ev_travel-entry-britfone-1",
+      "target": {
+        "kind": "entry",
+        "id": "ent_travel"
+      },
+      "source": "britfone",
+      "sourceVersion": "3.0.1",
+      "recordId": "14910",
+      "metadata": {
+        "rawIpa": "t ɹ ˈæ v ə l"
+      }
+    },
+    {
+      "id": "ev_work-entry-project-1",
+      "target": {
+        "kind": "entry",
+        "id": "ent_work"
+      },
+      "source": "project",
+      "sourceVersion": "a1-a2-golden-pilot-2026-09-30-v2",
+      "recordId": "ent_work"
+    },
+    {
+      "id": "ev_work-entry-britfone-1",
+      "target": {
+        "kind": "entry",
+        "id": "ent_work"
+      },
+      "source": "britfone",
+      "sourceVersion": "3.0.1",
+      "recordId": "16011",
+      "metadata": {
+        "rawIpa": "w ˈɜː k"
+      }
+    },
+    {
+      "id": "ev_explain-entry-project-1",
+      "target": {
+        "kind": "entry",
+        "id": "ent_explain"
+      },
+      "source": "project",
+      "sourceVersion": "a1-a2-golden-pilot-2026-09-30-v2",
+      "recordId": "ent_explain"
+    },
+    {
+      "id": "ev_explain-entry-britfone-1",
+      "target": {
+        "kind": "entry",
+        "id": "ent_explain"
+      },
+      "source": "britfone",
+      "sourceVersion": "3.0.1",
+      "recordId": "5300",
+      "metadata": {
+        "rawIpa": "ɪ k s p l ˈeɪ n"
+      }
+    },
+    {
+      "id": "ev_improve-entry-project-1",
+      "target": {
+        "kind": "entry",
+        "id": "ent_improve"
+      },
+      "source": "project",
+      "sourceVersion": "a1-a2-golden-pilot-2026-09-30-v2",
+      "recordId": "ent_improve"
+    },
+    {
+      "id": "ev_improve-entry-britfone-1",
+      "target": {
+        "kind": "entry",
+        "id": "ent_improve"
+      },
+      "source": "britfone",
+      "sourceVersion": "3.0.1",
+      "recordId": "7277",
+      "metadata": {
+        "rawIpa": "ɪ m p ɹ ˈuː v"
+      }
+    },
+    {
+      "id": "ev_decide-entry-project-1",
+      "target": {
+        "kind": "entry",
+        "id": "ent_decide"
+      },
+      "source": "project",
+      "sourceVersion": "a1-a2-golden-pilot-2026-09-30-v2",
+      "recordId": "ent_decide"
+    },
+    {
+      "id": "ev_decide-entry-britfone-1",
+      "target": {
+        "kind": "entry",
+        "id": "ent_decide"
+      },
+      "source": "britfone",
+      "sourceVersion": "3.0.1",
+      "recordId": "3825",
+      "metadata": {
+        "rawIpa": "d ɪ s ˈaɪ d"
+      }
+    },
+    {
+      "id": "ev_happy-entry-project-1",
+      "target": {
+        "kind": "entry",
+        "id": "ent_happy"
+      },
+      "source": "project",
+      "sourceVersion": "a1-a2-golden-pilot-2026-09-30-v2",
+      "recordId": "ent_happy"
+    },
+    {
+      "id": "ev_happy-entry-britfone-1",
+      "target": {
+        "kind": "entry",
+        "id": "ent_happy"
+      },
+      "source": "britfone",
+      "sourceVersion": "3.0.1",
+      "recordId": "6661",
+      "metadata": {
+        "rawIpa": "h ˈæ p i"
+      }
+    },
+    {
+      "id": "ev_possible-entry-project-1",
+      "target": {
+        "kind": "entry",
+        "id": "ent_possible"
+      },
+      "source": "project",
+      "sourceVersion": "a1-a2-golden-pilot-2026-09-30-v2",
+      "recordId": "ent_possible"
+    },
+    {
+      "id": "ev_possible-entry-britfone-1",
+      "target": {
+        "kind": "entry",
+        "id": "ent_possible"
+      },
+      "source": "britfone",
+      "sourceVersion": "3.0.1",
+      "recordId": "10986",
+      "metadata": {
+        "rawIpa": "p ˈɒ s ɪ b ə l"
+      }
+    },
+    {
+      "id": "ev_quickly-entry-project-1",
+      "target": {
+        "kind": "entry",
+        "id": "ent_quickly"
+      },
+      "source": "project",
+      "sourceVersion": "a1-a2-golden-pilot-2026-09-30-v2",
+      "recordId": "ent_quickly"
+    },
+    {
+      "id": "ev_quickly-entry-britfone-1",
+      "target": {
+        "kind": "entry",
+        "id": "ent_quickly"
+      },
+      "source": "britfone",
+      "sourceVersion": "3.0.1",
+      "recordId": "11544",
+      "metadata": {
+        "rawIpa": "k w ˈɪ k l i"
+      }
+    },
+    {
+      "id": "ev_ice-cream-entry-project-1",
+      "target": {
+        "kind": "entry",
+        "id": "ent_ice-cream"
+      },
+      "source": "project",
+      "sourceVersion": "a1-a2-golden-pilot-2026-09-30-v2",
+      "recordId": "ent_ice-cream"
+    },
+    {
+      "id": "ev_bus-stop-entry-project-1",
+      "target": {
+        "kind": "entry",
+        "id": "ent_bus-stop"
+      },
+      "source": "project",
+      "sourceVersion": "a1-a2-golden-pilot-2026-09-30-v2",
+      "recordId": "ent_bus-stop"
+    },
+    {
+      "id": "ev_credit-card-entry-project-1",
+      "target": {
+        "kind": "entry",
+        "id": "ent_credit-card"
+      },
+      "source": "project",
+      "sourceVersion": "a1-a2-golden-pilot-2026-09-30-v2",
+      "recordId": "ent_credit-card"
+    },
+    {
+      "id": "ev_next-to-entry-project-1",
+      "target": {
+        "kind": "entry",
+        "id": "ent_next-to"
+      },
+      "source": "project",
+      "sourceVersion": "a1-a2-golden-pilot-2026-09-30-v2",
+      "recordId": "ent_next-to"
+    },
+    {
+      "id": "ev_good-morning-entry-project-1",
+      "target": {
+        "kind": "entry",
+        "id": "ent_good-morning"
+      },
+      "source": "project",
+      "sourceVersion": "a1-a2-golden-pilot-2026-09-30-v2",
+      "recordId": "ent_good-morning"
+    },
+    {
+      "id": "ev_have-to-entry-project-1",
+      "target": {
+        "kind": "entry",
+        "id": "ent_have-to"
+      },
+      "source": "project",
+      "sourceVersion": "a1-a2-golden-pilot-2026-09-30-v2",
+      "recordId": "ent_have-to"
+    },
+    {
+      "id": "ev_post-office-entry-project-1",
+      "target": {
+        "kind": "entry",
+        "id": "ent_post-office"
+      },
+      "source": "project",
+      "sourceVersion": "a1-a2-golden-pilot-2026-09-30-v2",
+      "recordId": "ent_post-office"
+    },
+    {
+      "id": "ev_email-entry-project-1",
+      "target": {
+        "kind": "entry",
+        "id": "ent_email"
+      },
+      "source": "project",
+      "sourceVersion": "a1-a2-golden-pilot-2026-09-30-v2",
+      "recordId": "ent_email"
+    },
+    {
+      "id": "ev_email-entry-britfone-1",
+      "target": {
+        "kind": "entry",
+        "id": "ent_email"
+      },
+      "source": "britfone",
+      "sourceVersion": "3.0.1",
+      "recordId": "4837",
+      "metadata": {
+        "rawIpa": "ˈiː m eɪ l"
+      }
+    },
+    {
+      "id": "ev_colour-entry-project-1",
+      "target": {
+        "kind": "entry",
+        "id": "ent_colour"
+      },
+      "source": "project",
+      "sourceVersion": "a1-a2-golden-pilot-2026-09-30-v2",
+      "recordId": "ent_colour"
+    },
+    {
+      "id": "ev_colour-entry-britfone-1",
+      "target": {
+        "kind": "entry",
+        "id": "ent_colour"
+      },
+      "source": "britfone",
+      "sourceVersion": "3.0.1",
+      "recordId": "2848",
+      "metadata": {
+        "rawIpa": "k ˈɐ l ə"
+      }
+    },
+    {
+      "id": "ev_oclock-entry-project-1",
+      "target": {
+        "kind": "entry",
+        "id": "ent_oclock"
+      },
+      "source": "project",
+      "sourceVersion": "a1-a2-golden-pilot-2026-09-30-v2",
+      "recordId": "ent_oclock"
+    },
+    {
+      "id": "ev_oclock-entry-britfone-1",
+      "target": {
+        "kind": "entry",
+        "id": "ent_oclock"
+      },
+      "source": "britfone",
+      "sourceVersion": "3.0.1",
+      "recordId": "9867",
+      "metadata": {
+        "rawIpa": "ə k l ˈɒ k"
+      }
+    },
+    {
+      "id": "ev_good-looking-entry-project-1",
+      "target": {
+        "kind": "entry",
+        "id": "ent_good-looking"
+      },
+      "source": "project",
+      "sourceVersion": "a1-a2-golden-pilot-2026-09-30-v2",
+      "recordId": "ent_good-looking"
+    },
+    {
+      "id": "ev_apple-fruit-item-project-1",
+      "target": {
+        "kind": "item",
+        "id": "itm_apple-fruit"
+      },
+      "source": "project",
+      "sourceVersion": "a1-a2-golden-pilot-2026-09-30-v2",
+      "recordId": "itm_apple-fruit",
+      "metadata": {
+        "priorityAlgorithm": "pilot-log2-v1"
+      }
+    },
+    {
+      "id": "ev_apple-fruit-item-cefr-j-1",
+      "target": {
+        "kind": "item",
+        "id": "itm_apple-fruit"
+      },
+      "source": "cefr-j",
+      "sourceVersion": "1.6",
+      "recordId": "332",
+      "metadata": {
+        "headword": "apple",
+        "pos": "noun",
+        "CEFR": "A1",
+        "CoreInventory 1": "Food and drink",
+        "CoreInventory 2": "",
+        "Threshold": "Food and drink",
+        "sourceRow": "332"
+      }
+    },
+    {
+      "id": "ev_water-liquid-item-project-1",
+      "target": {
+        "kind": "item",
+        "id": "itm_water-liquid"
+      },
+      "source": "project",
+      "sourceVersion": "a1-a2-golden-pilot-2026-09-30-v2",
+      "recordId": "itm_water-liquid",
+      "metadata": {
+        "priorityAlgorithm": "pilot-log2-v1"
+      }
+    },
+    {
+      "id": "ev_water-liquid-item-cefr-j-1",
+      "target": {
+        "kind": "item",
+        "id": "itm_water-liquid"
+      },
+      "source": "cefr-j",
+      "sourceVersion": "1.6",
+      "recordId": "7558",
+      "metadata": {
+        "headword": "water",
+        "pos": "noun",
+        "CEFR": "A1",
+        "CoreInventory 1": "",
+        "CoreInventory 2": "",
+        "Threshold": "Food and drink",
+        "sourceRow": "7558"
+      }
+    },
+    {
+      "id": "ev_water-liquid-item-ngsl-1",
+      "target": {
+        "kind": "item",
+        "id": "itm_water-liquid"
+      },
+      "source": "ngsl",
+      "sourceVersion": "1.2",
+      "recordId": "323",
+      "metadata": {
+        "Lemma": "water",
+        "SFI Rank": "322",
+        "SFI": "64.87",
+        "Adjusted Frequency per Million (U)": "307",
+        "sourceRow": "323"
+      }
+    },
+    {
+      "id": "ev_water-liquid-item-ngsl-spoken-1",
+      "target": {
+        "kind": "item",
+        "id": "itm_water-liquid"
+      },
+      "source": "ngsl-spoken",
+      "sourceVersion": "1.2",
+      "recordId": "337",
+      "metadata": {
+        "Lemma": "water",
+        "Rank": "346",
+        "SFI": "64.17",
+        "U": "260.93",
+        "sourceRow": "337"
+      }
+    },
+    {
+      "id": "ev_bank-institution-item-project-1",
+      "target": {
+        "kind": "item",
+        "id": "itm_bank-institution"
+      },
+      "source": "project",
+      "sourceVersion": "a1-a2-golden-pilot-2026-09-30-v2",
+      "recordId": "itm_bank-institution",
+      "metadata": {
+        "priorityAlgorithm": "pilot-log2-v1"
+      }
+    },
+    {
+      "id": "ev_bank-institution-item-cefr-j-1",
+      "target": {
+        "kind": "item",
+        "id": "itm_bank-institution"
+      },
+      "source": "cefr-j",
+      "sourceVersion": "1.6",
+      "recordId": "535",
+      "metadata": {
+        "headword": "bank",
+        "pos": "noun",
+        "CEFR": "A1",
+        "CoreInventory 1": "Things in the town, shops and shopping",
+        "CoreInventory 2": "",
+        "Threshold": "Services",
+        "sourceRow": "535"
+      }
+    },
+    {
+      "id": "ev_bank-institution-item-ngsl-1",
+      "target": {
+        "kind": "item",
+        "id": "itm_bank-institution"
+      },
+      "source": "ngsl",
+      "sourceVersion": "1.2",
+      "recordId": "628",
+      "metadata": {
+        "Lemma": "bank",
+        "SFI Rank": "627",
+        "SFI": "61.85",
+        "Adjusted Frequency per Million (U)": "153",
+        "sourceRow": "628"
+      }
+    },
+    {
+      "id": "ev_bank-deposit-item-project-1",
+      "target": {
+        "kind": "item",
+        "id": "itm_bank-deposit"
+      },
+      "source": "project",
+      "sourceVersion": "a1-a2-golden-pilot-2026-09-30-v2",
+      "recordId": "itm_bank-deposit",
+      "metadata": {
+        "priorityAlgorithm": "pilot-log2-v1"
+      }
+    },
+    {
+      "id": "ev_bank-deposit-item-cefr-j-1",
+      "target": {
+        "kind": "item",
+        "id": "itm_bank-deposit"
+      },
+      "source": "cefr-j",
+      "sourceVersion": "1.6",
+      "recordId": "536",
+      "metadata": {
+        "headword": "bank",
+        "pos": "verb",
+        "CEFR": "A2",
+        "CoreInventory 1": "",
+        "CoreInventory 2": "",
+        "Threshold": "",
+        "sourceRow": "536"
+      }
+    },
+    {
+      "id": "ev_bank-deposit-item-ngsl-1",
+      "target": {
+        "kind": "item",
+        "id": "itm_bank-deposit"
+      },
+      "source": "ngsl",
+      "sourceVersion": "1.2",
+      "recordId": "628",
+      "metadata": {
+        "Lemma": "bank",
+        "SFI Rank": "627",
+        "SFI": "61.85",
+        "Adjusted Frequency per Million (U)": "153",
+        "sourceRow": "628"
+      }
+    },
+    {
+      "id": "ev_read-text-item-project-1",
+      "target": {
+        "kind": "item",
+        "id": "itm_read-text"
+      },
+      "source": "project",
+      "sourceVersion": "a1-a2-golden-pilot-2026-09-30-v2",
+      "recordId": "itm_read-text",
+      "metadata": {
+        "priorityAlgorithm": "pilot-log2-v1"
+      }
+    },
+    {
+      "id": "ev_read-text-item-cefr-j-1",
+      "target": {
+        "kind": "item",
+        "id": "itm_read-text"
+      },
+      "source": "cefr-j",
+      "sourceVersion": "1.6",
+      "recordId": "5502",
+      "metadata": {
+        "headword": "read",
+        "pos": "verb",
+        "CEFR": "A1",
+        "CoreInventory 1": "",
+        "CoreInventory 2": "",
+        "Threshold": "",
+        "sourceRow": "5502"
+      }
+    },
+    {
+      "id": "ev_read-text-item-ngsl-1",
+      "target": {
+        "kind": "item",
+        "id": "itm_read-text"
+      },
+      "source": "ngsl",
+      "sourceVersion": "1.2",
+      "recordId": "208",
+      "metadata": {
+        "Lemma": "read",
+        "SFI Rank": "207",
+        "SFI": "66.73",
+        "Adjusted Frequency per Million (U)": "471",
+        "sourceRow": "208"
+      }
+    },
+    {
+      "id": "ev_read-text-item-ngsl-spoken-1",
+      "target": {
+        "kind": "item",
+        "id": "itm_read-text"
+      },
+      "source": "ngsl-spoken",
+      "sourceVersion": "1.2",
+      "recordId": "573",
+      "metadata": {
+        "Lemma": "read",
+        "Rank": "153",
+        "SFI": "67.07",
+        "U": "509.62",
+        "sourceRow": "573"
+      }
+    },
+    {
+      "id": "ev_play-activity-item-project-1",
+      "target": {
+        "kind": "item",
+        "id": "itm_play-activity"
+      },
+      "source": "project",
+      "sourceVersion": "a1-a2-golden-pilot-2026-09-30-v2",
+      "recordId": "itm_play-activity",
+      "metadata": {
+        "priorityAlgorithm": "pilot-log2-v1"
+      }
+    },
+    {
+      "id": "ev_play-activity-item-cefr-j-1",
+      "target": {
+        "kind": "item",
+        "id": "itm_play-activity"
+      },
+      "source": "cefr-j",
+      "sourceVersion": "1.6",
+      "recordId": "5065",
+      "metadata": {
+        "headword": "play",
+        "pos": "verb",
+        "CEFR": "A1",
+        "CoreInventory 1": "",
+        "CoreInventory 2": "",
+        "Threshold": "",
+        "sourceRow": "5065"
+      }
+    },
+    {
+      "id": "ev_play-activity-item-ngsl-1",
+      "target": {
+        "kind": "item",
+        "id": "itm_play-activity"
+      },
+      "source": "ngsl",
+      "sourceVersion": "1.2",
+      "recordId": "159",
+      "metadata": {
+        "Lemma": "play",
+        "SFI Rank": "158",
+        "SFI": "67.73",
+        "Adjusted Frequency per Million (U)": "593",
+        "sourceRow": "159"
+      }
+    },
+    {
+      "id": "ev_play-activity-item-ngsl-spoken-1",
+      "target": {
+        "kind": "item",
+        "id": "itm_play-activity"
+      },
+      "source": "ngsl-spoken",
+      "sourceVersion": "1.2",
+      "recordId": "540",
+      "metadata": {
+        "Lemma": "play",
+        "Rank": "194",
+        "SFI": "68.04",
+        "U": "636.68",
+        "sourceRow": "540"
+      }
+    },
+    {
+      "id": "ev_light-not-heavy-item-project-1",
+      "target": {
+        "kind": "item",
+        "id": "itm_light-not-heavy"
+      },
+      "source": "project",
+      "sourceVersion": "a1-a2-golden-pilot-2026-09-30-v2",
+      "recordId": "itm_light-not-heavy",
+      "metadata": {
+        "priorityAlgorithm": "pilot-log2-v1"
+      }
+    },
+    {
+      "id": "ev_light-not-heavy-item-cefr-j-1",
+      "target": {
+        "kind": "item",
+        "id": "itm_light-not-heavy"
+      },
+      "source": "cefr-j",
+      "sourceVersion": "1.6",
+      "recordId": "3914",
+      "metadata": {
+        "headword": "light",
+        "pos": "adjective",
+        "CEFR": "A1",
+        "CoreInventory 1": "",
+        "CoreInventory 2": "",
+        "Threshold": "",
+        "sourceRow": "3914"
+      }
+    },
+    {
+      "id": "ev_light-not-heavy-item-ngsl-1",
+      "target": {
+        "kind": "item",
+        "id": "itm_light-not-heavy"
+      },
+      "source": "ngsl",
+      "sourceVersion": "1.2",
+      "recordId": "350",
+      "metadata": {
+        "Lemma": "light",
+        "SFI Rank": "349",
+        "SFI": "64.53",
+        "Adjusted Frequency per Million (U)": "284",
+        "sourceRow": "350"
+      }
+    },
+    {
+      "id": "ev_light-not-heavy-item-ngsl-spoken-1",
+      "target": {
+        "kind": "item",
+        "id": "itm_light-not-heavy"
+      },
+      "source": "ngsl-spoken",
+      "sourceVersion": "1.2",
+      "recordId": "323",
+      "metadata": {
+        "Lemma": "light",
+        "Rank": "433",
+        "SFI": "62.49",
+        "U": "177.29",
+        "sourceRow": "323"
+      }
+    },
+    {
+      "id": "ev_light-illumination-item-project-1",
+      "target": {
+        "kind": "item",
+        "id": "itm_light-illumination"
+      },
+      "source": "project",
+      "sourceVersion": "a1-a2-golden-pilot-2026-09-30-v2",
+      "recordId": "itm_light-illumination",
+      "metadata": {
+        "priorityAlgorithm": "pilot-log2-v1"
+      }
+    },
+    {
+      "id": "ev_light-illumination-item-cefr-j-1",
+      "target": {
+        "kind": "item",
+        "id": "itm_light-illumination"
+      },
+      "source": "cefr-j",
+      "sourceVersion": "1.6",
+      "recordId": "3915",
+      "metadata": {
+        "headword": "light",
+        "pos": "noun",
+        "CEFR": "A1",
+        "CoreInventory 1": "",
+        "CoreInventory 2": "",
+        "Threshold": "House and home, environment",
+        "sourceRow": "3915"
+      }
+    },
+    {
+      "id": "ev_light-illumination-item-ngsl-1",
+      "target": {
+        "kind": "item",
+        "id": "itm_light-illumination"
+      },
+      "source": "ngsl",
+      "sourceVersion": "1.2",
+      "recordId": "350",
+      "metadata": {
+        "Lemma": "light",
+        "SFI Rank": "349",
+        "SFI": "64.53",
+        "Adjusted Frequency per Million (U)": "284",
+        "sourceRow": "350"
+      }
+    },
+    {
+      "id": "ev_light-illumination-item-ngsl-spoken-1",
+      "target": {
+        "kind": "item",
+        "id": "itm_light-illumination"
+      },
+      "source": "ngsl-spoken",
+      "sourceVersion": "1.2",
+      "recordId": "323",
+      "metadata": {
+        "Lemma": "light",
+        "Rank": "433",
+        "SFI": "62.49",
+        "U": "177.29",
+        "sourceRow": "323"
+      }
+    },
+    {
+      "id": "ev_right-correct-item-project-1",
+      "target": {
+        "kind": "item",
+        "id": "itm_right-correct"
+      },
+      "source": "project",
+      "sourceVersion": "a1-a2-golden-pilot-2026-09-30-v2",
+      "recordId": "itm_right-correct",
+      "metadata": {
+        "priorityAlgorithm": "pilot-log2-v1"
+      }
+    },
+    {
+      "id": "ev_right-correct-item-cefr-j-1",
+      "target": {
+        "kind": "item",
+        "id": "itm_right-correct"
+      },
+      "source": "cefr-j",
+      "sourceVersion": "1.6",
+      "recordId": "5778",
+      "metadata": {
+        "headword": "right",
+        "pos": "adjective",
+        "CEFR": "A1",
+        "CoreInventory 1": "",
+        "CoreInventory 2": "",
+        "Threshold": "",
+        "sourceRow": "5778"
+      }
+    },
+    {
+      "id": "ev_right-correct-item-ngsl-1",
+      "target": {
+        "kind": "item",
+        "id": "itm_right-correct"
+      },
+      "source": "ngsl",
+      "sourceVersion": "1.2",
+      "recordId": "93",
+      "metadata": {
+        "Lemma": "right",
+        "SFI Rank": "92",
+        "SFI": "70.47",
+        "Adjusted Frequency per Million (U)": "1113",
+        "sourceRow": "93"
+      }
+    },
+    {
+      "id": "ev_right-correct-item-ngsl-spoken-1",
+      "target": {
+        "kind": "item",
+        "id": "itm_right-correct"
+      },
+      "source": "ngsl-spoken",
+      "sourceVersion": "1.2",
+      "recordId": "677",
+      "metadata": {
+        "Lemma": "right",
+        "Rank": "48",
+        "SFI": "74.19",
+        "U": "2627.03",
+        "sourceRow": "677"
+      }
+    },
+    {
+      "id": "ev_right-direction-item-project-1",
+      "target": {
+        "kind": "item",
+        "id": "itm_right-direction"
+      },
+      "source": "project",
+      "sourceVersion": "a1-a2-golden-pilot-2026-09-30-v2",
+      "recordId": "itm_right-direction",
+      "metadata": {
+        "priorityAlgorithm": "pilot-log2-v1"
+      }
+    },
+    {
+      "id": "ev_right-direction-item-cefr-j-1",
+      "target": {
+        "kind": "item",
+        "id": "itm_right-direction"
+      },
+      "source": "cefr-j",
+      "sourceVersion": "1.6",
+      "recordId": "5779",
+      "metadata": {
+        "headword": "right",
+        "pos": "adverb",
+        "CEFR": "A1",
+        "CoreInventory 1": "",
+        "CoreInventory 2": "",
+        "Threshold": "",
+        "sourceRow": "5779"
+      }
+    },
+    {
+      "id": "ev_right-direction-item-ngsl-1",
+      "target": {
+        "kind": "item",
+        "id": "itm_right-direction"
+      },
+      "source": "ngsl",
+      "sourceVersion": "1.2",
+      "recordId": "93",
+      "metadata": {
+        "Lemma": "right",
+        "SFI Rank": "92",
+        "SFI": "70.47",
+        "Adjusted Frequency per Million (U)": "1113",
+        "sourceRow": "93"
+      }
+    },
+    {
+      "id": "ev_right-direction-item-ngsl-spoken-1",
+      "target": {
+        "kind": "item",
+        "id": "itm_right-direction"
+      },
+      "source": "ngsl-spoken",
+      "sourceVersion": "1.2",
+      "recordId": "677",
+      "metadata": {
+        "Lemma": "right",
+        "Rank": "48",
+        "SFI": "74.19",
+        "U": "2627.03",
+        "sourceRow": "677"
+      }
+    },
+    {
+      "id": "ev_watch-view-item-project-1",
+      "target": {
+        "kind": "item",
+        "id": "itm_watch-view"
+      },
+      "source": "project",
+      "sourceVersion": "a1-a2-golden-pilot-2026-09-30-v2",
+      "recordId": "itm_watch-view",
+      "metadata": {
+        "priorityAlgorithm": "pilot-log2-v1"
+      }
+    },
+    {
+      "id": "ev_watch-view-item-cefr-j-1",
+      "target": {
+        "kind": "item",
+        "id": "itm_watch-view"
+      },
+      "source": "cefr-j",
+      "sourceVersion": "1.6",
+      "recordId": "7557",
+      "metadata": {
+        "headword": "watch",
+        "pos": "verb",
+        "CEFR": "A1",
+        "CoreInventory 1": "",
+        "CoreInventory 2": "",
+        "Threshold": "",
+        "sourceRow": "7557"
+      }
+    },
+    {
+      "id": "ev_watch-view-item-ngsl-1",
+      "target": {
+        "kind": "item",
+        "id": "itm_watch-view"
+      },
+      "source": "ngsl",
+      "sourceVersion": "1.2",
+      "recordId": "327",
+      "metadata": {
+        "Lemma": "watch",
+        "SFI Rank": "326",
+        "SFI": "64.8",
+        "Adjusted Frequency per Million (U)": "302",
+        "sourceRow": "327"
+      }
+    },
+    {
+      "id": "ev_watch-view-item-ngsl-spoken-1",
+      "target": {
+        "kind": "item",
+        "id": "itm_watch-view"
+      },
+      "source": "ngsl-spoken",
+      "sourceVersion": "1.2",
+      "recordId": "463",
+      "metadata": {
+        "Lemma": "watch",
+        "Rank": "275",
+        "SFI": "65.05",
+        "U": "319.82",
+        "sourceRow": "463"
+      }
+    },
+    {
+      "id": "ev_watch-timepiece-item-project-1",
+      "target": {
+        "kind": "item",
+        "id": "itm_watch-timepiece"
+      },
+      "source": "project",
+      "sourceVersion": "a1-a2-golden-pilot-2026-09-30-v2",
+      "recordId": "itm_watch-timepiece",
+      "metadata": {
+        "priorityAlgorithm": "pilot-log2-v1"
+      }
+    },
+    {
+      "id": "ev_watch-timepiece-item-cefr-j-1",
+      "target": {
+        "kind": "item",
+        "id": "itm_watch-timepiece"
+      },
+      "source": "cefr-j",
+      "sourceVersion": "1.6",
+      "recordId": "7556",
+      "metadata": {
+        "headword": "watch",
+        "pos": "noun",
+        "CEFR": "A1",
+        "CoreInventory 1": "Objects and rooms",
+        "CoreInventory 2": "",
+        "Threshold": "House and home, environment",
+        "sourceRow": "7556"
+      }
+    },
+    {
+      "id": "ev_watch-timepiece-item-ngsl-1",
+      "target": {
+        "kind": "item",
+        "id": "itm_watch-timepiece"
+      },
+      "source": "ngsl",
+      "sourceVersion": "1.2",
+      "recordId": "327",
+      "metadata": {
+        "Lemma": "watch",
+        "SFI Rank": "326",
+        "SFI": "64.8",
+        "Adjusted Frequency per Million (U)": "302",
+        "sourceRow": "327"
+      }
+    },
+    {
+      "id": "ev_watch-timepiece-item-ngsl-spoken-1",
+      "target": {
+        "kind": "item",
+        "id": "itm_watch-timepiece"
+      },
+      "source": "ngsl-spoken",
+      "sourceVersion": "1.2",
+      "recordId": "463",
+      "metadata": {
+        "Lemma": "watch",
+        "Rank": "275",
+        "SFI": "65.05",
+        "U": "319.82",
+        "sourceRow": "463"
+      }
+    },
+    {
+      "id": "ev_can-able-item-project-1",
+      "target": {
+        "kind": "item",
+        "id": "itm_can-able"
+      },
+      "source": "project",
+      "sourceVersion": "a1-a2-golden-pilot-2026-09-30-v2",
+      "recordId": "itm_can-able",
+      "metadata": {
+        "priorityAlgorithm": "pilot-log2-v1"
+      }
+    },
+    {
+      "id": "ev_can-able-item-cefr-j-1",
+      "target": {
+        "kind": "item",
+        "id": "itm_can-able"
+      },
+      "source": "cefr-j",
+      "sourceVersion": "1.6",
+      "recordId": "961",
+      "metadata": {
+        "headword": "can",
+        "pos": "modal auxiliary",
+        "CEFR": "A1",
+        "CoreInventory 1": "",
+        "CoreInventory 2": "",
+        "Threshold": "",
+        "sourceRow": "961"
+      }
+    },
+    {
+      "id": "ev_can-able-item-ngsl-1",
+      "target": {
+        "kind": "item",
+        "id": "itm_can-able"
+      },
+      "source": "ngsl",
+      "sourceVersion": "1.2",
+      "recordId": "39",
+      "metadata": {
+        "Lemma": "can",
+        "SFI Rank": "38",
+        "SFI": "74.61",
+        "Adjusted Frequency per Million (U)": "2890",
+        "sourceRow": "39"
+      }
+    },
+    {
+      "id": "ev_can-able-item-ngsl-spoken-1",
+      "target": {
+        "kind": "item",
+        "id": "itm_can-able"
+      },
+      "source": "ngsl-spoken",
+      "sourceVersion": "1.2",
+      "recordId": "675",
+      "metadata": {
+        "Lemma": "can",
+        "Rank": "49",
+        "SFI": "74.82",
+        "U": "3030.91",
+        "sourceRow": "675"
+      }
+    },
+    {
+      "id": "ev_can-container-item-project-1",
+      "target": {
+        "kind": "item",
+        "id": "itm_can-container"
+      },
+      "source": "project",
+      "sourceVersion": "a1-a2-golden-pilot-2026-09-30-v2",
+      "recordId": "itm_can-container",
+      "metadata": {
+        "priorityAlgorithm": "pilot-log2-v1"
+      }
+    },
+    {
+      "id": "ev_can-container-item-cefr-j-1",
+      "target": {
+        "kind": "item",
+        "id": "itm_can-container"
+      },
+      "source": "cefr-j",
+      "sourceVersion": "1.6",
+      "recordId": "962",
+      "metadata": {
+        "headword": "can",
+        "pos": "noun",
+        "CEFR": "A2",
+        "CoreInventory 1": "",
+        "CoreInventory 2": "",
+        "Threshold": "Shopping",
+        "sourceRow": "962"
+      }
+    },
+    {
+      "id": "ev_can-container-item-ngsl-1",
+      "target": {
+        "kind": "item",
+        "id": "itm_can-container"
+      },
+      "source": "ngsl",
+      "sourceVersion": "1.2",
+      "recordId": "39",
+      "metadata": {
+        "Lemma": "can",
+        "SFI Rank": "38",
+        "SFI": "74.61",
+        "Adjusted Frequency per Million (U)": "2890",
+        "sourceRow": "39"
+      }
+    },
+    {
+      "id": "ev_can-container-item-ngsl-spoken-1",
+      "target": {
+        "kind": "item",
+        "id": "itm_can-container"
+      },
+      "source": "ngsl-spoken",
+      "sourceVersion": "1.2",
+      "recordId": "675",
+      "metadata": {
+        "Lemma": "can",
+        "Rank": "49",
+        "SFI": "74.82",
+        "U": "3030.91",
+        "sourceRow": "675"
+      }
+    },
+    {
+      "id": "ev_comfortable-at-ease-item-project-1",
+      "target": {
+        "kind": "item",
+        "id": "itm_comfortable-at-ease"
+      },
+      "source": "project",
+      "sourceVersion": "a1-a2-golden-pilot-2026-09-30-v2",
+      "recordId": "itm_comfortable-at-ease",
+      "metadata": {
+        "priorityAlgorithm": "pilot-log2-v1"
+      }
+    },
+    {
+      "id": "ev_comfortable-at-ease-item-cefr-j-1",
+      "target": {
+        "kind": "item",
+        "id": "itm_comfortable-at-ease"
+      },
+      "source": "cefr-j",
+      "sourceVersion": "1.6",
+      "recordId": "1280",
+      "metadata": {
+        "headword": "comfortable",
+        "pos": "adjective",
+        "CEFR": "A2",
+        "CoreInventory 1": "",
+        "CoreInventory 2": "",
+        "Threshold": "",
+        "sourceRow": "1280"
+      }
+    },
+    {
+      "id": "ev_comfortable-at-ease-item-ngsl-1",
+      "target": {
+        "kind": "item",
+        "id": "itm_comfortable-at-ease"
+      },
+      "source": "ngsl",
+      "sourceVersion": "1.2",
+      "recordId": "1385",
+      "metadata": {
+        "Lemma": "comfortable",
+        "SFI Rank": "1384",
+        "SFI": "57.92",
+        "Adjusted Frequency per Million (U)": "62",
+        "sourceRow": "1385"
+      }
+    },
+    {
+      "id": "ev_vegetable-food-item-project-1",
+      "target": {
+        "kind": "item",
+        "id": "itm_vegetable-food"
+      },
+      "source": "project",
+      "sourceVersion": "a1-a2-golden-pilot-2026-09-30-v2",
+      "recordId": "itm_vegetable-food",
+      "metadata": {
+        "priorityAlgorithm": "pilot-log2-v1"
+      }
+    },
+    {
+      "id": "ev_vegetable-food-item-cefr-j-1",
+      "target": {
+        "kind": "item",
+        "id": "itm_vegetable-food"
+      },
+      "source": "cefr-j",
+      "sourceVersion": "1.6",
+      "recordId": "7432",
+      "metadata": {
+        "headword": "vegetable",
+        "pos": "noun",
+        "CEFR": "A1",
+        "CoreInventory 1": "Food and drink",
+        "CoreInventory 2": "",
+        "Threshold": "Food and drink",
+        "sourceRow": "7432"
+      }
+    },
+    {
+      "id": "ev_vegetable-food-item-ngsl-1",
+      "target": {
+        "kind": "item",
+        "id": "itm_vegetable-food"
+      },
+      "source": "ngsl",
+      "sourceVersion": "1.2",
+      "recordId": "2217",
+      "metadata": {
+        "Lemma": "vegetable",
+        "SFI Rank": "2216",
+        "SFI": "54.9",
+        "Adjusted Frequency per Million (U)": "31",
+        "sourceRow": "2217"
+      }
+    },
+    {
+      "id": "ev_advice-guidance-item-project-1",
+      "target": {
+        "kind": "item",
+        "id": "itm_advice-guidance"
+      },
+      "source": "project",
+      "sourceVersion": "a1-a2-golden-pilot-2026-09-30-v2",
+      "recordId": "itm_advice-guidance",
+      "metadata": {
+        "priorityAlgorithm": "pilot-log2-v1"
+      }
+    },
+    {
+      "id": "ev_advice-guidance-item-cefr-j-1",
+      "target": {
+        "kind": "item",
+        "id": "itm_advice-guidance"
+      },
+      "source": "cefr-j",
+      "sourceVersion": "1.6",
+      "recordId": "137",
+      "metadata": {
+        "headword": "advice",
+        "pos": "noun",
+        "CEFR": "A2",
+        "CoreInventory 1": "",
+        "CoreInventory 2": "",
+        "Threshold": "",
+        "sourceRow": "137"
+      }
+    },
+    {
+      "id": "ev_advice-guidance-item-ngsl-1",
+      "target": {
+        "kind": "item",
+        "id": "itm_advice-guidance"
+      },
+      "source": "ngsl",
+      "sourceVersion": "1.2",
+      "recordId": "1041",
+      "metadata": {
+        "Lemma": "advice",
+        "SFI Rank": "1040",
+        "SFI": "59.4",
+        "Adjusted Frequency per Million (U)": "87",
+        "sourceRow": "1041"
+      }
+    },
+    {
+      "id": "ev_journey-trip-item-project-1",
+      "target": {
+        "kind": "item",
+        "id": "itm_journey-trip"
+      },
+      "source": "project",
+      "sourceVersion": "a1-a2-golden-pilot-2026-09-30-v2",
+      "recordId": "itm_journey-trip",
+      "metadata": {
+        "priorityAlgorithm": "pilot-log2-v1"
+      }
+    },
+    {
+      "id": "ev_journey-trip-item-cefr-j-1",
+      "target": {
+        "kind": "item",
+        "id": "itm_journey-trip"
+      },
+      "source": "cefr-j",
+      "sourceVersion": "1.6",
+      "recordId": "3696",
+      "metadata": {
+        "headword": "journey",
+        "pos": "noun",
+        "CEFR": "A2",
+        "CoreInventory 1": "Travel and services vocab",
+        "CoreInventory 2": "",
+        "Threshold": "Travel",
+        "sourceRow": "3696"
+      }
+    },
+    {
+      "id": "ev_journey-trip-item-ngsl-1",
+      "target": {
+        "kind": "item",
+        "id": "itm_journey-trip"
+      },
+      "source": "ngsl",
+      "sourceVersion": "1.2",
+      "recordId": "1622",
+      "metadata": {
+        "Lemma": "journey",
+        "SFI Rank": "1621",
+        "SFI": "56.92",
+        "Adjusted Frequency per Million (U)": "49",
+        "sourceRow": "1622"
+      }
+    },
+    {
+      "id": "ev_schedule-plan-item-project-1",
+      "target": {
+        "kind": "item",
+        "id": "itm_schedule-plan"
+      },
+      "source": "project",
+      "sourceVersion": "a1-a2-golden-pilot-2026-09-30-v2",
+      "recordId": "itm_schedule-plan",
+      "metadata": {
+        "priorityAlgorithm": "pilot-log2-v1"
+      }
+    },
+    {
+      "id": "ev_schedule-plan-item-cefr-j-1",
+      "target": {
+        "kind": "item",
+        "id": "itm_schedule-plan"
+      },
+      "source": "cefr-j",
+      "sourceVersion": "1.6",
+      "recordId": "5940",
+      "metadata": {
+        "headword": "schedule",
+        "pos": "noun",
+        "CEFR": "A2",
+        "CoreInventory 1": "Travel and services vocab",
+        "CoreInventory 2": "",
+        "Threshold": "Daily life",
+        "sourceRow": "5940"
+      }
+    },
+    {
+      "id": "ev_schedule-plan-item-ngsl-1",
+      "target": {
+        "kind": "item",
+        "id": "itm_schedule-plan"
+      },
+      "source": "ngsl",
+      "sourceVersion": "1.2",
+      "recordId": "1241",
+      "metadata": {
+        "Lemma": "schedule",
+        "SFI Rank": "1240",
+        "SFI": "58.48",
+        "Adjusted Frequency per Million (U)": "71",
+        "sourceRow": "1241"
+      }
+    },
+    {
+      "id": "ev_travel-trip-item-project-1",
+      "target": {
+        "kind": "item",
+        "id": "itm_travel-trip"
+      },
+      "source": "project",
+      "sourceVersion": "a1-a2-golden-pilot-2026-09-30-v2",
+      "recordId": "itm_travel-trip",
+      "metadata": {
+        "priorityAlgorithm": "pilot-log2-v1"
+      }
+    },
+    {
+      "id": "ev_travel-trip-item-cefr-j-1",
+      "target": {
+        "kind": "item",
+        "id": "itm_travel-trip"
+      },
+      "source": "cefr-j",
+      "sourceVersion": "1.6",
+      "recordId": "7128",
+      "metadata": {
+        "headword": "travel",
+        "pos": "noun",
+        "CEFR": "A2",
+        "CoreInventory 1": "Hobbies and pastimes",
+        "CoreInventory 2": "",
+        "Threshold": "Free time, entertainment",
+        "sourceRow": "7128"
+      }
+    },
+    {
+      "id": "ev_travel-trip-item-ngsl-1",
+      "target": {
+        "kind": "item",
+        "id": "itm_travel-trip"
+      },
+      "source": "ngsl",
+      "sourceVersion": "1.2",
+      "recordId": "504",
+      "metadata": {
+        "Lemma": "travel",
+        "SFI Rank": "503",
+        "SFI": "62.91",
+        "Adjusted Frequency per Million (U)": "195",
+        "sourceRow": "504"
+      }
+    },
+    {
+      "id": "ev_travel-trip-item-ngsl-spoken-1",
+      "target": {
+        "kind": "item",
+        "id": "itm_travel-trip"
+      },
+      "source": "ngsl-spoken",
+      "sourceVersion": "1.2",
+      "recordId": "190",
+      "metadata": {
+        "Lemma": "travel",
+        "Rank": "651",
+        "SFI": "61.42",
+        "U": "138.70",
+        "sourceRow": "190"
+      }
+    },
+    {
+      "id": "ev_travel-go-item-project-1",
+      "target": {
+        "kind": "item",
+        "id": "itm_travel-go"
+      },
+      "source": "project",
+      "sourceVersion": "a1-a2-golden-pilot-2026-09-30-v2",
+      "recordId": "itm_travel-go",
+      "metadata": {
+        "priorityAlgorithm": "pilot-log2-v1"
+      }
+    },
+    {
+      "id": "ev_travel-go-item-cefr-j-1",
+      "target": {
+        "kind": "item",
+        "id": "itm_travel-go"
+      },
+      "source": "cefr-j",
+      "sourceVersion": "1.6",
+      "recordId": "7129",
+      "metadata": {
+        "headword": "travel",
+        "pos": "verb",
+        "CEFR": "A1",
+        "CoreInventory 1": "",
+        "CoreInventory 2": "",
+        "Threshold": "",
+        "sourceRow": "7129"
+      }
+    },
+    {
+      "id": "ev_travel-go-item-ngsl-1",
+      "target": {
+        "kind": "item",
+        "id": "itm_travel-go"
+      },
+      "source": "ngsl",
+      "sourceVersion": "1.2",
+      "recordId": "504",
+      "metadata": {
+        "Lemma": "travel",
+        "SFI Rank": "503",
+        "SFI": "62.91",
+        "Adjusted Frequency per Million (U)": "195",
+        "sourceRow": "504"
+      }
+    },
+    {
+      "id": "ev_travel-go-item-ngsl-spoken-1",
+      "target": {
+        "kind": "item",
+        "id": "itm_travel-go"
+      },
+      "source": "ngsl-spoken",
+      "sourceVersion": "1.2",
+      "recordId": "190",
+      "metadata": {
+        "Lemma": "travel",
+        "Rank": "651",
+        "SFI": "61.42",
+        "U": "138.70",
+        "sourceRow": "190"
+      }
+    },
+    {
+      "id": "ev_work-job-item-project-1",
+      "target": {
+        "kind": "item",
+        "id": "itm_work-job"
+      },
+      "source": "project",
+      "sourceVersion": "a1-a2-golden-pilot-2026-09-30-v2",
+      "recordId": "itm_work-job",
+      "metadata": {
+        "priorityAlgorithm": "pilot-log2-v1"
+      }
+    },
+    {
+      "id": "ev_work-job-item-cefr-j-1",
+      "target": {
+        "kind": "item",
+        "id": "itm_work-job"
+      },
+      "source": "cefr-j",
+      "sourceVersion": "1.6",
+      "recordId": "7720",
+      "metadata": {
+        "headword": "work",
+        "pos": "noun",
+        "CEFR": "A1",
+        "CoreInventory 1": "Work and jobs",
+        "CoreInventory 2": "",
+        "Threshold": "Daily life",
+        "sourceRow": "7720"
+      }
+    },
+    {
+      "id": "ev_work-job-item-ngsl-1",
+      "target": {
+        "kind": "item",
+        "id": "itm_work-job"
+      },
+      "source": "ngsl",
+      "sourceVersion": "1.2",
+      "recordId": "68",
+      "metadata": {
+        "Lemma": "work",
+        "SFI Rank": "67",
+        "SFI": "72.24",
+        "Adjusted Frequency per Million (U)": "1674",
+        "sourceRow": "68"
+      }
+    },
+    {
+      "id": "ev_work-job-item-ngsl-spoken-1",
+      "target": {
+        "kind": "item",
+        "id": "itm_work-job"
+      },
+      "source": "ngsl-spoken",
+      "sourceVersion": "1.2",
+      "recordId": "648",
+      "metadata": {
+        "Lemma": "work",
+        "Rank": "76",
+        "SFI": "72.31",
+        "U": "1702.31",
+        "sourceRow": "648"
+      }
+    },
+    {
+      "id": "ev_work-do-job-item-project-1",
+      "target": {
+        "kind": "item",
+        "id": "itm_work-do-job"
+      },
+      "source": "project",
+      "sourceVersion": "a1-a2-golden-pilot-2026-09-30-v2",
+      "recordId": "itm_work-do-job",
+      "metadata": {
+        "priorityAlgorithm": "pilot-log2-v1"
+      }
+    },
+    {
+      "id": "ev_work-do-job-item-cefr-j-1",
+      "target": {
+        "kind": "item",
+        "id": "itm_work-do-job"
+      },
+      "source": "cefr-j",
+      "sourceVersion": "1.6",
+      "recordId": "7721",
+      "metadata": {
+        "headword": "work",
+        "pos": "verb",
+        "CEFR": "A1",
+        "CoreInventory 1": "",
+        "CoreInventory 2": "",
+        "Threshold": "",
+        "sourceRow": "7721"
+      }
+    },
+    {
+      "id": "ev_work-do-job-item-ngsl-1",
+      "target": {
+        "kind": "item",
+        "id": "itm_work-do-job"
+      },
+      "source": "ngsl",
+      "sourceVersion": "1.2",
+      "recordId": "68",
+      "metadata": {
+        "Lemma": "work",
+        "SFI Rank": "67",
+        "SFI": "72.24",
+        "Adjusted Frequency per Million (U)": "1674",
+        "sourceRow": "68"
+      }
+    },
+    {
+      "id": "ev_work-do-job-item-ngsl-spoken-1",
+      "target": {
+        "kind": "item",
+        "id": "itm_work-do-job"
+      },
+      "source": "ngsl-spoken",
+      "sourceVersion": "1.2",
+      "recordId": "648",
+      "metadata": {
+        "Lemma": "work",
+        "Rank": "76",
+        "SFI": "72.31",
+        "U": "1702.31",
+        "sourceRow": "648"
+      }
+    },
+    {
+      "id": "ev_explain-make-clear-item-project-1",
+      "target": {
+        "kind": "item",
+        "id": "itm_explain-make-clear"
+      },
+      "source": "project",
+      "sourceVersion": "a1-a2-golden-pilot-2026-09-30-v2",
+      "recordId": "itm_explain-make-clear",
+      "metadata": {
+        "priorityAlgorithm": "pilot-log2-v1"
+      }
+    },
+    {
+      "id": "ev_explain-make-clear-item-cefr-j-1",
+      "target": {
+        "kind": "item",
+        "id": "itm_explain-make-clear"
+      },
+      "source": "cefr-j",
+      "sourceVersion": "1.6",
+      "recordId": "2429",
+      "metadata": {
+        "headword": "explain",
+        "pos": "verb",
+        "CEFR": "A2",
+        "CoreInventory 1": "",
+        "CoreInventory 2": "",
+        "Threshold": "",
+        "sourceRow": "2429"
+      }
+    },
+    {
+      "id": "ev_explain-make-clear-item-ngsl-1",
+      "target": {
+        "kind": "item",
+        "id": "itm_explain-make-clear"
+      },
+      "source": "ngsl",
+      "sourceVersion": "1.2",
+      "recordId": "490",
+      "metadata": {
+        "Lemma": "explain",
+        "SFI Rank": "489",
+        "SFI": "63.06",
+        "Adjusted Frequency per Million (U)": "202",
+        "sourceRow": "490"
+      }
+    },
+    {
+      "id": "ev_explain-make-clear-item-ngsl-spoken-1",
+      "target": {
+        "kind": "item",
+        "id": "itm_explain-make-clear"
+      },
+      "source": "ngsl-spoken",
+      "sourceVersion": "1.2",
+      "recordId": "191",
+      "metadata": {
+        "Lemma": "explain",
+        "Rank": "652",
+        "SFI": "61.45",
+        "U": "139.65",
+        "sourceRow": "191"
+      }
+    },
+    {
+      "id": "ev_improve-get-better-item-project-1",
+      "target": {
+        "kind": "item",
+        "id": "itm_improve-get-better"
+      },
+      "source": "project",
+      "sourceVersion": "a1-a2-golden-pilot-2026-09-30-v2",
+      "recordId": "itm_improve-get-better",
+      "metadata": {
+        "priorityAlgorithm": "pilot-log2-v1"
+      }
+    },
+    {
+      "id": "ev_improve-get-better-item-cefr-j-1",
+      "target": {
+        "kind": "item",
+        "id": "itm_improve-get-better"
+      },
+      "source": "cefr-j",
+      "sourceVersion": "1.6",
+      "recordId": "3427",
+      "metadata": {
+        "headword": "improve",
+        "pos": "verb",
+        "CEFR": "A2",
+        "CoreInventory 1": "",
+        "CoreInventory 2": "",
+        "Threshold": "",
+        "sourceRow": "3427"
+      }
+    },
+    {
+      "id": "ev_improve-get-better-item-ngsl-1",
+      "target": {
+        "kind": "item",
+        "id": "itm_improve-get-better"
+      },
+      "source": "ngsl",
+      "sourceVersion": "1.2",
+      "recordId": "509",
+      "metadata": {
+        "Lemma": "improve",
+        "SFI Rank": "508",
+        "SFI": "62.83",
+        "Adjusted Frequency per Million (U)": "192",
+        "sourceRow": "509"
+      }
+    },
+    {
+      "id": "ev_decide-choose-item-project-1",
+      "target": {
+        "kind": "item",
+        "id": "itm_decide-choose"
+      },
+      "source": "project",
+      "sourceVersion": "a1-a2-golden-pilot-2026-09-30-v2",
+      "recordId": "itm_decide-choose",
+      "metadata": {
+        "priorityAlgorithm": "pilot-log2-v1"
+      }
+    },
+    {
+      "id": "ev_decide-choose-item-cefr-j-1",
+      "target": {
+        "kind": "item",
+        "id": "itm_decide-choose"
+      },
+      "source": "cefr-j",
+      "sourceVersion": "1.6",
+      "recordId": "1716",
+      "metadata": {
+        "headword": "decide",
+        "pos": "verb",
+        "CEFR": "A2",
+        "CoreInventory 1": "",
+        "CoreInventory 2": "",
+        "Threshold": "",
+        "sourceRow": "1716"
+      }
+    },
+    {
+      "id": "ev_decide-choose-item-ngsl-1",
+      "target": {
+        "kind": "item",
+        "id": "itm_decide-choose"
+      },
+      "source": "ngsl",
+      "sourceVersion": "1.2",
+      "recordId": "360",
+      "metadata": {
+        "Lemma": "decide",
+        "SFI Rank": "359",
+        "SFI": "64.41",
+        "Adjusted Frequency per Million (U)": "276",
+        "sourceRow": "360"
+      }
+    },
+    {
+      "id": "ev_decide-choose-item-ngsl-spoken-1",
+      "target": {
+        "kind": "item",
+        "id": "itm_decide-choose"
+      },
+      "source": "ngsl-spoken",
+      "sourceVersion": "1.2",
+      "recordId": "374",
+      "metadata": {
+        "Lemma": "decide",
+        "Rank": "383",
+        "SFI": "64.14",
+        "U": "259.44",
+        "sourceRow": "374"
+      }
+    },
+    {
+      "id": "ev_happy-pleased-item-project-1",
+      "target": {
+        "kind": "item",
+        "id": "itm_happy-pleased"
+      },
+      "source": "project",
+      "sourceVersion": "a1-a2-golden-pilot-2026-09-30-v2",
+      "recordId": "itm_happy-pleased",
+      "metadata": {
+        "priorityAlgorithm": "pilot-log2-v1"
+      }
+    },
+    {
+      "id": "ev_happy-pleased-item-cefr-j-1",
+      "target": {
+        "kind": "item",
+        "id": "itm_happy-pleased"
+      },
+      "source": "cefr-j",
+      "sourceVersion": "1.6",
+      "recordId": "3121",
+      "metadata": {
+        "headword": "happy",
+        "pos": "adjective",
+        "CEFR": "A1",
+        "CoreInventory 1": "",
+        "CoreInventory 2": "",
+        "Threshold": "",
+        "sourceRow": "3121"
+      }
+    },
+    {
+      "id": "ev_happy-pleased-item-ngsl-1",
+      "target": {
+        "kind": "item",
+        "id": "itm_happy-pleased"
+      },
+      "source": "ngsl",
+      "sourceVersion": "1.2",
+      "recordId": "514",
+      "metadata": {
+        "Lemma": "happy",
+        "SFI Rank": "513",
+        "SFI": "62.81",
+        "Adjusted Frequency per Million (U)": "191",
+        "sourceRow": "514"
+      }
+    },
+    {
+      "id": "ev_happy-pleased-item-ngsl-spoken-1",
+      "target": {
+        "kind": "item",
+        "id": "itm_happy-pleased"
+      },
+      "source": "ngsl-spoken",
+      "sourceVersion": "1.2",
+      "recordId": "324",
+      "metadata": {
+        "Lemma": "happy",
+        "Rank": "434",
+        "SFI": "62.30",
+        "U": "169.73",
+        "sourceRow": "324"
+      }
+    },
+    {
+      "id": "ev_possible-can-happen-item-project-1",
+      "target": {
+        "kind": "item",
+        "id": "itm_possible-can-happen"
+      },
+      "source": "project",
+      "sourceVersion": "a1-a2-golden-pilot-2026-09-30-v2",
+      "recordId": "itm_possible-can-happen",
+      "metadata": {
+        "priorityAlgorithm": "pilot-log2-v1"
+      }
+    },
+    {
+      "id": "ev_possible-can-happen-item-cefr-j-1",
+      "target": {
+        "kind": "item",
+        "id": "itm_possible-can-happen"
+      },
+      "source": "cefr-j",
+      "sourceVersion": "1.6",
+      "recordId": "5152",
+      "metadata": {
+        "headword": "possible",
+        "pos": "adjective",
+        "CEFR": "A2",
+        "CoreInventory 1": "",
+        "CoreInventory 2": "",
+        "Threshold": "",
+        "sourceRow": "5152"
+      }
+    },
+    {
+      "id": "ev_possible-can-happen-item-ngsl-1",
+      "target": {
+        "kind": "item",
+        "id": "itm_possible-can-happen"
+      },
+      "source": "ngsl",
+      "sourceVersion": "1.2",
+      "recordId": "291",
+      "metadata": {
+        "Lemma": "possible",
+        "SFI Rank": "290",
+        "SFI": "65.28",
+        "Adjusted Frequency per Million (U)": "337",
+        "sourceRow": "291"
+      }
+    },
+    {
+      "id": "ev_possible-can-happen-item-ngsl-spoken-1",
+      "target": {
+        "kind": "item",
+        "id": "itm_possible-can-happen"
+      },
+      "source": "ngsl-spoken",
+      "sourceVersion": "1.2",
+      "recordId": "242",
+      "metadata": {
+        "Lemma": "possible",
+        "Rank": "483",
+        "SFI": "63.08",
+        "U": "203.21",
+        "sourceRow": "242"
+      }
+    },
+    {
+      "id": "ev_quickly-fast-item-project-1",
+      "target": {
+        "kind": "item",
+        "id": "itm_quickly-fast"
+      },
+      "source": "project",
+      "sourceVersion": "a1-a2-golden-pilot-2026-09-30-v2",
+      "recordId": "itm_quickly-fast",
+      "metadata": {
+        "priorityAlgorithm": "pilot-log2-v1"
+      }
+    },
+    {
+      "id": "ev_quickly-fast-item-cefr-j-1",
+      "target": {
+        "kind": "item",
+        "id": "itm_quickly-fast"
+      },
+      "source": "cefr-j",
+      "sourceVersion": "1.6",
+      "recordId": "5426",
+      "metadata": {
+        "headword": "quickly",
+        "pos": "adverb",
+        "CEFR": "A1",
+        "CoreInventory 1": "",
+        "CoreInventory 2": "",
+        "Threshold": "",
+        "sourceRow": "5426"
+      }
+    },
+    {
+      "id": "ev_quickly-fast-item-ngsl-1",
+      "target": {
+        "kind": "item",
+        "id": "itm_quickly-fast"
+      },
+      "source": "ngsl",
+      "sourceVersion": "1.2",
+      "recordId": "784",
+      "metadata": {
+        "Lemma": "quickly",
+        "SFI Rank": "783",
+        "SFI": "60.86",
+        "Adjusted Frequency per Million (U)": "122",
+        "sourceRow": "784"
+      }
+    },
+    {
+      "id": "ev_ice-cream-dessert-item-project-1",
+      "target": {
+        "kind": "item",
+        "id": "itm_ice-cream-dessert"
+      },
+      "source": "project",
+      "sourceVersion": "a1-a2-golden-pilot-2026-09-30-v2",
+      "recordId": "itm_ice-cream-dessert",
+      "metadata": {
+        "priorityAlgorithm": "pilot-log2-v1"
+      }
+    },
+    {
+      "id": "ev_ice-cream-dessert-item-cefr-j-1",
+      "target": {
+        "kind": "item",
+        "id": "itm_ice-cream-dessert"
+      },
+      "source": "cefr-j",
+      "sourceVersion": "1.6",
+      "recordId": "3346",
+      "metadata": {
+        "headword": "ice cream",
+        "pos": "noun",
+        "CEFR": "A1",
+        "CoreInventory 1": "Food and drink",
+        "CoreInventory 2": "",
+        "Threshold": "Food and drink",
+        "sourceRow": "3346"
+      }
+    },
+    {
+      "id": "ev_bus-stop-place-item-project-1",
+      "target": {
+        "kind": "item",
+        "id": "itm_bus-stop-place"
+      },
+      "source": "project",
+      "sourceVersion": "a1-a2-golden-pilot-2026-09-30-v2",
+      "recordId": "itm_bus-stop-place",
+      "metadata": {
+        "priorityAlgorithm": "pilot-log2-v1"
+      }
+    },
+    {
+      "id": "ev_bus-stop-place-item-cefr-j-1",
+      "target": {
+        "kind": "item",
+        "id": "itm_bus-stop-place"
+      },
+      "source": "cefr-j",
+      "sourceVersion": "1.6",
+      "recordId": "911",
+      "metadata": {
+        "headword": "bus stop",
+        "pos": "noun",
+        "CEFR": "A2",
+        "CoreInventory 1": "",
+        "CoreInventory 2": "",
+        "Threshold": "Travel",
+        "sourceRow": "911"
+      }
+    },
+    {
+      "id": "ev_credit-card-payment-item-project-1",
+      "target": {
+        "kind": "item",
+        "id": "itm_credit-card-payment"
+      },
+      "source": "project",
+      "sourceVersion": "a1-a2-golden-pilot-2026-09-30-v2",
+      "recordId": "itm_credit-card-payment",
+      "metadata": {
+        "priorityAlgorithm": "pilot-log2-v1"
+      }
+    },
+    {
+      "id": "ev_credit-card-payment-item-cefr-j-1",
+      "target": {
+        "kind": "item",
+        "id": "itm_credit-card-payment"
+      },
+      "source": "cefr-j",
+      "sourceVersion": "1.6",
+      "recordId": "1567",
+      "metadata": {
+        "headword": "credit card",
+        "pos": "noun",
+        "CEFR": "A1",
+        "CoreInventory 1": "Shopping",
+        "CoreInventory 2": "",
+        "Threshold": "Shopping",
+        "sourceRow": "1567"
+      }
+    },
+    {
+      "id": "ev_next-to-position-item-project-1",
+      "target": {
+        "kind": "item",
+        "id": "itm_next-to-position"
+      },
+      "source": "project",
+      "sourceVersion": "a1-a2-golden-pilot-2026-09-30-v2",
+      "recordId": "itm_next-to-position",
+      "metadata": {
+        "priorityAlgorithm": "pilot-log2-v1"
+      }
+    },
+    {
+      "id": "ev_next-to-position-item-cefr-j-1",
+      "target": {
+        "kind": "item",
+        "id": "itm_next-to-position"
+      },
+      "source": "cefr-j",
+      "sourceVersion": "1.6",
+      "recordId": "4491",
+      "metadata": {
+        "headword": "next to",
+        "pos": "preposition",
+        "CEFR": "A2",
+        "CoreInventory 1": "",
+        "CoreInventory 2": "",
+        "Threshold": "",
+        "sourceRow": "4491"
+      }
+    },
+    {
+      "id": "ev_good-morning-greeting-item-project-1",
+      "target": {
+        "kind": "item",
+        "id": "itm_good-morning-greeting"
+      },
+      "source": "project",
+      "sourceVersion": "a1-a2-golden-pilot-2026-09-30-v2",
+      "recordId": "itm_good-morning-greeting",
+      "metadata": {
+        "priorityAlgorithm": "pilot-log2-v1"
+      }
+    },
+    {
+      "id": "ev_good-morning-greeting-item-cefr-j-1",
+      "target": {
+        "kind": "item",
+        "id": "itm_good-morning-greeting"
+      },
+      "source": "cefr-j",
+      "sourceVersion": "1.6",
+      "recordId": "2961",
+      "metadata": {
+        "headword": "good morning",
+        "pos": "interjection",
+        "CEFR": "A1",
+        "CoreInventory 1": "",
+        "CoreInventory 2": "",
+        "Threshold": "",
+        "sourceRow": "2961"
+      }
+    },
+    {
+      "id": "ev_have-to-necessity-item-project-1",
+      "target": {
+        "kind": "item",
+        "id": "itm_have-to-necessity"
+      },
+      "source": "project",
+      "sourceVersion": "a1-a2-golden-pilot-2026-09-30-v2",
+      "recordId": "itm_have-to-necessity",
+      "metadata": {
+        "priorityAlgorithm": "pilot-log2-v1"
+      }
+    },
+    {
+      "id": "ev_have-to-necessity-item-cefr-j-1",
+      "target": {
+        "kind": "item",
+        "id": "itm_have-to-necessity"
+      },
+      "source": "cefr-j",
+      "sourceVersion": "1.6",
+      "recordId": "3152",
+      "metadata": {
+        "headword": "have to",
+        "pos": "modal auxiliary",
+        "CEFR": "A1",
+        "CoreInventory 1": "",
+        "CoreInventory 2": "",
+        "Threshold": "",
+        "sourceRow": "3152"
+      }
+    },
+    {
+      "id": "ev_post-office-place-item-project-1",
+      "target": {
+        "kind": "item",
+        "id": "itm_post-office-place"
+      },
+      "source": "project",
+      "sourceVersion": "a1-a2-golden-pilot-2026-09-30-v2",
+      "recordId": "itm_post-office-place",
+      "metadata": {
+        "priorityAlgorithm": "pilot-log2-v1"
+      }
+    },
+    {
+      "id": "ev_post-office-place-item-cefr-j-1",
+      "target": {
+        "kind": "item",
+        "id": "itm_post-office-place"
+      },
+      "source": "cefr-j",
+      "sourceVersion": "1.6",
+      "recordId": "5156",
+      "metadata": {
+        "headword": "post office",
+        "pos": "noun",
+        "CEFR": "A2",
+        "CoreInventory 1": "",
+        "CoreInventory 2": "",
+        "Threshold": "Services",
+        "sourceRow": "5156"
+      }
+    },
+    {
+      "id": "ev_email-message-item-project-1",
+      "target": {
+        "kind": "item",
+        "id": "itm_email-message"
+      },
+      "source": "project",
+      "sourceVersion": "a1-a2-golden-pilot-2026-09-30-v2",
+      "recordId": "itm_email-message",
+      "metadata": {
+        "priorityAlgorithm": "pilot-log2-v1"
+      }
+    },
+    {
+      "id": "ev_email-message-item-cefr-j-1",
+      "target": {
+        "kind": "item",
+        "id": "itm_email-message"
+      },
+      "source": "cefr-j",
+      "sourceVersion": "1.6",
+      "recordId": "2205",
+      "metadata": {
+        "headword": "email/e-mail/E-mail",
+        "pos": "noun",
+        "CEFR": "A1",
+        "CoreInventory 1": "Media",
+        "CoreInventory 2": "",
+        "Threshold": "Services",
+        "sourceRow": "2205"
+      }
+    },
+    {
+      "id": "ev_email-message-item-ngsl-1",
+      "target": {
+        "kind": "item",
+        "id": "itm_email-message"
+      },
+      "source": "ngsl",
+      "sourceVersion": "1.2",
+      "recordId": "1170",
+      "metadata": {
+        "Lemma": "email",
+        "SFI Rank": "1169",
+        "SFI": "58.79",
+        "Adjusted Frequency per Million (U)": "76",
+        "sourceRow": "1170"
+      }
+    },
+    {
+      "id": "ev_colour-appearance-item-project-1",
+      "target": {
+        "kind": "item",
+        "id": "itm_colour-appearance"
+      },
+      "source": "project",
+      "sourceVersion": "a1-a2-golden-pilot-2026-09-30-v2",
+      "recordId": "itm_colour-appearance",
+      "metadata": {
+        "priorityAlgorithm": "pilot-log2-v1"
+      }
+    },
+    {
+      "id": "ev_colour-appearance-item-cefr-j-1",
+      "target": {
+        "kind": "item",
+        "id": "itm_colour-appearance"
+      },
+      "source": "cefr-j",
+      "sourceVersion": "1.6",
+      "recordId": "1265",
+      "metadata": {
+        "headword": "color/colour",
+        "pos": "noun",
+        "CEFR": "A1",
+        "CoreInventory 1": "Colours",
+        "CoreInventory 2": "",
+        "Threshold": "",
+        "sourceRow": "1265"
+      }
+    },
+    {
+      "id": "ev_oclock-time-item-project-1",
+      "target": {
+        "kind": "item",
+        "id": "itm_oclock-time"
+      },
+      "source": "project",
+      "sourceVersion": "a1-a2-golden-pilot-2026-09-30-v2",
+      "recordId": "itm_oclock-time",
+      "metadata": {
+        "priorityAlgorithm": "pilot-log2-v1"
+      }
+    },
+    {
+      "id": "ev_oclock-time-item-cefr-j-1",
+      "target": {
+        "kind": "item",
+        "id": "itm_oclock-time"
+      },
+      "source": "cefr-j",
+      "sourceVersion": "1.6",
+      "recordId": "4608",
+      "metadata": {
+        "headword": "o'clock",
+        "pos": "adverb",
+        "CEFR": "A1",
+        "CoreInventory 1": "",
+        "CoreInventory 2": "",
+        "Threshold": "",
+        "sourceRow": "4608"
+      }
+    },
+    {
+      "id": "ev_good-looking-appearance-item-project-1",
+      "target": {
+        "kind": "item",
+        "id": "itm_good-looking-appearance"
+      },
+      "source": "project",
+      "sourceVersion": "a1-a2-golden-pilot-2026-09-30-v2",
+      "recordId": "itm_good-looking-appearance",
+      "metadata": {
+        "priorityAlgorithm": "pilot-log2-v1"
+      }
+    },
+    {
+      "id": "ev_good-looking-appearance-item-cefr-j-1",
+      "target": {
+        "kind": "item",
+        "id": "itm_good-looking-appearance"
+      },
+      "source": "cefr-j",
+      "sourceVersion": "1.6",
+      "recordId": "2963",
+      "metadata": {
+        "headword": "good-looking",
+        "pos": "adjective",
+        "CEFR": "A2",
+        "CoreInventory 1": "",
+        "CoreInventory 2": "",
+        "Threshold": "",
+        "sourceRow": "2963"
+      }
+    },
+    {
+      "id": "ev_apple-eat-example-project-1",
+      "target": {
+        "kind": "example",
+        "id": "ex_apple-eat"
+      },
+      "source": "project",
+      "sourceVersion": "a1-a2-golden-pilot-2026-09-30-v2",
+      "recordId": "ex_apple-eat",
+      "metadata": {
+        "editorialOrigin": "project-adapted"
+      }
+    },
+    {
+      "id": "ev_apple-eat-example-tatoeba-1",
+      "target": {
+        "kind": "example",
+        "id": "ex_apple-eat"
+      },
+      "source": "tatoeba",
+      "sourceVersion": "2026-09-26",
+      "recordId": "1098565",
+      "metadata": {
+        "translationId": "770257",
+        "candidateOnly": "true",
+        "originalEnglish": "I eat an apple.",
+        "originalChinese": "我吃蘋果。"
+      }
+    },
+    {
+      "id": "ev_water-boil-example-project-1",
+      "target": {
+        "kind": "example",
+        "id": "ex_water-boil"
+      },
+      "source": "project",
+      "sourceVersion": "a1-a2-golden-pilot-2026-09-30-v2",
+      "recordId": "ex_water-boil",
+      "metadata": {
+        "translationAdaptedByProject": "true"
+      }
+    },
+    {
+      "id": "ev_water-boil-example-tatoeba-1",
+      "target": {
+        "kind": "example",
+        "id": "ex_water-boil"
+      },
+      "source": "tatoeba",
+      "sourceVersion": "2026-09-26",
+      "recordId": "64141",
+      "metadata": {
+        "translationId": "392263",
+        "originalChinese": "烧一点水。",
+        "finalChineseSource": "project"
+      }
+    },
+    {
+      "id": "ev_bank-work-example-project-1",
+      "target": {
+        "kind": "example",
+        "id": "ex_bank-work"
+      },
+      "source": "project",
+      "sourceVersion": "a1-a2-golden-pilot-2026-09-30-v2",
+      "recordId": "ex_bank-work"
+    },
+    {
+      "id": "ev_bank-work-example-tatoeba-1",
+      "target": {
+        "kind": "example",
+        "id": "ex_bank-work"
+      },
+      "source": "tatoeba",
+      "sourceVersion": "2026-09-26",
+      "recordId": "663084",
+      "metadata": {
+        "translationId": "333599"
+      }
+    },
+    {
+      "id": "ev_read-this-example-project-1",
+      "target": {
+        "kind": "example",
+        "id": "ex_read-this"
+      },
+      "source": "project",
+      "sourceVersion": "a1-a2-golden-pilot-2026-09-30-v2",
+      "recordId": "ex_read-this",
+      "metadata": {
+        "editorialOrigin": "project-adapted"
+      }
+    },
+    {
+      "id": "ev_read-this-example-tatoeba-1",
+      "target": {
+        "kind": "example",
+        "id": "ex_read-this"
+      },
+      "source": "tatoeba",
+      "sourceVersion": "2026-09-26",
+      "recordId": "1841179",
+      "metadata": {
+        "translationId": "5945152",
+        "candidateOnly": "true",
+        "originalEnglish": "Read this now.",
+        "originalChinese": "现在读这个。"
+      }
+    },
+    {
+      "id": "ev_light-on-example-project-1",
+      "target": {
+        "kind": "example",
+        "id": "ex_light-on"
+      },
+      "source": "project",
+      "sourceVersion": "a1-a2-golden-pilot-2026-09-30-v2",
+      "recordId": "ex_light-on"
+    },
+    {
+      "id": "ev_light-on-example-tatoeba-1",
+      "target": {
+        "kind": "example",
+        "id": "ex_light-on"
+      },
+      "source": "tatoeba",
+      "sourceVersion": "2026-09-26",
+      "recordId": "322968",
+      "metadata": {
+        "translationId": "1411641"
+      }
+    },
+    {
+      "id": "ev_watch-tv-example-project-1",
+      "target": {
+        "kind": "example",
+        "id": "ex_watch-tv"
+      },
+      "source": "project",
+      "sourceVersion": "a1-a2-golden-pilot-2026-09-30-v2",
+      "recordId": "ex_watch-tv"
+    },
+    {
+      "id": "ev_watch-tv-example-tatoeba-1",
+      "target": {
+        "kind": "example",
+        "id": "ex_watch-tv"
+      },
+      "source": "tatoeba",
+      "sourceVersion": "2026-09-26",
+      "recordId": "39186",
+      "metadata": {
+        "translationId": "1050439"
+      }
+    },
+    {
+      "id": "ev_watch-wear-example-project-1",
+      "target": {
+        "kind": "example",
+        "id": "ex_watch-wear"
+      },
+      "source": "project",
+      "sourceVersion": "a1-a2-golden-pilot-2026-09-30-v2",
+      "recordId": "ex_watch-wear",
+      "metadata": {
+        "translationAdaptedByProject": "true"
+      }
+    },
+    {
+      "id": "ev_watch-wear-example-tatoeba-1",
+      "target": {
+        "kind": "example",
+        "id": "ex_watch-wear"
+      },
+      "source": "tatoeba",
+      "sourceVersion": "2026-09-26",
+      "recordId": "8845789",
+      "metadata": {
+        "translationId": "13860161",
+        "originalChinese": "我戴手錶。",
+        "finalChineseSource": "project"
+      }
+    },
+    {
+      "id": "ev_advice-need-example-project-1",
+      "target": {
+        "kind": "example",
+        "id": "ex_advice-need"
+      },
+      "source": "project",
+      "sourceVersion": "a1-a2-golden-pilot-2026-09-30-v2",
+      "recordId": "ex_advice-need"
+    },
+    {
+      "id": "ev_advice-need-example-tatoeba-1",
+      "target": {
+        "kind": "example",
+        "id": "ex_advice-need"
+      },
+      "source": "tatoeba",
+      "sourceVersion": "2026-09-26",
+      "recordId": "2245998",
+      "metadata": {
+        "translationId": "7774791"
+      }
+    },
+    {
+      "id": "ev_journey-pleasant-example-project-1",
+      "target": {
+        "kind": "example",
+        "id": "ex_journey-pleasant"
+      },
+      "source": "project",
+      "sourceVersion": "a1-a2-golden-pilot-2026-09-30-v2",
+      "recordId": "ex_journey-pleasant"
+    },
+    {
+      "id": "ev_journey-pleasant-example-tatoeba-1",
+      "target": {
+        "kind": "example",
+        "id": "ex_journey-pleasant"
+      },
+      "source": "tatoeba",
+      "sourceVersion": "2026-09-26",
+      "recordId": "3737299",
+      "metadata": {
+        "translationId": "6559029"
+      }
+    },
+    {
+      "id": "ev_schedule-show-example-project-1",
+      "target": {
+        "kind": "example",
+        "id": "ex_schedule-show"
+      },
+      "source": "project",
+      "sourceVersion": "a1-a2-golden-pilot-2026-09-30-v2",
+      "recordId": "ex_schedule-show",
+      "metadata": {
+        "translationAdaptedByProject": "true"
+      }
+    },
+    {
+      "id": "ev_schedule-show-example-tatoeba-1",
+      "target": {
+        "kind": "example",
+        "id": "ex_schedule-show"
+      },
+      "source": "tatoeba",
+      "sourceVersion": "2026-09-26",
+      "recordId": "669956",
+      "metadata": {
+        "translationId": "2145223",
+        "originalChinese": "请让我看一下日程安排！",
+        "finalChineseSource": "project"
+      }
+    },
+    {
+      "id": "ev_decide-let-example-project-1",
+      "target": {
+        "kind": "example",
+        "id": "ex_decide-let"
+      },
+      "source": "project",
+      "sourceVersion": "a1-a2-golden-pilot-2026-09-30-v2",
+      "recordId": "ex_decide-let"
+    },
+    {
+      "id": "ev_decide-let-example-tatoeba-1",
+      "target": {
+        "kind": "example",
+        "id": "ex_decide-let"
+      },
+      "source": "tatoeba",
+      "sourceVersion": "2026-09-26",
+      "recordId": "437969",
+      "metadata": {
+        "translationId": "427624"
+      }
+    },
+    {
+      "id": "ev_comfortable-chair-example-project-1",
+      "target": {
+        "kind": "example",
+        "id": "ex_comfortable-chair"
+      },
+      "source": "project",
+      "sourceVersion": "a1-a2-golden-pilot-2026-09-30-v2",
+      "recordId": "ex_comfortable-chair"
+    },
+    {
+      "id": "ev_comfortable-chair-example-tatoeba-1",
+      "target": {
+        "kind": "example",
+        "id": "ex_comfortable-chair"
+      },
+      "source": "tatoeba",
+      "sourceVersion": "2026-09-26",
+      "recordId": "243639",
+      "metadata": {
+        "translationId": "335033"
+      }
+    },
+    {
+      "id": "ev_ice-cream-want-example-project-1",
+      "target": {
+        "kind": "example",
+        "id": "ex_ice-cream-want"
+      },
+      "source": "project",
+      "sourceVersion": "a1-a2-golden-pilot-2026-09-30-v2",
+      "recordId": "ex_ice-cream-want"
+    },
+    {
+      "id": "ev_ice-cream-want-example-tatoeba-1",
+      "target": {
+        "kind": "example",
+        "id": "ex_ice-cream-want"
+      },
+      "source": "tatoeba",
+      "sourceVersion": "2026-09-26",
+      "recordId": "3825531",
+      "metadata": {
+        "translationId": "12422345"
+      }
+    },
+    {
+      "id": "ev_bus-stop-where-example-project-1",
+      "target": {
+        "kind": "example",
+        "id": "ex_bus-stop-where"
+      },
+      "source": "project",
+      "sourceVersion": "a1-a2-golden-pilot-2026-09-30-v2",
+      "recordId": "ex_bus-stop-where",
+      "metadata": {
+        "translationAdaptedByProject": "true"
+      }
+    },
+    {
+      "id": "ev_bus-stop-where-example-tatoeba-1",
+      "target": {
+        "kind": "example",
+        "id": "ex_bus-stop-where"
+      },
+      "source": "tatoeba",
+      "sourceVersion": "2026-09-26",
+      "recordId": "35234",
+      "metadata": {
+        "translationId": "367848",
+        "originalChinese": "巴士站在哪裏？",
+        "finalChineseSource": "project"
+      }
+    },
+    {
+      "id": "ev_credit-card-use-example-project-1",
+      "target": {
+        "kind": "example",
+        "id": "ex_credit-card-use"
+      },
+      "source": "project",
+      "sourceVersion": "a1-a2-golden-pilot-2026-09-30-v2",
+      "recordId": "ex_credit-card-use"
+    },
+    {
+      "id": "ev_credit-card-use-example-tatoeba-1",
+      "target": {
+        "kind": "example",
+        "id": "ex_credit-card-use"
+      },
+      "source": "tatoeba",
+      "sourceVersion": "2026-09-26",
+      "recordId": "398976",
+      "metadata": {
+        "translationId": "399058"
+      }
+    },
+    {
+      "id": "ev_next-to-sit-example-project-1",
+      "target": {
+        "kind": "example",
+        "id": "ex_next-to-sit"
+      },
+      "source": "project",
+      "sourceVersion": "a1-a2-golden-pilot-2026-09-30-v2",
+      "recordId": "ex_next-to-sit"
+    },
+    {
+      "id": "ev_next-to-sit-example-tatoeba-1",
+      "target": {
+        "kind": "example",
+        "id": "ex_next-to-sit"
+      },
+      "source": "tatoeba",
+      "sourceVersion": "2026-09-26",
+      "recordId": "505904",
+      "metadata": {
+        "translationId": "334889"
+      }
+    },
+    {
+      "id": "ev_good-morning-hello-example-project-1",
+      "target": {
+        "kind": "example",
+        "id": "ex_good-morning-hello"
+      },
+      "source": "project",
+      "sourceVersion": "a1-a2-golden-pilot-2026-09-30-v2",
+      "recordId": "ex_good-morning-hello"
+    },
+    {
+      "id": "ev_good-morning-hello-example-tatoeba-1",
+      "target": {
+        "kind": "example",
+        "id": "ex_good-morning-hello"
+      },
+      "source": "tatoeba",
+      "sourceVersion": "2026-09-26",
+      "recordId": "2258234",
+      "metadata": {
+        "translationId": "2193615"
+      }
+    },
+    {
+      "id": "ev_have-to-go-example-project-1",
+      "target": {
+        "kind": "example",
+        "id": "ex_have-to-go"
+      },
+      "source": "project",
+      "sourceVersion": "a1-a2-golden-pilot-2026-09-30-v2",
+      "recordId": "ex_have-to-go",
+      "metadata": {
+        "translationAdaptedByProject": "true"
+      }
+    },
+    {
+      "id": "ev_have-to-go-example-tatoeba-1",
+      "target": {
+        "kind": "example",
+        "id": "ex_have-to-go"
+      },
+      "source": "tatoeba",
+      "sourceVersion": "2026-09-26",
+      "recordId": "1887384",
+      "metadata": {
+        "translationId": "13897396",
+        "originalChinese": "我必须走了。",
+        "finalChineseSource": "project"
+      }
+    },
+    {
+      "id": "ev_post-office-where-example-project-1",
+      "target": {
+        "kind": "example",
+        "id": "ex_post-office-where"
+      },
+      "source": "project",
+      "sourceVersion": "a1-a2-golden-pilot-2026-09-30-v2",
+      "recordId": "ex_post-office-where"
+    },
+    {
+      "id": "ev_post-office-where-example-tatoeba-1",
+      "target": {
+        "kind": "example",
+        "id": "ex_post-office-where"
+      },
+      "source": "tatoeba",
+      "sourceVersion": "2026-09-26",
+      "recordId": "1477098",
+      "metadata": {
+        "translationId": "760908"
+      }
+    },
+    {
+      "id": "ev_colour-car-example-project-1",
+      "target": {
+        "kind": "example",
+        "id": "ex_colour-car"
+      },
+      "source": "project",
+      "sourceVersion": "a1-a2-golden-pilot-2026-09-30-v2",
+      "recordId": "ex_colour-car"
+    },
+    {
+      "id": "ev_colour-car-example-tatoeba-1",
+      "target": {
+        "kind": "example",
+        "id": "ex_colour-car"
+      },
+      "source": "tatoeba",
+      "sourceVersion": "2026-09-26",
+      "recordId": "5308255",
+      "metadata": {
+        "translationId": "9961391"
+      }
+    },
+    {
+      "id": "ev_oclock-eight-example-project-1",
+      "target": {
+        "kind": "example",
+        "id": "ex_oclock-eight"
+      },
+      "source": "project",
+      "sourceVersion": "a1-a2-golden-pilot-2026-09-30-v2",
+      "recordId": "ex_oclock-eight"
+    },
+    {
+      "id": "ev_oclock-eight-example-tatoeba-1",
+      "target": {
+        "kind": "example",
+        "id": "ex_oclock-eight"
+      },
+      "source": "tatoeba",
+      "sourceVersion": "2026-09-26",
+      "recordId": "2714675",
+      "metadata": {
+        "translationId": "4265167"
+      }
+    },
+    {
+      "id": "ev_good-looking-man-example-project-1",
+      "target": {
+        "kind": "example",
+        "id": "ex_good-looking-man"
+      },
+      "source": "project",
+      "sourceVersion": "a1-a2-golden-pilot-2026-09-30-v2",
+      "recordId": "ex_good-looking-man",
+      "metadata": {
+        "editorialOrigin": "project-authored"
+      }
+    },
+    {
+      "id": "ev_good-looking-man-example-tatoeba-1",
+      "target": {
+        "kind": "example",
+        "id": "ex_good-looking-man"
+      },
+      "source": "tatoeba",
+      "sourceVersion": "2026-09-26",
+      "recordId": "1093487",
+      "metadata": {
+        "translationId": "8928633",
+        "candidateOnly": "true",
+        "originalEnglish": "Tom is an extremely good-looking man.",
+        "originalChinese": "汤姆是一个非常好看的男人。"
+      }
+    }
+  ]
+}

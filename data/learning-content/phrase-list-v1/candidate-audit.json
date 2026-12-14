@@ -1,0 +1,198 @@
+{
+  "version": "a1-a2-phrase-list-v1",
+  "initialCandidates": 296,
+  "deduplicatedCandidates": 293,
+  "selected": 250,
+  "excluded": [
+    {
+      "phrase": "go in",
+      "reasonZh": "普通动词加方向副词，意义透明"
+    },
+    {
+      "phrase": "get into",
+      "reasonZh": "与 get in 的基础乘车义项属带宾语的句法形式变化，首版不单列。"
+    },
+    {
+      "phrase": "get out of",
+      "reasonZh": "与 get out 的基础离车义项属带宾语的句法形式变化，首版不单列。"
+    },
+    {
+      "phrase": "fill out",
+      "reasonZh": "与英式课程优先采用的 fill in 属近义地区用法，本版不占第二名额"
+    },
+    {
+      "phrase": "get along with",
+      "reasonZh": "英式课程优先保留 get on with 表达相处；同义替代本版暂不占第二名额。"
+    },
+    {
+      "phrase": "switch on",
+      "reasonZh": "与 turn on 的同义教学目标重叠，本版暂不单列"
+    },
+    {
+      "phrase": "switch off",
+      "reasonZh": "与 turn off 的同义教学目标重叠，本版暂不单列"
+    },
+    {
+      "phrase": "behind",
+      "reasonZh": "单个单词，不是独立词组"
+    },
+    {
+      "phrase": "opposite to",
+      "reasonZh": "基础方位表达优先保留 across from 与 next to；opposite to 在此用途上不够自然，不占名额。"
+    },
+    {
+      "phrase": "in the afternoon",
+      "reasonZh": "与 in the morning 同一时间名词替换模式，不逐项计数"
+    },
+    {
+      "phrase": "in the evening",
+      "reasonZh": "与 in the morning 同一时间名词替换模式，不逐项计数"
+    },
+    {
+      "phrase": "by bus",
+      "reasonZh": "与 by train / by car 同属可替换交通工具的开放模式，不逐项计数"
+    },
+    {
+      "phrase": "by train",
+      "reasonZh": "与 by bus / by car 同属可替换交通工具的开放模式，不逐项计数"
+    },
+    {
+      "phrase": "by car",
+      "reasonZh": "与 by bus / by train 同属可替换交通工具的开放模式，不逐项计数"
+    },
+    {
+      "phrase": "take a bath",
+      "reasonZh": "与 take a shower 的基础洗浴教学目标重叠，本版保留一个"
+    },
+    {
+      "phrase": "have lunch",
+      "reasonZh": "与 have breakfast 同一餐名替换模式，不逐项计数"
+    },
+    {
+      "phrase": "have dinner",
+      "reasonZh": "与 have breakfast 同一餐名替换模式，不逐项计数"
+    },
+    {
+      "phrase": "make breakfast",
+      "reasonZh": "动词与宾语/状语可自由组合，整体意义透明；不占独立词组名额。"
+    },
+    {
+      "phrase": "go swimming",
+      "reasonZh": "与 go shopping 同一可替换活动模式，不逐项计数"
+    },
+    {
+      "phrase": "brush your teeth",
+      "reasonZh": "动词与宾语/状语可自由组合，整体意义透明；不占独立词组名额。"
+    },
+    {
+      "phrase": "wash your hands",
+      "reasonZh": "动词与宾语/状语可自由组合，整体意义透明；不占独立词组名额。"
+    },
+    {
+      "phrase": "clean the house",
+      "reasonZh": "普通动词宾语组合，意义透明"
+    },
+    {
+      "phrase": "send a message",
+      "reasonZh": "普通动词宾语组合，意义透明"
+    },
+    {
+      "phrase": "feel better",
+      "reasonZh": "普通系动词加形容词组合，意义透明"
+    },
+    {
+      "phrase": "take medicine",
+      "reasonZh": "动词与宾语/状语可自由组合，整体意义透明；不占独立词组名额。"
+    },
+    {
+      "phrase": "miss the bus",
+      "reasonZh": "动词与宾语/状语可自由组合，整体意义透明；不占独立词组名额。"
+    },
+    {
+      "phrase": "catch a train",
+      "reasonZh": "动词与宾语/状语可自由组合，整体意义透明；不占独立词组名额。"
+    },
+    {
+      "phrase": "book a room",
+      "reasonZh": "动词与宾语/状语可自由组合，整体意义透明；不占独立词组名额。"
+    },
+    {
+      "phrase": "buy a ticket",
+      "reasonZh": "动词与宾语/状语可自由组合，整体意义透明；不占独立词组名额。"
+    },
+    {
+      "phrase": "show your passport",
+      "reasonZh": "动词与宾语/状语可自由组合，整体意义透明；不占独立词组名额。"
+    },
+    {
+      "phrase": "change trains",
+      "reasonZh": "动词与宾语/状语可自由组合，整体意义透明；不占独立词组名额。"
+    },
+    {
+      "phrase": "work together",
+      "reasonZh": "普通动词副词组合，意义透明"
+    },
+    {
+      "phrase": "solve a problem",
+      "reasonZh": "动词与宾语/状语可自由组合，整体意义透明；不占独立词组名额。"
+    },
+    {
+      "phrase": "have a meeting",
+      "reasonZh": "动词与宾语/状语可自由组合，整体意义透明；不占独立词组名额。"
+    },
+    {
+      "phrase": "arrive on time",
+      "reasonZh": "动词与宾语/状语可自由组合，整体意义透明；不占独立词组名额。"
+    },
+    {
+      "phrase": "need to",
+      "reasonZh": "普通动词加不定式的开放组合，不作为独立词组。"
+    },
+    {
+      "phrase": "want to",
+      "reasonZh": "普通动词加不定式的开放组合，不作为独立词组。"
+    },
+    {
+      "phrase": "plan to",
+      "reasonZh": "普通动词加不定式的开放语法组合"
+    },
+    {
+      "phrase": "try to",
+      "reasonZh": "普通动词加不定式的开放语法组合"
+    },
+    {
+      "phrase": "there are",
+      "reasonZh": "与 there is 同一存在句型的数变化，不单列词组"
+    },
+    {
+      "phrase": "family name",
+      "reasonZh": "与 last name 表达同一基础教学目标，本版保留一个"
+    },
+    {
+      "phrase": "room number",
+      "reasonZh": "开放名词修饰组合，不必独立记忆"
+    },
+    {
+      "phrase": "enough to",
+      "reasonZh": "普通形容词加不定式的开放语法框架，本阶段不单列"
+    },
+    {
+      "phrase": "looks after",
+      "reasonZh": "looks after 是 look after 的普通语法变形，归入同一 Phrase Entry，不单独占名额。"
+    },
+    {
+      "phrase": "looked after",
+      "reasonZh": "looked after 是 look after 的普通语法变形，归入同一 Phrase Entry，不单独占名额。"
+    },
+    {
+      "phrase": "looking after",
+      "reasonZh": "looking after 是 look after 的普通语法变形，归入同一 Phrase Entry，不单独占名额。"
+    }
+  ],
+  "inflectedVariantsMerged": {
+    "looks after": "look after",
+    "looked after": "look after",
+    "looking after": "look after"
+  },
+  "sourceInput": "candidate-review.tsv; one editorial decision per proposed canonical phrase"
+}

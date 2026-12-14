@@ -1,0 +1,4272 @@
+{
+  "version": "a1-a2-expression-list-v1",
+  "selectionStatus": "locked-v1",
+  "contentKind": "expression",
+  "note": "Selection only; 149 new Entry IDs reserved, no LearningItem or Example is produced or published.",
+  "orderingMethod": "The first 20 positions prioritize meeting people, politeness, comprehension repair and immediate daily needs. Later positions group shopping, dining, travel, accommodation, scheduling, opinions and basic work, with simpler forms generally preceding extended requests within each scene. frozenOrder in candidate-review.tsv is authoritative.",
+  "entries": [
+    {
+      "order": 1,
+      "expressionId": "ent_good-morning",
+      "text": "Good morning.",
+      "standardSpelling": "Good morning.",
+      "normalizedText": "good morning",
+      "utteranceType": "statement",
+      "recommendedCEFR": "A1",
+      "cefrBasis": "cefr-j-1.6",
+      "scene": "greetings",
+      "sceneZh": "问候与自我介绍",
+      "primaryCommunicativePurposeZh": "问候",
+      "usageSummaryZh": "早上见面时打招呼",
+      "politeness": "neutral",
+      "hasUsefulVariant": false,
+      "variants": [],
+      "selectionReasonZh": "复用已有 Golden 的英式日常晨间问候及 CEFR-J A1 证据。",
+      "sourceEvidence": [
+        {
+          "source": "project-editorial",
+          "sourceVersion": "a1-a2-expression-list-v1",
+          "scope": "selection-and-recommended-level; no frequency claim"
+        },
+        {
+          "source": "golden",
+          "contentVersion": "a1-a2-golden-pilot-2026-09-30-v2",
+          "entryId": "ent_good-morning",
+          "learningItemId": "itm_good-morning-greeting",
+          "scope": "reviewed-existing-content"
+        },
+        {
+          "source": "cefr-j",
+          "sourceVersion": "1.6",
+          "recordId": "2961",
+          "scope": "expression-and-level"
+        }
+      ],
+      "reusesExistingEntry": true,
+      "existingEntryId": "ent_good-morning",
+      "reviewStatus": "project-editorial-screened; human-list-acceptance-pending"
+    },
+    {
+      "order": 2,
+      "expressionId": "ent_expr-hello",
+      "text": "Hello.",
+      "standardSpelling": "Hello.",
+      "normalizedText": "hello",
+      "utteranceType": "statement",
+      "recommendedCEFR": "A1",
+      "cefrBasis": "project-editorial",
+      "scene": "greetings",
+      "sceneZh": "问候与自我介绍",
+      "primaryCommunicativePurposeZh": "问候",
+      "usageSummaryZh": "一般见面或接电话时开场",
+      "politeness": "neutral",
+      "hasUsefulVariant": false,
+      "variants": [],
+      "selectionReasonZh": "不依赖时间或熟悉程度的基础开场语。",
+      "sourceEvidence": [
+        {
+          "source": "project-editorial",
+          "sourceVersion": "a1-a2-expression-list-v1",
+          "scope": "selection-and-recommended-level; no frequency claim"
+        }
+      ],
+      "reusesExistingEntry": false,
+      "existingEntryId": null,
+      "reviewStatus": "project-editorial-screened; human-list-acceptance-pending"
+    },
+    {
+      "order": 3,
+      "expressionId": "ent_expr-how-are-you",
+      "text": "How are you?",
+      "standardSpelling": "How are you?",
+      "normalizedText": "how are you?",
+      "utteranceType": "question",
+      "recommendedCEFR": "A1",
+      "cefrBasis": "project-editorial",
+      "scene": "greetings",
+      "sceneZh": "问候与自我介绍",
+      "primaryCommunicativePurposeZh": "询问近况",
+      "usageSummaryZh": "见面时询问对方近况",
+      "politeness": "neutral",
+      "hasUsefulVariant": false,
+      "variants": [],
+      "selectionReasonZh": "可在问候与自我介绍中独立完成“询问近况”这一交流任务。",
+      "sourceEvidence": [
+        {
+          "source": "project-editorial",
+          "sourceVersion": "a1-a2-expression-list-v1",
+          "scope": "selection-and-recommended-level; no frequency claim"
+        }
+      ],
+      "reusesExistingEntry": false,
+      "existingEntryId": null,
+      "reviewStatus": "project-editorial-screened; human-list-acceptance-pending"
+    },
+    {
+      "order": 4,
+      "expressionId": "ent_expr-nice-to-meet-you",
+      "text": "Nice to meet you.",
+      "standardSpelling": "Nice to meet you.",
+      "normalizedText": "nice to meet you",
+      "utteranceType": "statement",
+      "recommendedCEFR": "A1",
+      "cefrBasis": "project-editorial",
+      "scene": "greetings",
+      "sceneZh": "问候与自我介绍",
+      "primaryCommunicativePurposeZh": "初次见面",
+      "usageSummaryZh": "初次见面时表达友好",
+      "politeness": "warm",
+      "hasUsefulVariant": false,
+      "variants": [],
+      "selectionReasonZh": "可在问候与自我介绍中独立完成“初次见面”这一交流任务。",
+      "sourceEvidence": [
+        {
+          "source": "project-editorial",
+          "sourceVersion": "a1-a2-expression-list-v1",
+          "scope": "selection-and-recommended-level; no frequency claim"
+        },
+        {
+          "source": "tatoeba",
+          "sourceVersion": "2026-09-26",
+          "recordId": "499617",
+          "scope": "unreviewed-exact-utterance-occurrence-only"
+        }
+      ],
+      "reusesExistingEntry": false,
+      "existingEntryId": null,
+      "reviewStatus": "project-editorial-screened; human-list-acceptance-pending"
+    },
+    {
+      "order": 5,
+      "expressionId": "ent_expr-thank-you",
+      "text": "Thank you.",
+      "standardSpelling": "Thank you.",
+      "normalizedText": "thank you",
+      "utteranceType": "statement",
+      "recommendedCEFR": "A1",
+      "cefrBasis": "project-editorial",
+      "scene": "social",
+      "sceneZh": "日常社交",
+      "primaryCommunicativePurposeZh": "致谢",
+      "usageSummaryZh": "接受帮助后道谢",
+      "politeness": "neutral",
+      "hasUsefulVariant": false,
+      "variants": [],
+      "selectionReasonZh": "可在日常社交中独立完成“致谢”这一交流任务。",
+      "sourceEvidence": [
+        {
+          "source": "project-editorial",
+          "sourceVersion": "a1-a2-expression-list-v1",
+          "scope": "selection-and-recommended-level; no frequency claim"
+        }
+      ],
+      "reusesExistingEntry": false,
+      "existingEntryId": null,
+      "reviewStatus": "project-editorial-screened; human-list-acceptance-pending"
+    },
+    {
+      "order": 6,
+      "expressionId": "ent_expr-you-re-welcome",
+      "text": "You're welcome.",
+      "standardSpelling": "You're welcome.",
+      "normalizedText": "you're welcome",
+      "utteranceType": "statement",
+      "recommendedCEFR": "A1",
+      "cefrBasis": "project-editorial",
+      "scene": "social",
+      "sceneZh": "日常社交",
+      "primaryCommunicativePurposeZh": "回应感谢",
+      "usageSummaryZh": "别人道谢时回应",
+      "politeness": "neutral",
+      "hasUsefulVariant": false,
+      "variants": [],
+      "selectionReasonZh": "可在日常社交中独立完成“回应感谢”这一交流任务。",
+      "sourceEvidence": [
+        {
+          "source": "project-editorial",
+          "sourceVersion": "a1-a2-expression-list-v1",
+          "scope": "selection-and-recommended-level; no frequency claim"
+        }
+      ],
+      "reusesExistingEntry": false,
+      "existingEntryId": null,
+      "reviewStatus": "project-editorial-screened; human-list-acceptance-pending"
+    },
+    {
+      "order": 7,
+      "expressionId": "ent_expr-excuse-me",
+      "text": "Excuse me.",
+      "standardSpelling": "Excuse me.",
+      "normalizedText": "excuse me",
+      "utteranceType": "statement",
+      "recommendedCEFR": "A1",
+      "cefrBasis": "project-editorial",
+      "scene": "social",
+      "sceneZh": "日常社交",
+      "primaryCommunicativePurposeZh": "礼貌开场",
+      "usageSummaryZh": "引起别人注意或借过",
+      "politeness": "polite",
+      "hasUsefulVariant": false,
+      "variants": [],
+      "selectionReasonZh": "可在日常社交中独立完成“礼貌开场”这一交流任务。",
+      "sourceEvidence": [
+        {
+          "source": "project-editorial",
+          "sourceVersion": "a1-a2-expression-list-v1",
+          "scope": "selection-and-recommended-level; no frequency claim"
+        }
+      ],
+      "reusesExistingEntry": false,
+      "existingEntryId": null,
+      "reviewStatus": "project-editorial-screened; human-list-acceptance-pending"
+    },
+    {
+      "order": 8,
+      "expressionId": "ent_expr-i-m-sorry",
+      "text": "I'm sorry.",
+      "standardSpelling": "I'm sorry.",
+      "normalizedText": "i'm sorry",
+      "utteranceType": "statement",
+      "recommendedCEFR": "A1",
+      "cefrBasis": "project-editorial",
+      "scene": "social",
+      "sceneZh": "日常社交",
+      "primaryCommunicativePurposeZh": "道歉",
+      "usageSummaryZh": "做错事时道歉",
+      "politeness": "neutral",
+      "hasUsefulVariant": true,
+      "variants": [
+        "I am sorry."
+      ],
+      "selectionReasonZh": "可在日常社交中独立完成“道歉”这一交流任务。",
+      "sourceEvidence": [
+        {
+          "source": "project-editorial",
+          "sourceVersion": "a1-a2-expression-list-v1",
+          "scope": "selection-and-recommended-level; no frequency claim"
+        }
+      ],
+      "reusesExistingEntry": false,
+      "existingEntryId": null,
+      "reviewStatus": "project-editorial-screened; human-list-acceptance-pending"
+    },
+    {
+      "order": 9,
+      "expressionId": "ent_expr-yes-please",
+      "text": "Yes, please.",
+      "standardSpelling": "Yes, please.",
+      "normalizedText": "yes, please",
+      "utteranceType": "statement",
+      "recommendedCEFR": "A1",
+      "cefrBasis": "project-editorial",
+      "scene": "social",
+      "sceneZh": "日常社交",
+      "primaryCommunicativePurposeZh": "接受提议",
+      "usageSummaryZh": "礼貌接受别人提供的东西",
+      "politeness": "polite",
+      "hasUsefulVariant": false,
+      "variants": [],
+      "selectionReasonZh": "可在日常社交中独立完成“接受提议”这一交流任务。",
+      "sourceEvidence": [
+        {
+          "source": "project-editorial",
+          "sourceVersion": "a1-a2-expression-list-v1",
+          "scope": "selection-and-recommended-level; no frequency claim"
+        }
+      ],
+      "reusesExistingEntry": false,
+      "existingEntryId": null,
+      "reviewStatus": "project-editorial-screened; human-list-acceptance-pending"
+    },
+    {
+      "order": 10,
+      "expressionId": "ent_expr-no-thank-you",
+      "text": "No, thank you.",
+      "standardSpelling": "No, thank you.",
+      "normalizedText": "no, thank you",
+      "utteranceType": "statement",
+      "recommendedCEFR": "A1",
+      "cefrBasis": "project-editorial",
+      "scene": "social",
+      "sceneZh": "日常社交",
+      "primaryCommunicativePurposeZh": "拒绝提议",
+      "usageSummaryZh": "礼貌拒绝别人提供的东西",
+      "politeness": "polite",
+      "hasUsefulVariant": false,
+      "variants": [],
+      "selectionReasonZh": "可在日常社交中独立完成“拒绝提议”这一交流任务。",
+      "sourceEvidence": [
+        {
+          "source": "project-editorial",
+          "sourceVersion": "a1-a2-expression-list-v1",
+          "scope": "selection-and-recommended-level; no frequency claim"
+        }
+      ],
+      "reusesExistingEntry": false,
+      "existingEntryId": null,
+      "reviewStatus": "project-editorial-screened; human-list-acceptance-pending"
+    },
+    {
+      "order": 11,
+      "expressionId": "ent_expr-can-you-help-me",
+      "text": "Can you help me?",
+      "standardSpelling": "Can you help me?",
+      "normalizedText": "can you help me?",
+      "utteranceType": "question",
+      "recommendedCEFR": "A1",
+      "cefrBasis": "project-editorial",
+      "scene": "requests",
+      "sceneZh": "请求与理解修复",
+      "primaryCommunicativePurposeZh": "请求帮助",
+      "usageSummaryZh": "直接向人求助",
+      "politeness": "neutral",
+      "hasUsefulVariant": false,
+      "variants": [],
+      "selectionReasonZh": "直接求助的基本句式，和更礼貌的 Could 形式形成真实语用对比。",
+      "sourceEvidence": [
+        {
+          "source": "project-editorial",
+          "sourceVersion": "a1-a2-expression-list-v1",
+          "scope": "selection-and-recommended-level; no frequency claim"
+        }
+      ],
+      "reusesExistingEntry": false,
+      "existingEntryId": null,
+      "reviewStatus": "project-editorial-screened; human-list-acceptance-pending"
+    },
+    {
+      "order": 12,
+      "expressionId": "ent_expr-could-you-help-me-please",
+      "text": "Could you help me, please?",
+      "standardSpelling": "Could you help me, please?",
+      "normalizedText": "could you help me, please?",
+      "utteranceType": "question",
+      "recommendedCEFR": "A2",
+      "cefrBasis": "project-editorial",
+      "scene": "requests",
+      "sceneZh": "请求与理解修复",
+      "primaryCommunicativePurposeZh": "礼貌求助",
+      "usageSummaryZh": "向陌生人礼貌求助",
+      "politeness": "polite",
+      "hasUsefulVariant": false,
+      "variants": [],
+      "selectionReasonZh": "向陌生人或服务人员提出请求时更礼貌，值得与 Can 形式分别掌握。",
+      "sourceEvidence": [
+        {
+          "source": "project-editorial",
+          "sourceVersion": "a1-a2-expression-list-v1",
+          "scope": "selection-and-recommended-level; no frequency claim"
+        }
+      ],
+      "reusesExistingEntry": false,
+      "existingEntryId": null,
+      "reviewStatus": "project-editorial-screened; human-list-acceptance-pending"
+    },
+    {
+      "order": 13,
+      "expressionId": "ent_expr-i-don-t-understand",
+      "text": "I don't understand.",
+      "standardSpelling": "I don't understand.",
+      "normalizedText": "i don't understand",
+      "utteranceType": "statement",
+      "recommendedCEFR": "A1",
+      "cefrBasis": "project-editorial",
+      "scene": "requests",
+      "sceneZh": "请求与理解修复",
+      "primaryCommunicativePurposeZh": "说明理解困难",
+      "usageSummaryZh": "听不懂时直接说明",
+      "politeness": "neutral",
+      "hasUsefulVariant": false,
+      "variants": [],
+      "selectionReasonZh": "学习者未听懂时可立即表明沟通障碍，优先级高。",
+      "sourceEvidence": [
+        {
+          "source": "project-editorial",
+          "sourceVersion": "a1-a2-expression-list-v1",
+          "scope": "selection-and-recommended-level; no frequency claim"
+        }
+      ],
+      "reusesExistingEntry": false,
+      "existingEntryId": null,
+      "reviewStatus": "project-editorial-screened; human-list-acceptance-pending"
+    },
+    {
+      "order": 14,
+      "expressionId": "ent_expr-could-you-say-that-again",
+      "text": "Could you say that again?",
+      "standardSpelling": "Could you say that again?",
+      "normalizedText": "could you say that again?",
+      "utteranceType": "question",
+      "recommendedCEFR": "A2",
+      "cefrBasis": "project-editorial",
+      "scene": "requests",
+      "sceneZh": "请求与理解修复",
+      "primaryCommunicativePurposeZh": "请求重复",
+      "usageSummaryZh": "请对方再说一遍",
+      "politeness": "polite",
+      "hasUsefulVariant": false,
+      "variants": [],
+      "selectionReasonZh": "听漏完整信息时可礼貌请求重复，是基础交流修复语。",
+      "sourceEvidence": [
+        {
+          "source": "project-editorial",
+          "sourceVersion": "a1-a2-expression-list-v1",
+          "scope": "selection-and-recommended-level; no frequency claim"
+        }
+      ],
+      "reusesExistingEntry": false,
+      "existingEntryId": null,
+      "reviewStatus": "project-editorial-screened; human-list-acceptance-pending"
+    },
+    {
+      "order": 15,
+      "expressionId": "ent_expr-could-you-speak-more-slowly",
+      "text": "Could you speak more slowly?",
+      "standardSpelling": "Could you speak more slowly?",
+      "normalizedText": "could you speak more slowly?",
+      "utteranceType": "question",
+      "recommendedCEFR": "A2",
+      "cefrBasis": "project-editorial",
+      "scene": "requests",
+      "sceneZh": "请求与理解修复",
+      "primaryCommunicativePurposeZh": "请求放慢语速",
+      "usageSummaryZh": "听不清时请对方说慢些",
+      "politeness": "polite",
+      "hasUsefulVariant": false,
+      "variants": [],
+      "selectionReasonZh": "非母语学习者常需要调节对方语速，具有高即时效用。",
+      "sourceEvidence": [
+        {
+          "source": "project-editorial",
+          "sourceVersion": "a1-a2-expression-list-v1",
+          "scope": "selection-and-recommended-level; no frequency claim"
+        }
+      ],
+      "reusesExistingEntry": false,
+      "existingEntryId": null,
+      "reviewStatus": "project-editorial-screened; human-list-acceptance-pending"
+    },
+    {
+      "order": 16,
+      "expressionId": "ent_expr-what-does-that-mean",
+      "text": "What does that mean?",
+      "standardSpelling": "What does that mean?",
+      "normalizedText": "what does that mean?",
+      "utteranceType": "question",
+      "recommendedCEFR": "A1",
+      "cefrBasis": "project-editorial",
+      "scene": "requests",
+      "sceneZh": "请求与理解修复",
+      "primaryCommunicativePurposeZh": "询问含义",
+      "usageSummaryZh": "询问刚听到的词语含义",
+      "politeness": "neutral",
+      "hasUsefulVariant": false,
+      "variants": [],
+      "selectionReasonZh": "用于询问听到的词句含义；不等于质疑对方的整体意图。",
+      "sourceEvidence": [
+        {
+          "source": "project-editorial",
+          "sourceVersion": "a1-a2-expression-list-v1",
+          "scope": "selection-and-recommended-level; no frequency claim"
+        }
+      ],
+      "reusesExistingEntry": false,
+      "existingEntryId": null,
+      "reviewStatus": "project-editorial-screened; human-list-acceptance-pending"
+    },
+    {
+      "order": 17,
+      "expressionId": "ent_expr-how-do-you-spell-that",
+      "text": "How do you spell that?",
+      "standardSpelling": "How do you spell that?",
+      "normalizedText": "how do you spell that?",
+      "utteranceType": "question",
+      "recommendedCEFR": "A1",
+      "cefrBasis": "project-editorial",
+      "scene": "requests",
+      "sceneZh": "请求与理解修复",
+      "primaryCommunicativePurposeZh": "询问拼写",
+      "usageSummaryZh": "请对方拼出名字或词语",
+      "politeness": "neutral",
+      "hasUsefulVariant": false,
+      "variants": [],
+      "selectionReasonZh": "帮助基础学习者应对听不懂、需要确认或请求帮助的真实障碍。",
+      "sourceEvidence": [
+        {
+          "source": "project-editorial",
+          "sourceVersion": "a1-a2-expression-list-v1",
+          "scope": "selection-and-recommended-level; no frequency claim"
+        }
+      ],
+      "reusesExistingEntry": false,
+      "existingEntryId": null,
+      "reviewStatus": "project-editorial-screened; human-list-acceptance-pending"
+    },
+    {
+      "order": 18,
+      "expressionId": "ent_expr-where-is-the-toilet",
+      "text": "Where is the toilet?",
+      "standardSpelling": "Where is the toilet?",
+      "normalizedText": "where is the toilet?",
+      "utteranceType": "question",
+      "recommendedCEFR": "A1",
+      "cefrBasis": "project-editorial",
+      "scene": "requests",
+      "sceneZh": "请求与理解修复",
+      "primaryCommunicativePurposeZh": "寻找卫生间",
+      "usageSummaryZh": "询问洗手间位置",
+      "politeness": "neutral",
+      "hasUsefulVariant": false,
+      "variants": [],
+      "selectionReasonZh": "帮助基础学习者应对听不懂、需要确认或请求帮助的真实障碍。",
+      "sourceEvidence": [
+        {
+          "source": "project-editorial",
+          "sourceVersion": "a1-a2-expression-list-v1",
+          "scope": "selection-and-recommended-level; no frequency claim"
+        },
+        {
+          "source": "tatoeba",
+          "sourceVersion": "2026-09-26",
+          "recordId": "38937",
+          "scope": "unreviewed-exact-utterance-occurrence-only"
+        }
+      ],
+      "reusesExistingEntry": false,
+      "existingEntryId": null,
+      "reviewStatus": "project-editorial-screened; human-list-acceptance-pending"
+    },
+    {
+      "order": 19,
+      "expressionId": "ent_expr-how-much-is-this",
+      "text": "How much is this?",
+      "standardSpelling": "How much is this?",
+      "normalizedText": "how much is this?",
+      "utteranceType": "question",
+      "recommendedCEFR": "A1",
+      "cefrBasis": "project-editorial",
+      "scene": "shopping",
+      "sceneZh": "购物与付款",
+      "primaryCommunicativePurposeZh": "询问价格",
+      "usageSummaryZh": "购物时问商品价格",
+      "politeness": "neutral",
+      "hasUsefulVariant": false,
+      "variants": [],
+      "selectionReasonZh": "可在购物与付款中独立完成“询问价格”这一交流任务。",
+      "sourceEvidence": [
+        {
+          "source": "project-editorial",
+          "sourceVersion": "a1-a2-expression-list-v1",
+          "scope": "selection-and-recommended-level; no frequency claim"
+        }
+      ],
+      "reusesExistingEntry": false,
+      "existingEntryId": null,
+      "reviewStatus": "project-editorial-screened; human-list-acceptance-pending"
+    },
+    {
+      "order": 20,
+      "expressionId": "ent_expr-how-do-i-get-there",
+      "text": "How do I get there?",
+      "standardSpelling": "How do I get there?",
+      "normalizedText": "how do i get there?",
+      "utteranceType": "question",
+      "recommendedCEFR": "A1",
+      "cefrBasis": "project-editorial",
+      "scene": "transport",
+      "sceneZh": "交通与问路",
+      "primaryCommunicativePurposeZh": "问路线",
+      "usageSummaryZh": "询问到目的地的走法",
+      "politeness": "neutral",
+      "hasUsefulVariant": false,
+      "variants": [],
+      "selectionReasonZh": "已有目的地时请求具体路线，不与仅询问地点位置重复。",
+      "sourceEvidence": [
+        {
+          "source": "project-editorial",
+          "sourceVersion": "a1-a2-expression-list-v1",
+          "scope": "selection-and-recommended-level; no frequency claim"
+        }
+      ],
+      "reusesExistingEntry": false,
+      "existingEntryId": null,
+      "reviewStatus": "project-editorial-screened; human-list-acceptance-pending"
+    },
+    {
+      "order": 21,
+      "expressionId": "ent_expr-good-afternoon",
+      "text": "Good afternoon.",
+      "standardSpelling": "Good afternoon.",
+      "normalizedText": "good afternoon",
+      "utteranceType": "statement",
+      "recommendedCEFR": "A1",
+      "cefrBasis": "project-editorial",
+      "scene": "greetings",
+      "sceneZh": "问候与自我介绍",
+      "primaryCommunicativePurposeZh": "问候",
+      "usageSummaryZh": "下午见面时打招呼",
+      "politeness": "neutral",
+      "hasUsefulVariant": false,
+      "variants": [],
+      "selectionReasonZh": "可在问候与自我介绍中独立完成“问候”这一交流任务。",
+      "sourceEvidence": [
+        {
+          "source": "project-editorial",
+          "sourceVersion": "a1-a2-expression-list-v1",
+          "scope": "selection-and-recommended-level; no frequency claim"
+        }
+      ],
+      "reusesExistingEntry": false,
+      "existingEntryId": null,
+      "reviewStatus": "project-editorial-screened; human-list-acceptance-pending"
+    },
+    {
+      "order": 22,
+      "expressionId": "ent_expr-good-evening",
+      "text": "Good evening.",
+      "standardSpelling": "Good evening.",
+      "normalizedText": "good evening",
+      "utteranceType": "statement",
+      "recommendedCEFR": "A1",
+      "cefrBasis": "project-editorial",
+      "scene": "greetings",
+      "sceneZh": "问候与自我介绍",
+      "primaryCommunicativePurposeZh": "问候",
+      "usageSummaryZh": "晚上见面时打招呼",
+      "politeness": "neutral",
+      "hasUsefulVariant": false,
+      "variants": [],
+      "selectionReasonZh": "可在问候与自我介绍中独立完成“问候”这一交流任务。",
+      "sourceEvidence": [
+        {
+          "source": "project-editorial",
+          "sourceVersion": "a1-a2-expression-list-v1",
+          "scope": "selection-and-recommended-level; no frequency claim"
+        }
+      ],
+      "reusesExistingEntry": false,
+      "existingEntryId": null,
+      "reviewStatus": "project-editorial-screened; human-list-acceptance-pending"
+    },
+    {
+      "order": 23,
+      "expressionId": "ent_expr-i-m-fine-thanks",
+      "text": "I'm fine, thanks.",
+      "standardSpelling": "I'm fine, thanks.",
+      "normalizedText": "i'm fine, thanks",
+      "utteranceType": "statement",
+      "recommendedCEFR": "A1",
+      "cefrBasis": "project-editorial",
+      "scene": "greetings",
+      "sceneZh": "问候与自我介绍",
+      "primaryCommunicativePurposeZh": "回应问候",
+      "usageSummaryZh": "简短回应近况并致谢",
+      "politeness": "neutral",
+      "hasUsefulVariant": true,
+      "variants": [
+        "I am fine, thanks."
+      ],
+      "selectionReasonZh": "可在问候与自我介绍中独立完成“回应问候”这一交流任务。",
+      "sourceEvidence": [
+        {
+          "source": "project-editorial",
+          "sourceVersion": "a1-a2-expression-list-v1",
+          "scope": "selection-and-recommended-level; no frequency claim"
+        }
+      ],
+      "reusesExistingEntry": false,
+      "existingEntryId": null,
+      "reviewStatus": "project-editorial-screened; human-list-acceptance-pending"
+    },
+    {
+      "order": 24,
+      "expressionId": "ent_expr-what-s-your-name",
+      "text": "What's your name?",
+      "standardSpelling": "What's your name?",
+      "normalizedText": "what's your name?",
+      "utteranceType": "question",
+      "recommendedCEFR": "A1",
+      "cefrBasis": "project-editorial",
+      "scene": "greetings",
+      "sceneZh": "问候与自我介绍",
+      "primaryCommunicativePurposeZh": "询问姓名",
+      "usageSummaryZh": "认识新朋友时问姓名",
+      "politeness": "neutral",
+      "hasUsefulVariant": false,
+      "variants": [],
+      "selectionReasonZh": "可在问候与自我介绍中独立完成“询问姓名”这一交流任务。",
+      "sourceEvidence": [
+        {
+          "source": "project-editorial",
+          "sourceVersion": "a1-a2-expression-list-v1",
+          "scope": "selection-and-recommended-level; no frequency claim"
+        }
+      ],
+      "reusesExistingEntry": false,
+      "existingEntryId": null,
+      "reviewStatus": "project-editorial-screened; human-list-acceptance-pending"
+    },
+    {
+      "order": 25,
+      "expressionId": "ent_expr-where-are-you-from",
+      "text": "Where are you from?",
+      "standardSpelling": "Where are you from?",
+      "normalizedText": "where are you from?",
+      "utteranceType": "question",
+      "recommendedCEFR": "A1",
+      "cefrBasis": "project-editorial",
+      "scene": "greetings",
+      "sceneZh": "问候与自我介绍",
+      "primaryCommunicativePurposeZh": "了解背景",
+      "usageSummaryZh": "询问对方来自哪里",
+      "politeness": "neutral",
+      "hasUsefulVariant": false,
+      "variants": [],
+      "selectionReasonZh": "可在问候与自我介绍中独立完成“了解背景”这一交流任务。",
+      "sourceEvidence": [
+        {
+          "source": "project-editorial",
+          "sourceVersion": "a1-a2-expression-list-v1",
+          "scope": "selection-and-recommended-level; no frequency claim"
+        }
+      ],
+      "reusesExistingEntry": false,
+      "existingEntryId": null,
+      "reviewStatus": "project-editorial-screened; human-list-acceptance-pending"
+    },
+    {
+      "order": 26,
+      "expressionId": "ent_expr-see-you-later",
+      "text": "See you later.",
+      "standardSpelling": "See you later.",
+      "normalizedText": "see you later",
+      "utteranceType": "statement",
+      "recommendedCEFR": "A1",
+      "cefrBasis": "project-editorial",
+      "scene": "greetings",
+      "sceneZh": "问候与自我介绍",
+      "primaryCommunicativePurposeZh": "告别",
+      "usageSummaryZh": "预计稍后再见时告别",
+      "politeness": "informal",
+      "hasUsefulVariant": false,
+      "variants": [],
+      "selectionReasonZh": "用于预期稍后再见的告别，区别于一般 Goodbye。",
+      "sourceEvidence": [
+        {
+          "source": "project-editorial",
+          "sourceVersion": "a1-a2-expression-list-v1",
+          "scope": "selection-and-recommended-level; no frequency claim"
+        }
+      ],
+      "reusesExistingEntry": false,
+      "existingEntryId": null,
+      "reviewStatus": "project-editorial-screened; human-list-acceptance-pending"
+    },
+    {
+      "order": 27,
+      "expressionId": "ent_expr-goodbye",
+      "text": "Goodbye.",
+      "standardSpelling": "Goodbye.",
+      "normalizedText": "goodbye",
+      "utteranceType": "statement",
+      "recommendedCEFR": "A1",
+      "cefrBasis": "project-editorial",
+      "scene": "greetings",
+      "sceneZh": "问候与自我介绍",
+      "primaryCommunicativePurposeZh": "告别",
+      "usageSummaryZh": "结束交谈时告别",
+      "politeness": "neutral",
+      "hasUsefulVariant": false,
+      "variants": [],
+      "selectionReasonZh": "可用于不确定何时再见的中性告别。",
+      "sourceEvidence": [
+        {
+          "source": "project-editorial",
+          "sourceVersion": "a1-a2-expression-list-v1",
+          "scope": "selection-and-recommended-level; no frequency claim"
+        }
+      ],
+      "reusesExistingEntry": false,
+      "existingEntryId": null,
+      "reviewStatus": "project-editorial-screened; human-list-acceptance-pending"
+    },
+    {
+      "order": 28,
+      "expressionId": "ent_expr-have-a-good-day",
+      "text": "Have a good day.",
+      "standardSpelling": "Have a good day.",
+      "normalizedText": "have a good day",
+      "utteranceType": "statement",
+      "recommendedCEFR": "A1",
+      "cefrBasis": "project-editorial",
+      "scene": "greetings",
+      "sceneZh": "问候与自我介绍",
+      "primaryCommunicativePurposeZh": "友好告别",
+      "usageSummaryZh": "祝对方今天过得愉快",
+      "politeness": "warm",
+      "hasUsefulVariant": false,
+      "variants": [],
+      "selectionReasonZh": "可在问候与自我介绍中独立完成“友好告别”这一交流任务。",
+      "sourceEvidence": [
+        {
+          "source": "project-editorial",
+          "sourceVersion": "a1-a2-expression-list-v1",
+          "scope": "selection-and-recommended-level; no frequency claim"
+        }
+      ],
+      "reusesExistingEntry": false,
+      "existingEntryId": null,
+      "reviewStatus": "project-editorial-screened; human-list-acceptance-pending"
+    },
+    {
+      "order": 29,
+      "expressionId": "ent_expr-good-to-see-you-again",
+      "text": "Good to see you again.",
+      "standardSpelling": "Good to see you again.",
+      "normalizedText": "good to see you again",
+      "utteranceType": "statement",
+      "recommendedCEFR": "A2",
+      "cefrBasis": "project-editorial",
+      "scene": "greetings",
+      "sceneZh": "问候与自我介绍",
+      "primaryCommunicativePurposeZh": "再次见面",
+      "usageSummaryZh": "再次见面时表达高兴",
+      "politeness": "warm",
+      "hasUsefulVariant": false,
+      "variants": [],
+      "selectionReasonZh": "可在问候与自我介绍中独立完成“再次见面”这一交流任务。",
+      "sourceEvidence": [
+        {
+          "source": "project-editorial",
+          "sourceVersion": "a1-a2-expression-list-v1",
+          "scope": "selection-and-recommended-level; no frequency claim"
+        }
+      ],
+      "reusesExistingEntry": false,
+      "existingEntryId": null,
+      "reviewStatus": "project-editorial-screened; human-list-acceptance-pending"
+    },
+    {
+      "order": 30,
+      "expressionId": "ent_expr-how-have-you-been",
+      "text": "How have you been?",
+      "standardSpelling": "How have you been?",
+      "normalizedText": "how have you been?",
+      "utteranceType": "question",
+      "recommendedCEFR": "A2",
+      "cefrBasis": "project-editorial",
+      "scene": "greetings",
+      "sceneZh": "问候与自我介绍",
+      "primaryCommunicativePurposeZh": "询问近况",
+      "usageSummaryZh": "久别后询问对方近况",
+      "politeness": "warm",
+      "hasUsefulVariant": false,
+      "variants": [],
+      "selectionReasonZh": "可在问候与自我介绍中独立完成“询问近况”这一交流任务。",
+      "sourceEvidence": [
+        {
+          "source": "project-editorial",
+          "sourceVersion": "a1-a2-expression-list-v1",
+          "scope": "selection-and-recommended-level; no frequency claim"
+        }
+      ],
+      "reusesExistingEntry": false,
+      "existingEntryId": null,
+      "reviewStatus": "project-editorial-screened; human-list-acceptance-pending"
+    },
+    {
+      "order": 31,
+      "expressionId": "ent_expr-how-was-your-weekend",
+      "text": "How was your weekend?",
+      "standardSpelling": "How was your weekend?",
+      "normalizedText": "how was your weekend?",
+      "utteranceType": "question",
+      "recommendedCEFR": "A2",
+      "cefrBasis": "project-editorial",
+      "scene": "greetings",
+      "sceneZh": "问候与自我介绍",
+      "primaryCommunicativePurposeZh": "闲聊开场",
+      "usageSummaryZh": "询问对方周末过得如何",
+      "politeness": "neutral",
+      "hasUsefulVariant": false,
+      "variants": [],
+      "selectionReasonZh": "可在问候与自我介绍中独立完成“闲聊开场”这一交流任务。",
+      "sourceEvidence": [
+        {
+          "source": "project-editorial",
+          "sourceVersion": "a1-a2-expression-list-v1",
+          "scope": "selection-and-recommended-level; no frequency claim"
+        },
+        {
+          "source": "tatoeba",
+          "sourceVersion": "2026-09-26",
+          "recordId": "466007",
+          "scope": "unreviewed-exact-utterance-occurrence-only"
+        }
+      ],
+      "reusesExistingEntry": false,
+      "existingEntryId": null,
+      "reviewStatus": "project-editorial-screened; human-list-acceptance-pending"
+    },
+    {
+      "order": 32,
+      "expressionId": "ent_expr-that-s-all-right",
+      "text": "That's all right.",
+      "standardSpelling": "That's all right.",
+      "normalizedText": "that's all right",
+      "utteranceType": "statement",
+      "recommendedCEFR": "A1",
+      "cefrBasis": "project-editorial",
+      "scene": "social",
+      "sceneZh": "日常社交",
+      "primaryCommunicativePurposeZh": "接受道歉",
+      "usageSummaryZh": "告诉对方不必担心",
+      "politeness": "warm",
+      "hasUsefulVariant": false,
+      "variants": [],
+      "selectionReasonZh": "可在日常社交中独立完成“接受道歉”这一交流任务。",
+      "sourceEvidence": [
+        {
+          "source": "project-editorial",
+          "sourceVersion": "a1-a2-expression-list-v1",
+          "scope": "selection-and-recommended-level; no frequency claim"
+        }
+      ],
+      "reusesExistingEntry": false,
+      "existingEntryId": null,
+      "reviewStatus": "project-editorial-screened; human-list-acceptance-pending"
+    },
+    {
+      "order": 33,
+      "expressionId": "ent_expr-no-problem",
+      "text": "No problem.",
+      "standardSpelling": "No problem.",
+      "normalizedText": "no problem",
+      "utteranceType": "statement",
+      "recommendedCEFR": "A1",
+      "cefrBasis": "project-editorial",
+      "scene": "social",
+      "sceneZh": "日常社交",
+      "primaryCommunicativePurposeZh": "回应请求",
+      "usageSummaryZh": "表示愿意帮忙或事情不麻烦",
+      "politeness": "informal",
+      "hasUsefulVariant": false,
+      "variants": [],
+      "selectionReasonZh": "可在日常社交中独立完成“回应请求”这一交流任务。",
+      "sourceEvidence": [
+        {
+          "source": "project-editorial",
+          "sourceVersion": "a1-a2-expression-list-v1",
+          "scope": "selection-and-recommended-level; no frequency claim"
+        }
+      ],
+      "reusesExistingEntry": false,
+      "existingEntryId": null,
+      "reviewStatus": "project-editorial-screened; human-list-acceptance-pending"
+    },
+    {
+      "order": 34,
+      "expressionId": "ent_expr-congratulations",
+      "text": "Congratulations!",
+      "standardSpelling": "Congratulations!",
+      "normalizedText": "congratulations",
+      "utteranceType": "exclamation",
+      "recommendedCEFR": "A2",
+      "cefrBasis": "project-editorial",
+      "scene": "social",
+      "sceneZh": "日常社交",
+      "primaryCommunicativePurposeZh": "祝贺",
+      "usageSummaryZh": "得知对方好消息时祝贺",
+      "politeness": "warm",
+      "hasUsefulVariant": false,
+      "variants": [],
+      "selectionReasonZh": "可在日常社交中独立完成“祝贺”这一交流任务。",
+      "sourceEvidence": [
+        {
+          "source": "project-editorial",
+          "sourceVersion": "a1-a2-expression-list-v1",
+          "scope": "selection-and-recommended-level; no frequency claim"
+        }
+      ],
+      "reusesExistingEntry": false,
+      "existingEntryId": null,
+      "reviewStatus": "project-editorial-screened; human-list-acceptance-pending"
+    },
+    {
+      "order": 35,
+      "expressionId": "ent_expr-happy-birthday",
+      "text": "Happy birthday!",
+      "standardSpelling": "Happy birthday!",
+      "normalizedText": "happy birthday",
+      "utteranceType": "exclamation",
+      "recommendedCEFR": "A1",
+      "cefrBasis": "project-editorial",
+      "scene": "social",
+      "sceneZh": "日常社交",
+      "primaryCommunicativePurposeZh": "祝福",
+      "usageSummaryZh": "祝对方生日快乐",
+      "politeness": "warm",
+      "hasUsefulVariant": false,
+      "variants": [],
+      "selectionReasonZh": "可在日常社交中独立完成“祝福”这一交流任务。",
+      "sourceEvidence": [
+        {
+          "source": "project-editorial",
+          "sourceVersion": "a1-a2-expression-list-v1",
+          "scope": "selection-and-recommended-level; no frequency claim"
+        }
+      ],
+      "reusesExistingEntry": false,
+      "existingEntryId": null,
+      "reviewStatus": "project-editorial-screened; human-list-acceptance-pending"
+    },
+    {
+      "order": 36,
+      "expressionId": "ent_expr-take-care",
+      "text": "Take care.",
+      "standardSpelling": "Take care.",
+      "normalizedText": "take care",
+      "utteranceType": "statement",
+      "recommendedCEFR": "A1",
+      "cefrBasis": "project-editorial",
+      "scene": "social",
+      "sceneZh": "日常社交",
+      "primaryCommunicativePurposeZh": "关心告别",
+      "usageSummaryZh": "分别时表达关心",
+      "politeness": "warm",
+      "hasUsefulVariant": false,
+      "variants": [],
+      "selectionReasonZh": "可在日常社交中独立完成“关心告别”这一交流任务。",
+      "sourceEvidence": [
+        {
+          "source": "project-editorial",
+          "sourceVersion": "a1-a2-expression-list-v1",
+          "scope": "selection-and-recommended-level; no frequency claim"
+        }
+      ],
+      "reusesExistingEntry": false,
+      "existingEntryId": null,
+      "reviewStatus": "project-editorial-screened; human-list-acceptance-pending"
+    },
+    {
+      "order": 37,
+      "expressionId": "ent_expr-would-you-like-to-join-us",
+      "text": "Would you like to join us?",
+      "standardSpelling": "Would you like to join us?",
+      "normalizedText": "would you like to join us?",
+      "utteranceType": "question",
+      "recommendedCEFR": "A2",
+      "cefrBasis": "project-editorial",
+      "scene": "social",
+      "sceneZh": "日常社交",
+      "primaryCommunicativePurposeZh": "邀请",
+      "usageSummaryZh": "邀请对方一起参加活动",
+      "politeness": "polite",
+      "hasUsefulVariant": false,
+      "variants": [],
+      "selectionReasonZh": "可在日常社交中独立完成“邀请”这一交流任务。",
+      "sourceEvidence": [
+        {
+          "source": "project-editorial",
+          "sourceVersion": "a1-a2-expression-list-v1",
+          "scope": "selection-and-recommended-level; no frequency claim"
+        }
+      ],
+      "reusesExistingEntry": false,
+      "existingEntryId": null,
+      "reviewStatus": "project-editorial-screened; human-list-acceptance-pending"
+    },
+    {
+      "order": 38,
+      "expressionId": "ent_expr-thanks-for-inviting-me",
+      "text": "Thanks for inviting me.",
+      "standardSpelling": "Thanks for inviting me.",
+      "normalizedText": "thanks for inviting me",
+      "utteranceType": "statement",
+      "recommendedCEFR": "A2",
+      "cefrBasis": "project-editorial",
+      "scene": "social",
+      "sceneZh": "日常社交",
+      "primaryCommunicativePurposeZh": "回应邀请",
+      "usageSummaryZh": "感谢对方邀请",
+      "politeness": "warm",
+      "hasUsefulVariant": false,
+      "variants": [],
+      "selectionReasonZh": "可在日常社交中独立完成“回应邀请”这一交流任务。",
+      "sourceEvidence": [
+        {
+          "source": "project-editorial",
+          "sourceVersion": "a1-a2-expression-list-v1",
+          "scope": "selection-and-recommended-level; no frequency claim"
+        }
+      ],
+      "reusesExistingEntry": false,
+      "existingEntryId": null,
+      "reviewStatus": "project-editorial-screened; human-list-acceptance-pending"
+    },
+    {
+      "order": 39,
+      "expressionId": "ent_expr-sorry-i-can-t-make-it",
+      "text": "Sorry, I can't make it.",
+      "standardSpelling": "Sorry, I can't make it.",
+      "normalizedText": "sorry, i can't make it",
+      "utteranceType": "statement",
+      "recommendedCEFR": "A2",
+      "cefrBasis": "project-editorial",
+      "scene": "social",
+      "sceneZh": "日常社交",
+      "primaryCommunicativePurposeZh": "婉拒邀请",
+      "usageSummaryZh": "说明无法赴约",
+      "politeness": "polite",
+      "hasUsefulVariant": false,
+      "variants": [],
+      "selectionReasonZh": "可在日常社交中独立完成“婉拒邀请”这一交流任务。",
+      "sourceEvidence": [
+        {
+          "source": "project-editorial",
+          "sourceVersion": "a1-a2-expression-list-v1",
+          "scope": "selection-and-recommended-level; no frequency claim"
+        }
+      ],
+      "reusesExistingEntry": false,
+      "existingEntryId": null,
+      "reviewStatus": "project-editorial-screened; human-list-acceptance-pending"
+    },
+    {
+      "order": 40,
+      "expressionId": "ent_expr-maybe-another-time",
+      "text": "Maybe another time.",
+      "standardSpelling": "Maybe another time.",
+      "normalizedText": "maybe another time",
+      "utteranceType": "statement",
+      "recommendedCEFR": "A2",
+      "cefrBasis": "project-editorial",
+      "scene": "social",
+      "sceneZh": "日常社交",
+      "primaryCommunicativePurposeZh": "委婉拒绝当前邀请",
+      "usageSummaryZh": "暂时拒绝提议，不承诺以后一定相约",
+      "politeness": "polite",
+      "hasUsefulVariant": false,
+      "variants": [],
+      "selectionReasonZh": "可在日常社交中委婉拒绝当前邀请，不把以后见面说成已确定的约定。",
+      "sourceEvidence": [
+        {
+          "source": "project-editorial",
+          "sourceVersion": "a1-a2-expression-list-v1",
+          "scope": "selection-and-recommended-level; no frequency claim"
+        }
+      ],
+      "reusesExistingEntry": false,
+      "existingEntryId": null,
+      "reviewStatus": "project-editorial-screened; human-list-acceptance-pending"
+    },
+    {
+      "order": 41,
+      "expressionId": "ent_expr-i-ll-let-you-know",
+      "text": "I'll let you know.",
+      "standardSpelling": "I'll let you know.",
+      "normalizedText": "i'll let you know",
+      "utteranceType": "statement",
+      "recommendedCEFR": "A2",
+      "cefrBasis": "project-editorial",
+      "scene": "social",
+      "sceneZh": "日常社交",
+      "primaryCommunicativePurposeZh": "暂缓答复",
+      "usageSummaryZh": "需要确定后再回复对方",
+      "politeness": "neutral",
+      "hasUsefulVariant": false,
+      "variants": [],
+      "selectionReasonZh": "需要确定决定后再回复，适合社交邀请。",
+      "sourceEvidence": [
+        {
+          "source": "project-editorial",
+          "sourceVersion": "a1-a2-expression-list-v1",
+          "scope": "selection-and-recommended-level; no frequency claim"
+        }
+      ],
+      "reusesExistingEntry": false,
+      "existingEntryId": null,
+      "reviewStatus": "project-editorial-screened; human-list-acceptance-pending"
+    },
+    {
+      "order": 42,
+      "expressionId": "ent_expr-it-was-nice-talking-to-you",
+      "text": "It was nice talking to you.",
+      "standardSpelling": "It was nice talking to you.",
+      "normalizedText": "it was nice talking to you",
+      "utteranceType": "statement",
+      "recommendedCEFR": "A2",
+      "cefrBasis": "project-editorial",
+      "scene": "social",
+      "sceneZh": "日常社交",
+      "primaryCommunicativePurposeZh": "结束交流",
+      "usageSummaryZh": "谈话结束时表示愉快",
+      "politeness": "warm",
+      "hasUsefulVariant": false,
+      "variants": [],
+      "selectionReasonZh": "可在日常社交中独立完成“结束交流”这一交流任务。",
+      "sourceEvidence": [
+        {
+          "source": "project-editorial",
+          "sourceVersion": "a1-a2-expression-list-v1",
+          "scope": "selection-and-recommended-level; no frequency claim"
+        }
+      ],
+      "reusesExistingEntry": false,
+      "existingEntryId": null,
+      "reviewStatus": "project-editorial-screened; human-list-acceptance-pending"
+    },
+    {
+      "order": 43,
+      "expressionId": "ent_expr-good-night",
+      "text": "Good night.",
+      "standardSpelling": "Good night.",
+      "normalizedText": "good night",
+      "utteranceType": "statement",
+      "recommendedCEFR": "A1",
+      "cefrBasis": "project-editorial",
+      "scene": "social",
+      "sceneZh": "日常社交",
+      "primaryCommunicativePurposeZh": "晚间告别",
+      "usageSummaryZh": "睡前或深夜分别时道别",
+      "politeness": "warm",
+      "hasUsefulVariant": false,
+      "variants": [],
+      "selectionReasonZh": "主要用于睡前或深夜告别，不能用作一般晚间见面问候。",
+      "sourceEvidence": [
+        {
+          "source": "project-editorial",
+          "sourceVersion": "a1-a2-expression-list-v1",
+          "scope": "selection-and-recommended-level; no frequency claim"
+        }
+      ],
+      "reusesExistingEntry": false,
+      "existingEntryId": null,
+      "reviewStatus": "project-editorial-screened; human-list-acceptance-pending"
+    },
+    {
+      "order": 44,
+      "expressionId": "ent_expr-what-do-you-mean",
+      "text": "What do you mean?",
+      "standardSpelling": "What do you mean?",
+      "normalizedText": "what do you mean?",
+      "utteranceType": "question",
+      "recommendedCEFR": "A2",
+      "cefrBasis": "project-editorial",
+      "scene": "requests",
+      "sceneZh": "请求与理解修复",
+      "primaryCommunicativePurposeZh": "请求解释",
+      "usageSummaryZh": "不明白对方意思时询问",
+      "politeness": "neutral",
+      "hasUsefulVariant": false,
+      "variants": [],
+      "selectionReasonZh": "询问对方意图；区别于询问某个词语含义的 What does that mean。",
+      "sourceEvidence": [
+        {
+          "source": "project-editorial",
+          "sourceVersion": "a1-a2-expression-list-v1",
+          "scope": "selection-and-recommended-level; no frequency claim"
+        },
+        {
+          "source": "tatoeba",
+          "sourceVersion": "2026-09-26",
+          "recordId": "24706",
+          "scope": "unreviewed-exact-utterance-occurrence-only"
+        }
+      ],
+      "reusesExistingEntry": false,
+      "existingEntryId": null,
+      "reviewStatus": "project-editorial-screened; human-list-acceptance-pending"
+    },
+    {
+      "order": 45,
+      "expressionId": "ent_expr-could-you-write-it-down",
+      "text": "Could you write it down?",
+      "standardSpelling": "Could you write it down?",
+      "normalizedText": "could you write it down?",
+      "utteranceType": "question",
+      "recommendedCEFR": "A2",
+      "cefrBasis": "project-editorial",
+      "scene": "requests",
+      "sceneZh": "请求与理解修复",
+      "primaryCommunicativePurposeZh": "请求写下",
+      "usageSummaryZh": "请对方把信息写出来",
+      "politeness": "polite",
+      "hasUsefulVariant": false,
+      "variants": [],
+      "selectionReasonZh": "帮助基础学习者应对听不懂、需要确认或请求帮助的真实障碍。",
+      "sourceEvidence": [
+        {
+          "source": "project-editorial",
+          "sourceVersion": "a1-a2-expression-list-v1",
+          "scope": "selection-and-recommended-level; no frequency claim"
+        }
+      ],
+      "reusesExistingEntry": false,
+      "existingEntryId": null,
+      "reviewStatus": "project-editorial-screened; human-list-acceptance-pending"
+    },
+    {
+      "order": 46,
+      "expressionId": "ent_expr-can-i-ask-you-something",
+      "text": "Can I ask you something?",
+      "standardSpelling": "Can I ask you something?",
+      "normalizedText": "can i ask you something?",
+      "utteranceType": "question",
+      "recommendedCEFR": "A1",
+      "cefrBasis": "project-editorial",
+      "scene": "requests",
+      "sceneZh": "请求与理解修复",
+      "primaryCommunicativePurposeZh": "提出问题",
+      "usageSummaryZh": "提问前征求对方注意",
+      "politeness": "neutral",
+      "hasUsefulVariant": false,
+      "variants": [],
+      "selectionReasonZh": "帮助基础学习者应对听不懂、需要确认或请求帮助的真实障碍。",
+      "sourceEvidence": [
+        {
+          "source": "project-editorial",
+          "sourceVersion": "a1-a2-expression-list-v1",
+          "scope": "selection-and-recommended-level; no frequency claim"
+        }
+      ],
+      "reusesExistingEntry": false,
+      "existingEntryId": null,
+      "reviewStatus": "project-editorial-screened; human-list-acceptance-pending"
+    },
+    {
+      "order": 47,
+      "expressionId": "ent_expr-could-you-show-me",
+      "text": "Could you show me?",
+      "standardSpelling": "Could you show me?",
+      "normalizedText": "could you show me?",
+      "utteranceType": "question",
+      "recommendedCEFR": "A2",
+      "cefrBasis": "project-editorial",
+      "scene": "requests",
+      "sceneZh": "请求与理解修复",
+      "primaryCommunicativePurposeZh": "请求展示",
+      "usageSummaryZh": "请对方实际展示做法或物品",
+      "politeness": "polite",
+      "hasUsefulVariant": false,
+      "variants": [],
+      "selectionReasonZh": "帮助基础学习者应对听不懂、需要确认或请求帮助的真实障碍。",
+      "sourceEvidence": [
+        {
+          "source": "project-editorial",
+          "sourceVersion": "a1-a2-expression-list-v1",
+          "scope": "selection-and-recommended-level; no frequency claim"
+        }
+      ],
+      "reusesExistingEntry": false,
+      "existingEntryId": null,
+      "reviewStatus": "project-editorial-screened; human-list-acceptance-pending"
+    },
+    {
+      "order": 48,
+      "expressionId": "ent_expr-could-you-explain-that",
+      "text": "Could you explain that?",
+      "standardSpelling": "Could you explain that?",
+      "normalizedText": "could you explain that?",
+      "utteranceType": "question",
+      "recommendedCEFR": "A2",
+      "cefrBasis": "project-editorial",
+      "scene": "requests",
+      "sceneZh": "请求与理解修复",
+      "primaryCommunicativePurposeZh": "请求说明",
+      "usageSummaryZh": "请对方进一步解释",
+      "politeness": "polite",
+      "hasUsefulVariant": false,
+      "variants": [],
+      "selectionReasonZh": "帮助基础学习者应对听不懂、需要确认或请求帮助的真实障碍。",
+      "sourceEvidence": [
+        {
+          "source": "project-editorial",
+          "sourceVersion": "a1-a2-expression-list-v1",
+          "scope": "selection-and-recommended-level; no frequency claim"
+        }
+      ],
+      "reusesExistingEntry": false,
+      "existingEntryId": null,
+      "reviewStatus": "project-editorial-screened; human-list-acceptance-pending"
+    },
+    {
+      "order": 49,
+      "expressionId": "ent_expr-just-a-moment-please",
+      "text": "Just a moment, please.",
+      "standardSpelling": "Just a moment, please.",
+      "normalizedText": "just a moment, please",
+      "utteranceType": "statement",
+      "recommendedCEFR": "A1",
+      "cefrBasis": "project-editorial",
+      "scene": "requests",
+      "sceneZh": "请求与理解修复",
+      "primaryCommunicativePurposeZh": "请求等待",
+      "usageSummaryZh": "请对方稍等片刻",
+      "politeness": "polite",
+      "hasUsefulVariant": false,
+      "variants": [],
+      "selectionReasonZh": "帮助基础学习者应对听不懂、需要确认或请求帮助的真实障碍。",
+      "sourceEvidence": [
+        {
+          "source": "project-editorial",
+          "sourceVersion": "a1-a2-expression-list-v1",
+          "scope": "selection-and-recommended-level; no frequency claim"
+        },
+        {
+          "source": "tatoeba",
+          "sourceVersion": "2026-09-26",
+          "recordId": "39968",
+          "scope": "unreviewed-exact-utterance-occurrence-only"
+        }
+      ],
+      "reusesExistingEntry": false,
+      "existingEntryId": null,
+      "reviewStatus": "project-editorial-screened; human-list-acceptance-pending"
+    },
+    {
+      "order": 50,
+      "expressionId": "ent_expr-let-me-check",
+      "text": "Let me check.",
+      "standardSpelling": "Let me check.",
+      "normalizedText": "let me check",
+      "utteranceType": "statement",
+      "recommendedCEFR": "A1",
+      "cefrBasis": "project-editorial",
+      "scene": "requests",
+      "sceneZh": "请求与理解修复",
+      "primaryCommunicativePurposeZh": "暂缓答复",
+      "usageSummaryZh": "先核查信息再回答",
+      "politeness": "neutral",
+      "hasUsefulVariant": false,
+      "variants": [],
+      "selectionReasonZh": "帮助基础学习者应对听不懂、需要确认或请求帮助的真实障碍。",
+      "sourceEvidence": [
+        {
+          "source": "project-editorial",
+          "sourceVersion": "a1-a2-expression-list-v1",
+          "scope": "selection-and-recommended-level; no frequency claim"
+        }
+      ],
+      "reusesExistingEntry": false,
+      "existingEntryId": null,
+      "reviewStatus": "project-editorial-screened; human-list-acceptance-pending"
+    },
+    {
+      "order": 51,
+      "expressionId": "ent_expr-is-that-right",
+      "text": "Is that right?",
+      "standardSpelling": "Is that right?",
+      "normalizedText": "is that right?",
+      "utteranceType": "question",
+      "recommendedCEFR": "A1",
+      "cefrBasis": "project-editorial",
+      "scene": "requests",
+      "sceneZh": "请求与理解修复",
+      "primaryCommunicativePurposeZh": "确认事实",
+      "usageSummaryZh": "确认刚听到的信息是否正确",
+      "politeness": "neutral",
+      "hasUsefulVariant": false,
+      "variants": [],
+      "selectionReasonZh": "核对刚听到的事实或答案是否正确。",
+      "sourceEvidence": [
+        {
+          "source": "project-editorial",
+          "sourceVersion": "a1-a2-expression-list-v1",
+          "scope": "selection-and-recommended-level; no frequency claim"
+        }
+      ],
+      "reusesExistingEntry": false,
+      "existingEntryId": null,
+      "reviewStatus": "project-editorial-screened; human-list-acceptance-pending"
+    },
+    {
+      "order": 52,
+      "expressionId": "ent_expr-did-i-get-that-right",
+      "text": "Did I get that right?",
+      "standardSpelling": "Did I get that right?",
+      "normalizedText": "did i get that right?",
+      "utteranceType": "question",
+      "recommendedCEFR": "A2",
+      "cefrBasis": "project-editorial",
+      "scene": "requests",
+      "sceneZh": "请求与理解修复",
+      "primaryCommunicativePurposeZh": "核对理解",
+      "usageSummaryZh": "确认自己是否理解正确",
+      "politeness": "neutral",
+      "hasUsefulVariant": false,
+      "variants": [],
+      "selectionReasonZh": "核对自己是否正确理解他人信息，适合复述后确认。",
+      "sourceEvidence": [
+        {
+          "source": "project-editorial",
+          "sourceVersion": "a1-a2-expression-list-v1",
+          "scope": "selection-and-recommended-level; no frequency claim"
+        }
+      ],
+      "reusesExistingEntry": false,
+      "existingEntryId": null,
+      "reviewStatus": "project-editorial-screened; human-list-acceptance-pending"
+    },
+    {
+      "order": 53,
+      "expressionId": "ent_expr-could-you-check-this-for-me",
+      "text": "Could you check this for me?",
+      "standardSpelling": "Could you check this for me?",
+      "normalizedText": "could you check this for me?",
+      "utteranceType": "question",
+      "recommendedCEFR": "A2",
+      "cefrBasis": "project-editorial",
+      "scene": "requests",
+      "sceneZh": "请求与理解修复",
+      "primaryCommunicativePurposeZh": "请求核对",
+      "usageSummaryZh": "请对方帮忙核查信息",
+      "politeness": "polite",
+      "hasUsefulVariant": false,
+      "variants": [],
+      "selectionReasonZh": "帮助基础学习者应对听不懂、需要确认或请求帮助的真实障碍。",
+      "sourceEvidence": [
+        {
+          "source": "project-editorial",
+          "sourceVersion": "a1-a2-expression-list-v1",
+          "scope": "selection-and-recommended-level; no frequency claim"
+        }
+      ],
+      "reusesExistingEntry": false,
+      "existingEntryId": null,
+      "reviewStatus": "project-editorial-screened; human-list-acceptance-pending"
+    },
+    {
+      "order": 54,
+      "expressionId": "ent_expr-i-m-not-sure-i-understand",
+      "text": "I'm not sure I understand.",
+      "standardSpelling": "I'm not sure I understand.",
+      "normalizedText": "i'm not sure i understand",
+      "utteranceType": "statement",
+      "recommendedCEFR": "A2",
+      "cefrBasis": "project-editorial",
+      "scene": "requests",
+      "sceneZh": "请求与理解修复",
+      "primaryCommunicativePurposeZh": "委婉表达困惑",
+      "usageSummaryZh": "礼貌说明自己可能没理解",
+      "politeness": "polite",
+      "hasUsefulVariant": false,
+      "variants": [],
+      "selectionReasonZh": "比直接说 I do not understand 更委婉，可在正式交流中争取解释。",
+      "sourceEvidence": [
+        {
+          "source": "project-editorial",
+          "sourceVersion": "a1-a2-expression-list-v1",
+          "scope": "selection-and-recommended-level; no frequency claim"
+        }
+      ],
+      "reusesExistingEntry": false,
+      "existingEntryId": null,
+      "reviewStatus": "project-editorial-screened; human-list-acceptance-pending"
+    },
+    {
+      "order": 55,
+      "expressionId": "ent_expr-could-you-give-me-a-hand",
+      "text": "Could you give me a hand?",
+      "standardSpelling": "Could you give me a hand?",
+      "normalizedText": "could you give me a hand?",
+      "utteranceType": "question",
+      "recommendedCEFR": "A2",
+      "cefrBasis": "project-editorial",
+      "scene": "requests",
+      "sceneZh": "请求与理解修复",
+      "primaryCommunicativePurposeZh": "礼貌求助",
+      "usageSummaryZh": "请对方帮忙完成眼前的事",
+      "politeness": "polite",
+      "hasUsefulVariant": false,
+      "variants": [],
+      "selectionReasonZh": "帮助基础学习者应对听不懂、需要确认或请求帮助的真实障碍。",
+      "sourceEvidence": [
+        {
+          "source": "project-editorial",
+          "sourceVersion": "a1-a2-expression-list-v1",
+          "scope": "selection-and-recommended-level; no frequency claim"
+        }
+      ],
+      "reusesExistingEntry": false,
+      "existingEntryId": null,
+      "reviewStatus": "project-editorial-screened; human-list-acceptance-pending"
+    },
+    {
+      "order": 56,
+      "expressionId": "ent_expr-do-you-speak-english",
+      "text": "Do you speak English?",
+      "standardSpelling": "Do you speak English?",
+      "normalizedText": "do you speak english?",
+      "utteranceType": "question",
+      "recommendedCEFR": "A1",
+      "cefrBasis": "project-editorial",
+      "scene": "requests",
+      "sceneZh": "请求与理解修复",
+      "primaryCommunicativePurposeZh": "确认语言",
+      "usageSummaryZh": "先确认对方是否会英语",
+      "politeness": "neutral",
+      "hasUsefulVariant": false,
+      "variants": [],
+      "selectionReasonZh": "帮助基础学习者应对听不懂、需要确认或请求帮助的真实障碍。",
+      "sourceEvidence": [
+        {
+          "source": "project-editorial",
+          "sourceVersion": "a1-a2-expression-list-v1",
+          "scope": "selection-and-recommended-level; no frequency claim"
+        }
+      ],
+      "reusesExistingEntry": false,
+      "existingEntryId": null,
+      "reviewStatus": "project-editorial-screened; human-list-acceptance-pending"
+    },
+    {
+      "order": 57,
+      "expressionId": "ent_expr-i-speak-a-little-english",
+      "text": "I speak a little English.",
+      "standardSpelling": "I speak a little English.",
+      "normalizedText": "i speak a little english",
+      "utteranceType": "statement",
+      "recommendedCEFR": "A1",
+      "cefrBasis": "project-editorial",
+      "scene": "requests",
+      "sceneZh": "请求与理解修复",
+      "primaryCommunicativePurposeZh": "说明语言能力",
+      "usageSummaryZh": "说明自己英语有限",
+      "politeness": "neutral",
+      "hasUsefulVariant": false,
+      "variants": [],
+      "selectionReasonZh": "帮助基础学习者应对听不懂、需要确认或请求帮助的真实障碍。",
+      "sourceEvidence": [
+        {
+          "source": "project-editorial",
+          "sourceVersion": "a1-a2-expression-list-v1",
+          "scope": "selection-and-recommended-level; no frequency claim"
+        }
+      ],
+      "reusesExistingEntry": false,
+      "existingEntryId": null,
+      "reviewStatus": "project-editorial-screened; human-list-acceptance-pending"
+    },
+    {
+      "order": 58,
+      "expressionId": "ent_expr-i-need-a-doctor",
+      "text": "I need a doctor.",
+      "standardSpelling": "I need a doctor.",
+      "normalizedText": "i need a doctor",
+      "utteranceType": "statement",
+      "recommendedCEFR": "A1",
+      "cefrBasis": "project-editorial",
+      "scene": "requests",
+      "sceneZh": "请求与理解修复",
+      "primaryCommunicativePurposeZh": "紧急求助",
+      "usageSummaryZh": "身体不适时寻求医生帮助",
+      "politeness": "urgent",
+      "hasUsefulVariant": false,
+      "variants": [],
+      "selectionReasonZh": "帮助基础学习者应对听不懂、需要确认或请求帮助的真实障碍。",
+      "sourceEvidence": [
+        {
+          "source": "project-editorial",
+          "sourceVersion": "a1-a2-expression-list-v1",
+          "scope": "selection-and-recommended-level; no frequency claim"
+        }
+      ],
+      "reusesExistingEntry": false,
+      "existingEntryId": null,
+      "reviewStatus": "project-editorial-screened; human-list-acceptance-pending"
+    },
+    {
+      "order": 59,
+      "expressionId": "ent_expr-can-you-hear-me",
+      "text": "Can you hear me?",
+      "standardSpelling": "Can you hear me?",
+      "normalizedText": "can you hear me?",
+      "utteranceType": "question",
+      "recommendedCEFR": "A1",
+      "cefrBasis": "project-editorial",
+      "scene": "requests",
+      "sceneZh": "请求与理解修复",
+      "primaryCommunicativePurposeZh": "检查通话",
+      "usageSummaryZh": "通话时确认对方能否听见",
+      "politeness": "neutral",
+      "hasUsefulVariant": false,
+      "variants": [],
+      "selectionReasonZh": "帮助基础学习者应对听不懂、需要确认或请求帮助的真实障碍。",
+      "sourceEvidence": [
+        {
+          "source": "project-editorial",
+          "sourceVersion": "a1-a2-expression-list-v1",
+          "scope": "selection-and-recommended-level; no frequency claim"
+        },
+        {
+          "source": "tatoeba",
+          "sourceVersion": "2026-09-26",
+          "recordId": "250795",
+          "scope": "unreviewed-exact-utterance-occurrence-only"
+        }
+      ],
+      "reusesExistingEntry": false,
+      "existingEntryId": null,
+      "reviewStatus": "project-editorial-screened; human-list-acceptance-pending"
+    },
+    {
+      "order": 60,
+      "expressionId": "ent_expr-could-you-repeat-the-last-part",
+      "text": "Could you repeat the last part?",
+      "standardSpelling": "Could you repeat the last part?",
+      "normalizedText": "could you repeat the last part?",
+      "utteranceType": "question",
+      "recommendedCEFR": "A2",
+      "cefrBasis": "project-editorial",
+      "scene": "requests",
+      "sceneZh": "请求与理解修复",
+      "primaryCommunicativePurposeZh": "定点请求重复",
+      "usageSummaryZh": "只请对方重复最后一部分",
+      "politeness": "polite",
+      "hasUsefulVariant": false,
+      "variants": [],
+      "selectionReasonZh": "只定位末尾没听清的部分，比请求全部重说更精确。",
+      "sourceEvidence": [
+        {
+          "source": "project-editorial",
+          "sourceVersion": "a1-a2-expression-list-v1",
+          "scope": "selection-and-recommended-level; no frequency claim"
+        }
+      ],
+      "reusesExistingEntry": false,
+      "existingEntryId": null,
+      "reviewStatus": "project-editorial-screened; human-list-acceptance-pending"
+    },
+    {
+      "order": 61,
+      "expressionId": "ent_expr-can-i-pay-by-card",
+      "text": "Can I pay by card?",
+      "standardSpelling": "Can I pay by card?",
+      "normalizedText": "can i pay by card?",
+      "utteranceType": "question",
+      "recommendedCEFR": "A1",
+      "cefrBasis": "project-editorial",
+      "scene": "shopping",
+      "sceneZh": "购物与付款",
+      "primaryCommunicativePurposeZh": "确认付款方式",
+      "usageSummaryZh": "询问能否刷卡付款",
+      "politeness": "neutral",
+      "hasUsefulVariant": false,
+      "variants": [],
+      "selectionReasonZh": "可在购物与付款中独立完成“确认付款方式”这一交流任务。",
+      "sourceEvidence": [
+        {
+          "source": "project-editorial",
+          "sourceVersion": "a1-a2-expression-list-v1",
+          "scope": "selection-and-recommended-level; no frequency claim"
+        }
+      ],
+      "reusesExistingEntry": false,
+      "existingEntryId": null,
+      "reviewStatus": "project-editorial-screened; human-list-acceptance-pending"
+    },
+    {
+      "order": 62,
+      "expressionId": "ent_expr-do-you-take-cash",
+      "text": "Do you take cash?",
+      "standardSpelling": "Do you take cash?",
+      "normalizedText": "do you take cash?",
+      "utteranceType": "question",
+      "recommendedCEFR": "A1",
+      "cefrBasis": "project-editorial",
+      "scene": "shopping",
+      "sceneZh": "购物与付款",
+      "primaryCommunicativePurposeZh": "确认付款方式",
+      "usageSummaryZh": "询问店铺是否收现金",
+      "politeness": "neutral",
+      "hasUsefulVariant": false,
+      "variants": [],
+      "selectionReasonZh": "可在购物与付款中独立完成“确认付款方式”这一交流任务。",
+      "sourceEvidence": [
+        {
+          "source": "project-editorial",
+          "sourceVersion": "a1-a2-expression-list-v1",
+          "scope": "selection-and-recommended-level; no frequency claim"
+        }
+      ],
+      "reusesExistingEntry": false,
+      "existingEntryId": null,
+      "reviewStatus": "project-editorial-screened; human-list-acceptance-pending"
+    },
+    {
+      "order": 63,
+      "expressionId": "ent_expr-i-m-just-looking-thanks",
+      "text": "I'm just looking, thanks.",
+      "standardSpelling": "I'm just looking, thanks.",
+      "normalizedText": "i'm just looking, thanks",
+      "utteranceType": "statement",
+      "recommendedCEFR": "A1",
+      "cefrBasis": "project-editorial",
+      "scene": "shopping",
+      "sceneZh": "购物与付款",
+      "primaryCommunicativePurposeZh": "回应店员",
+      "usageSummaryZh": "暂不需要导购帮助时回应",
+      "politeness": "polite",
+      "hasUsefulVariant": false,
+      "variants": [],
+      "selectionReasonZh": "可在购物与付款中独立完成“回应店员”这一交流任务。",
+      "sourceEvidence": [
+        {
+          "source": "project-editorial",
+          "sourceVersion": "a1-a2-expression-list-v1",
+          "scope": "selection-and-recommended-level; no frequency claim"
+        }
+      ],
+      "reusesExistingEntry": false,
+      "existingEntryId": null,
+      "reviewStatus": "project-editorial-screened; human-list-acceptance-pending"
+    },
+    {
+      "order": 64,
+      "expressionId": "ent_expr-can-i-try-this-on",
+      "text": "Can I try this on?",
+      "standardSpelling": "Can I try this on?",
+      "normalizedText": "can i try this on?",
+      "utteranceType": "question",
+      "recommendedCEFR": "A1",
+      "cefrBasis": "project-editorial",
+      "scene": "shopping",
+      "sceneZh": "购物与付款",
+      "primaryCommunicativePurposeZh": "请求试穿",
+      "usageSummaryZh": "买衣服前请求试穿",
+      "politeness": "neutral",
+      "hasUsefulVariant": false,
+      "variants": [],
+      "selectionReasonZh": "可在购物与付款中独立完成“请求试穿”这一交流任务。",
+      "sourceEvidence": [
+        {
+          "source": "project-editorial",
+          "sourceVersion": "a1-a2-expression-list-v1",
+          "scope": "selection-and-recommended-level; no frequency claim"
+        }
+      ],
+      "reusesExistingEntry": false,
+      "existingEntryId": null,
+      "reviewStatus": "project-editorial-screened; human-list-acceptance-pending"
+    },
+    {
+      "order": 65,
+      "expressionId": "ent_expr-where-are-the-changing-rooms",
+      "text": "Where are the changing rooms?",
+      "standardSpelling": "Where are the changing rooms?",
+      "normalizedText": "where are the changing rooms?",
+      "utteranceType": "question",
+      "recommendedCEFR": "A2",
+      "cefrBasis": "project-editorial",
+      "scene": "shopping",
+      "sceneZh": "购物与付款",
+      "primaryCommunicativePurposeZh": "寻找设施",
+      "usageSummaryZh": "询问试衣间位置",
+      "politeness": "neutral",
+      "hasUsefulVariant": false,
+      "variants": [],
+      "selectionReasonZh": "可在购物与付款中独立完成“寻找设施”这一交流任务。",
+      "sourceEvidence": [
+        {
+          "source": "project-editorial",
+          "sourceVersion": "a1-a2-expression-list-v1",
+          "scope": "selection-and-recommended-level; no frequency claim"
+        }
+      ],
+      "reusesExistingEntry": false,
+      "existingEntryId": null,
+      "reviewStatus": "project-editorial-screened; human-list-acceptance-pending"
+    },
+    {
+      "order": 66,
+      "expressionId": "ent_expr-do-you-have-this-in-a-smaller-size",
+      "text": "Do you have this in a smaller size?",
+      "standardSpelling": "Do you have this in a smaller size?",
+      "normalizedText": "do you have this in a smaller size?",
+      "utteranceType": "question",
+      "recommendedCEFR": "A2",
+      "cefrBasis": "project-editorial",
+      "scene": "shopping",
+      "sceneZh": "购物与付款",
+      "primaryCommunicativePurposeZh": "询问尺码",
+      "usageSummaryZh": "询问是否有更小尺码",
+      "politeness": "polite",
+      "hasUsefulVariant": false,
+      "variants": [],
+      "selectionReasonZh": "可在购物与付款中独立完成“询问尺码”这一交流任务。",
+      "sourceEvidence": [
+        {
+          "source": "project-editorial",
+          "sourceVersion": "a1-a2-expression-list-v1",
+          "scope": "selection-and-recommended-level; no frequency claim"
+        }
+      ],
+      "reusesExistingEntry": false,
+      "existingEntryId": null,
+      "reviewStatus": "project-editorial-screened; human-list-acceptance-pending"
+    },
+    {
+      "order": 67,
+      "expressionId": "ent_expr-can-i-exchange-this",
+      "text": "Can I exchange this?",
+      "standardSpelling": "Can I exchange this?",
+      "normalizedText": "can i exchange this?",
+      "utteranceType": "question",
+      "recommendedCEFR": "A2",
+      "cefrBasis": "project-editorial",
+      "scene": "shopping",
+      "sceneZh": "购物与付款",
+      "primaryCommunicativePurposeZh": "询问换货",
+      "usageSummaryZh": "询问商品能否更换",
+      "politeness": "neutral",
+      "hasUsefulVariant": false,
+      "variants": [],
+      "selectionReasonZh": "换货诉求，与退货和退款不是同一服务任务。",
+      "sourceEvidence": [
+        {
+          "source": "project-editorial",
+          "sourceVersion": "a1-a2-expression-list-v1",
+          "scope": "selection-and-recommended-level; no frequency claim"
+        }
+      ],
+      "reusesExistingEntry": false,
+      "existingEntryId": null,
+      "reviewStatus": "project-editorial-screened; human-list-acceptance-pending"
+    },
+    {
+      "order": 68,
+      "expressionId": "ent_expr-could-i-have-a-receipt-please",
+      "text": "Could I have a receipt, please?",
+      "standardSpelling": "Could I have a receipt, please?",
+      "normalizedText": "could i have a receipt, please?",
+      "utteranceType": "question",
+      "recommendedCEFR": "A2",
+      "cefrBasis": "project-editorial",
+      "scene": "shopping",
+      "sceneZh": "购物与付款",
+      "primaryCommunicativePurposeZh": "索取凭据",
+      "usageSummaryZh": "付款后索取收据",
+      "politeness": "polite",
+      "hasUsefulVariant": false,
+      "variants": [],
+      "selectionReasonZh": "可在购物与付款中独立完成“索取凭据”这一交流任务。",
+      "sourceEvidence": [
+        {
+          "source": "project-editorial",
+          "sourceVersion": "a1-a2-expression-list-v1",
+          "scope": "selection-and-recommended-level; no frequency claim"
+        }
+      ],
+      "reusesExistingEntry": false,
+      "existingEntryId": null,
+      "reviewStatus": "project-editorial-screened; human-list-acceptance-pending"
+    },
+    {
+      "order": 69,
+      "expressionId": "ent_expr-is-there-a-discount",
+      "text": "Is there a discount?",
+      "standardSpelling": "Is there a discount?",
+      "normalizedText": "is there a discount?",
+      "utteranceType": "question",
+      "recommendedCEFR": "A2",
+      "cefrBasis": "project-editorial",
+      "scene": "shopping",
+      "sceneZh": "购物与付款",
+      "primaryCommunicativePurposeZh": "询问优惠",
+      "usageSummaryZh": "询问是否有折扣",
+      "politeness": "neutral",
+      "hasUsefulVariant": false,
+      "variants": [],
+      "selectionReasonZh": "可在购物与付款中独立完成“询问优惠”这一交流任务。",
+      "sourceEvidence": [
+        {
+          "source": "project-editorial",
+          "sourceVersion": "a1-a2-expression-list-v1",
+          "scope": "selection-and-recommended-level; no frequency claim"
+        }
+      ],
+      "reusesExistingEntry": false,
+      "existingEntryId": null,
+      "reviewStatus": "project-editorial-screened; human-list-acceptance-pending"
+    },
+    {
+      "order": 70,
+      "expressionId": "ent_expr-i-d-like-to-return-this",
+      "text": "I'd like to return this.",
+      "standardSpelling": "I'd like to return this.",
+      "normalizedText": "i'd like to return this",
+      "utteranceType": "statement",
+      "recommendedCEFR": "A2",
+      "cefrBasis": "project-editorial",
+      "scene": "shopping",
+      "sceneZh": "购物与付款",
+      "primaryCommunicativePurposeZh": "提出退货",
+      "usageSummaryZh": "到店说明想退货",
+      "politeness": "polite",
+      "hasUsefulVariant": false,
+      "variants": [],
+      "selectionReasonZh": "直接提出退货意图，区别于仅询问能否退款。",
+      "sourceEvidence": [
+        {
+          "source": "project-editorial",
+          "sourceVersion": "a1-a2-expression-list-v1",
+          "scope": "selection-and-recommended-level; no frequency claim"
+        }
+      ],
+      "reusesExistingEntry": false,
+      "existingEntryId": null,
+      "reviewStatus": "project-editorial-screened; human-list-acceptance-pending"
+    },
+    {
+      "order": 71,
+      "expressionId": "ent_expr-can-i-get-a-refund",
+      "text": "Can I get a refund?",
+      "standardSpelling": "Can I get a refund?",
+      "normalizedText": "can i get a refund?",
+      "utteranceType": "question",
+      "recommendedCEFR": "A2",
+      "cefrBasis": "project-editorial",
+      "scene": "shopping",
+      "sceneZh": "购物与付款",
+      "primaryCommunicativePurposeZh": "询问退款",
+      "usageSummaryZh": "询问能否退钱",
+      "politeness": "neutral",
+      "hasUsefulVariant": false,
+      "variants": [],
+      "selectionReasonZh": "明确询问退钱政策，区别于换货或退货陈述。",
+      "sourceEvidence": [
+        {
+          "source": "project-editorial",
+          "sourceVersion": "a1-a2-expression-list-v1",
+          "scope": "selection-and-recommended-level; no frequency claim"
+        }
+      ],
+      "reusesExistingEntry": false,
+      "existingEntryId": null,
+      "reviewStatus": "project-editorial-screened; human-list-acceptance-pending"
+    },
+    {
+      "order": 72,
+      "expressionId": "ent_expr-does-this-come-with-a-guarantee",
+      "text": "Does this come with a guarantee?",
+      "standardSpelling": "Does this come with a guarantee?",
+      "normalizedText": "does this come with a guarantee?",
+      "utteranceType": "question",
+      "recommendedCEFR": "A2",
+      "cefrBasis": "project-editorial",
+      "scene": "shopping",
+      "sceneZh": "购物与付款",
+      "primaryCommunicativePurposeZh": "询问商品保障",
+      "usageSummaryZh": "询问商品是否附带保证或保障",
+      "politeness": "neutral",
+      "hasUsefulVariant": false,
+      "variants": [],
+      "selectionReasonZh": "可在购物时询问商品所附带的保障；具体保修范围取决于实际条款。",
+      "sourceEvidence": [
+        {
+          "source": "project-editorial",
+          "sourceVersion": "a1-a2-expression-list-v1",
+          "scope": "selection-and-recommended-level; no frequency claim"
+        }
+      ],
+      "reusesExistingEntry": false,
+      "existingEntryId": null,
+      "reviewStatus": "project-editorial-screened; human-list-acceptance-pending"
+    },
+    {
+      "order": 73,
+      "expressionId": "ent_expr-can-you-deliver-it",
+      "text": "Can you deliver it?",
+      "standardSpelling": "Can you deliver it?",
+      "normalizedText": "can you deliver it?",
+      "utteranceType": "question",
+      "recommendedCEFR": "A2",
+      "cefrBasis": "project-editorial",
+      "scene": "shopping",
+      "sceneZh": "购物与付款",
+      "primaryCommunicativePurposeZh": "询问配送",
+      "usageSummaryZh": "询问能否送货",
+      "politeness": "neutral",
+      "hasUsefulVariant": false,
+      "variants": [],
+      "selectionReasonZh": "可在购物与付款中独立完成“询问配送”这一交流任务。",
+      "sourceEvidence": [
+        {
+          "source": "project-editorial",
+          "sourceVersion": "a1-a2-expression-list-v1",
+          "scope": "selection-and-recommended-level; no frequency claim"
+        }
+      ],
+      "reusesExistingEntry": false,
+      "existingEntryId": null,
+      "reviewStatus": "project-editorial-screened; human-list-acceptance-pending"
+    },
+    {
+      "order": 74,
+      "expressionId": "ent_expr-which-size-should-i-get",
+      "text": "Which size should I get?",
+      "standardSpelling": "Which size should I get?",
+      "normalizedText": "which size should i get?",
+      "utteranceType": "question",
+      "recommendedCEFR": "A2",
+      "cefrBasis": "project-editorial",
+      "scene": "shopping",
+      "sceneZh": "购物与付款",
+      "primaryCommunicativePurposeZh": "寻求建议",
+      "usageSummaryZh": "请店员建议尺码",
+      "politeness": "neutral",
+      "hasUsefulVariant": false,
+      "variants": [],
+      "selectionReasonZh": "可在购物与付款中独立完成“寻求建议”这一交流任务。",
+      "sourceEvidence": [
+        {
+          "source": "project-editorial",
+          "sourceVersion": "a1-a2-expression-list-v1",
+          "scope": "selection-and-recommended-level; no frequency claim"
+        }
+      ],
+      "reusesExistingEntry": false,
+      "existingEntryId": null,
+      "reviewStatus": "project-editorial-screened; human-list-acceptance-pending"
+    },
+    {
+      "order": 75,
+      "expressionId": "ent_expr-could-i-have-the-menu-please",
+      "text": "Could I have the menu, please?",
+      "standardSpelling": "Could I have the menu, please?",
+      "normalizedText": "could i have the menu, please?",
+      "utteranceType": "question",
+      "recommendedCEFR": "A2",
+      "cefrBasis": "project-editorial",
+      "scene": "dining",
+      "sceneZh": "餐厅与饮食",
+      "primaryCommunicativePurposeZh": "索取菜单",
+      "usageSummaryZh": "入座后请服务员拿菜单",
+      "politeness": "polite",
+      "hasUsefulVariant": false,
+      "variants": [],
+      "selectionReasonZh": "可在餐厅与饮食中独立完成“索取菜单”这一交流任务。",
+      "sourceEvidence": [
+        {
+          "source": "project-editorial",
+          "sourceVersion": "a1-a2-expression-list-v1",
+          "scope": "selection-and-recommended-level; no frequency claim"
+        }
+      ],
+      "reusesExistingEntry": false,
+      "existingEntryId": null,
+      "reviewStatus": "project-editorial-screened; human-list-acceptance-pending"
+    },
+    {
+      "order": 76,
+      "expressionId": "ent_expr-i-d-like-a-coffee-please",
+      "text": "I'd like a coffee, please.",
+      "standardSpelling": "I'd like a coffee, please.",
+      "normalizedText": "i'd like a coffee, please",
+      "utteranceType": "statement",
+      "recommendedCEFR": "A1",
+      "cefrBasis": "project-editorial",
+      "scene": "dining",
+      "sceneZh": "餐厅与饮食",
+      "primaryCommunicativePurposeZh": "点餐",
+      "usageSummaryZh": "礼貌点一杯咖啡",
+      "politeness": "polite",
+      "hasUsefulVariant": true,
+      "variants": [
+        "I would like a coffee, please."
+      ],
+      "selectionReasonZh": "可在餐厅与饮食中独立完成“点餐”这一交流任务。",
+      "sourceEvidence": [
+        {
+          "source": "project-editorial",
+          "sourceVersion": "a1-a2-expression-list-v1",
+          "scope": "selection-and-recommended-level; no frequency claim"
+        }
+      ],
+      "reusesExistingEntry": false,
+      "existingEntryId": null,
+      "reviewStatus": "project-editorial-screened; human-list-acceptance-pending"
+    },
+    {
+      "order": 77,
+      "expressionId": "ent_expr-could-i-have-some-water-please",
+      "text": "Could I have some water, please?",
+      "standardSpelling": "Could I have some water, please?",
+      "normalizedText": "could i have some water, please?",
+      "utteranceType": "question",
+      "recommendedCEFR": "A2",
+      "cefrBasis": "project-editorial",
+      "scene": "dining",
+      "sceneZh": "餐厅与饮食",
+      "primaryCommunicativePurposeZh": "索取饮水",
+      "usageSummaryZh": "请服务员提供饮用水",
+      "politeness": "polite",
+      "hasUsefulVariant": false,
+      "variants": [],
+      "selectionReasonZh": "可在餐厅与饮食中独立完成“索取饮水”这一交流任务。",
+      "sourceEvidence": [
+        {
+          "source": "project-editorial",
+          "sourceVersion": "a1-a2-expression-list-v1",
+          "scope": "selection-and-recommended-level; no frequency claim"
+        }
+      ],
+      "reusesExistingEntry": false,
+      "existingEntryId": null,
+      "reviewStatus": "project-editorial-screened; human-list-acceptance-pending"
+    },
+    {
+      "order": 78,
+      "expressionId": "ent_expr-can-i-order-now",
+      "text": "Can I order now?",
+      "standardSpelling": "Can I order now?",
+      "normalizedText": "can i order now?",
+      "utteranceType": "question",
+      "recommendedCEFR": "A1",
+      "cefrBasis": "project-editorial",
+      "scene": "dining",
+      "sceneZh": "餐厅与饮食",
+      "primaryCommunicativePurposeZh": "询问现在是否可以点餐",
+      "usageSummaryZh": "询问现在是否可以点餐",
+      "politeness": "neutral",
+      "hasUsefulVariant": false,
+      "variants": [],
+      "selectionReasonZh": "直接询问服务员现在是否可以开始点餐。",
+      "sourceEvidence": [
+        {
+          "source": "project-editorial",
+          "sourceVersion": "a1-a2-expression-list-v1",
+          "scope": "selection-and-recommended-level; no frequency claim"
+        }
+      ],
+      "reusesExistingEntry": false,
+      "existingEntryId": null,
+      "reviewStatus": "project-editorial-screened; human-list-acceptance-pending"
+    },
+    {
+      "order": 79,
+      "expressionId": "ent_expr-can-i-have-the-bill-please",
+      "text": "Can I have the bill, please?",
+      "standardSpelling": "Can I have the bill, please?",
+      "normalizedText": "can i have the bill, please?",
+      "utteranceType": "question",
+      "recommendedCEFR": "A1",
+      "cefrBasis": "project-editorial",
+      "scene": "dining",
+      "sceneZh": "餐厅与饮食",
+      "primaryCommunicativePurposeZh": "请求结账",
+      "usageSummaryZh": "吃完后请服务员给账单",
+      "politeness": "polite",
+      "hasUsefulVariant": false,
+      "variants": [],
+      "selectionReasonZh": "可在餐厅与饮食中独立完成“请求结账”这一交流任务。",
+      "sourceEvidence": [
+        {
+          "source": "project-editorial",
+          "sourceVersion": "a1-a2-expression-list-v1",
+          "scope": "selection-and-recommended-level; no frequency claim"
+        }
+      ],
+      "reusesExistingEntry": false,
+      "existingEntryId": null,
+      "reviewStatus": "project-editorial-screened; human-list-acceptance-pending"
+    },
+    {
+      "order": 80,
+      "expressionId": "ent_expr-could-we-have-a-table-for-two",
+      "text": "Could we have a table for two?",
+      "standardSpelling": "Could we have a table for two?",
+      "normalizedText": "could we have a table for two?",
+      "utteranceType": "question",
+      "recommendedCEFR": "A2",
+      "cefrBasis": "project-editorial",
+      "scene": "dining",
+      "sceneZh": "餐厅与饮食",
+      "primaryCommunicativePurposeZh": "请求座位",
+      "usageSummaryZh": "两人到店时请求安排桌位",
+      "politeness": "polite",
+      "hasUsefulVariant": false,
+      "variants": [],
+      "selectionReasonZh": "可在餐厅与饮食中独立完成“请求座位”这一交流任务。",
+      "sourceEvidence": [
+        {
+          "source": "project-editorial",
+          "sourceVersion": "a1-a2-expression-list-v1",
+          "scope": "selection-and-recommended-level; no frequency claim"
+        }
+      ],
+      "reusesExistingEntry": false,
+      "existingEntryId": null,
+      "reviewStatus": "project-editorial-screened; human-list-acceptance-pending"
+    },
+    {
+      "order": 81,
+      "expressionId": "ent_expr-i-have-a-reservation",
+      "text": "I have a reservation.",
+      "standardSpelling": "I have a reservation.",
+      "normalizedText": "i have a reservation",
+      "utteranceType": "statement",
+      "recommendedCEFR": "A2",
+      "cefrBasis": "project-editorial",
+      "scene": "dining",
+      "sceneZh": "餐厅与饮食",
+      "primaryCommunicativePurposeZh": "说明预订",
+      "usageSummaryZh": "到餐厅说明自己已订位",
+      "politeness": "neutral",
+      "hasUsefulVariant": false,
+      "variants": [],
+      "selectionReasonZh": "可在餐厅与饮食中独立完成“说明预订”这一交流任务。",
+      "sourceEvidence": [
+        {
+          "source": "project-editorial",
+          "sourceVersion": "a1-a2-expression-list-v1",
+          "scope": "selection-and-recommended-level; no frequency claim"
+        }
+      ],
+      "reusesExistingEntry": false,
+      "existingEntryId": null,
+      "reviewStatus": "project-editorial-screened; human-list-acceptance-pending"
+    },
+    {
+      "order": 82,
+      "expressionId": "ent_expr-do-you-have-any-vegetarian-options",
+      "text": "Do you have any vegetarian options?",
+      "standardSpelling": "Do you have any vegetarian options?",
+      "normalizedText": "do you have any vegetarian options?",
+      "utteranceType": "question",
+      "recommendedCEFR": "A2",
+      "cefrBasis": "project-editorial",
+      "scene": "dining",
+      "sceneZh": "餐厅与饮食",
+      "primaryCommunicativePurposeZh": "询问饮食选择",
+      "usageSummaryZh": "询问是否有素食",
+      "politeness": "neutral",
+      "hasUsefulVariant": false,
+      "variants": [],
+      "selectionReasonZh": "可在餐厅与饮食中独立完成“询问饮食选择”这一交流任务。",
+      "sourceEvidence": [
+        {
+          "source": "project-editorial",
+          "sourceVersion": "a1-a2-expression-list-v1",
+          "scope": "selection-and-recommended-level; no frequency claim"
+        }
+      ],
+      "reusesExistingEntry": false,
+      "existingEntryId": null,
+      "reviewStatus": "project-editorial-screened; human-list-acceptance-pending"
+    },
+    {
+      "order": 83,
+      "expressionId": "ent_expr-does-this-contain-nuts",
+      "text": "Does this contain nuts?",
+      "standardSpelling": "Does this contain nuts?",
+      "normalizedText": "does this contain nuts?",
+      "utteranceType": "question",
+      "recommendedCEFR": "A2",
+      "cefrBasis": "project-editorial",
+      "scene": "dining",
+      "sceneZh": "餐厅与饮食",
+      "primaryCommunicativePurposeZh": "确认过敏原",
+      "usageSummaryZh": "点餐前询问是否含坚果",
+      "politeness": "neutral",
+      "hasUsefulVariant": false,
+      "variants": [],
+      "selectionReasonZh": "点餐前核查过敏原，属于有实际安全意义的问句。",
+      "sourceEvidence": [
+        {
+          "source": "project-editorial",
+          "sourceVersion": "a1-a2-expression-list-v1",
+          "scope": "selection-and-recommended-level; no frequency claim"
+        }
+      ],
+      "reusesExistingEntry": false,
+      "existingEntryId": null,
+      "reviewStatus": "project-editorial-screened; human-list-acceptance-pending"
+    },
+    {
+      "order": 84,
+      "expressionId": "ent_expr-i-m-allergic-to-peanuts",
+      "text": "I'm allergic to peanuts.",
+      "standardSpelling": "I'm allergic to peanuts.",
+      "normalizedText": "i'm allergic to peanuts",
+      "utteranceType": "statement",
+      "recommendedCEFR": "A2",
+      "cefrBasis": "project-editorial",
+      "scene": "dining",
+      "sceneZh": "餐厅与饮食",
+      "primaryCommunicativePurposeZh": "告知过敏",
+      "usageSummaryZh": "向店员说明花生过敏",
+      "politeness": "urgent",
+      "hasUsefulVariant": false,
+      "variants": [],
+      "selectionReasonZh": "直接告知服务人员花生过敏，避免仅靠菜单判断。",
+      "sourceEvidence": [
+        {
+          "source": "project-editorial",
+          "sourceVersion": "a1-a2-expression-list-v1",
+          "scope": "selection-and-recommended-level; no frequency claim"
+        }
+      ],
+      "reusesExistingEntry": false,
+      "existingEntryId": null,
+      "reviewStatus": "project-editorial-screened; human-list-acceptance-pending"
+    },
+    {
+      "order": 85,
+      "expressionId": "ent_expr-could-you-recommend-something",
+      "text": "Could you recommend something?",
+      "standardSpelling": "Could you recommend something?",
+      "normalizedText": "could you recommend something?",
+      "utteranceType": "question",
+      "recommendedCEFR": "A2",
+      "cefrBasis": "project-editorial",
+      "scene": "dining",
+      "sceneZh": "餐厅与饮食",
+      "primaryCommunicativePurposeZh": "请求推荐",
+      "usageSummaryZh": "请服务员推荐餐食",
+      "politeness": "polite",
+      "hasUsefulVariant": false,
+      "variants": [],
+      "selectionReasonZh": "可在餐厅与饮食中独立完成“请求推荐”这一交流任务。",
+      "sourceEvidence": [
+        {
+          "source": "project-editorial",
+          "sourceVersion": "a1-a2-expression-list-v1",
+          "scope": "selection-and-recommended-level; no frequency claim"
+        }
+      ],
+      "reusesExistingEntry": false,
+      "existingEntryId": null,
+      "reviewStatus": "project-editorial-screened; human-list-acceptance-pending"
+    },
+    {
+      "order": 86,
+      "expressionId": "ent_expr-could-you-make-it-less-spicy",
+      "text": "Could you make it less spicy?",
+      "standardSpelling": "Could you make it less spicy?",
+      "normalizedText": "could you make it less spicy?",
+      "utteranceType": "question",
+      "recommendedCEFR": "A2",
+      "cefrBasis": "project-editorial",
+      "scene": "dining",
+      "sceneZh": "餐厅与饮食",
+      "primaryCommunicativePurposeZh": "调整口味",
+      "usageSummaryZh": "请求把菜做得不那么辣",
+      "politeness": "polite",
+      "hasUsefulVariant": false,
+      "variants": [],
+      "selectionReasonZh": "可在餐厅与饮食中独立完成“调整口味”这一交流任务。",
+      "sourceEvidence": [
+        {
+          "source": "project-editorial",
+          "sourceVersion": "a1-a2-expression-list-v1",
+          "scope": "selection-and-recommended-level; no frequency claim"
+        }
+      ],
+      "reusesExistingEntry": false,
+      "existingEntryId": null,
+      "reviewStatus": "project-editorial-screened; human-list-acceptance-pending"
+    },
+    {
+      "order": 87,
+      "expressionId": "ent_expr-can-we-pay-separately",
+      "text": "Can we pay separately?",
+      "standardSpelling": "Can we pay separately?",
+      "normalizedText": "can we pay separately?",
+      "utteranceType": "question",
+      "recommendedCEFR": "A2",
+      "cefrBasis": "project-editorial",
+      "scene": "dining",
+      "sceneZh": "餐厅与饮食",
+      "primaryCommunicativePurposeZh": "提出分开付款",
+      "usageSummaryZh": "结账时要求分开支付",
+      "politeness": "neutral",
+      "hasUsefulVariant": false,
+      "variants": [],
+      "selectionReasonZh": "可在餐厅与饮食中独立完成“提出分开付款”这一交流任务。",
+      "sourceEvidence": [
+        {
+          "source": "project-editorial",
+          "sourceVersion": "a1-a2-expression-list-v1",
+          "scope": "selection-and-recommended-level; no frequency claim"
+        }
+      ],
+      "reusesExistingEntry": false,
+      "existingEntryId": null,
+      "reviewStatus": "project-editorial-screened; human-list-acceptance-pending"
+    },
+    {
+      "order": 88,
+      "expressionId": "ent_expr-could-i-have-this-to-take-away",
+      "text": "Could I have this to take away?",
+      "standardSpelling": "Could I have this to take away?",
+      "normalizedText": "could i have this to take away?",
+      "utteranceType": "question",
+      "recommendedCEFR": "A2",
+      "cefrBasis": "project-editorial",
+      "scene": "dining",
+      "sceneZh": "餐厅与饮食",
+      "primaryCommunicativePurposeZh": "请求打包",
+      "usageSummaryZh": "点餐时提出外带请求",
+      "politeness": "polite",
+      "hasUsefulVariant": false,
+      "variants": [],
+      "selectionReasonZh": "可在餐厅点餐时请求将所点餐食打包外带。",
+      "sourceEvidence": [
+        {
+          "source": "project-editorial",
+          "sourceVersion": "a1-a2-expression-list-v1",
+          "scope": "selection-and-recommended-level; no frequency claim"
+        }
+      ],
+      "reusesExistingEntry": false,
+      "existingEntryId": null,
+      "reviewStatus": "project-editorial-screened; human-list-acceptance-pending"
+    },
+    {
+      "order": 89,
+      "expressionId": "ent_expr-is-service-included",
+      "text": "Is service included?",
+      "standardSpelling": "Is service included?",
+      "normalizedText": "is service included?",
+      "utteranceType": "question",
+      "recommendedCEFR": "A2",
+      "cefrBasis": "project-editorial",
+      "scene": "dining",
+      "sceneZh": "餐厅与饮食",
+      "primaryCommunicativePurposeZh": "核对费用",
+      "usageSummaryZh": "确认账单是否包含服务费",
+      "politeness": "neutral",
+      "hasUsefulVariant": false,
+      "variants": [],
+      "selectionReasonZh": "可在餐厅与饮食中独立完成“核对费用”这一交流任务。",
+      "sourceEvidence": [
+        {
+          "source": "project-editorial",
+          "sourceVersion": "a1-a2-expression-list-v1",
+          "scope": "selection-and-recommended-level; no frequency claim"
+        }
+      ],
+      "reusesExistingEntry": false,
+      "existingEntryId": null,
+      "reviewStatus": "project-editorial-screened; human-list-acceptance-pending"
+    },
+    {
+      "order": 90,
+      "expressionId": "ent_expr-where-is-the-nearest-station",
+      "text": "Where is the nearest station?",
+      "standardSpelling": "Where is the nearest station?",
+      "normalizedText": "where is the nearest station?",
+      "utteranceType": "question",
+      "recommendedCEFR": "A1",
+      "cefrBasis": "project-editorial",
+      "scene": "transport",
+      "sceneZh": "交通与问路",
+      "primaryCommunicativePurposeZh": "问路",
+      "usageSummaryZh": "询问最近车站位置",
+      "politeness": "neutral",
+      "hasUsefulVariant": true,
+      "variants": [
+        "Where's the nearest station?"
+      ],
+      "selectionReasonZh": "可在交通与问路中独立完成“问路”这一交流任务。",
+      "sourceEvidence": [
+        {
+          "source": "project-editorial",
+          "sourceVersion": "a1-a2-expression-list-v1",
+          "scope": "selection-and-recommended-level; no frequency claim"
+        }
+      ],
+      "reusesExistingEntry": false,
+      "existingEntryId": null,
+      "reviewStatus": "project-editorial-screened; human-list-acceptance-pending"
+    },
+    {
+      "order": 91,
+      "expressionId": "ent_expr-is-it-far-from-here",
+      "text": "Is it far from here?",
+      "standardSpelling": "Is it far from here?",
+      "normalizedText": "is it far from here?",
+      "utteranceType": "question",
+      "recommendedCEFR": "A1",
+      "cefrBasis": "project-editorial",
+      "scene": "transport",
+      "sceneZh": "交通与问路",
+      "primaryCommunicativePurposeZh": "询问距离",
+      "usageSummaryZh": "确认目的地是否很远",
+      "politeness": "neutral",
+      "hasUsefulVariant": false,
+      "variants": [],
+      "selectionReasonZh": "可在交通与问路中独立完成“询问距离”这一交流任务。",
+      "sourceEvidence": [
+        {
+          "source": "project-editorial",
+          "sourceVersion": "a1-a2-expression-list-v1",
+          "scope": "selection-and-recommended-level; no frequency claim"
+        }
+      ],
+      "reusesExistingEntry": false,
+      "existingEntryId": null,
+      "reviewStatus": "project-editorial-screened; human-list-acceptance-pending"
+    },
+    {
+      "order": 92,
+      "expressionId": "ent_expr-one-ticket-please",
+      "text": "One ticket, please.",
+      "standardSpelling": "One ticket, please.",
+      "normalizedText": "one ticket, please",
+      "utteranceType": "statement",
+      "recommendedCEFR": "A1",
+      "cefrBasis": "project-editorial",
+      "scene": "transport",
+      "sceneZh": "交通与问路",
+      "primaryCommunicativePurposeZh": "购票",
+      "usageSummaryZh": "购买一张车票",
+      "politeness": "polite",
+      "hasUsefulVariant": false,
+      "variants": [],
+      "selectionReasonZh": "可在交通与问路中独立完成“购票”这一交流任务。",
+      "sourceEvidence": [
+        {
+          "source": "project-editorial",
+          "sourceVersion": "a1-a2-expression-list-v1",
+          "scope": "selection-and-recommended-level; no frequency claim"
+        }
+      ],
+      "reusesExistingEntry": false,
+      "existingEntryId": null,
+      "reviewStatus": "project-editorial-screened; human-list-acceptance-pending"
+    },
+    {
+      "order": 93,
+      "expressionId": "ent_expr-what-time-does-it-leave",
+      "text": "What time does it leave?",
+      "standardSpelling": "What time does it leave?",
+      "normalizedText": "what time does it leave?",
+      "utteranceType": "question",
+      "recommendedCEFR": "A1",
+      "cefrBasis": "project-editorial",
+      "scene": "transport",
+      "sceneZh": "交通与问路",
+      "primaryCommunicativePurposeZh": "查询出发时间",
+      "usageSummaryZh": "询问车辆几点出发",
+      "politeness": "neutral",
+      "hasUsefulVariant": false,
+      "variants": [],
+      "selectionReasonZh": "针对已经谈到的车次询问出发时间。",
+      "sourceEvidence": [
+        {
+          "source": "project-editorial",
+          "sourceVersion": "a1-a2-expression-list-v1",
+          "scope": "selection-and-recommended-level; no frequency claim"
+        }
+      ],
+      "reusesExistingEntry": false,
+      "existingEntryId": null,
+      "reviewStatus": "project-editorial-screened; human-list-acceptance-pending"
+    },
+    {
+      "order": 94,
+      "expressionId": "ent_expr-where-can-i-buy-a-ticket",
+      "text": "Where can I buy a ticket?",
+      "standardSpelling": "Where can I buy a ticket?",
+      "normalizedText": "where can i buy a ticket?",
+      "utteranceType": "question",
+      "recommendedCEFR": "A1",
+      "cefrBasis": "project-editorial",
+      "scene": "transport",
+      "sceneZh": "交通与问路",
+      "primaryCommunicativePurposeZh": "寻找购票处",
+      "usageSummaryZh": "询问在哪儿买票",
+      "politeness": "neutral",
+      "hasUsefulVariant": false,
+      "variants": [],
+      "selectionReasonZh": "可在交通与问路中独立完成“寻找购票处”这一交流任务。",
+      "sourceEvidence": [
+        {
+          "source": "project-editorial",
+          "sourceVersion": "a1-a2-expression-list-v1",
+          "scope": "selection-and-recommended-level; no frequency claim"
+        }
+      ],
+      "reusesExistingEntry": false,
+      "existingEntryId": null,
+      "reviewStatus": "project-editorial-screened; human-list-acceptance-pending"
+    },
+    {
+      "order": 95,
+      "expressionId": "ent_expr-is-this-the-right-bus-for-the-city-centre",
+      "text": "Is this the right bus for the city centre?",
+      "standardSpelling": "Is this the right bus for the city centre?",
+      "normalizedText": "is this the right bus for the city centre?",
+      "utteranceType": "question",
+      "recommendedCEFR": "A2",
+      "cefrBasis": "project-editorial",
+      "scene": "transport",
+      "sceneZh": "交通与问路",
+      "primaryCommunicativePurposeZh": "确认车次",
+      "usageSummaryZh": "上车前核对是否到市中心",
+      "politeness": "neutral",
+      "hasUsefulVariant": false,
+      "variants": [],
+      "selectionReasonZh": "可在交通与问路中独立完成“确认车次”这一交流任务。",
+      "sourceEvidence": [
+        {
+          "source": "project-editorial",
+          "sourceVersion": "a1-a2-expression-list-v1",
+          "scope": "selection-and-recommended-level; no frequency claim"
+        }
+      ],
+      "reusesExistingEntry": false,
+      "existingEntryId": null,
+      "reviewStatus": "project-editorial-screened; human-list-acceptance-pending"
+    },
+    {
+      "order": 96,
+      "expressionId": "ent_expr-which-platform-does-the-train-leave-from",
+      "text": "Which platform does the train leave from?",
+      "standardSpelling": "Which platform does the train leave from?",
+      "normalizedText": "which platform does the train leave from?",
+      "utteranceType": "question",
+      "recommendedCEFR": "A2",
+      "cefrBasis": "project-editorial",
+      "scene": "transport",
+      "sceneZh": "交通与问路",
+      "primaryCommunicativePurposeZh": "查询站台",
+      "usageSummaryZh": "询问列车从哪个站台出发",
+      "politeness": "neutral",
+      "hasUsefulVariant": false,
+      "variants": [],
+      "selectionReasonZh": "可在交通与问路中独立完成“查询站台”这一交流任务。",
+      "sourceEvidence": [
+        {
+          "source": "project-editorial",
+          "sourceVersion": "a1-a2-expression-list-v1",
+          "scope": "selection-and-recommended-level; no frequency claim"
+        }
+      ],
+      "reusesExistingEntry": false,
+      "existingEntryId": null,
+      "reviewStatus": "project-editorial-screened; human-list-acceptance-pending"
+    },
+    {
+      "order": 97,
+      "expressionId": "ent_expr-when-is-the-next-train",
+      "text": "When is the next train?",
+      "standardSpelling": "When is the next train?",
+      "normalizedText": "when is the next train?",
+      "utteranceType": "question",
+      "recommendedCEFR": "A1",
+      "cefrBasis": "project-editorial",
+      "scene": "transport",
+      "sceneZh": "交通与问路",
+      "primaryCommunicativePurposeZh": "查询车次",
+      "usageSummaryZh": "询问下一班火车时间",
+      "politeness": "neutral",
+      "hasUsefulVariant": false,
+      "variants": [],
+      "selectionReasonZh": "尚未确定车次时询问下一班列车，和已知车次的离站时间不同。",
+      "sourceEvidence": [
+        {
+          "source": "project-editorial",
+          "sourceVersion": "a1-a2-expression-list-v1",
+          "scope": "selection-and-recommended-level; no frequency claim"
+        }
+      ],
+      "reusesExistingEntry": false,
+      "existingEntryId": null,
+      "reviewStatus": "project-editorial-screened; human-list-acceptance-pending"
+    },
+    {
+      "order": 98,
+      "expressionId": "ent_expr-where-should-i-get-off",
+      "text": "Where should I get off?",
+      "standardSpelling": "Where should I get off?",
+      "normalizedText": "where should i get off?",
+      "utteranceType": "question",
+      "recommendedCEFR": "A2",
+      "cefrBasis": "project-editorial",
+      "scene": "transport",
+      "sceneZh": "交通与问路",
+      "primaryCommunicativePurposeZh": "确认下车站",
+      "usageSummaryZh": "询问自己在哪站下车",
+      "politeness": "neutral",
+      "hasUsefulVariant": false,
+      "variants": [],
+      "selectionReasonZh": "可在交通与问路中独立完成“确认下车站”这一交流任务。",
+      "sourceEvidence": [
+        {
+          "source": "project-editorial",
+          "sourceVersion": "a1-a2-expression-list-v1",
+          "scope": "selection-and-recommended-level; no frequency claim"
+        }
+      ],
+      "reusesExistingEntry": false,
+      "existingEntryId": null,
+      "reviewStatus": "project-editorial-screened; human-list-acceptance-pending"
+    },
+    {
+      "order": 99,
+      "expressionId": "ent_expr-does-this-train-stop-at-oxford",
+      "text": "Does this train stop at Oxford?",
+      "standardSpelling": "Does this train stop at Oxford?",
+      "normalizedText": "does this train stop at oxford?",
+      "utteranceType": "question",
+      "recommendedCEFR": "A2",
+      "cefrBasis": "project-editorial",
+      "scene": "transport",
+      "sceneZh": "交通与问路",
+      "primaryCommunicativePurposeZh": "确认经停",
+      "usageSummaryZh": "核对火车是否停靠目的地",
+      "politeness": "neutral",
+      "hasUsefulVariant": false,
+      "variants": [],
+      "selectionReasonZh": "可在交通与问路中独立完成“确认经停”这一交流任务。",
+      "sourceEvidence": [
+        {
+          "source": "project-editorial",
+          "sourceVersion": "a1-a2-expression-list-v1",
+          "scope": "selection-and-recommended-level; no frequency claim"
+        }
+      ],
+      "reusesExistingEntry": false,
+      "existingEntryId": null,
+      "reviewStatus": "project-editorial-screened; human-list-acceptance-pending"
+    },
+    {
+      "order": 100,
+      "expressionId": "ent_expr-is-there-a-direct-train",
+      "text": "Is there a direct train?",
+      "standardSpelling": "Is there a direct train?",
+      "normalizedText": "is there a direct train?",
+      "utteranceType": "question",
+      "recommendedCEFR": "A2",
+      "cefrBasis": "project-editorial",
+      "scene": "transport",
+      "sceneZh": "交通与问路",
+      "primaryCommunicativePurposeZh": "询问直达",
+      "usageSummaryZh": "询问是否有不换乘的车",
+      "politeness": "neutral",
+      "hasUsefulVariant": false,
+      "variants": [],
+      "selectionReasonZh": "可在交通与问路中独立完成“询问直达”这一交流任务。",
+      "sourceEvidence": [
+        {
+          "source": "project-editorial",
+          "sourceVersion": "a1-a2-expression-list-v1",
+          "scope": "selection-and-recommended-level; no frequency claim"
+        }
+      ],
+      "reusesExistingEntry": false,
+      "existingEntryId": null,
+      "reviewStatus": "project-editorial-screened; human-list-acceptance-pending"
+    },
+    {
+      "order": 101,
+      "expressionId": "ent_expr-how-long-does-it-take",
+      "text": "How long does it take?",
+      "standardSpelling": "How long does it take?",
+      "normalizedText": "how long does it take?",
+      "utteranceType": "question",
+      "recommendedCEFR": "A1",
+      "cefrBasis": "project-editorial",
+      "scene": "transport",
+      "sceneZh": "交通与问路",
+      "primaryCommunicativePurposeZh": "询问时长",
+      "usageSummaryZh": "询问行程需要多久",
+      "politeness": "neutral",
+      "hasUsefulVariant": false,
+      "variants": [],
+      "selectionReasonZh": "可在交通与问路中独立完成“询问时长”这一交流任务。",
+      "sourceEvidence": [
+        {
+          "source": "project-editorial",
+          "sourceVersion": "a1-a2-expression-list-v1",
+          "scope": "selection-and-recommended-level; no frequency claim"
+        }
+      ],
+      "reusesExistingEntry": false,
+      "existingEntryId": null,
+      "reviewStatus": "project-editorial-screened; human-list-acceptance-pending"
+    },
+    {
+      "order": 102,
+      "expressionId": "ent_expr-could-you-show-me-on-the-map",
+      "text": "Could you show me on the map?",
+      "standardSpelling": "Could you show me on the map?",
+      "normalizedText": "could you show me on the map?",
+      "utteranceType": "question",
+      "recommendedCEFR": "A2",
+      "cefrBasis": "project-editorial",
+      "scene": "transport",
+      "sceneZh": "交通与问路",
+      "primaryCommunicativePurposeZh": "请求地图指路",
+      "usageSummaryZh": "请对方在地图上指出地点",
+      "politeness": "polite",
+      "hasUsefulVariant": false,
+      "variants": [],
+      "selectionReasonZh": "可在交通与问路中独立完成“请求地图指路”这一交流任务。",
+      "sourceEvidence": [
+        {
+          "source": "project-editorial",
+          "sourceVersion": "a1-a2-expression-list-v1",
+          "scope": "selection-and-recommended-level; no frequency claim"
+        }
+      ],
+      "reusesExistingEntry": false,
+      "existingEntryId": null,
+      "reviewStatus": "project-editorial-screened; human-list-acceptance-pending"
+    },
+    {
+      "order": 103,
+      "expressionId": "ent_expr-which-way-is-the-city-centre",
+      "text": "Which way is the city centre?",
+      "standardSpelling": "Which way is the city centre?",
+      "normalizedText": "which way is the city centre?",
+      "utteranceType": "question",
+      "recommendedCEFR": "A1",
+      "cefrBasis": "project-editorial",
+      "scene": "transport",
+      "sceneZh": "交通与问路",
+      "primaryCommunicativePurposeZh": "询问方向",
+      "usageSummaryZh": "询问去市中心的方向",
+      "politeness": "neutral",
+      "hasUsefulVariant": false,
+      "variants": [],
+      "selectionReasonZh": "在街头询问方向，比完整路线请求更短、更直接。",
+      "sourceEvidence": [
+        {
+          "source": "project-editorial",
+          "sourceVersion": "a1-a2-expression-list-v1",
+          "scope": "selection-and-recommended-level; no frequency claim"
+        }
+      ],
+      "reusesExistingEntry": false,
+      "existingEntryId": null,
+      "reviewStatus": "project-editorial-screened; human-list-acceptance-pending"
+    },
+    {
+      "order": 104,
+      "expressionId": "ent_expr-could-you-call-a-taxi-for-me",
+      "text": "Could you call a taxi for me?",
+      "standardSpelling": "Could you call a taxi for me?",
+      "normalizedText": "could you call a taxi for me?",
+      "utteranceType": "question",
+      "recommendedCEFR": "A2",
+      "cefrBasis": "project-editorial",
+      "scene": "transport",
+      "sceneZh": "交通与问路",
+      "primaryCommunicativePurposeZh": "请求叫车",
+      "usageSummaryZh": "请对方帮忙叫出租车",
+      "politeness": "polite",
+      "hasUsefulVariant": false,
+      "variants": [],
+      "selectionReasonZh": "可在交通与问路中独立完成“请求叫车”这一交流任务。",
+      "sourceEvidence": [
+        {
+          "source": "project-editorial",
+          "sourceVersion": "a1-a2-expression-list-v1",
+          "scope": "selection-and-recommended-level; no frequency claim"
+        }
+      ],
+      "reusesExistingEntry": false,
+      "existingEntryId": null,
+      "reviewStatus": "project-editorial-screened; human-list-acceptance-pending"
+    },
+    {
+      "order": 105,
+      "expressionId": "ent_expr-i-think-i-m-lost",
+      "text": "I think I'm lost.",
+      "standardSpelling": "I think I'm lost.",
+      "normalizedText": "i think i'm lost",
+      "utteranceType": "statement",
+      "recommendedCEFR": "A1",
+      "cefrBasis": "project-editorial",
+      "scene": "transport",
+      "sceneZh": "交通与问路",
+      "primaryCommunicativePurposeZh": "说明迷路",
+      "usageSummaryZh": "向人说明自己可能迷路了",
+      "politeness": "neutral",
+      "hasUsefulVariant": false,
+      "variants": [],
+      "selectionReasonZh": "可在交通与问路中独立完成“说明迷路”这一交流任务。",
+      "sourceEvidence": [
+        {
+          "source": "project-editorial",
+          "sourceVersion": "a1-a2-expression-list-v1",
+          "scope": "selection-and-recommended-level; no frequency claim"
+        }
+      ],
+      "reusesExistingEntry": false,
+      "existingEntryId": null,
+      "reviewStatus": "project-editorial-screened; human-list-acceptance-pending"
+    },
+    {
+      "order": 106,
+      "expressionId": "ent_expr-can-i-use-this-ticket-on-the-bus",
+      "text": "Can I use this ticket on the bus?",
+      "standardSpelling": "Can I use this ticket on the bus?",
+      "normalizedText": "can i use this ticket on the bus?",
+      "utteranceType": "question",
+      "recommendedCEFR": "A2",
+      "cefrBasis": "project-editorial",
+      "scene": "transport",
+      "sceneZh": "交通与问路",
+      "primaryCommunicativePurposeZh": "核对票种",
+      "usageSummaryZh": "确认车票能否用于公交车",
+      "politeness": "neutral",
+      "hasUsefulVariant": false,
+      "variants": [],
+      "selectionReasonZh": "可在交通与问路中独立完成“核对票种”这一交流任务。",
+      "sourceEvidence": [
+        {
+          "source": "project-editorial",
+          "sourceVersion": "a1-a2-expression-list-v1",
+          "scope": "selection-and-recommended-level; no frequency claim"
+        }
+      ],
+      "reusesExistingEntry": false,
+      "existingEntryId": null,
+      "reviewStatus": "project-editorial-screened; human-list-acceptance-pending"
+    },
+    {
+      "order": 107,
+      "expressionId": "ent_expr-i-have-a-booking",
+      "text": "I have a booking.",
+      "standardSpelling": "I have a booking.",
+      "normalizedText": "i have a booking",
+      "utteranceType": "statement",
+      "recommendedCEFR": "A1",
+      "cefrBasis": "project-editorial",
+      "scene": "accommodation",
+      "sceneZh": "酒店与住宿",
+      "primaryCommunicativePurposeZh": "说明预订",
+      "usageSummaryZh": "到酒店报到时说明已预订",
+      "politeness": "neutral",
+      "hasUsefulVariant": false,
+      "variants": [],
+      "selectionReasonZh": "可在酒店与住宿中独立完成“说明预订”这一交流任务。",
+      "sourceEvidence": [
+        {
+          "source": "project-editorial",
+          "sourceVersion": "a1-a2-expression-list-v1",
+          "scope": "selection-and-recommended-level; no frequency claim"
+        }
+      ],
+      "reusesExistingEntry": false,
+      "existingEntryId": null,
+      "reviewStatus": "project-editorial-screened; human-list-acceptance-pending"
+    },
+    {
+      "order": 108,
+      "expressionId": "ent_expr-do-you-have-a-room-available",
+      "text": "Do you have a room available?",
+      "standardSpelling": "Do you have a room available?",
+      "normalizedText": "do you have a room available?",
+      "utteranceType": "question",
+      "recommendedCEFR": "A2",
+      "cefrBasis": "project-editorial",
+      "scene": "accommodation",
+      "sceneZh": "酒店与住宿",
+      "primaryCommunicativePurposeZh": "查询空房",
+      "usageSummaryZh": "询问酒店有没有空房",
+      "politeness": "neutral",
+      "hasUsefulVariant": false,
+      "variants": [],
+      "selectionReasonZh": "可在酒店与住宿中独立完成“查询空房”这一交流任务。",
+      "sourceEvidence": [
+        {
+          "source": "project-editorial",
+          "sourceVersion": "a1-a2-expression-list-v1",
+          "scope": "selection-and-recommended-level; no frequency claim"
+        }
+      ],
+      "reusesExistingEntry": false,
+      "existingEntryId": null,
+      "reviewStatus": "project-editorial-screened; human-list-acceptance-pending"
+    },
+    {
+      "order": 109,
+      "expressionId": "ent_expr-can-i-check-in-now",
+      "text": "Can I check in now?",
+      "standardSpelling": "Can I check in now?",
+      "normalizedText": "can i check in now?",
+      "utteranceType": "question",
+      "recommendedCEFR": "A2",
+      "cefrBasis": "project-editorial",
+      "scene": "accommodation",
+      "sceneZh": "酒店与住宿",
+      "primaryCommunicativePurposeZh": "请求入住",
+      "usageSummaryZh": "询问现在能否办理入住",
+      "politeness": "neutral",
+      "hasUsefulVariant": false,
+      "variants": [],
+      "selectionReasonZh": "询问正常时间内此刻能否办理入住。",
+      "sourceEvidence": [
+        {
+          "source": "project-editorial",
+          "sourceVersion": "a1-a2-expression-list-v1",
+          "scope": "selection-and-recommended-level; no frequency claim"
+        }
+      ],
+      "reusesExistingEntry": false,
+      "existingEntryId": null,
+      "reviewStatus": "project-editorial-screened; human-list-acceptance-pending"
+    },
+    {
+      "order": 110,
+      "expressionId": "ent_expr-what-time-is-check-out",
+      "text": "What time is check-out?",
+      "standardSpelling": "What time is check-out?",
+      "normalizedText": "what time is check-out?",
+      "utteranceType": "question",
+      "recommendedCEFR": "A2",
+      "cefrBasis": "project-editorial",
+      "scene": "accommodation",
+      "sceneZh": "酒店与住宿",
+      "primaryCommunicativePurposeZh": "查询退房时间",
+      "usageSummaryZh": "询问几点要退房",
+      "politeness": "neutral",
+      "hasUsefulVariant": false,
+      "variants": [],
+      "selectionReasonZh": "可在酒店与住宿中独立完成“查询退房时间”这一交流任务。",
+      "sourceEvidence": [
+        {
+          "source": "project-editorial",
+          "sourceVersion": "a1-a2-expression-list-v1",
+          "scope": "selection-and-recommended-level; no frequency claim"
+        }
+      ],
+      "reusesExistingEntry": false,
+      "existingEntryId": null,
+      "reviewStatus": "project-editorial-screened; human-list-acceptance-pending"
+    },
+    {
+      "order": 111,
+      "expressionId": "ent_expr-is-breakfast-included",
+      "text": "Is breakfast included?",
+      "standardSpelling": "Is breakfast included?",
+      "normalizedText": "is breakfast included?",
+      "utteranceType": "question",
+      "recommendedCEFR": "A2",
+      "cefrBasis": "project-editorial",
+      "scene": "accommodation",
+      "sceneZh": "酒店与住宿",
+      "primaryCommunicativePurposeZh": "核对住宿内容",
+      "usageSummaryZh": "询问房费是否含早餐",
+      "politeness": "neutral",
+      "hasUsefulVariant": false,
+      "variants": [],
+      "selectionReasonZh": "可在酒店与住宿中独立完成“核对住宿内容”这一交流任务。",
+      "sourceEvidence": [
+        {
+          "source": "project-editorial",
+          "sourceVersion": "a1-a2-expression-list-v1",
+          "scope": "selection-and-recommended-level; no frequency claim"
+        }
+      ],
+      "reusesExistingEntry": false,
+      "existingEntryId": null,
+      "reviewStatus": "project-editorial-screened; human-list-acceptance-pending"
+    },
+    {
+      "order": 112,
+      "expressionId": "ent_expr-what-s-the-wi-fi-password",
+      "text": "What's the Wi-Fi password?",
+      "standardSpelling": "What's the Wi-Fi password?",
+      "normalizedText": "what's the wi-fi password?",
+      "utteranceType": "question",
+      "recommendedCEFR": "A1",
+      "cefrBasis": "project-editorial",
+      "scene": "accommodation",
+      "sceneZh": "酒店与住宿",
+      "primaryCommunicativePurposeZh": "询问网络",
+      "usageSummaryZh": "询问无线网络密码",
+      "politeness": "neutral",
+      "hasUsefulVariant": false,
+      "variants": [],
+      "selectionReasonZh": "可在酒店与住宿中独立完成“询问网络”这一交流任务。",
+      "sourceEvidence": [
+        {
+          "source": "project-editorial",
+          "sourceVersion": "a1-a2-expression-list-v1",
+          "scope": "selection-and-recommended-level; no frequency claim"
+        }
+      ],
+      "reusesExistingEntry": false,
+      "existingEntryId": null,
+      "reviewStatus": "project-editorial-screened; human-list-acceptance-pending"
+    },
+    {
+      "order": 113,
+      "expressionId": "ent_expr-could-i-check-in-early",
+      "text": "Could I check in early?",
+      "standardSpelling": "Could I check in early?",
+      "normalizedText": "could i check in early?",
+      "utteranceType": "question",
+      "recommendedCEFR": "A2",
+      "cefrBasis": "project-editorial",
+      "scene": "accommodation",
+      "sceneZh": "酒店与住宿",
+      "primaryCommunicativePurposeZh": "请求提前入住",
+      "usageSummaryZh": "询问能否提前办理入住",
+      "politeness": "polite",
+      "hasUsefulVariant": false,
+      "variants": [],
+      "selectionReasonZh": "入住时间前请求提前办理，区别于一般即时入住。",
+      "sourceEvidence": [
+        {
+          "source": "project-editorial",
+          "sourceVersion": "a1-a2-expression-list-v1",
+          "scope": "selection-and-recommended-level; no frequency claim"
+        }
+      ],
+      "reusesExistingEntry": false,
+      "existingEntryId": null,
+      "reviewStatus": "project-editorial-screened; human-list-acceptance-pending"
+    },
+    {
+      "order": 114,
+      "expressionId": "ent_expr-could-i-leave-my-bags-here",
+      "text": "Could I leave my bags here?",
+      "standardSpelling": "Could I leave my bags here?",
+      "normalizedText": "could i leave my bags here?",
+      "utteranceType": "question",
+      "recommendedCEFR": "A2",
+      "cefrBasis": "project-editorial",
+      "scene": "accommodation",
+      "sceneZh": "酒店与住宿",
+      "primaryCommunicativePurposeZh": "请求寄存",
+      "usageSummaryZh": "请求酒店暂存行李",
+      "politeness": "polite",
+      "hasUsefulVariant": false,
+      "variants": [],
+      "selectionReasonZh": "可在酒店与住宿中独立完成“请求寄存”这一交流任务。",
+      "sourceEvidence": [
+        {
+          "source": "project-editorial",
+          "sourceVersion": "a1-a2-expression-list-v1",
+          "scope": "selection-and-recommended-level; no frequency claim"
+        }
+      ],
+      "reusesExistingEntry": false,
+      "existingEntryId": null,
+      "reviewStatus": "project-editorial-screened; human-list-acceptance-pending"
+    },
+    {
+      "order": 115,
+      "expressionId": "ent_expr-the-shower-isn-t-working",
+      "text": "The shower isn't working.",
+      "standardSpelling": "The shower isn't working.",
+      "normalizedText": "the shower isn't working",
+      "utteranceType": "statement",
+      "recommendedCEFR": "A2",
+      "cefrBasis": "project-editorial",
+      "scene": "accommodation",
+      "sceneZh": "酒店与住宿",
+      "primaryCommunicativePurposeZh": "报告故障",
+      "usageSummaryZh": "向酒店报告淋浴设备故障",
+      "politeness": "neutral",
+      "hasUsefulVariant": false,
+      "variants": [],
+      "selectionReasonZh": "可在酒店与住宿中独立完成“报告故障”这一交流任务。",
+      "sourceEvidence": [
+        {
+          "source": "project-editorial",
+          "sourceVersion": "a1-a2-expression-list-v1",
+          "scope": "selection-and-recommended-level; no frequency claim"
+        }
+      ],
+      "reusesExistingEntry": false,
+      "existingEntryId": null,
+      "reviewStatus": "project-editorial-screened; human-list-acceptance-pending"
+    },
+    {
+      "order": 116,
+      "expressionId": "ent_expr-could-i-have-another-key",
+      "text": "Could I have another key?",
+      "standardSpelling": "Could I have another key?",
+      "normalizedText": "could i have another key?",
+      "utteranceType": "question",
+      "recommendedCEFR": "A2",
+      "cefrBasis": "project-editorial",
+      "scene": "accommodation",
+      "sceneZh": "酒店与住宿",
+      "primaryCommunicativePurposeZh": "索取房卡",
+      "usageSummaryZh": "请求补领一张房间钥匙或卡",
+      "politeness": "polite",
+      "hasUsefulVariant": false,
+      "variants": [],
+      "selectionReasonZh": "可在酒店与住宿中独立完成“索取房卡”这一交流任务。",
+      "sourceEvidence": [
+        {
+          "source": "project-editorial",
+          "sourceVersion": "a1-a2-expression-list-v1",
+          "scope": "selection-and-recommended-level; no frequency claim"
+        }
+      ],
+      "reusesExistingEntry": false,
+      "existingEntryId": null,
+      "reviewStatus": "project-editorial-screened; human-list-acceptance-pending"
+    },
+    {
+      "order": 117,
+      "expressionId": "ent_expr-are-you-free-tomorrow",
+      "text": "Are you free tomorrow?",
+      "standardSpelling": "Are you free tomorrow?",
+      "normalizedText": "are you free tomorrow?",
+      "utteranceType": "question",
+      "recommendedCEFR": "A1",
+      "cefrBasis": "project-editorial",
+      "scene": "scheduling",
+      "sceneZh": "时间与预约",
+      "primaryCommunicativePurposeZh": "询问空闲",
+      "usageSummaryZh": "询问明天是否有空",
+      "politeness": "neutral",
+      "hasUsefulVariant": false,
+      "variants": [],
+      "selectionReasonZh": "可在时间与预约中独立完成“询问空闲”这一交流任务。",
+      "sourceEvidence": [
+        {
+          "source": "project-editorial",
+          "sourceVersion": "a1-a2-expression-list-v1",
+          "scope": "selection-and-recommended-level; no frequency claim"
+        }
+      ],
+      "reusesExistingEntry": false,
+      "existingEntryId": null,
+      "reviewStatus": "project-editorial-screened; human-list-acceptance-pending"
+    },
+    {
+      "order": 118,
+      "expressionId": "ent_expr-what-time-shall-we-meet",
+      "text": "What time shall we meet?",
+      "standardSpelling": "What time shall we meet?",
+      "normalizedText": "what time shall we meet?",
+      "utteranceType": "question",
+      "recommendedCEFR": "A1",
+      "cefrBasis": "project-editorial",
+      "scene": "scheduling",
+      "sceneZh": "时间与预约",
+      "primaryCommunicativePurposeZh": "约定时间",
+      "usageSummaryZh": "商量见面的时间",
+      "politeness": "neutral",
+      "hasUsefulVariant": false,
+      "variants": [],
+      "selectionReasonZh": "可在时间与预约中独立完成“约定时间”这一交流任务。",
+      "sourceEvidence": [
+        {
+          "source": "project-editorial",
+          "sourceVersion": "a1-a2-expression-list-v1",
+          "scope": "selection-and-recommended-level; no frequency claim"
+        }
+      ],
+      "reusesExistingEntry": false,
+      "existingEntryId": null,
+      "reviewStatus": "project-editorial-screened; human-list-acceptance-pending"
+    },
+    {
+      "order": 119,
+      "expressionId": "ent_expr-let-s-meet-at-six",
+      "text": "Let's meet at six.",
+      "standardSpelling": "Let's meet at six.",
+      "normalizedText": "let's meet at six",
+      "utteranceType": "statement",
+      "recommendedCEFR": "A1",
+      "cefrBasis": "project-editorial",
+      "scene": "scheduling",
+      "sceneZh": "时间与预约",
+      "primaryCommunicativePurposeZh": "提出时间",
+      "usageSummaryZh": "建议六点见面",
+      "politeness": "neutral",
+      "hasUsefulVariant": false,
+      "variants": [],
+      "selectionReasonZh": "可在时间与预约中独立完成“提出时间”这一交流任务。",
+      "sourceEvidence": [
+        {
+          "source": "project-editorial",
+          "sourceVersion": "a1-a2-expression-list-v1",
+          "scope": "selection-and-recommended-level; no frequency claim"
+        }
+      ],
+      "reusesExistingEntry": false,
+      "existingEntryId": null,
+      "reviewStatus": "project-editorial-screened; human-list-acceptance-pending"
+    },
+    {
+      "order": 120,
+      "expressionId": "ent_expr-what-time-works-for-you",
+      "text": "What time works for you?",
+      "standardSpelling": "What time works for you?",
+      "normalizedText": "what time works for you?",
+      "utteranceType": "question",
+      "recommendedCEFR": "A2",
+      "cefrBasis": "project-editorial",
+      "scene": "scheduling",
+      "sceneZh": "时间与预约",
+      "primaryCommunicativePurposeZh": "询问方便时间",
+      "usageSummaryZh": "请对方给出合适时间",
+      "politeness": "neutral",
+      "hasUsefulVariant": false,
+      "variants": [],
+      "selectionReasonZh": "可在时间与预约中独立完成“询问方便时间”这一交流任务。",
+      "sourceEvidence": [
+        {
+          "source": "project-editorial",
+          "sourceVersion": "a1-a2-expression-list-v1",
+          "scope": "selection-and-recommended-level; no frequency claim"
+        }
+      ],
+      "reusesExistingEntry": false,
+      "existingEntryId": null,
+      "reviewStatus": "project-editorial-screened; human-list-acceptance-pending"
+    },
+    {
+      "order": 121,
+      "expressionId": "ent_expr-could-we-meet-on-friday-instead",
+      "text": "Could we meet on Friday instead?",
+      "standardSpelling": "Could we meet on Friday instead?",
+      "normalizedText": "could we meet on friday instead?",
+      "utteranceType": "question",
+      "recommendedCEFR": "A2",
+      "cefrBasis": "project-editorial",
+      "scene": "scheduling",
+      "sceneZh": "时间与预约",
+      "primaryCommunicativePurposeZh": "改约时间",
+      "usageSummaryZh": "提出改在星期五见面",
+      "politeness": "polite",
+      "hasUsefulVariant": false,
+      "variants": [],
+      "selectionReasonZh": "可在时间与预约中独立完成“改约时间”这一交流任务。",
+      "sourceEvidence": [
+        {
+          "source": "project-editorial",
+          "sourceVersion": "a1-a2-expression-list-v1",
+          "scope": "selection-and-recommended-level; no frequency claim"
+        }
+      ],
+      "reusesExistingEntry": false,
+      "existingEntryId": null,
+      "reviewStatus": "project-editorial-screened; human-list-acceptance-pending"
+    },
+    {
+      "order": 122,
+      "expressionId": "ent_expr-i-need-to-cancel-my-appointment",
+      "text": "I need to cancel my appointment.",
+      "standardSpelling": "I need to cancel my appointment.",
+      "normalizedText": "i need to cancel my appointment",
+      "utteranceType": "statement",
+      "recommendedCEFR": "A2",
+      "cefrBasis": "project-editorial",
+      "scene": "scheduling",
+      "sceneZh": "时间与预约",
+      "primaryCommunicativePurposeZh": "取消预约",
+      "usageSummaryZh": "告知对方需要取消预约",
+      "politeness": "neutral",
+      "hasUsefulVariant": false,
+      "variants": [],
+      "selectionReasonZh": "可在时间与预约中独立完成“取消预约”这一交流任务。",
+      "sourceEvidence": [
+        {
+          "source": "project-editorial",
+          "sourceVersion": "a1-a2-expression-list-v1",
+          "scope": "selection-and-recommended-level; no frequency claim"
+        }
+      ],
+      "reusesExistingEntry": false,
+      "existingEntryId": null,
+      "reviewStatus": "project-editorial-screened; human-list-acceptance-pending"
+    },
+    {
+      "order": 123,
+      "expressionId": "ent_expr-could-we-arrange-another-time",
+      "text": "Could we arrange another time?",
+      "standardSpelling": "Could we arrange another time?",
+      "normalizedText": "could we arrange another time?",
+      "utteranceType": "question",
+      "recommendedCEFR": "A2",
+      "cefrBasis": "project-editorial",
+      "scene": "scheduling",
+      "sceneZh": "时间与预约",
+      "primaryCommunicativePurposeZh": "重新约时",
+      "usageSummaryZh": "询问能否换个时间",
+      "politeness": "polite",
+      "hasUsefulVariant": false,
+      "variants": [],
+      "selectionReasonZh": "可在时间与预约中独立完成“重新约时”这一交流任务。",
+      "sourceEvidence": [
+        {
+          "source": "project-editorial",
+          "sourceVersion": "a1-a2-expression-list-v1",
+          "scope": "selection-and-recommended-level; no frequency claim"
+        }
+      ],
+      "reusesExistingEntry": false,
+      "existingEntryId": null,
+      "reviewStatus": "project-editorial-screened; human-list-acceptance-pending"
+    },
+    {
+      "order": 124,
+      "expressionId": "ent_expr-sorry-i-m-running-late",
+      "text": "Sorry, I'm running late.",
+      "standardSpelling": "Sorry, I'm running late.",
+      "normalizedText": "sorry, i'm running late",
+      "utteranceType": "statement",
+      "recommendedCEFR": "A2",
+      "cefrBasis": "project-editorial",
+      "scene": "scheduling",
+      "sceneZh": "时间与预约",
+      "primaryCommunicativePurposeZh": "通知迟到",
+      "usageSummaryZh": "事先告知自己会迟到",
+      "politeness": "polite",
+      "hasUsefulVariant": false,
+      "variants": [],
+      "selectionReasonZh": "可在时间与预约中独立完成“通知迟到”这一交流任务。",
+      "sourceEvidence": [
+        {
+          "source": "project-editorial",
+          "sourceVersion": "a1-a2-expression-list-v1",
+          "scope": "selection-and-recommended-level; no frequency claim"
+        }
+      ],
+      "reusesExistingEntry": false,
+      "existingEntryId": null,
+      "reviewStatus": "project-editorial-screened; human-list-acceptance-pending"
+    },
+    {
+      "order": 125,
+      "expressionId": "ent_expr-i-ll-be-there-in-ten-minutes",
+      "text": "I'll be there in ten minutes.",
+      "standardSpelling": "I'll be there in ten minutes.",
+      "normalizedText": "i'll be there in ten minutes",
+      "utteranceType": "statement",
+      "recommendedCEFR": "A2",
+      "cefrBasis": "project-editorial",
+      "scene": "scheduling",
+      "sceneZh": "时间与预约",
+      "primaryCommunicativePurposeZh": "说明到达时间",
+      "usageSummaryZh": "告知对方十分钟后到",
+      "politeness": "neutral",
+      "hasUsefulVariant": false,
+      "variants": [],
+      "selectionReasonZh": "可在时间与预约中独立完成“说明到达时间”这一交流任务。",
+      "sourceEvidence": [
+        {
+          "source": "project-editorial",
+          "sourceVersion": "a1-a2-expression-list-v1",
+          "scope": "selection-and-recommended-level; no frequency claim"
+        }
+      ],
+      "reusesExistingEntry": false,
+      "existingEntryId": null,
+      "reviewStatus": "project-editorial-screened; human-list-acceptance-pending"
+    },
+    {
+      "order": 126,
+      "expressionId": "ent_expr-does-tuesday-work-for-you",
+      "text": "Does Tuesday work for you?",
+      "standardSpelling": "Does Tuesday work for you?",
+      "normalizedText": "does tuesday work for you?",
+      "utteranceType": "question",
+      "recommendedCEFR": "A2",
+      "cefrBasis": "project-editorial",
+      "scene": "scheduling",
+      "sceneZh": "时间与预约",
+      "primaryCommunicativePurposeZh": "确认日期",
+      "usageSummaryZh": "确认星期二是否方便",
+      "politeness": "neutral",
+      "hasUsefulVariant": false,
+      "variants": [],
+      "selectionReasonZh": "可在时间与预约中独立完成“确认日期”这一交流任务。",
+      "sourceEvidence": [
+        {
+          "source": "project-editorial",
+          "sourceVersion": "a1-a2-expression-list-v1",
+          "scope": "selection-and-recommended-level; no frequency claim"
+        }
+      ],
+      "reusesExistingEntry": false,
+      "existingEntryId": null,
+      "reviewStatus": "project-editorial-screened; human-list-acceptance-pending"
+    },
+    {
+      "order": 127,
+      "expressionId": "ent_expr-that-sounds-good",
+      "text": "That sounds good.",
+      "standardSpelling": "That sounds good.",
+      "normalizedText": "that sounds good",
+      "utteranceType": "statement",
+      "recommendedCEFR": "A1",
+      "cefrBasis": "project-editorial",
+      "scene": "opinions",
+      "sceneZh": "意见与感受",
+      "primaryCommunicativePurposeZh": "表示赞同",
+      "usageSummaryZh": "回应别人提议时表示认可",
+      "politeness": "warm",
+      "hasUsefulVariant": false,
+      "variants": [],
+      "selectionReasonZh": "对一般提议作积极回应，不限于时间是否合适。",
+      "sourceEvidence": [
+        {
+          "source": "project-editorial",
+          "sourceVersion": "a1-a2-expression-list-v1",
+          "scope": "selection-and-recommended-level; no frequency claim"
+        }
+      ],
+      "reusesExistingEntry": false,
+      "existingEntryId": null,
+      "reviewStatus": "project-editorial-screened; human-list-acceptance-pending"
+    },
+    {
+      "order": 128,
+      "expressionId": "ent_expr-i-m-not-sure",
+      "text": "I'm not sure.",
+      "standardSpelling": "I'm not sure.",
+      "normalizedText": "i'm not sure",
+      "utteranceType": "statement",
+      "recommendedCEFR": "A1",
+      "cefrBasis": "project-editorial",
+      "scene": "opinions",
+      "sceneZh": "意见与感受",
+      "primaryCommunicativePurposeZh": "表达不确定",
+      "usageSummaryZh": "暂时拿不准时回应",
+      "politeness": "neutral",
+      "hasUsefulVariant": false,
+      "variants": [],
+      "selectionReasonZh": "可在意见与感受中独立完成“表达不确定”这一交流任务。",
+      "sourceEvidence": [
+        {
+          "source": "project-editorial",
+          "sourceVersion": "a1-a2-expression-list-v1",
+          "scope": "selection-and-recommended-level; no frequency claim"
+        }
+      ],
+      "reusesExistingEntry": false,
+      "existingEntryId": null,
+      "reviewStatus": "project-editorial-screened; human-list-acceptance-pending"
+    },
+    {
+      "order": 129,
+      "expressionId": "ent_expr-i-think-so",
+      "text": "I think so.",
+      "standardSpelling": "I think so.",
+      "normalizedText": "i think so",
+      "utteranceType": "statement",
+      "recommendedCEFR": "A1",
+      "cefrBasis": "project-editorial",
+      "scene": "opinions",
+      "sceneZh": "意见与感受",
+      "primaryCommunicativePurposeZh": "表示倾向同意",
+      "usageSummaryZh": "回答是非问题时表示大概如此",
+      "politeness": "neutral",
+      "hasUsefulVariant": false,
+      "variants": [],
+      "selectionReasonZh": "可在意见与感受中独立完成“表示倾向同意”这一交流任务。",
+      "sourceEvidence": [
+        {
+          "source": "project-editorial",
+          "sourceVersion": "a1-a2-expression-list-v1",
+          "scope": "selection-and-recommended-level; no frequency claim"
+        }
+      ],
+      "reusesExistingEntry": false,
+      "existingEntryId": null,
+      "reviewStatus": "project-editorial-screened; human-list-acceptance-pending"
+    },
+    {
+      "order": 130,
+      "expressionId": "ent_expr-i-don-t-think-so",
+      "text": "I don't think so.",
+      "standardSpelling": "I don't think so.",
+      "normalizedText": "i don't think so",
+      "utteranceType": "statement",
+      "recommendedCEFR": "A1",
+      "cefrBasis": "project-editorial",
+      "scene": "opinions",
+      "sceneZh": "意见与感受",
+      "primaryCommunicativePurposeZh": "委婉否定",
+      "usageSummaryZh": "回答是非问题时表示可能不是",
+      "politeness": "neutral",
+      "hasUsefulVariant": false,
+      "variants": [],
+      "selectionReasonZh": "可在意见与感受中独立完成“委婉否定”这一交流任务。",
+      "sourceEvidence": [
+        {
+          "source": "project-editorial",
+          "sourceVersion": "a1-a2-expression-list-v1",
+          "scope": "selection-and-recommended-level; no frequency claim"
+        }
+      ],
+      "reusesExistingEntry": false,
+      "existingEntryId": null,
+      "reviewStatus": "project-editorial-screened; human-list-acceptance-pending"
+    },
+    {
+      "order": 131,
+      "expressionId": "ent_expr-what-do-you-think",
+      "text": "What do you think?",
+      "standardSpelling": "What do you think?",
+      "normalizedText": "what do you think?",
+      "utteranceType": "question",
+      "recommendedCEFR": "A1",
+      "cefrBasis": "project-editorial",
+      "scene": "opinions",
+      "sceneZh": "意见与感受",
+      "primaryCommunicativePurposeZh": "征询意见",
+      "usageSummaryZh": "请对方说出看法",
+      "politeness": "neutral",
+      "hasUsefulVariant": false,
+      "variants": [],
+      "selectionReasonZh": "可在意见与感受中独立完成“征询意见”这一交流任务。",
+      "sourceEvidence": [
+        {
+          "source": "project-editorial",
+          "sourceVersion": "a1-a2-expression-list-v1",
+          "scope": "selection-and-recommended-level; no frequency claim"
+        }
+      ],
+      "reusesExistingEntry": false,
+      "existingEntryId": null,
+      "reviewStatus": "project-editorial-screened; human-list-acceptance-pending"
+    },
+    {
+      "order": 132,
+      "expressionId": "ent_expr-that-s-a-good-idea",
+      "text": "That's a good idea.",
+      "standardSpelling": "That's a good idea.",
+      "normalizedText": "that's a good idea",
+      "utteranceType": "statement",
+      "recommendedCEFR": "A1",
+      "cefrBasis": "project-editorial",
+      "scene": "opinions",
+      "sceneZh": "意见与感受",
+      "primaryCommunicativePurposeZh": "肯定建议",
+      "usageSummaryZh": "赞同对方的主意",
+      "politeness": "warm",
+      "hasUsefulVariant": false,
+      "variants": [],
+      "selectionReasonZh": "可在意见与感受中独立完成“肯定建议”这一交流任务。",
+      "sourceEvidence": [
+        {
+          "source": "project-editorial",
+          "sourceVersion": "a1-a2-expression-list-v1",
+          "scope": "selection-and-recommended-level; no frequency claim"
+        },
+        {
+          "source": "tatoeba",
+          "sourceVersion": "2026-09-26",
+          "recordId": "1568",
+          "scope": "unreviewed-exact-utterance-occurrence-only"
+        }
+      ],
+      "reusesExistingEntry": false,
+      "existingEntryId": null,
+      "reviewStatus": "project-editorial-screened; human-list-acceptance-pending"
+    },
+    {
+      "order": 133,
+      "expressionId": "ent_expr-i-agree",
+      "text": "I agree.",
+      "standardSpelling": "I agree.",
+      "normalizedText": "i agree",
+      "utteranceType": "statement",
+      "recommendedCEFR": "A1",
+      "cefrBasis": "project-editorial",
+      "scene": "opinions",
+      "sceneZh": "意见与感受",
+      "primaryCommunicativePurposeZh": "明确同意",
+      "usageSummaryZh": "直接表示同意对方意见",
+      "politeness": "neutral",
+      "hasUsefulVariant": false,
+      "variants": [],
+      "selectionReasonZh": "可在意见与感受中独立完成“明确同意”这一交流任务。",
+      "sourceEvidence": [
+        {
+          "source": "project-editorial",
+          "sourceVersion": "a1-a2-expression-list-v1",
+          "scope": "selection-and-recommended-level; no frequency claim"
+        }
+      ],
+      "reusesExistingEntry": false,
+      "existingEntryId": null,
+      "reviewStatus": "project-editorial-screened; human-list-acceptance-pending"
+    },
+    {
+      "order": 134,
+      "expressionId": "ent_expr-i-m-not-sure-about-that",
+      "text": "I'm not sure about that.",
+      "standardSpelling": "I'm not sure about that.",
+      "normalizedText": "i'm not sure about that",
+      "utteranceType": "statement",
+      "recommendedCEFR": "A2",
+      "cefrBasis": "project-editorial",
+      "scene": "opinions",
+      "sceneZh": "意见与感受",
+      "primaryCommunicativePurposeZh": "保留意见",
+      "usageSummaryZh": "委婉表示对提议存疑",
+      "politeness": "polite",
+      "hasUsefulVariant": false,
+      "variants": [],
+      "selectionReasonZh": "可在意见与感受中独立完成“保留意见”这一交流任务。",
+      "sourceEvidence": [
+        {
+          "source": "project-editorial",
+          "sourceVersion": "a1-a2-expression-list-v1",
+          "scope": "selection-and-recommended-level; no frequency claim"
+        }
+      ],
+      "reusesExistingEntry": false,
+      "existingEntryId": null,
+      "reviewStatus": "project-editorial-screened; human-list-acceptance-pending"
+    },
+    {
+      "order": 135,
+      "expressionId": "ent_expr-i-see-what-you-mean",
+      "text": "I see what you mean.",
+      "standardSpelling": "I see what you mean.",
+      "normalizedText": "i see what you mean",
+      "utteranceType": "statement",
+      "recommendedCEFR": "A2",
+      "cefrBasis": "project-editorial",
+      "scene": "opinions",
+      "sceneZh": "意见与感受",
+      "primaryCommunicativePurposeZh": "确认理解观点",
+      "usageSummaryZh": "表示理解对方想说的意思",
+      "politeness": "neutral",
+      "hasUsefulVariant": false,
+      "variants": [],
+      "selectionReasonZh": "可在意见与感受中独立完成“确认理解观点”这一交流任务。",
+      "sourceEvidence": [
+        {
+          "source": "project-editorial",
+          "sourceVersion": "a1-a2-expression-list-v1",
+          "scope": "selection-and-recommended-level; no frequency claim"
+        }
+      ],
+      "reusesExistingEntry": false,
+      "existingEntryId": null,
+      "reviewStatus": "project-editorial-screened; human-list-acceptance-pending"
+    },
+    {
+      "order": 136,
+      "expressionId": "ent_expr-i-d-prefer-tea",
+      "text": "I'd prefer tea.",
+      "standardSpelling": "I'd prefer tea.",
+      "normalizedText": "i'd prefer tea",
+      "utteranceType": "statement",
+      "recommendedCEFR": "A2",
+      "cefrBasis": "project-editorial",
+      "scene": "opinions",
+      "sceneZh": "意见与感受",
+      "primaryCommunicativePurposeZh": "表达偏好",
+      "usageSummaryZh": "在两个选择中表示更想要茶",
+      "politeness": "polite",
+      "hasUsefulVariant": false,
+      "variants": [],
+      "selectionReasonZh": "可在意见与感受中独立完成“表达偏好”这一交流任务。",
+      "sourceEvidence": [
+        {
+          "source": "project-editorial",
+          "sourceVersion": "a1-a2-expression-list-v1",
+          "scope": "selection-and-recommended-level; no frequency claim"
+        }
+      ],
+      "reusesExistingEntry": false,
+      "existingEntryId": null,
+      "reviewStatus": "project-editorial-screened; human-list-acceptance-pending"
+    },
+    {
+      "order": 137,
+      "expressionId": "ent_expr-i-need-a-break",
+      "text": "I need a break.",
+      "standardSpelling": "I need a break.",
+      "normalizedText": "i need a break",
+      "utteranceType": "statement",
+      "recommendedCEFR": "A1",
+      "cefrBasis": "project-editorial",
+      "scene": "opinions",
+      "sceneZh": "意见与感受",
+      "primaryCommunicativePurposeZh": "表达自身需要",
+      "usageSummaryZh": "感到疲劳时提出休息需要",
+      "politeness": "neutral",
+      "hasUsefulVariant": false,
+      "variants": [],
+      "selectionReasonZh": "可在意见与感受中独立完成“表达自身需要”这一交流任务。",
+      "sourceEvidence": [
+        {
+          "source": "project-editorial",
+          "sourceVersion": "a1-a2-expression-list-v1",
+          "scope": "selection-and-recommended-level; no frequency claim"
+        }
+      ],
+      "reusesExistingEntry": false,
+      "existingEntryId": null,
+      "reviewStatus": "project-editorial-screened; human-list-acceptance-pending"
+    },
+    {
+      "order": 138,
+      "expressionId": "ent_expr-that-works-for-me",
+      "text": "That works for me.",
+      "standardSpelling": "That works for me.",
+      "normalizedText": "that works for me",
+      "utteranceType": "statement",
+      "recommendedCEFR": "A2",
+      "cefrBasis": "project-editorial",
+      "scene": "opinions",
+      "sceneZh": "意见与感受",
+      "primaryCommunicativePurposeZh": "接受安排",
+      "usageSummaryZh": "表示某个时间或方案适合自己",
+      "politeness": "neutral",
+      "hasUsefulVariant": false,
+      "variants": [],
+      "selectionReasonZh": "确认方案或时间对自己可行，适用范围比一般赞同更具体。",
+      "sourceEvidence": [
+        {
+          "source": "project-editorial",
+          "sourceVersion": "a1-a2-expression-list-v1",
+          "scope": "selection-and-recommended-level; no frequency claim"
+        }
+      ],
+      "reusesExistingEntry": false,
+      "existingEntryId": null,
+      "reviewStatus": "project-editorial-screened; human-list-acceptance-pending"
+    },
+    {
+      "order": 139,
+      "expressionId": "ent_expr-could-you-send-me-the-details",
+      "text": "Could you send me the details?",
+      "standardSpelling": "Could you send me the details?",
+      "normalizedText": "could you send me the details?",
+      "utteranceType": "question",
+      "recommendedCEFR": "A2",
+      "cefrBasis": "project-editorial",
+      "scene": "work",
+      "sceneZh": "基础工作交流",
+      "primaryCommunicativePurposeZh": "索取信息",
+      "usageSummaryZh": "请同事或客户发送详情",
+      "politeness": "polite",
+      "hasUsefulVariant": false,
+      "variants": [],
+      "selectionReasonZh": "可在基础工作交流中独立完成“索取信息”这一交流任务。",
+      "sourceEvidence": [
+        {
+          "source": "project-editorial",
+          "sourceVersion": "a1-a2-expression-list-v1",
+          "scope": "selection-and-recommended-level; no frequency claim"
+        }
+      ],
+      "reusesExistingEntry": false,
+      "existingEntryId": null,
+      "reviewStatus": "project-editorial-screened; human-list-acceptance-pending"
+    },
+    {
+      "order": 140,
+      "expressionId": "ent_expr-did-you-get-my-email",
+      "text": "Did you get my email?",
+      "standardSpelling": "Did you get my email?",
+      "normalizedText": "did you get my email?",
+      "utteranceType": "question",
+      "recommendedCEFR": "A1",
+      "cefrBasis": "project-editorial",
+      "scene": "work",
+      "sceneZh": "基础工作交流",
+      "primaryCommunicativePurposeZh": "确认收到",
+      "usageSummaryZh": "确认对方是否收到邮件",
+      "politeness": "neutral",
+      "hasUsefulVariant": false,
+      "variants": [],
+      "selectionReasonZh": "可在基础工作交流中独立完成“确认收到”这一交流任务。",
+      "sourceEvidence": [
+        {
+          "source": "project-editorial",
+          "sourceVersion": "a1-a2-expression-list-v1",
+          "scope": "selection-and-recommended-level; no frequency claim"
+        }
+      ],
+      "reusesExistingEntry": false,
+      "existingEntryId": null,
+      "reviewStatus": "project-editorial-screened; human-list-acceptance-pending"
+    },
+    {
+      "order": 141,
+      "expressionId": "ent_expr-could-we-have-a-quick-call",
+      "text": "Could we have a quick call?",
+      "standardSpelling": "Could we have a quick call?",
+      "normalizedText": "could we have a quick call?",
+      "utteranceType": "question",
+      "recommendedCEFR": "A2",
+      "cefrBasis": "project-editorial",
+      "scene": "work",
+      "sceneZh": "基础工作交流",
+      "primaryCommunicativePurposeZh": "提议通话",
+      "usageSummaryZh": "建议短时间电话沟通",
+      "politeness": "polite",
+      "hasUsefulVariant": false,
+      "variants": [],
+      "selectionReasonZh": "可在基础工作交流中独立完成“提议通话”这一交流任务。",
+      "sourceEvidence": [
+        {
+          "source": "project-editorial",
+          "sourceVersion": "a1-a2-expression-list-v1",
+          "scope": "selection-and-recommended-level; no frequency claim"
+        }
+      ],
+      "reusesExistingEntry": false,
+      "existingEntryId": null,
+      "reviewStatus": "project-editorial-screened; human-list-acceptance-pending"
+    },
+    {
+      "order": 142,
+      "expressionId": "ent_expr-could-you-give-me-an-update",
+      "text": "Could you give me an update?",
+      "standardSpelling": "Could you give me an update?",
+      "normalizedText": "could you give me an update?",
+      "utteranceType": "question",
+      "recommendedCEFR": "A2",
+      "cefrBasis": "project-editorial",
+      "scene": "work",
+      "sceneZh": "基础工作交流",
+      "primaryCommunicativePurposeZh": "询问进展",
+      "usageSummaryZh": "请对方告知最新进度",
+      "politeness": "polite",
+      "hasUsefulVariant": false,
+      "variants": [],
+      "selectionReasonZh": "可在基础工作交流中独立完成“询问进展”这一交流任务。",
+      "sourceEvidence": [
+        {
+          "source": "project-editorial",
+          "sourceVersion": "a1-a2-expression-list-v1",
+          "scope": "selection-and-recommended-level; no frequency claim"
+        }
+      ],
+      "reusesExistingEntry": false,
+      "existingEntryId": null,
+      "reviewStatus": "project-editorial-screened; human-list-acceptance-pending"
+    },
+    {
+      "order": 143,
+      "expressionId": "ent_expr-is-the-meeting-still-on",
+      "text": "Is the meeting still on?",
+      "standardSpelling": "Is the meeting still on?",
+      "normalizedText": "is the meeting still on?",
+      "utteranceType": "question",
+      "recommendedCEFR": "A2",
+      "cefrBasis": "project-editorial",
+      "scene": "work",
+      "sceneZh": "基础工作交流",
+      "primaryCommunicativePurposeZh": "确认会议",
+      "usageSummaryZh": "核对会议是否照常进行",
+      "politeness": "neutral",
+      "hasUsefulVariant": false,
+      "variants": [],
+      "selectionReasonZh": "可在基础工作交流中独立完成“确认会议”这一交流任务。",
+      "sourceEvidence": [
+        {
+          "source": "project-editorial",
+          "sourceVersion": "a1-a2-expression-list-v1",
+          "scope": "selection-and-recommended-level; no frequency claim"
+        }
+      ],
+      "reusesExistingEntry": false,
+      "existingEntryId": null,
+      "reviewStatus": "project-editorial-screened; human-list-acceptance-pending"
+    },
+    {
+      "order": 144,
+      "expressionId": "ent_expr-when-do-you-need-it",
+      "text": "When do you need it?",
+      "standardSpelling": "When do you need it?",
+      "normalizedText": "when do you need it?",
+      "utteranceType": "question",
+      "recommendedCEFR": "A1",
+      "cefrBasis": "project-editorial",
+      "scene": "work",
+      "sceneZh": "基础工作交流",
+      "primaryCommunicativePurposeZh": "确认期限",
+      "usageSummaryZh": "询问对方何时需要材料",
+      "politeness": "neutral",
+      "hasUsefulVariant": false,
+      "variants": [],
+      "selectionReasonZh": "可在基础工作交流中独立完成“确认期限”这一交流任务。",
+      "sourceEvidence": [
+        {
+          "source": "project-editorial",
+          "sourceVersion": "a1-a2-expression-list-v1",
+          "scope": "selection-and-recommended-level; no frequency claim"
+        }
+      ],
+      "reusesExistingEntry": false,
+      "existingEntryId": null,
+      "reviewStatus": "project-editorial-screened; human-list-acceptance-pending"
+    },
+    {
+      "order": 145,
+      "expressionId": "ent_expr-i-ll-get-back-to-you",
+      "text": "I'll get back to you.",
+      "standardSpelling": "I'll get back to you.",
+      "normalizedText": "i'll get back to you",
+      "utteranceType": "statement",
+      "recommendedCEFR": "A2",
+      "cefrBasis": "project-editorial",
+      "scene": "work",
+      "sceneZh": "基础工作交流",
+      "primaryCommunicativePurposeZh": "承诺回复",
+      "usageSummaryZh": "表示稍后再给明确答复",
+      "politeness": "neutral",
+      "hasUsefulVariant": false,
+      "variants": [],
+      "selectionReasonZh": "可在基础工作交流中独立完成“承诺回复”这一交流任务。",
+      "sourceEvidence": [
+        {
+          "source": "project-editorial",
+          "sourceVersion": "a1-a2-expression-list-v1",
+          "scope": "selection-and-recommended-level; no frequency claim"
+        }
+      ],
+      "reusesExistingEntry": false,
+      "existingEntryId": null,
+      "reviewStatus": "project-editorial-screened; human-list-acceptance-pending"
+    },
+    {
+      "order": 146,
+      "expressionId": "ent_expr-sorry-for-the-delay",
+      "text": "Sorry for the delay.",
+      "standardSpelling": "Sorry for the delay.",
+      "normalizedText": "sorry for the delay",
+      "utteranceType": "statement",
+      "recommendedCEFR": "A2",
+      "cefrBasis": "project-editorial",
+      "scene": "work",
+      "sceneZh": "基础工作交流",
+      "primaryCommunicativePurposeZh": "为延误道歉",
+      "usageSummaryZh": "回复晚或事情拖延时致歉",
+      "politeness": "polite",
+      "hasUsefulVariant": false,
+      "variants": [],
+      "selectionReasonZh": "可在基础工作交流中独立完成“为延误道歉”这一交流任务。",
+      "sourceEvidence": [
+        {
+          "source": "project-editorial",
+          "sourceVersion": "a1-a2-expression-list-v1",
+          "scope": "selection-and-recommended-level; no frequency claim"
+        }
+      ],
+      "reusesExistingEntry": false,
+      "existingEntryId": null,
+      "reviewStatus": "project-editorial-screened; human-list-acceptance-pending"
+    },
+    {
+      "order": 147,
+      "expressionId": "ent_expr-thanks-for-your-help",
+      "text": "Thanks for your help.",
+      "standardSpelling": "Thanks for your help.",
+      "normalizedText": "thanks for your help",
+      "utteranceType": "statement",
+      "recommendedCEFR": "A1",
+      "cefrBasis": "project-editorial",
+      "scene": "work",
+      "sceneZh": "基础工作交流",
+      "primaryCommunicativePurposeZh": "感谢协助",
+      "usageSummaryZh": "完成任务后感谢对方帮忙",
+      "politeness": "warm",
+      "hasUsefulVariant": false,
+      "variants": [],
+      "selectionReasonZh": "可在基础工作交流中独立完成“感谢协助”这一交流任务。",
+      "sourceEvidence": [
+        {
+          "source": "project-editorial",
+          "sourceVersion": "a1-a2-expression-list-v1",
+          "scope": "selection-and-recommended-level; no frequency claim"
+        }
+      ],
+      "reusesExistingEntry": false,
+      "existingEntryId": null,
+      "reviewStatus": "project-editorial-screened; human-list-acceptance-pending"
+    },
+    {
+      "order": 148,
+      "expressionId": "ent_expr-is-there-anything-else-you-need",
+      "text": "Is there anything else you need?",
+      "standardSpelling": "Is there anything else you need?",
+      "normalizedText": "is there anything else you need?",
+      "utteranceType": "question",
+      "recommendedCEFR": "A2",
+      "cefrBasis": "project-editorial",
+      "scene": "work",
+      "sceneZh": "基础工作交流",
+      "primaryCommunicativePurposeZh": "确认需求",
+      "usageSummaryZh": "询问对方还有没有其他需要",
+      "politeness": "polite",
+      "hasUsefulVariant": false,
+      "variants": [],
+      "selectionReasonZh": "可在基础工作交流中独立完成“确认需求”这一交流任务。",
+      "sourceEvidence": [
+        {
+          "source": "project-editorial",
+          "sourceVersion": "a1-a2-expression-list-v1",
+          "scope": "selection-and-recommended-level; no frequency claim"
+        }
+      ],
+      "reusesExistingEntry": false,
+      "existingEntryId": null,
+      "reviewStatus": "project-editorial-screened; human-list-acceptance-pending"
+    },
+    {
+      "order": 149,
+      "expressionId": "ent_expr-could-you-confirm-the-time",
+      "text": "Could you confirm the time?",
+      "standardSpelling": "Could you confirm the time?",
+      "normalizedText": "could you confirm the time?",
+      "utteranceType": "question",
+      "recommendedCEFR": "A2",
+      "cefrBasis": "project-editorial",
+      "scene": "work",
+      "sceneZh": "基础工作交流",
+      "primaryCommunicativePurposeZh": "核对时间",
+      "usageSummaryZh": "请对方确认约定的时间",
+      "politeness": "polite",
+      "hasUsefulVariant": false,
+      "variants": [],
+      "selectionReasonZh": "可在基础工作交流中独立完成“核对时间”这一交流任务。",
+      "sourceEvidence": [
+        {
+          "source": "project-editorial",
+          "sourceVersion": "a1-a2-expression-list-v1",
+          "scope": "selection-and-recommended-level; no frequency claim"
+        }
+      ],
+      "reusesExistingEntry": false,
+      "existingEntryId": null,
+      "reviewStatus": "project-editorial-screened; human-list-acceptance-pending"
+    },
+    {
+      "order": 150,
+      "expressionId": "ent_expr-i-ll-check-and-let-you-know",
+      "text": "I'll check and let you know.",
+      "standardSpelling": "I'll check and let you know.",
+      "normalizedText": "i'll check and let you know",
+      "utteranceType": "statement",
+      "recommendedCEFR": "A2",
+      "cefrBasis": "project-editorial",
+      "scene": "work",
+      "sceneZh": "基础工作交流",
+      "primaryCommunicativePurposeZh": "核查后回复",
+      "usageSummaryZh": "先核对信息再答复",
+      "politeness": "neutral",
+      "hasUsefulVariant": false,
+      "variants": [],
+      "selectionReasonZh": "先核对信息再答复，适合工作服务情境。",
+      "sourceEvidence": [
+        {
+          "source": "project-editorial",
+          "sourceVersion": "a1-a2-expression-list-v1",
+          "scope": "selection-and-recommended-level; no frequency claim"
+        }
+      ],
+      "reusesExistingEntry": false,
+      "existingEntryId": null,
+      "reviewStatus": "project-editorial-screened; human-list-acceptance-pending"
+    }
+  ]
+}

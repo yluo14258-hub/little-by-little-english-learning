@@ -1,0 +1,547 @@
+{
+  "version": "core-word-finalization-v1",
+  "accepted": [
+    {
+      "word": "additional",
+      "reason": "Britfone phonetic alternates retained for the same V1 teaching sense; no exclusive context asserted."
+    },
+    {
+      "word": "adult",
+      "reason": "Britfone phonetic alternates retained for the same V1 teaching sense; no exclusive context asserted."
+    },
+    {
+      "word": "advertisement",
+      "reason": "Britfone phonetic alternates retained for the same V1 teaching sense; no exclusive context asserted."
+    },
+    {
+      "word": "again",
+      "reason": "Britfone phonetic alternates retained for the same V1 teaching sense; no exclusive context asserted."
+    },
+    {
+      "word": "against",
+      "reason": "Britfone phonetic alternates retained for the same V1 teaching sense; no exclusive context asserted."
+    },
+    {
+      "word": "always",
+      "reason": "Britfone phonetic alternates retained for the same V1 teaching sense; no exclusive context asserted."
+    },
+    {
+      "word": "anxious",
+      "reason": "Britfone phonetic alternates retained for the same V1 teaching sense; no exclusive context asserted."
+    },
+    {
+      "word": "anybody",
+      "reason": "Britfone phonetic alternates retained for the same V1 teaching sense; no exclusive context asserted."
+    },
+    {
+      "word": "anyone",
+      "reason": "Britfone phonetic alternates retained for the same V1 teaching sense; no exclusive context asserted."
+    },
+    {
+      "word": "appropriate",
+      "reason": "Primary adjective; alternate ending belongs to the verb."
+    },
+    {
+      "word": "association",
+      "reason": "Britfone phonetic alternates retained for the same V1 teaching sense; no exclusive context asserted."
+    },
+    {
+      "word": "average",
+      "reason": "Britfone phonetic alternates retained for the same V1 teaching sense; no exclusive context asserted."
+    },
+    {
+      "word": "businessman",
+      "reason": "Britfone phonetic alternates retained for the same V1 teaching sense; no exclusive context asserted."
+    },
+    {
+      "word": "camera",
+      "reason": "Britfone phonetic alternates retained for the same V1 teaching sense; no exclusive context asserted."
+    },
+    {
+      "word": "chocolate",
+      "reason": "Britfone phonetic alternates retained for the same V1 teaching sense; no exclusive context asserted."
+    },
+    {
+      "word": "clothes",
+      "reason": "Britfone phonetic alternates retained for the same V1 teaching sense; no exclusive context asserted."
+    },
+    {
+      "word": "concert",
+      "reason": "Primary concert noun; alternate stress belongs to another use."
+    },
+    {
+      "word": "contest",
+      "reason": "Primary contest noun; alternate stress belongs to the verb."
+    },
+    {
+      "word": "contrast",
+      "reason": "Primary contrast noun; alternate stress belongs to the verb."
+    },
+    {
+      "word": "desert",
+      "reason": "Primary desert noun; alternate stress belongs to the verb."
+    },
+    {
+      "word": "difference",
+      "reason": "Britfone phonetic alternates retained for the same V1 teaching sense; no exclusive context asserted."
+    },
+    {
+      "word": "different",
+      "reason": "Britfone phonetic alternates retained for the same V1 teaching sense; no exclusive context asserted."
+    },
+    {
+      "word": "direct",
+      "reason": "Britfone phonetic alternates retained for the same V1 teaching sense; no exclusive context asserted."
+    },
+    {
+      "word": "direction",
+      "reason": "Britfone phonetic alternates retained for the same V1 teaching sense; no exclusive context asserted."
+    },
+    {
+      "word": "director",
+      "reason": "Britfone phonetic alternates retained for the same V1 teaching sense; no exclusive context asserted."
+    },
+    {
+      "word": "either",
+      "reason": "Britfone phonetic alternates retained for the same V1 teaching sense; no exclusive context asserted."
+    },
+    {
+      "word": "elementary",
+      "reason": "Britfone phonetic alternates retained for the same V1 teaching sense; no exclusive context asserted."
+    },
+    {
+      "word": "empty",
+      "reason": "Britfone phonetic alternates retained for the same V1 teaching sense; no exclusive context asserted."
+    },
+    {
+      "word": "encourage",
+      "reason": "Britfone phonetic alternates retained for the same V1 teaching sense; no exclusive context asserted."
+    },
+    {
+      "word": "enjoy",
+      "reason": "Britfone phonetic alternates retained for the same V1 teaching sense; no exclusive context asserted."
+    },
+    {
+      "word": "especially",
+      "reason": "Britfone phonetic alternates retained for the same V1 teaching sense; no exclusive context asserted."
+    },
+    {
+      "word": "every",
+      "reason": "Britfone phonetic alternates retained for the same V1 teaching sense; no exclusive context asserted."
+    },
+    {
+      "word": "excuse",
+      "reason": "Primary excuse noun /s/; /z/ belongs to the verb."
+    },
+    {
+      "word": "extremely",
+      "reason": "Britfone phonetic alternates retained for the same V1 teaching sense; no exclusive context asserted."
+    },
+    {
+      "word": "family",
+      "reason": "Britfone phonetic alternates retained for the same V1 teaching sense; no exclusive context asserted."
+    },
+    {
+      "word": "February",
+      "reason": "Britfone phonetic alternates retained for the same V1 teaching sense; no exclusive context asserted."
+    },
+    {
+      "word": "for",
+      "reason": "Britfone strong/weak or context forms retained; existing primary display stays."
+    },
+    {
+      "word": "fortune",
+      "reason": "Britfone phonetic alternates retained for the same V1 teaching sense; no exclusive context asserted."
+    },
+    {
+      "word": "Friday",
+      "reason": "Britfone phonetic alternates retained for the same V1 teaching sense; no exclusive context asserted."
+    },
+    {
+      "word": "friendship",
+      "reason": "Britfone phonetic alternates retained for the same V1 teaching sense; no exclusive context asserted."
+    },
+    {
+      "word": "garage",
+      "reason": "Britfone phonetic alternates retained for the same V1 teaching sense; no exclusive context asserted."
+    },
+    {
+      "word": "government",
+      "reason": "Britfone phonetic alternates retained for the same V1 teaching sense; no exclusive context asserted."
+    },
+    {
+      "word": "gradually",
+      "reason": "Britfone phonetic alternates retained for the same V1 teaching sense; no exclusive context asserted."
+    },
+    {
+      "word": "graduate",
+      "reason": "Primary graduate verb; alternate belongs to noun/adjective."
+    },
+    {
+      "word": "grandfather",
+      "reason": "Britfone phonetic alternates retained for the same V1 teaching sense; no exclusive context asserted."
+    },
+    {
+      "word": "grandma",
+      "reason": "Britfone phonetic alternates retained for the same V1 teaching sense; no exclusive context asserted."
+    },
+    {
+      "word": "grandmother",
+      "reason": "Britfone phonetic alternates retained for the same V1 teaching sense; no exclusive context asserted."
+    },
+    {
+      "word": "grandpa",
+      "reason": "Britfone phonetic alternates retained for the same V1 teaching sense; no exclusive context asserted."
+    },
+    {
+      "word": "grandson",
+      "reason": "Britfone phonetic alternates retained for the same V1 teaching sense; no exclusive context asserted."
+    },
+    {
+      "word": "have",
+      "reason": "Britfone strong/weak or context forms retained; existing primary display stays."
+    },
+    {
+      "word": "hello",
+      "reason": "Britfone phonetic alternates retained for the same V1 teaching sense; no exclusive context asserted."
+    },
+    {
+      "word": "him",
+      "reason": "Britfone strong/weak or context forms retained; existing primary display stays."
+    },
+    {
+      "word": "history",
+      "reason": "Britfone phonetic alternates retained for the same V1 teaching sense; no exclusive context asserted."
+    },
+    {
+      "word": "hundred",
+      "reason": "Britfone phonetic alternates retained for the same V1 teaching sense; no exclusive context asserted."
+    },
+    {
+      "word": "interest",
+      "reason": "Britfone phonetic alternates retained for the same V1 teaching sense; no exclusive context asserted."
+    },
+    {
+      "word": "interested",
+      "reason": "Britfone phonetic alternates retained for the same V1 teaching sense; no exclusive context asserted."
+    },
+    {
+      "word": "interesting",
+      "reason": "Britfone phonetic alternates retained for the same V1 teaching sense; no exclusive context asserted."
+    },
+    {
+      "word": "into",
+      "reason": "Britfone strong/weak or context forms retained; existing primary display stays."
+    },
+    {
+      "word": "jewellery",
+      "reason": "Britfone phonetic alternates retained for the same V1 teaching sense; no exclusive context asserted."
+    },
+    {
+      "word": "job",
+      "reason": "Primary common noun /dZOb/; the alternate is a distinct proper-name reading, outside the taught sense."
+    },
+    {
+      "word": "July",
+      "reason": "Britfone phonetic alternates retained for the same V1 teaching sense; no exclusive context asserted."
+    },
+    {
+      "word": "just",
+      "reason": "Britfone strong/weak or context forms retained; existing primary display stays."
+    },
+    {
+      "word": "kilometre",
+      "reason": "Britfone phonetic alternates retained for the same V1 teaching sense; no exclusive context asserted."
+    },
+    {
+      "word": "landscape",
+      "reason": "Britfone phonetic alternates retained for the same V1 teaching sense; no exclusive context asserted."
+    },
+    {
+      "word": "lawyer",
+      "reason": "Britfone phonetic alternates retained for the same V1 teaching sense; no exclusive context asserted."
+    },
+    {
+      "word": "lead",
+      "reason": "Primary leadership noun /li:d/; /led/ belongs to metal sense."
+    },
+    {
+      "word": "leisure",
+      "reason": "Britfone phonetic alternates retained for the same V1 teaching sense; no exclusive context asserted."
+    },
+    {
+      "word": "live",
+      "reason": "Primary live verb /lIv/; /laIv/ belongs to adjective."
+    },
+    {
+      "word": "minute",
+      "reason": "Primary minute noun; alternate belongs to adjective."
+    },
+    {
+      "word": "Monday",
+      "reason": "Britfone phonetic alternates retained for the same V1 teaching sense; no exclusive context asserted."
+    },
+    {
+      "word": "national",
+      "reason": "Britfone phonetic alternates retained for the same V1 teaching sense; no exclusive context asserted."
+    },
+    {
+      "word": "natural",
+      "reason": "Britfone phonetic alternates retained for the same V1 teaching sense; no exclusive context asserted."
+    },
+    {
+      "word": "nice",
+      "reason": "Primary adjective /naIs/; the alternate is a distinct proper-name reading, outside the taught sense."
+    },
+    {
+      "word": "nobody",
+      "reason": "Britfone phonetic alternates retained for the same V1 teaching sense; no exclusive context asserted."
+    },
+    {
+      "word": "of",
+      "reason": "Britfone strong/weak or context forms retained; existing primary display stays."
+    },
+    {
+      "word": "often",
+      "reason": "Britfone phonetic alternates retained for the same V1 teaching sense; no exclusive context asserted."
+    },
+    {
+      "word": "opera",
+      "reason": "Britfone phonetic alternates retained for the same V1 teaching sense; no exclusive context asserted."
+    },
+    {
+      "word": "opposite",
+      "reason": "Britfone phonetic alternates retained for the same V1 teaching sense; no exclusive context asserted."
+    },
+    {
+      "word": "perfect",
+      "reason": "Primary perfect adjective; alternate stress belongs to verb."
+    },
+    {
+      "word": "perfume",
+      "reason": "Primary perfume noun; alternate stress belongs to verb."
+    },
+    {
+      "word": "poor",
+      "reason": "Britfone phonetic alternates retained for the same V1 teaching sense; no exclusive context asserted."
+    },
+    {
+      "word": "portrait",
+      "reason": "Britfone phonetic alternates retained for the same V1 teaching sense; no exclusive context asserted."
+    },
+    {
+      "word": "present",
+      "reason": "Primary present noun; alternate stress belongs to verb."
+    },
+    {
+      "word": "produce",
+      "reason": "Primary produce verb; alternate stress belongs to noun."
+    },
+    {
+      "word": "quarter",
+      "reason": "Britfone phonetic alternates retained for the same V1 teaching sense; no exclusive context asserted."
+    },
+    {
+      "word": "reading",
+      "reason": "Primary reading noun /ri:dIN/; alternate not this sense."
+    },
+    {
+      "word": "record",
+      "reason": "Primary stress retained for current item; alternate belongs to another POS."
+    },
+    {
+      "word": "research",
+      "reason": "Britfone phonetic alternates retained for the same V1 teaching sense; no exclusive context asserted."
+    },
+    {
+      "word": "restaurant",
+      "reason": "Britfone phonetic alternates retained for the same V1 teaching sense; no exclusive context asserted."
+    },
+    {
+      "word": "roof",
+      "reason": "Britfone phonetic alternates retained for the same V1 teaching sense; no exclusive context asserted."
+    },
+    {
+      "word": "row",
+      "reason": "Primary row noun /r@U/; alternate belongs to quarrel sense."
+    },
+    {
+      "word": "salt",
+      "reason": "Britfone phonetic alternates retained for the same V1 teaching sense; no exclusive context asserted."
+    },
+    {
+      "word": "sandwich",
+      "reason": "Britfone phonetic alternates retained for the same V1 teaching sense; no exclusive context asserted."
+    },
+    {
+      "word": "Saturday",
+      "reason": "Britfone phonetic alternates retained for the same V1 teaching sense; no exclusive context asserted."
+    },
+    {
+      "word": "second",
+      "reason": "Primary ordinal/time unit; alternate stress belongs to verb."
+    },
+    {
+      "word": "separate",
+      "reason": "Primary separate adjective; alternate ending belongs to verb."
+    },
+    {
+      "word": "several",
+      "reason": "Britfone phonetic alternates retained for the same V1 teaching sense; no exclusive context asserted."
+    },
+    {
+      "word": "shall",
+      "reason": "Britfone strong/weak or context forms retained; existing primary display stays."
+    },
+    {
+      "word": "software",
+      "reason": "Britfone phonetic alternates retained for the same V1 teaching sense; no exclusive context asserted."
+    },
+    {
+      "word": "somebody",
+      "reason": "Britfone phonetic alternates retained for the same V1 teaching sense; no exclusive context asserted."
+    },
+    {
+      "word": "statue",
+      "reason": "Britfone phonetic alternates retained for the same V1 teaching sense; no exclusive context asserted."
+    },
+    {
+      "word": "strength",
+      "reason": "Britfone phonetic alternates retained for the same V1 teaching sense; no exclusive context asserted."
+    },
+    {
+      "word": "subject",
+      "reason": "Primary subject noun; alternate stress belongs to verb."
+    },
+    {
+      "word": "Sunday",
+      "reason": "Britfone phonetic alternates retained for the same V1 teaching sense; no exclusive context asserted."
+    },
+    {
+      "word": "survey",
+      "reason": "Primary survey noun; alternate stress belongs to verb."
+    },
+    {
+      "word": "tear",
+      "reason": "Primary tear noun /tI@/; alternate belongs to rip sense."
+    },
+    {
+      "word": "temperature",
+      "reason": "Britfone phonetic alternates retained for the same V1 teaching sense; no exclusive context asserted."
+    },
+    {
+      "word": "than",
+      "reason": "Britfone strong/weak or context forms retained; existing primary display stays."
+    },
+    {
+      "word": "that",
+      "reason": "Britfone strong/weak or context forms retained; existing primary display stays."
+    },
+    {
+      "word": "the",
+      "reason": "Britfone strong/weak or context forms retained; existing primary display stays."
+    },
+    {
+      "word": "them",
+      "reason": "Britfone strong/weak or context forms retained; existing primary display stays."
+    },
+    {
+      "word": "themselves",
+      "reason": "Britfone phonetic alternates retained for the same V1 teaching sense; no exclusive context asserted."
+    },
+    {
+      "word": "Thursday",
+      "reason": "Britfone phonetic alternates retained for the same V1 teaching sense; no exclusive context asserted."
+    },
+    {
+      "word": "to",
+      "reason": "Primary weak /tə/; Britfone also records /tʊ/ and stressed /tuː/. Usage is not mapped separately to each LearningItem."
+    },
+    {
+      "word": "today",
+      "reason": "Britfone phonetic alternates retained for the same V1 teaching sense; no exclusive context asserted."
+    },
+    {
+      "word": "towards",
+      "reason": "Britfone phonetic alternates retained for the same V1 teaching sense; no exclusive context asserted."
+    },
+    {
+      "word": "Tuesday",
+      "reason": "Britfone phonetic alternates retained for the same V1 teaching sense; no exclusive context asserted."
+    },
+    {
+      "word": "vacation",
+      "reason": "Britfone phonetic alternates retained for the same V1 teaching sense; no exclusive context asserted."
+    },
+    {
+      "word": "violent",
+      "reason": "Britfone phonetic alternates retained for the same V1 teaching sense; no exclusive context asserted."
+    },
+    {
+      "word": "Wednesday",
+      "reason": "Britfone phonetic alternates retained for the same V1 teaching sense; no exclusive context asserted."
+    },
+    {
+      "word": "will",
+      "reason": "Britfone strong/weak or context forms retained; existing primary display stays."
+    },
+    {
+      "word": "wind",
+      "reason": "Primary wind noun /wInd/; alternate belongs to winding verb."
+    },
+    {
+      "word": "windy",
+      "reason": "Primary windy adjective /wIndi/; alternate belongs to winding sense."
+    },
+    {
+      "word": "with",
+      "reason": "Britfone phonetic alternates retained for the same V1 teaching sense; no exclusive context asserted."
+    },
+    {
+      "word": "within",
+      "reason": "Britfone phonetic alternates retained for the same V1 teaching sense; no exclusive context asserted."
+    },
+    {
+      "word": "without",
+      "reason": "Britfone phonetic alternates retained for the same V1 teaching sense; no exclusive context asserted."
+    },
+    {
+      "word": "year",
+      "reason": "Britfone phonetic alternates retained for the same V1 teaching sense; no exclusive context asserted."
+    },
+    {
+      "word": "yesterday",
+      "reason": "Britfone phonetic alternates retained for the same V1 teaching sense; no exclusive context asserted."
+    },
+    {
+      "word": "you",
+      "reason": "Britfone strong/weak or context forms retained; existing primary display stays."
+    },
+    {
+      "word": "your",
+      "reason": "Britfone strong/weak or context forms retained; existing primary display stays."
+    },
+    {
+      "word": "yours",
+      "reason": "Britfone phonetic alternates retained for the same V1 teaching sense; no exclusive context asserted."
+    },
+    {
+      "word": "yourself",
+      "reason": "Britfone strong/weak or context forms retained; existing primary display stays."
+    }
+  ],
+  "unresolved": [
+    {
+      "word": "close",
+      "reason": "Adjective /s/ and verb /z/ need item-level pronunciation linkage."
+    },
+    {
+      "word": "contact",
+      "reason": "Noun and verb stress variants need item-level confirmation."
+    },
+    {
+      "word": "use",
+      "reason": "Noun /s/ and verb /z/ need item-level pronunciation linkage."
+    }
+  ]
+}

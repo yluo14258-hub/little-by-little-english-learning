@@ -1,0 +1,243 @@
+word	CEFR	POS	NGSL rank	NGSL-Spoken rank	topic	score	reason codes	Entry ID
+programme	A1	noun	240	347	Hobbies and pastimes,Free time, entertainment	88	variant-review:sense-dependent-spelling	ent_programme
+story	A1	noun	306	396	Books and literature,Free time, entertainment	86	variant-review:source-mixes-distinct-senses	ent_story
+doctor	A1	noun	763	574	Work and jobs,Personal identification	84	variant-review:abbreviation-not-spelling	ent_doctor
+practice	A1	noun,verb	484		Hobbies and pastimes	81	missing-spoken-evidence,multiple-pos-records,variant-review:pos-dependent-spelling	ent_practice
+a.m.	A1	adverb				73	missing-ngsl-evidence,missing-spoken-evidence,no-topic-evidence,variant-review:alias-collides-with-am-verb	ent_am-time
+mommy	A1	noun				70	missing-ngsl-evidence,missing-spoken-evidence,no-topic-evidence,variant-review:british-form-not-in-source	ent_mommy
+license	A2	verb	1583			66	missing-spoken-evidence,no-topic-evidence,a2-entry,variant-review:pos-dependent-spelling	ent_license
+astronaut	A2	noun			Work and jobs,Personal identification	62	missing-ngsl-evidence,missing-spoken-evidence,a2-entry,low-daily-utility-review	ent_astronaut
+atom	A2	noun			Education	62	missing-ngsl-evidence,missing-spoken-evidence,a2-entry,low-daily-utility-review	ent_atom
+chimpanzee	A2	noun			Education	62	missing-ngsl-evidence,missing-spoken-evidence,a2-entry,low-daily-utility-review	ent_chimpanzee
+hip-hop	A2	noun			Hobbies and pastimes,Free time, entertainment	62	missing-ngsl-evidence,missing-spoken-evidence,a2-entry,variant-review:mixed-word-phrase	ent_hip-hop
+penfriend	A2	noun			Relations with other people	62	missing-ngsl-evidence,missing-spoken-evidence,a2-entry,variant-review:mixed-word-phrase	ent_penfriend
+spaceship	A2	noun			News, lifestyles and current affairs,Travel	62	missing-ngsl-evidence,missing-spoken-evidence,a2-entry,low-daily-utility-review	ent_spaceship
+superstar	A2	noun			Media,Relations with other people	62	missing-ngsl-evidence,missing-spoken-evidence,a2-entry,low-daily-utility-review	ent_superstar
+symphony	A2	noun			Arts,Free time, entertainment	62	missing-ngsl-evidence,missing-spoken-evidence,a2-entry,low-daily-utility-review	ent_symphony
+advanced	A2	adjective				60	missing-ngsl-evidence,missing-spoken-evidence,no-topic-evidence,a2-entry	ent_advanced
+aged	A2	adjective				60	missing-ngsl-evidence,missing-spoken-evidence,no-topic-evidence,a2-entry	ent_aged
+ambition	A2	noun				60	missing-ngsl-evidence,missing-spoken-evidence,no-topic-evidence,a2-entry	ent_ambition
+amused	A2	adjective				60	missing-ngsl-evidence,missing-spoken-evidence,no-topic-evidence,a2-entry	ent_amused
+angrily	A2	adverb				60	missing-ngsl-evidence,missing-spoken-evidence,no-topic-evidence,a2-entry	ent_angrily
+annoy	A2	verb				60	missing-ngsl-evidence,missing-spoken-evidence,no-topic-evidence,a2-entry	ent_annoy
+annoying	A2	adjective				60	missing-ngsl-evidence,missing-spoken-evidence,no-topic-evidence,a2-entry	ent_annoying
+armed	A2	adjective				60	missing-ngsl-evidence,missing-spoken-evidence,no-topic-evidence,a2-entry	ent_armed
+artificial	A2	adjective				60	missing-ngsl-evidence,missing-spoken-evidence,no-topic-evidence,a2-entry	ent_artificial
+asleep	A2	adjective				60	missing-ngsl-evidence,missing-spoken-evidence,no-topic-evidence,a2-entry	ent_asleep
+audio	A2	adjective				60	missing-ngsl-evidence,missing-spoken-evidence,no-topic-evidence,a2-entry	ent_audio
+automatic	A2	adjective				60	missing-ngsl-evidence,missing-spoken-evidence,no-topic-evidence,a2-entry	ent_automatic
+bake	A2	verb				60	missing-ngsl-evidence,missing-spoken-evidence,no-topic-evidence,a2-entry	ent_bake
+battery	A2	noun				60	missing-ngsl-evidence,missing-spoken-evidence,no-topic-evidence,a2-entry	ent_battery
+been	A2	verb				60	missing-ngsl-evidence,missing-spoken-evidence,no-topic-evidence,a2-entry	ent_been
+beg	A2	verb				60	missing-ngsl-evidence,missing-spoken-evidence,no-topic-evidence,a2-entry	ent_beg
+beginning	A2	noun				60	missing-ngsl-evidence,missing-spoken-evidence,no-topic-evidence,a2-entry	ent_beginning
+belly	A2	noun				60	missing-ngsl-evidence,missing-spoken-evidence,no-topic-evidence,a2-entry	ent_belly
+blonde	A2	adjective				60	missing-ngsl-evidence,missing-spoken-evidence,no-topic-evidence,a2-entry	ent_blonde
+boil	A2	verb				60	missing-ngsl-evidence,missing-spoken-evidence,no-topic-evidence,a2-entry	ent_boil
+boiled	A2	adjective				60	missing-ngsl-evidence,missing-spoken-evidence,no-topic-evidence,a2-entry	ent_boiled
+bored	A2	adjective				60	missing-ngsl-evidence,missing-spoken-evidence,no-topic-evidence,a2-entry	ent_bored
+brainstorm	A2	noun				60	missing-ngsl-evidence,missing-spoken-evidence,no-topic-evidence,a2-entry	ent_brainstorm
+brake	A2	noun				60	missing-ngsl-evidence,missing-spoken-evidence,no-topic-evidence,a2-entry	ent_brake
+brave	A2	adjective				60	missing-ngsl-evidence,missing-spoken-evidence,no-topic-evidence,a2-entry	ent_brave
+bug	A2	noun				60	missing-ngsl-evidence,missing-spoken-evidence,no-topic-evidence,a2-entry	ent_bug
+bulb	A2	noun				60	missing-ngsl-evidence,missing-spoken-evidence,no-topic-evidence,a2-entry	ent_bulb
+centimetre	A2	noun				60	missing-ngsl-evidence,missing-spoken-evidence,no-topic-evidence,a2-entry	ent_centimetre
+cheer	A2	verb				60	missing-ngsl-evidence,missing-spoken-evidence,no-topic-evidence,a2-entry	ent_cheer
+chirp	A2	noun				60	missing-ngsl-evidence,missing-spoken-evidence,no-topic-evidence,a2-entry	ent_chirp
+clone	A2	verb				60	missing-ngsl-evidence,missing-spoken-evidence,no-topic-evidence,a2-entry	ent_clone
+clown	A2	noun				60	missing-ngsl-evidence,missing-spoken-evidence,no-topic-evidence,a2-entry	ent_clown
+comparative	A2	noun				60	missing-ngsl-evidence,missing-spoken-evidence,no-topic-evidence,a2-entry	ent_comparative
+confused	A2	adjective				60	missing-ngsl-evidence,missing-spoken-evidence,no-topic-evidence,a2-entry	ent_confused
+convenience	A2	noun				60	missing-ngsl-evidence,missing-spoken-evidence,no-topic-evidence,a2-entry	ent_convenience
+convenient	A2	adjective				60	missing-ngsl-evidence,missing-spoken-evidence,no-topic-evidence,a2-entry	ent_convenient
+cooking	A2	noun				60	missing-ngsl-evidence,missing-spoken-evidence,no-topic-evidence,a2-entry	ent_cooking
+cooler	A2	noun				60	missing-ngsl-evidence,missing-spoken-evidence,no-topic-evidence,a2-entry	ent_cooler
+correctly	A2	adverb				60	missing-ngsl-evidence,missing-spoken-evidence,no-topic-evidence,a2-entry	ent_correctly
+creativity	A2	noun				60	missing-ngsl-evidence,missing-spoken-evidence,no-topic-evidence,a2-entry	ent_creativity
+crisp	A2	noun				60	missing-ngsl-evidence,missing-spoken-evidence,no-topic-evidence,a2-entry	ent_crisp
+crowded	A2	adjective				60	missing-ngsl-evidence,missing-spoken-evidence,no-topic-evidence,a2-entry	ent_crowded
+crown	A2	noun				60	missing-ngsl-evidence,missing-spoken-evidence,no-topic-evidence,a2-entry	ent_crown
+daylight	A2	noun				60	missing-ngsl-evidence,missing-spoken-evidence,no-topic-evidence,a2-entry	ent_daylight
+developed	A2	adjective				60	missing-ngsl-evidence,missing-spoken-evidence,no-topic-evidence,a2-entry	ent_developed
+dinosaur	A2	noun				60	missing-ngsl-evidence,missing-spoken-evidence,no-topic-evidence,a2-entry	ent_dinosaur
+disadvantage	A2	noun				60	missing-ngsl-evidence,missing-spoken-evidence,no-topic-evidence,a2-entry	ent_disadvantage
+disappointed	A2	adjective				60	missing-ngsl-evidence,missing-spoken-evidence,no-topic-evidence,a2-entry	ent_disappointed
+disappointing	A2	adjective				60	missing-ngsl-evidence,missing-spoken-evidence,no-topic-evidence,a2-entry	ent_disappointing
+dishonest	A2	adjective				60	missing-ngsl-evidence,missing-spoken-evidence,no-topic-evidence,a2-entry	ent_dishonest
+dizzy	A2	adjective				60	missing-ngsl-evidence,missing-spoken-evidence,no-topic-evidence,a2-entry	ent_dizzy
+done	A2	verb				60	missing-ngsl-evidence,missing-spoken-evidence,no-topic-evidence,a2-entry	ent_done
+download	A2	verb				60	missing-ngsl-evidence,missing-spoken-evidence,no-topic-evidence,a2-entry	ent_download
+downstairs	A2	adverb				60	missing-ngsl-evidence,missing-spoken-evidence,no-topic-evidence,a2-entry	ent_downstairs
+downtown	A2	adverb				60	missing-ngsl-evidence,missing-spoken-evidence,no-topic-evidence,a2-entry	ent_downtown
+dressed	A2	adjective				60	missing-ngsl-evidence,missing-spoken-evidence,no-topic-evidence,a2-entry	ent_dressed
+duck	A2	noun				60	missing-ngsl-evidence,missing-spoken-evidence,no-topic-evidence,a2-entry	ent_duck
+elephant	A2	noun				60	missing-ngsl-evidence,missing-spoken-evidence,no-topic-evidence,a2-entry	ent_elephant
+embarrassing	A2	adjective				60	missing-ngsl-evidence,missing-spoken-evidence,no-topic-evidence,a2-entry	ent_embarrassing
+endangered	A2	adjective				60	missing-ngsl-evidence,missing-spoken-evidence,no-topic-evidence,a2-entry	ent_endangered
+ending	A2	noun				60	missing-ngsl-evidence,missing-spoken-evidence,no-topic-evidence,a2-entry	ent_ending
+energetic	A2	adjective				60	missing-ngsl-evidence,missing-spoken-evidence,no-topic-evidence,a2-entry	ent_energetic
+euro	A2	noun				60	missing-ngsl-evidence,missing-spoken-evidence,no-topic-evidence,a2-entry	ent_euro
+fascinating	A2	adjective				60	missing-ngsl-evidence,missing-spoken-evidence,no-topic-evidence,a2-entry	ent_fascinating
+feather	A2	noun				60	missing-ngsl-evidence,missing-spoken-evidence,no-topic-evidence,a2-entry	ent_feather
+flea	A2	noun				60	missing-ngsl-evidence,missing-spoken-evidence,no-topic-evidence,a2-entry	ent_flea
+folder	A2	noun				60	missing-ngsl-evidence,missing-spoken-evidence,no-topic-evidence,a2-entry	ent_folder
+forbid	A2	verb				60	missing-ngsl-evidence,missing-spoken-evidence,no-topic-evidence,a2-entry	ent_forbid
+fortunately	A2	adverb				60	missing-ngsl-evidence,missing-spoken-evidence,no-topic-evidence,a2-entry	ent_fortunately
+frank	A2	adjective				60	missing-ngsl-evidence,missing-spoken-evidence,no-topic-evidence,a2-entry	ent_frank
+fried	A2	adjective				60	missing-ngsl-evidence,missing-spoken-evidence,no-topic-evidence,a2-entry	ent_fried
+frightened	A2	adjective				60	missing-ngsl-evidence,missing-spoken-evidence,no-topic-evidence,a2-entry	ent_frightened
+frightening	A2	adjective				60	missing-ngsl-evidence,missing-spoken-evidence,no-topic-evidence,a2-entry	ent_frightening
+fry	A2	noun				60	missing-ngsl-evidence,missing-spoken-evidence,no-topic-evidence,a2-entry	ent_fry
+given	A2	adjective				60	missing-ngsl-evidence,missing-spoken-evidence,no-topic-evidence,a2-entry	ent_given
+globe	A2	noun				60	missing-ngsl-evidence,missing-spoken-evidence,no-topic-evidence,a2-entry	ent_globe
+good-looking	A2	adjective				60	missing-ngsl-evidence,missing-spoken-evidence,no-topic-evidence,a2-entry	ent_good-looking
+grace	A2	noun				60	missing-ngsl-evidence,missing-spoken-evidence,no-topic-evidence,a2-entry	ent_grace
+gram	A2	noun				60	missing-ngsl-evidence,missing-spoken-evidence,no-topic-evidence,a2-entry	ent_gram
+granny	A2	noun				60	missing-ngsl-evidence,missing-spoken-evidence,no-topic-evidence,a2-entry	ent_granny
+greedy	A2	adjective				60	missing-ngsl-evidence,missing-spoken-evidence,no-topic-evidence,a2-entry	ent_greedy
+grilled	A2	adjective				60	missing-ngsl-evidence,missing-spoken-evidence,no-topic-evidence,a2-entry	ent_grilled
+guidebook	A2	noun				60	missing-ngsl-evidence,missing-spoken-evidence,no-topic-evidence,a2-entry	ent_guidebook
+handicapped	A2	adjective				60	missing-ngsl-evidence,missing-spoken-evidence,no-topic-evidence,a2-entry	ent_handicapped
+happily	A2	adverb				60	missing-ngsl-evidence,missing-spoken-evidence,no-topic-evidence,a2-entry	ent_happily
+harmful	A2	adjective				60	missing-ngsl-evidence,missing-spoken-evidence,no-topic-evidence,a2-entry	ent_harmful
+harmony	A2	noun				60	missing-ngsl-evidence,missing-spoken-evidence,no-topic-evidence,a2-entry	ent_harmony
+harvest	A2	noun				60	missing-ngsl-evidence,missing-spoken-evidence,no-topic-evidence,a2-entry	ent_harvest
+hey	A2	interjection				60	missing-ngsl-evidence,missing-spoken-evidence,no-topic-evidence,a2-entry	ent_hey
+hiking	A2	noun				60	missing-ngsl-evidence,missing-spoken-evidence,no-topic-evidence,a2-entry	ent_hiking
+horror	A2	noun				60	missing-ngsl-evidence,missing-spoken-evidence,no-topic-evidence,a2-entry	ent_horror
+hug	A2	verb				60	missing-ngsl-evidence,missing-spoken-evidence,no-topic-evidence,a2-entry	ent_hug
+ID	A2	noun				60	missing-ngsl-evidence,missing-spoken-evidence,no-topic-evidence,a2-entry	ent_id
+impact	A2	noun				60	missing-ngsl-evidence,missing-spoken-evidence,no-topic-evidence,a2-entry	ent_impact
+impatient	A2	adjective				60	missing-ngsl-evidence,missing-spoken-evidence,no-topic-evidence,a2-entry	ent_impatient
+importantly	A2	adverb				60	missing-ngsl-evidence,missing-spoken-evidence,no-topic-evidence,a2-entry	ent_importantly
+indoor	A2	adjective				60	missing-ngsl-evidence,missing-spoken-evidence,no-topic-evidence,a2-entry	ent_indoor
+inexpensive	A2	adjective				60	missing-ngsl-evidence,missing-spoken-evidence,no-topic-evidence,a2-entry	ent_inexpensive
+insect	A2	noun				60	missing-ngsl-evidence,missing-spoken-evidence,no-topic-evidence,a2-entry	ent_insect
+inspiration	A2	noun				60	missing-ngsl-evidence,missing-spoken-evidence,no-topic-evidence,a2-entry	ent_inspiration
+instant	A2	adjective				60	missing-ngsl-evidence,missing-spoken-evidence,no-topic-evidence,a2-entry	ent_instant
+intelligent	A2	adjective				60	missing-ngsl-evidence,missing-spoken-evidence,no-topic-evidence,a2-entry	ent_intelligent
+invade	A2	verb				60	missing-ngsl-evidence,missing-spoken-evidence,no-topic-evidence,a2-entry	ent_invade
+jelly	A2	noun				60	missing-ngsl-evidence,missing-spoken-evidence,no-topic-evidence,a2-entry	ent_jelly
+junior	A2	adjective				60	missing-ngsl-evidence,missing-spoken-evidence,no-topic-evidence,a2-entry	ent_junior
+kilo	A2	noun				60	missing-ngsl-evidence,missing-spoken-evidence,no-topic-evidence,a2-entry	ent_kilo
+kilogram	A2	noun				60	missing-ngsl-evidence,missing-spoken-evidence,no-topic-evidence,a2-entry	ent_kilogram
+kilometre	A2	noun				60	missing-ngsl-evidence,missing-spoken-evidence,no-topic-evidence,a2-entry	ent_kilometre
+kindly	A2	adjective				60	missing-ngsl-evidence,missing-spoken-evidence,no-topic-evidence,a2-entry	ent_kindly
+kit	A2	noun				60	missing-ngsl-evidence,missing-spoken-evidence,no-topic-evidence,a2-entry	ent_kit
+latest	A2	adjective				60	missing-ngsl-evidence,missing-spoken-evidence,no-topic-evidence,a2-entry	ent_latest
+laziness	A2	noun				60	missing-ngsl-evidence,missing-spoken-evidence,no-topic-evidence,a2-entry	ent_laziness
+left-hand	A2	adjective				60	missing-ngsl-evidence,missing-spoken-evidence,no-topic-evidence,a2-entry	ent_left-hand
+liberty	A2	noun				60	missing-ngsl-evidence,missing-spoken-evidence,no-topic-evidence,a2-entry	ent_liberty
+litre	A2	noun				60	missing-ngsl-evidence,missing-spoken-evidence,no-topic-evidence,a2-entry	ent_litre
+lively	A2	adjective				60	missing-ngsl-evidence,missing-spoken-evidence,no-topic-evidence,a2-entry	ent_lively
+logical	A2	adjective				60	missing-ngsl-evidence,missing-spoken-evidence,no-topic-evidence,a2-entry	ent_logical
+lost	A2	adjective				60	missing-ngsl-evidence,missing-spoken-evidence,no-topic-evidence,a2-entry	ent_lost
+loudly	A2	adverb				60	missing-ngsl-evidence,missing-spoken-evidence,no-topic-evidence,a2-entry	ent_loudly
+luckily	A2	adverb				60	missing-ngsl-evidence,missing-spoken-evidence,no-topic-evidence,a2-entry	ent_luckily
+lyric	A2	adjective				60	missing-ngsl-evidence,missing-spoken-evidence,no-topic-evidence,a2-entry	ent_lyric
+magic	A2	adjective,noun	2592			60	missing-spoken-evidence,no-topic-evidence,lower-general-frequency,a2-entry,multiple-pos-records	ent_magic
+make-up	A2	noun				60	missing-ngsl-evidence,missing-spoken-evidence,no-topic-evidence,a2-entry	ent_make-up
+married	A2	adjective				60	missing-ngsl-evidence,missing-spoken-evidence,no-topic-evidence,a2-entry	ent_married
+marvellous	A2	adjective				60	missing-ngsl-evidence,missing-spoken-evidence,no-topic-evidence,a2-entry	ent_marvellous
+max	A2	noun				60	missing-ngsl-evidence,missing-spoken-evidence,no-topic-evidence,a2-entry	ent_max
+meaning	A2	noun				60	missing-ngsl-evidence,missing-spoken-evidence,no-topic-evidence,a2-entry	ent_meaning
+medal	A2	noun				60	missing-ngsl-evidence,missing-spoken-evidence,no-topic-evidence,a2-entry	ent_medal
+midday	A2	noun				60	missing-ngsl-evidence,missing-spoken-evidence,no-topic-evidence,a2-entry	ent_midday
+midnight	A2	noun				60	missing-ngsl-evidence,missing-spoken-evidence,no-topic-evidence,a2-entry	ent_midnight
+missing	A2	adjective				60	missing-ngsl-evidence,missing-spoken-evidence,no-topic-evidence,a2-entry	ent_missing
+mysterious	A2	adjective				60	missing-ngsl-evidence,missing-spoken-evidence,no-topic-evidence,a2-entry	ent_mysterious
+napkin	A2	noun				60	missing-ngsl-evidence,missing-spoken-evidence,no-topic-evidence,a2-entry	ent_napkin
+noisy	A2	adjective				60	missing-ngsl-evidence,missing-spoken-evidence,no-topic-evidence,a2-entry	ent_noisy
+noon	A2	noun				60	missing-ngsl-evidence,missing-spoken-evidence,no-topic-evidence,a2-entry	ent_noon
+oak	A2	noun				60	missing-ngsl-evidence,missing-spoken-evidence,no-topic-evidence,a2-entry	ent_oak
+Olympic	A2	adjective				60	missing-ngsl-evidence,missing-spoken-evidence,no-topic-evidence,a2-entry	ent_olympic
+organised	A2	adjective				60	missing-ngsl-evidence,missing-spoken-evidence,no-topic-evidence,a2-entry	ent_organised
+overweight	A2	adjective				60	missing-ngsl-evidence,missing-spoken-evidence,no-topic-evidence,a2-entry	ent_overweight
+pacific	A2	adjective				60	missing-ngsl-evidence,missing-spoken-evidence,no-topic-evidence,a2-entry	ent_pacific
+peaceful	A2	adjective				60	missing-ngsl-evidence,missing-spoken-evidence,no-topic-evidence,a2-entry	ent_peaceful
+physically	A2	adverb				60	missing-ngsl-evidence,missing-spoken-evidence,no-topic-evidence,a2-entry	ent_physically
+pilgrim	A2	noun				60	missing-ngsl-evidence,missing-spoken-evidence,no-topic-evidence,a2-entry	ent_pilgrim
+pity	A2	noun				60	missing-ngsl-evidence,missing-spoken-evidence,no-topic-evidence,a2-entry	ent_pity
+playful	A2	adjective				60	missing-ngsl-evidence,missing-spoken-evidence,no-topic-evidence,a2-entry	ent_playful
+pleased	A2	adjective				60	missing-ngsl-evidence,missing-spoken-evidence,no-topic-evidence,a2-entry	ent_pleased
+pleasing	A2	adjective				60	missing-ngsl-evidence,missing-spoken-evidence,no-topic-evidence,a2-entry	ent_pleasing
+polite	A2	adjective				60	missing-ngsl-evidence,missing-spoken-evidence,no-topic-evidence,a2-entry	ent_polite
+pollute	A2	verb				60	missing-ngsl-evidence,missing-spoken-evidence,no-topic-evidence,a2-entry	ent_pollute
+prediction	A2	noun				60	missing-ngsl-evidence,missing-spoken-evidence,no-topic-evidence,a2-entry	ent_prediction
+progressive	A2	adjective				60	missing-ngsl-evidence,missing-spoken-evidence,no-topic-evidence,a2-entry	ent_progressive
+pronounce	A2	verb				60	missing-ngsl-evidence,missing-spoken-evidence,no-topic-evidence,a2-entry	ent_pronounce
+publish	A2	verb				60	missing-ngsl-evidence,missing-spoken-evidence,no-topic-evidence,a2-entry	ent_publish
+quit	A2	verb				60	missing-ngsl-evidence,missing-spoken-evidence,no-topic-evidence,a2-entry	ent_quit
+rating	A2	noun				60	missing-ngsl-evidence,missing-spoken-evidence,no-topic-evidence,a2-entry	ent_rating
+recycle	A2	verb				60	missing-ngsl-evidence,missing-spoken-evidence,no-topic-evidence,a2-entry	ent_recycle
+relaxed	A2	adjective				60	missing-ngsl-evidence,missing-spoken-evidence,no-topic-evidence,a2-entry	ent_relaxed
+retired	A2	adjective				60	missing-ngsl-evidence,missing-spoken-evidence,no-topic-evidence,a2-entry	ent_retired
+reunion	A2	noun				60	missing-ngsl-evidence,missing-spoken-evidence,no-topic-evidence,a2-entry	ent_reunion
+right-hand	A2	adjective				60	missing-ngsl-evidence,missing-spoken-evidence,no-topic-evidence,a2-entry	ent_right-hand
+roast	A2	verb				60	missing-ngsl-evidence,missing-spoken-evidence,no-topic-evidence,a2-entry	ent_roast
+rob	A2	verb				60	missing-ngsl-evidence,missing-spoken-evidence,no-topic-evidence,a2-entry	ent_rob
+robin	A2	noun				60	missing-ngsl-evidence,missing-spoken-evidence,no-topic-evidence,a2-entry	ent_robin
+romance	A2	noun				60	missing-ngsl-evidence,missing-spoken-evidence,no-topic-evidence,a2-entry	ent_romance
+rumour	A2	noun				60	missing-ngsl-evidence,missing-spoken-evidence,no-topic-evidence,a2-entry	ent_rumour
+sadly	A2	adverb				60	missing-ngsl-evidence,missing-spoken-evidence,no-topic-evidence,a2-entry	ent_sadly
+sandy	A2	adjective				60	missing-ngsl-evidence,missing-spoken-evidence,no-topic-evidence,a2-entry	ent_sandy
+scenery	A2	noun				60	missing-ngsl-evidence,missing-spoken-evidence,no-topic-evidence,a2-entry	ent_scenery
+screw	A2	noun				60	missing-ngsl-evidence,missing-spoken-evidence,no-topic-evidence,a2-entry	ent_screw
+script	A2	noun				60	missing-ngsl-evidence,missing-spoken-evidence,no-topic-evidence,a2-entry	ent_script
+sew	A2	verb				60	missing-ngsl-evidence,missing-spoken-evidence,no-topic-evidence,a2-entry	ent_sew
+shorts	A2	noun				60	missing-ngsl-evidence,missing-spoken-evidence,no-topic-evidence,a2-entry,variant-review:source-mixes-distinct-senses	ent_shorts
+silently	A2	adverb				60	missing-ngsl-evidence,missing-spoken-evidence,no-topic-evidence,a2-entry	ent_silently
+sleepless	A2	adjective				60	missing-ngsl-evidence,missing-spoken-evidence,no-topic-evidence,a2-entry	ent_sleepless
+sleepy	A2	adjective				60	missing-ngsl-evidence,missing-spoken-evidence,no-topic-evidence,a2-entry	ent_sleepy
+slim	A2	adjective				60	missing-ngsl-evidence,missing-spoken-evidence,no-topic-evidence,a2-entry	ent_slim
+smoothly	A2	adverb				60	missing-ngsl-evidence,missing-spoken-evidence,no-topic-evidence,a2-entry	ent_smoothly
+softly	A2	adverb				60	missing-ngsl-evidence,missing-spoken-evidence,no-topic-evidence,a2-entry	ent_softly
+someday	A2	adverb				60	missing-ngsl-evidence,missing-spoken-evidence,no-topic-evidence,a2-entry	ent_someday
+spill	A2	verb				60	missing-ngsl-evidence,missing-spoken-evidence,no-topic-evidence,a2-entry	ent_spill
+splash	A2	verb				60	missing-ngsl-evidence,missing-spoken-evidence,no-topic-evidence,a2-entry	ent_splash
+sunflower	A2	noun				60	missing-ngsl-evidence,missing-spoken-evidence,no-topic-evidence,a2-entry	ent_sunflower
+sunlight	A2	noun				60	missing-ngsl-evidence,missing-spoken-evidence,no-topic-evidence,a2-entry	ent_sunlight
+superlative	A2	noun				60	missing-ngsl-evidence,missing-spoken-evidence,no-topic-evidence,a2-entry	ent_superlative
+surprised	A2	adjective				60	missing-ngsl-evidence,missing-spoken-evidence,no-topic-evidence,a2-entry	ent_surprised
+surprising	A2	adjective				60	missing-ngsl-evidence,missing-spoken-evidence,no-topic-evidence,a2-entry	ent_surprising
+swallow	A2	verb				60	missing-ngsl-evidence,missing-spoken-evidence,no-topic-evidence,a2-entry	ent_swallow
+sweat	A2	verb				60	missing-ngsl-evidence,missing-spoken-evidence,no-topic-evidence,a2-entry	ent_sweat
+tablespoon	A2	noun				60	missing-ngsl-evidence,missing-spoken-evidence,no-topic-evidence,a2-entry	ent_tablespoon
+teenage	A2	adjective				60	missing-ngsl-evidence,missing-spoken-evidence,no-topic-evidence,a2-entry	ent_teenage
+terrify	A2	verb				60	missing-ngsl-evidence,missing-spoken-evidence,no-topic-evidence,a2-entry	ent_terrify
+third	A2	adjective				60	missing-ngsl-evidence,missing-spoken-evidence,no-topic-evidence,a2-entry	ent_third
+thirsty	A2	adjective				60	missing-ngsl-evidence,missing-spoken-evidence,no-topic-evidence,a2-entry	ent_thirsty
+thought	A2	noun				60	missing-ngsl-evidence,missing-spoken-evidence,no-topic-evidence,a2-entry	ent_thought
+timetable	A2	noun				60	missing-ngsl-evidence,missing-spoken-evidence,no-topic-evidence,a2-entry	ent_timetable
+uncertain	A2	adjective				60	missing-ngsl-evidence,missing-spoken-evidence,no-topic-evidence,a2-entry	ent_uncertain
+uncomfortable	A2	adjective				60	missing-ngsl-evidence,missing-spoken-evidence,no-topic-evidence,a2-entry	ent_uncomfortable
+underwater	A2	adjective				60	missing-ngsl-evidence,missing-spoken-evidence,no-topic-evidence,a2-entry	ent_underwater
+uneasy	A2	adjective				60	missing-ngsl-evidence,missing-spoken-evidence,no-topic-evidence,a2-entry	ent_uneasy
+unfair	A2	adjective				60	missing-ngsl-evidence,missing-spoken-evidence,no-topic-evidence,a2-entry	ent_unfair
+unforgettable	A2	adjective				60	missing-ngsl-evidence,missing-spoken-evidence,no-topic-evidence,a2-entry	ent_unforgettable
+unhappy	A2	adjective				60	missing-ngsl-evidence,missing-spoken-evidence,no-topic-evidence,a2-entry	ent_unhappy
+unhealthy	A2	adjective				60	missing-ngsl-evidence,missing-spoken-evidence,no-topic-evidence,a2-entry	ent_unhealthy
+unimportant	A2	adjective				60	missing-ngsl-evidence,missing-spoken-evidence,no-topic-evidence,a2-entry	ent_unimportant
+unnecessary	A2	adjective				60	missing-ngsl-evidence,missing-spoken-evidence,no-topic-evidence,a2-entry	ent_unnecessary
+unpleasant	A2	adjective				60	missing-ngsl-evidence,missing-spoken-evidence,no-topic-evidence,a2-entry	ent_unpleasant
+upstairs	A2	adverb				60	missing-ngsl-evidence,missing-spoken-evidence,no-topic-evidence,a2-entry	ent_upstairs
+used	A2	adjective				60	missing-ngsl-evidence,missing-spoken-evidence,no-topic-evidence,a2-entry	ent_used
+washing-up	A2	noun				60	missing-ngsl-evidence,missing-spoken-evidence,no-topic-evidence,a2-entry	ent_washing-up
+weekday	A2	noun				60	missing-ngsl-evidence,missing-spoken-evidence,no-topic-evidence,a2-entry	ent_weekday
+weekly	A2	adjective,adverb	2661			60	missing-spoken-evidence,no-topic-evidence,lower-general-frequency,a2-entry,multiple-pos-records	ent_weekly
+weep	A2	noun				60	missing-ngsl-evidence,missing-spoken-evidence,no-topic-evidence,a2-entry	ent_weep
+well-known	A2	adjective				60	missing-ngsl-evidence,missing-spoken-evidence,no-topic-evidence,a2-entry	ent_well-known
+windy	A2	adjective				60	missing-ngsl-evidence,missing-spoken-evidence,no-topic-evidence,a2-entry	ent_windy
+worldwide	A2	adverb				60	missing-ngsl-evidence,missing-spoken-evidence,no-topic-evidence,a2-entry	ent_worldwide
+worried	A2	adjective				60	missing-ngsl-evidence,missing-spoken-evidence,no-topic-evidence,a2-entry	ent_worried
+worst	A2	adjective				60	missing-ngsl-evidence,missing-spoken-evidence,no-topic-evidence,a2-entry	ent_worst
+anxious	A2	adjective	2666			59	missing-spoken-evidence,no-topic-evidence,lower-general-frequency,a2-entry,daily-use-review	ent_anxious
+bite	A2	noun	2663			59	missing-spoken-evidence,no-topic-evidence,lower-general-frequency,a2-entry,daily-use-review	ent_bite
+chat	A2	verb	2534			59	missing-spoken-evidence,no-topic-evidence,lower-general-frequency,a2-entry,daily-use-review	ent_chat
+click	A2	verb	2514			59	missing-spoken-evidence,no-topic-evidence,lower-general-frequency,a2-entry,daily-use-review	ent_click
+disagree	A2	verb	2503			59	missing-spoken-evidence,no-topic-evidence,lower-general-frequency,a2-entry,daily-use-review	ent_disagree
+envelope	A2	noun	2656			59	missing-spoken-evidence,no-topic-evidence,lower-general-frequency,a2-entry,daily-use-review	ent_envelope
+gentle	A2	adjective	2750			59	missing-spoken-evidence,no-topic-evidence,lower-general-frequency,a2-entry,daily-use-review	ent_gentle
+pretend	A2	verb	2560			59	missing-spoken-evidence,no-topic-evidence,lower-general-frequency,a2-entry,daily-use-review	ent_pretend
+shine	A2	verb	2632			59	missing-spoken-evidence,no-topic-evidence,lower-general-frequency,a2-entry,daily-use-review	ent_shine
+stranger	A2	noun	2725			59	missing-spoken-evidence,no-topic-evidence,lower-general-frequency,a2-entry,daily-use-review	ent_stranger

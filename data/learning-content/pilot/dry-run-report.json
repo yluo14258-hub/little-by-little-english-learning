@@ -1,0 +1,285 @@
+{
+  "scope": "CEFR-J A1/A2 metadata only",
+  "rawRecords": 2577,
+  "normalizedCandidates": 2577,
+  "a1": {
+    "count": 1166,
+    "percent": 45.25
+  },
+  "a2": {
+    "count": 1411,
+    "percent": 54.75
+  },
+  "word": {
+    "count": 2522,
+    "percent": 97.87
+  },
+  "multiWord": {
+    "count": 55,
+    "percent": 2.13
+  },
+  "partOfSpeech": {
+    "adjective": 391,
+    "adverb": 197,
+    "auxiliary": 11,
+    "conjunction": 18,
+    "determiner": 41,
+    "infinitive-marker": 1,
+    "interjection": 6,
+    "noun": 1404,
+    "numeral": 30,
+    "preposition": 49,
+    "pronoun": 71,
+    "verb": 358
+  },
+  "ngsl": {
+    "available": true,
+    "matched": {
+      "count": 1773,
+      "percent": 68.8
+    },
+    "unmatched": {
+      "count": 804,
+      "percent": 31.2
+    },
+    "sourceRecords": 2809,
+    "matchedRankDistribution": {
+      "min": 1,
+      "p25": 338,
+      "median": 821,
+      "p75": 1510,
+      "p90": 2234,
+      "max": 2803
+    }
+  },
+  "ngslSpoken": {
+    "available": true,
+    "matched": {
+      "count": 820,
+      "percent": 31.82
+    },
+    "unmatched": {
+      "count": 1757,
+      "percent": 68.18
+    },
+    "sourceRecords": 720,
+    "matchedRankDistribution": {
+      "min": 1,
+      "p25": 148,
+      "median": 314,
+      "p75": 506,
+      "p90": 633,
+      "max": 721
+    }
+  },
+  "britfone": {
+    "available": true,
+    "matched": {
+      "count": 2391,
+      "percent": 92.78
+    },
+    "unmatched": {
+      "count": 186,
+      "percent": 7.22
+    },
+    "multiplePronunciations": {
+      "count": 213,
+      "percent": 8.27
+    }
+  },
+  "duplicateCandidates": {
+    "count": 0,
+    "percent": 0
+  },
+  "ambiguousHeadwords": {
+    "count": 249,
+    "percent": 10.79
+  },
+  "crossLevelSamePos": {
+    "count": 0,
+    "percent": 0
+  },
+  "normalizationConflicts": {
+    "count": 3,
+    "percent": 0.13
+  },
+  "slashVariantHeadwords": {
+    "count": 58,
+    "percent": 2.25
+  },
+  "invalidRecords": 1,
+  "sourceEvidenceAnomalies": 1,
+  "metadataValidationFailures": 0,
+  "exceptions": {
+    "duplicate": [],
+    "ambiguous": [
+      "about",
+      "above",
+      "across",
+      "adult",
+      "after",
+      "all",
+      "all right",
+      "alone",
+      "along",
+      "alright",
+      "another",
+      "answer",
+      "any",
+      "around",
+      "as",
+      "attack",
+      "average",
+      "back",
+      "bank",
+      "bear",
+      "before",
+      "behind",
+      "being",
+      "below",
+      "best",
+      "better",
+      "black",
+      "blow",
+      "blue",
+      "both"
+    ],
+    "crossLevel": [],
+    "normalization": [
+      "it",
+      "may",
+      "miss"
+    ],
+    "slashVariant": [
+      "Internet/internet",
+      "Mr./Mr",
+      "Mrs./Mrs",
+      "Ms./Ms",
+      "OK/okay",
+      "T-shirt/tee-shirt",
+      "a.m./A.M./am/AM",
+      "airplane/aeroplane",
+      "apologize/apologise",
+      "behavior/behaviour",
+      "cafe/café",
+      "center/centre",
+      "centimeter/centimetre",
+      "chili/chilli",
+      "color/colour",
+      "colorful/colourful",
+      "criticize/criticise",
+      "doctor/Dr./Dr",
+      "driver's license/driving licence",
+      "email/e-mail/E-mail",
+      "favor/favour",
+      "favorite/favourite",
+      "forward/forwards",
+      "gram/gramme",
+      "gray/grey",
+      "hip hop/hip-hop/hiphop",
+      "honor/honour",
+      "jewelry/jewellery",
+      "kilogram/kilogramme",
+      "kilometer/kilometre"
+    ],
+    "missingNgsl": [
+      "'m",
+      "'re",
+      "'s",
+      "April",
+      "August",
+      "CD",
+      "CD player",
+      "DVD",
+      "December",
+      "February",
+      "Friday",
+      "ID",
+      "ID card",
+      "Internet/internet",
+      "January",
+      "July",
+      "June",
+      "MP3 player",
+      "Monday",
+      "Mr./Mr",
+      "Mrs./Mrs",
+      "Ms./Ms",
+      "November",
+      "OK/okay",
+      "October",
+      "Olympic",
+      "Olympics",
+      "PC",
+      "Saturday",
+      "September"
+    ],
+    "missingNgslSpoken": [
+      "'m",
+      "'re",
+      "'s",
+      "April",
+      "August",
+      "CD",
+      "CD player",
+      "DVD",
+      "December",
+      "February",
+      "Friday",
+      "ID",
+      "ID card",
+      "Internet/internet",
+      "January",
+      "July",
+      "June",
+      "MP3 player",
+      "March",
+      "Monday",
+      "Mr./Mr",
+      "Mrs./Mrs",
+      "Ms./Ms",
+      "November",
+      "OK/okay",
+      "October",
+      "Olympic",
+      "Olympics",
+      "PC",
+      "Saturday"
+    ],
+    "missingBritfone": [
+      "CD",
+      "CD player",
+      "DVD",
+      "ID",
+      "ID card",
+      "Internet/internet",
+      "MP3 player",
+      "Mr./Mr",
+      "Mrs./Mrs",
+      "Ms./Ms",
+      "OK/okay",
+      "PC",
+      "T-shirt/tee-shirt",
+      "TV",
+      "a.m./A.M./am/AM",
+      "airplane/aeroplane",
+      "alarm clock",
+      "all right",
+      "amused",
+      "apologize/apologise",
+      "armchair",
+      "astronaut",
+      "behavior/behaviour",
+      "blackboard",
+      "board game",
+      "bookcase",
+      "bookshelf",
+      "bookshop",
+      "brainstorm",
+      "burger"
+    ],
+    "invalid": [
+      "ngsl-spoken row 407: Frequency row 407: invalid word or rank"
+    ]
+  }
+}

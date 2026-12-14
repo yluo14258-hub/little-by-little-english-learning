@@ -1,0 +1,30 @@
+{
+  "version": "core-word-finalization-v1",
+  "groups": [
+    { "entryId": "ent_mom", "targetEntryId": "ent_mum", "kind": "regional-variant", "form": "mom", "locale": "en-US" },
+    { "entryId": "ent_am", "targetEntryId": "ent_be", "kind": "inflected-form", "form": "am" },
+    { "entryId": "ent_are", "targetEntryId": "ent_be", "kind": "inflected-form", "form": "are" },
+    { "entryId": "ent_is", "targetEntryId": "ent_be", "kind": "inflected-form", "form": "is" },
+    { "entryId": "ent_was", "targetEntryId": "ent_be", "kind": "inflected-form", "form": "was" },
+    { "entryId": "ent_were", "targetEntryId": "ent_be", "kind": "inflected-form", "form": "were" },
+    { "entryId": "ent_has", "targetEntryId": "ent_have", "kind": "inflected-form", "form": "has" },
+    { "entryId": "ent_had", "targetEntryId": "ent_have", "kind": "inflected-form", "form": "had" },
+    { "entryId": "ent_did", "targetEntryId": "ent_do", "kind": "inflected-form", "form": "did" },
+    { "entryId": "ent_does", "targetEntryId": "ent_do", "kind": "inflected-form", "form": "does" },
+    { "entryId": "ent_better", "targetEntryId": "ent_good", "kind": "inflected-form", "form": "better" },
+    { "entryId": "ent_best", "targetEntryId": "ent_good", "kind": "inflected-form", "form": "best" },
+    { "entryId": "ent_worse", "targetEntryId": "ent_bad", "kind": "inflected-form", "form": "worse" },
+    { "entryId": "ent_been", "targetEntryId": "ent_be", "kind": "inflected-form", "form": "been" },
+    { "entryId": "ent_done", "targetEntryId": "ent_do", "kind": "inflected-form", "form": "done" },
+    { "entryId": "ent_worst", "targetEntryId": "ent_bad", "kind": "inflected-form", "form": "worst" },
+    { "entryId": "ent_kilo", "targetEntryId": "ent_kilogram", "kind": "short-form", "form": "kilo" }
+  ],
+  "formRules": {
+    "ent_programme": { "scope": "programme-sense-only", "omitGlobalAliases": ["program"] },
+    "ent_story": { "scope": "story-sense-only", "excludeSourceForms": ["storey"] },
+    "ent_doctor": { "scope": "doctor-occupation", "abbreviations": ["Dr", "Dr."], "omitGlobalAliases": ["Dr", "Dr."] },
+    "ent_practice": { "scope": "british-pos-spelling", "posForms": { "noun": "practice", "verb": "practise" }, "omitGlobalAliases": ["practise"] },
+    "ent_am-time": { "scope": "time-only", "contextualForms": ["A.M."], "omitGlobalAliases": ["A.M."] },
+    "ent_shorts": { "scope": "clothing-noun-only", "excludeSourceForms": ["short"] }
+  }
+}

@@ -1,0 +1,181 @@
+expression	suggestedCEFR	scene	communicativePurposeZh	usageSummaryZh	politeness	decision	reviewReasonZh	variantOf	exclusionCode	frozenOrder
+Good morning.	A1	greetings	问候	早上见面时打招呼	neutral	selected	复用已有 Golden 的英式日常晨间问候及 CEFR-J A1 证据。			1
+Hello.	A1	greetings	问候	一般见面或接电话时开场	neutral	selected	不依赖时间或熟悉程度的基础开场语。			2
+How are you?	A1	greetings	询问近况	见面时询问对方近况	neutral	selected	可在问候与自我介绍中独立完成“询问近况”这一交流任务。			3
+Nice to meet you.	A1	greetings	初次见面	初次见面时表达友好	warm	selected	可在问候与自我介绍中独立完成“初次见面”这一交流任务。			4
+Thank you.	A1	social	致谢	接受帮助后道谢	neutral	selected	可在日常社交中独立完成“致谢”这一交流任务。			5
+You're welcome.	A1	social	回应感谢	别人道谢时回应	neutral	selected	可在日常社交中独立完成“回应感谢”这一交流任务。			6
+Excuse me.	A1	social	礼貌开场	引起别人注意或借过	polite	selected	可在日常社交中独立完成“礼貌开场”这一交流任务。			7
+I'm sorry.	A1	social	道歉	做错事时道歉	neutral	selected	可在日常社交中独立完成“道歉”这一交流任务。			8
+Yes, please.	A1	social	接受提议	礼貌接受别人提供的东西	polite	selected	可在日常社交中独立完成“接受提议”这一交流任务。			9
+No, thank you.	A1	social	拒绝提议	礼貌拒绝别人提供的东西	polite	selected	可在日常社交中独立完成“拒绝提议”这一交流任务。			10
+Can you help me?	A1	requests	请求帮助	直接向人求助	neutral	selected	直接求助的基本句式，和更礼貌的 Could 形式形成真实语用对比。			11
+Could you help me, please?	A2	requests	礼貌求助	向陌生人礼貌求助	polite	selected	向陌生人或服务人员提出请求时更礼貌，值得与 Can 形式分别掌握。			12
+I don't understand.	A1	requests	说明理解困难	听不懂时直接说明	neutral	selected	学习者未听懂时可立即表明沟通障碍，优先级高。			13
+Could you say that again?	A2	requests	请求重复	请对方再说一遍	polite	selected	听漏完整信息时可礼貌请求重复，是基础交流修复语。			14
+Could you speak more slowly?	A2	requests	请求放慢语速	听不清时请对方说慢些	polite	selected	非母语学习者常需要调节对方语速，具有高即时效用。			15
+What does that mean?	A1	requests	询问含义	询问刚听到的词语含义	neutral	selected	用于询问听到的词句含义；不等于质疑对方的整体意图。			16
+How do you spell that?	A1	requests	询问拼写	请对方拼出名字或词语	neutral	selected	帮助基础学习者应对听不懂、需要确认或请求帮助的真实障碍。			17
+Where is the toilet?	A1	requests	寻找卫生间	询问洗手间位置	neutral	selected	帮助基础学习者应对听不懂、需要确认或请求帮助的真实障碍。			18
+How much is this?	A1	shopping	询问价格	购物时问商品价格	neutral	selected	可在购物与付款中独立完成“询问价格”这一交流任务。			19
+How do I get there?	A1	transport	问路线	询问到目的地的走法	neutral	selected	已有目的地时请求具体路线，不与仅询问地点位置重复。			20
+Good afternoon.	A1	greetings	问候	下午见面时打招呼	neutral	selected	可在问候与自我介绍中独立完成“问候”这一交流任务。			21
+Good evening.	A1	greetings	问候	晚上见面时打招呼	neutral	selected	可在问候与自我介绍中独立完成“问候”这一交流任务。			22
+I'm fine, thanks.	A1	greetings	回应问候	简短回应近况并致谢	neutral	selected	可在问候与自我介绍中独立完成“回应问候”这一交流任务。			23
+What's your name?	A1	greetings	询问姓名	认识新朋友时问姓名	neutral	selected	可在问候与自我介绍中独立完成“询问姓名”这一交流任务。			24
+Where are you from?	A1	greetings	了解背景	询问对方来自哪里	neutral	selected	可在问候与自我介绍中独立完成“了解背景”这一交流任务。			25
+See you later.	A1	greetings	告别	预计稍后再见时告别	informal	selected	用于预期稍后再见的告别，区别于一般 Goodbye。			26
+Goodbye.	A1	greetings	告别	结束交谈时告别	neutral	selected	可用于不确定何时再见的中性告别。			27
+Have a good day.	A1	greetings	友好告别	祝对方今天过得愉快	warm	selected	可在问候与自我介绍中独立完成“友好告别”这一交流任务。			28
+Good to see you again.	A2	greetings	再次见面	再次见面时表达高兴	warm	selected	可在问候与自我介绍中独立完成“再次见面”这一交流任务。			29
+How have you been?	A2	greetings	询问近况	久别后询问对方近况	warm	selected	可在问候与自我介绍中独立完成“询问近况”这一交流任务。			30
+How was your weekend?	A2	greetings	闲聊开场	询问对方周末过得如何	neutral	selected	可在问候与自我介绍中独立完成“闲聊开场”这一交流任务。			31
+That's all right.	A1	social	接受道歉	告诉对方不必担心	warm	selected	可在日常社交中独立完成“接受道歉”这一交流任务。			32
+No problem.	A1	social	回应请求	表示愿意帮忙或事情不麻烦	informal	selected	可在日常社交中独立完成“回应请求”这一交流任务。			33
+Congratulations!	A2	social	祝贺	得知对方好消息时祝贺	warm	selected	可在日常社交中独立完成“祝贺”这一交流任务。			34
+Happy birthday!	A1	social	祝福	祝对方生日快乐	warm	selected	可在日常社交中独立完成“祝福”这一交流任务。			35
+Take care.	A1	social	关心告别	分别时表达关心	warm	selected	可在日常社交中独立完成“关心告别”这一交流任务。			36
+Would you like to join us?	A2	social	邀请	邀请对方一起参加活动	polite	selected	可在日常社交中独立完成“邀请”这一交流任务。			37
+Thanks for inviting me.	A2	social	回应邀请	感谢对方邀请	warm	selected	可在日常社交中独立完成“回应邀请”这一交流任务。			38
+Sorry, I can't make it.	A2	social	婉拒邀请	说明无法赴约	polite	selected	可在日常社交中独立完成“婉拒邀请”这一交流任务。			39
+Maybe another time.	A2	social	委婉拒绝当前邀请	暂时拒绝提议，不承诺以后一定相约	polite	selected	可在日常社交中委婉拒绝当前邀请，不把以后见面说成已确定的约定。			40
+I'll let you know.	A2	social	暂缓答复	需要确定后再回复对方	neutral	selected	需要确定决定后再回复，适合社交邀请。			41
+It was nice talking to you.	A2	social	结束交流	谈话结束时表示愉快	warm	selected	可在日常社交中独立完成“结束交流”这一交流任务。			42
+Good night.	A1	social	晚间告别	睡前或深夜分别时道别	warm	selected	主要用于睡前或深夜告别，不能用作一般晚间见面问候。			43
+What do you mean?	A2	requests	请求解释	不明白对方意思时询问	neutral	selected	询问对方意图；区别于询问某个词语含义的 What does that mean。			44
+Could you write it down?	A2	requests	请求写下	请对方把信息写出来	polite	selected	帮助基础学习者应对听不懂、需要确认或请求帮助的真实障碍。			45
+Can I ask you something?	A1	requests	提出问题	提问前征求对方注意	neutral	selected	帮助基础学习者应对听不懂、需要确认或请求帮助的真实障碍。			46
+Could you show me?	A2	requests	请求展示	请对方实际展示做法或物品	polite	selected	帮助基础学习者应对听不懂、需要确认或请求帮助的真实障碍。			47
+Could you explain that?	A2	requests	请求说明	请对方进一步解释	polite	selected	帮助基础学习者应对听不懂、需要确认或请求帮助的真实障碍。			48
+Just a moment, please.	A1	requests	请求等待	请对方稍等片刻	polite	selected	帮助基础学习者应对听不懂、需要确认或请求帮助的真实障碍。			49
+Let me check.	A1	requests	暂缓答复	先核查信息再回答	neutral	selected	帮助基础学习者应对听不懂、需要确认或请求帮助的真实障碍。			50
+Is that right?	A1	requests	确认事实	确认刚听到的信息是否正确	neutral	selected	核对刚听到的事实或答案是否正确。			51
+Did I get that right?	A2	requests	核对理解	确认自己是否理解正确	neutral	selected	核对自己是否正确理解他人信息，适合复述后确认。			52
+Could you check this for me?	A2	requests	请求核对	请对方帮忙核查信息	polite	selected	帮助基础学习者应对听不懂、需要确认或请求帮助的真实障碍。			53
+I'm not sure I understand.	A2	requests	委婉表达困惑	礼貌说明自己可能没理解	polite	selected	比直接说 I do not understand 更委婉，可在正式交流中争取解释。			54
+Could you give me a hand?	A2	requests	礼貌求助	请对方帮忙完成眼前的事	polite	selected	帮助基础学习者应对听不懂、需要确认或请求帮助的真实障碍。			55
+Do you speak English?	A1	requests	确认语言	先确认对方是否会英语	neutral	selected	帮助基础学习者应对听不懂、需要确认或请求帮助的真实障碍。			56
+I speak a little English.	A1	requests	说明语言能力	说明自己英语有限	neutral	selected	帮助基础学习者应对听不懂、需要确认或请求帮助的真实障碍。			57
+I need a doctor.	A1	requests	紧急求助	身体不适时寻求医生帮助	urgent	selected	帮助基础学习者应对听不懂、需要确认或请求帮助的真实障碍。			58
+Can you hear me?	A1	requests	检查通话	通话时确认对方能否听见	neutral	selected	帮助基础学习者应对听不懂、需要确认或请求帮助的真实障碍。			59
+Could you repeat the last part?	A2	requests	定点请求重复	只请对方重复最后一部分	polite	selected	只定位末尾没听清的部分，比请求全部重说更精确。			60
+Can I pay by card?	A1	shopping	确认付款方式	询问能否刷卡付款	neutral	selected	可在购物与付款中独立完成“确认付款方式”这一交流任务。			61
+Do you take cash?	A1	shopping	确认付款方式	询问店铺是否收现金	neutral	selected	可在购物与付款中独立完成“确认付款方式”这一交流任务。			62
+I'm just looking, thanks.	A1	shopping	回应店员	暂不需要导购帮助时回应	polite	selected	可在购物与付款中独立完成“回应店员”这一交流任务。			63
+Can I try this on?	A1	shopping	请求试穿	买衣服前请求试穿	neutral	selected	可在购物与付款中独立完成“请求试穿”这一交流任务。			64
+Where are the changing rooms?	A2	shopping	寻找设施	询问试衣间位置	neutral	selected	可在购物与付款中独立完成“寻找设施”这一交流任务。			65
+Do you have this in a smaller size?	A2	shopping	询问尺码	询问是否有更小尺码	polite	selected	可在购物与付款中独立完成“询问尺码”这一交流任务。			66
+Can I exchange this?	A2	shopping	询问换货	询问商品能否更换	neutral	selected	换货诉求，与退货和退款不是同一服务任务。			67
+Could I have a receipt, please?	A2	shopping	索取凭据	付款后索取收据	polite	selected	可在购物与付款中独立完成“索取凭据”这一交流任务。			68
+Is there a discount?	A2	shopping	询问优惠	询问是否有折扣	neutral	selected	可在购物与付款中独立完成“询问优惠”这一交流任务。			69
+I'd like to return this.	A2	shopping	提出退货	到店说明想退货	polite	selected	直接提出退货意图，区别于仅询问能否退款。			70
+Can I get a refund?	A2	shopping	询问退款	询问能否退钱	neutral	selected	明确询问退钱政策，区别于换货或退货陈述。			71
+Does this come with a guarantee?	A2	shopping	询问商品保障	询问商品是否附带保证或保障	neutral	selected	可在购物时询问商品所附带的保障；具体保修范围取决于实际条款。			72
+Can you deliver it?	A2	shopping	询问配送	询问能否送货	neutral	selected	可在购物与付款中独立完成“询问配送”这一交流任务。			73
+Which size should I get?	A2	shopping	寻求建议	请店员建议尺码	neutral	selected	可在购物与付款中独立完成“寻求建议”这一交流任务。			74
+Could I have the menu, please?	A2	dining	索取菜单	入座后请服务员拿菜单	polite	selected	可在餐厅与饮食中独立完成“索取菜单”这一交流任务。			75
+I'd like a coffee, please.	A1	dining	点餐	礼貌点一杯咖啡	polite	selected	可在餐厅与饮食中独立完成“点餐”这一交流任务。			76
+Could I have some water, please?	A2	dining	索取饮水	请服务员提供饮用水	polite	selected	可在餐厅与饮食中独立完成“索取饮水”这一交流任务。			77
+Can I order now?	A1	dining	询问现在是否可以点餐	询问现在是否可以点餐	neutral	selected	直接询问服务员现在是否可以开始点餐。			78
+Can I have the bill, please?	A1	dining	请求结账	吃完后请服务员给账单	polite	selected	可在餐厅与饮食中独立完成“请求结账”这一交流任务。			79
+Could we have a table for two?	A2	dining	请求座位	两人到店时请求安排桌位	polite	selected	可在餐厅与饮食中独立完成“请求座位”这一交流任务。			80
+I have a reservation.	A2	dining	说明预订	到餐厅说明自己已订位	neutral	selected	可在餐厅与饮食中独立完成“说明预订”这一交流任务。			81
+Do you have any vegetarian options?	A2	dining	询问饮食选择	询问是否有素食	neutral	selected	可在餐厅与饮食中独立完成“询问饮食选择”这一交流任务。			82
+Does this contain nuts?	A2	dining	确认过敏原	点餐前询问是否含坚果	neutral	selected	点餐前核查过敏原，属于有实际安全意义的问句。			83
+I'm allergic to peanuts.	A2	dining	告知过敏	向店员说明花生过敏	urgent	selected	直接告知服务人员花生过敏，避免仅靠菜单判断。			84
+Could you recommend something?	A2	dining	请求推荐	请服务员推荐餐食	polite	selected	可在餐厅与饮食中独立完成“请求推荐”这一交流任务。			85
+Could you make it less spicy?	A2	dining	调整口味	请求把菜做得不那么辣	polite	selected	可在餐厅与饮食中独立完成“调整口味”这一交流任务。			86
+Can we pay separately?	A2	dining	提出分开付款	结账时要求分开支付	neutral	selected	可在餐厅与饮食中独立完成“提出分开付款”这一交流任务。			87
+Could I have this to take away?	A2	dining	请求打包	点餐时提出外带请求	polite	selected	可在餐厅点餐时请求将所点餐食打包外带。			88
+Is service included?	A2	dining	核对费用	确认账单是否包含服务费	neutral	selected	可在餐厅与饮食中独立完成“核对费用”这一交流任务。			89
+Where is the nearest station?	A1	transport	问路	询问最近车站位置	neutral	selected	可在交通与问路中独立完成“问路”这一交流任务。			90
+Is it far from here?	A1	transport	询问距离	确认目的地是否很远	neutral	selected	可在交通与问路中独立完成“询问距离”这一交流任务。			91
+One ticket, please.	A1	transport	购票	购买一张车票	polite	selected	可在交通与问路中独立完成“购票”这一交流任务。			92
+What time does it leave?	A1	transport	查询出发时间	询问车辆几点出发	neutral	selected	针对已经谈到的车次询问出发时间。			93
+Where can I buy a ticket?	A1	transport	寻找购票处	询问在哪儿买票	neutral	selected	可在交通与问路中独立完成“寻找购票处”这一交流任务。			94
+Is this the right bus for the city centre?	A2	transport	确认车次	上车前核对是否到市中心	neutral	selected	可在交通与问路中独立完成“确认车次”这一交流任务。			95
+Which platform does the train leave from?	A2	transport	查询站台	询问列车从哪个站台出发	neutral	selected	可在交通与问路中独立完成“查询站台”这一交流任务。			96
+When is the next train?	A1	transport	查询车次	询问下一班火车时间	neutral	selected	尚未确定车次时询问下一班列车，和已知车次的离站时间不同。			97
+Where should I get off?	A2	transport	确认下车站	询问自己在哪站下车	neutral	selected	可在交通与问路中独立完成“确认下车站”这一交流任务。			98
+Does this train stop at Oxford?	A2	transport	确认经停	核对火车是否停靠目的地	neutral	selected	可在交通与问路中独立完成“确认经停”这一交流任务。			99
+Is there a direct train?	A2	transport	询问直达	询问是否有不换乘的车	neutral	selected	可在交通与问路中独立完成“询问直达”这一交流任务。			100
+How long does it take?	A1	transport	询问时长	询问行程需要多久	neutral	selected	可在交通与问路中独立完成“询问时长”这一交流任务。			101
+Could you show me on the map?	A2	transport	请求地图指路	请对方在地图上指出地点	polite	selected	可在交通与问路中独立完成“请求地图指路”这一交流任务。			102
+Which way is the city centre?	A1	transport	询问方向	询问去市中心的方向	neutral	selected	在街头询问方向，比完整路线请求更短、更直接。			103
+Could you call a taxi for me?	A2	transport	请求叫车	请对方帮忙叫出租车	polite	selected	可在交通与问路中独立完成“请求叫车”这一交流任务。			104
+I think I'm lost.	A1	transport	说明迷路	向人说明自己可能迷路了	neutral	selected	可在交通与问路中独立完成“说明迷路”这一交流任务。			105
+Can I use this ticket on the bus?	A2	transport	核对票种	确认车票能否用于公交车	neutral	selected	可在交通与问路中独立完成“核对票种”这一交流任务。			106
+I have a booking.	A1	accommodation	说明预订	到酒店报到时说明已预订	neutral	selected	可在酒店与住宿中独立完成“说明预订”这一交流任务。			107
+Do you have a room available?	A2	accommodation	查询空房	询问酒店有没有空房	neutral	selected	可在酒店与住宿中独立完成“查询空房”这一交流任务。			108
+Can I check in now?	A2	accommodation	请求入住	询问现在能否办理入住	neutral	selected	询问正常时间内此刻能否办理入住。			109
+What time is check-out?	A2	accommodation	查询退房时间	询问几点要退房	neutral	selected	可在酒店与住宿中独立完成“查询退房时间”这一交流任务。			110
+Is breakfast included?	A2	accommodation	核对住宿内容	询问房费是否含早餐	neutral	selected	可在酒店与住宿中独立完成“核对住宿内容”这一交流任务。			111
+What's the Wi-Fi password?	A1	accommodation	询问网络	询问无线网络密码	neutral	selected	可在酒店与住宿中独立完成“询问网络”这一交流任务。			112
+Could I check in early?	A2	accommodation	请求提前入住	询问能否提前办理入住	polite	selected	入住时间前请求提前办理，区别于一般即时入住。			113
+Could I leave my bags here?	A2	accommodation	请求寄存	请求酒店暂存行李	polite	selected	可在酒店与住宿中独立完成“请求寄存”这一交流任务。			114
+The shower isn't working.	A2	accommodation	报告故障	向酒店报告淋浴设备故障	neutral	selected	可在酒店与住宿中独立完成“报告故障”这一交流任务。			115
+Could I have another key?	A2	accommodation	索取房卡	请求补领一张房间钥匙或卡	polite	selected	可在酒店与住宿中独立完成“索取房卡”这一交流任务。			116
+Are you free tomorrow?	A1	scheduling	询问空闲	询问明天是否有空	neutral	selected	可在时间与预约中独立完成“询问空闲”这一交流任务。			117
+What time shall we meet?	A1	scheduling	约定时间	商量见面的时间	neutral	selected	可在时间与预约中独立完成“约定时间”这一交流任务。			118
+Let's meet at six.	A1	scheduling	提出时间	建议六点见面	neutral	selected	可在时间与预约中独立完成“提出时间”这一交流任务。			119
+What time works for you?	A2	scheduling	询问方便时间	请对方给出合适时间	neutral	selected	可在时间与预约中独立完成“询问方便时间”这一交流任务。			120
+Could we meet on Friday instead?	A2	scheduling	改约时间	提出改在星期五见面	polite	selected	可在时间与预约中独立完成“改约时间”这一交流任务。			121
+I need to cancel my appointment.	A2	scheduling	取消预约	告知对方需要取消预约	neutral	selected	可在时间与预约中独立完成“取消预约”这一交流任务。			122
+Could we arrange another time?	A2	scheduling	重新约时	询问能否换个时间	polite	selected	可在时间与预约中独立完成“重新约时”这一交流任务。			123
+Sorry, I'm running late.	A2	scheduling	通知迟到	事先告知自己会迟到	polite	selected	可在时间与预约中独立完成“通知迟到”这一交流任务。			124
+I'll be there in ten minutes.	A2	scheduling	说明到达时间	告知对方十分钟后到	neutral	selected	可在时间与预约中独立完成“说明到达时间”这一交流任务。			125
+Does Tuesday work for you?	A2	scheduling	确认日期	确认星期二是否方便	neutral	selected	可在时间与预约中独立完成“确认日期”这一交流任务。			126
+That sounds good.	A1	opinions	表示赞同	回应别人提议时表示认可	warm	selected	对一般提议作积极回应，不限于时间是否合适。			127
+I'm not sure.	A1	opinions	表达不确定	暂时拿不准时回应	neutral	selected	可在意见与感受中独立完成“表达不确定”这一交流任务。			128
+I think so.	A1	opinions	表示倾向同意	回答是非问题时表示大概如此	neutral	selected	可在意见与感受中独立完成“表示倾向同意”这一交流任务。			129
+I don't think so.	A1	opinions	委婉否定	回答是非问题时表示可能不是	neutral	selected	可在意见与感受中独立完成“委婉否定”这一交流任务。			130
+What do you think?	A1	opinions	征询意见	请对方说出看法	neutral	selected	可在意见与感受中独立完成“征询意见”这一交流任务。			131
+That's a good idea.	A1	opinions	肯定建议	赞同对方的主意	warm	selected	可在意见与感受中独立完成“肯定建议”这一交流任务。			132
+I agree.	A1	opinions	明确同意	直接表示同意对方意见	neutral	selected	可在意见与感受中独立完成“明确同意”这一交流任务。			133
+I'm not sure about that.	A2	opinions	保留意见	委婉表示对提议存疑	polite	selected	可在意见与感受中独立完成“保留意见”这一交流任务。			134
+I see what you mean.	A2	opinions	确认理解观点	表示理解对方想说的意思	neutral	selected	可在意见与感受中独立完成“确认理解观点”这一交流任务。			135
+I'd prefer tea.	A2	opinions	表达偏好	在两个选择中表示更想要茶	polite	selected	可在意见与感受中独立完成“表达偏好”这一交流任务。			136
+I need a break.	A1	opinions	表达自身需要	感到疲劳时提出休息需要	neutral	selected	可在意见与感受中独立完成“表达自身需要”这一交流任务。			137
+That works for me.	A2	opinions	接受安排	表示某个时间或方案适合自己	neutral	selected	确认方案或时间对自己可行，适用范围比一般赞同更具体。			138
+Could you send me the details?	A2	work	索取信息	请同事或客户发送详情	polite	selected	可在基础工作交流中独立完成“索取信息”这一交流任务。			139
+Did you get my email?	A1	work	确认收到	确认对方是否收到邮件	neutral	selected	可在基础工作交流中独立完成“确认收到”这一交流任务。			140
+Could we have a quick call?	A2	work	提议通话	建议短时间电话沟通	polite	selected	可在基础工作交流中独立完成“提议通话”这一交流任务。			141
+Could you give me an update?	A2	work	询问进展	请对方告知最新进度	polite	selected	可在基础工作交流中独立完成“询问进展”这一交流任务。			142
+Is the meeting still on?	A2	work	确认会议	核对会议是否照常进行	neutral	selected	可在基础工作交流中独立完成“确认会议”这一交流任务。			143
+When do you need it?	A1	work	确认期限	询问对方何时需要材料	neutral	selected	可在基础工作交流中独立完成“确认期限”这一交流任务。			144
+I'll get back to you.	A2	work	承诺回复	表示稍后再给明确答复	neutral	selected	可在基础工作交流中独立完成“承诺回复”这一交流任务。			145
+Sorry for the delay.	A2	work	为延误道歉	回复晚或事情拖延时致歉	polite	selected	可在基础工作交流中独立完成“为延误道歉”这一交流任务。			146
+Thanks for your help.	A1	work	感谢协助	完成任务后感谢对方帮忙	warm	selected	可在基础工作交流中独立完成“感谢协助”这一交流任务。			147
+Is there anything else you need?	A2	work	确认需求	询问对方还有没有其他需要	polite	selected	可在基础工作交流中独立完成“确认需求”这一交流任务。			148
+Could you confirm the time?	A2	work	核对时间	请对方确认约定的时间	polite	selected	可在基础工作交流中独立完成“核对时间”这一交流任务。			149
+I'll check and let you know.	A2	work	核查后回复	先核对信息再答复	neutral	selected	先核对信息再答复，适合工作服务情境。			150
+Good morning!						excluded	标点变化；与已复用 Golden 的 Good morning. 同一表达	Good morning.	punctuation-variant
+I am sorry.						excluded	普通完整式；与 I'm sorry. 为同一表达的缩写变体	I'm sorry.	contraction-variant
+I am fine, thanks.						excluded	完整式；与 I'm fine, thanks. 为同一回应	I'm fine, thanks.	contraction-variant
+I would like a coffee, please.						excluded	完整式；与 I'd like a coffee, please. 为同一点餐表达	I'd like a coffee, please.	contraction-variant
+Where's the nearest station?						excluded	缩写形式；与 Where is the nearest station? 为同一问路表达	Where is the nearest station?	contraction-variant
+Can you help me, please?						excluded	与已选 Can you help me? 和 Could you help me, please? 处于中间礼貌形式；首版保留直接与更礼貌的对比	Could you help me, please?	near-duplicate
+Please say that again.						excluded	与已选 Could you say that again? 交流目标高度重复；首版优先礼貌疑问式	Could you say that again?	near-duplicate
+Please speak slowly.						excluded	与已选 Could you speak more slowly? 交流目标高度重复；首版优先礼貌疑问式	Could you speak more slowly?	near-duplicate
+Could you repeat that?						excluded	与 Could you say that again? 几乎同义，无独立教学价值	Could you say that again?	near-duplicate
+Could you say that again, please?						excluded	仅增加 please；并入已选礼貌请求的变体	Could you say that again?	minor-variant
+Please help me.						excluded	与 Can you help me? 同一基础求助目的，未增加足以占名额的语用差异	Can you help me?	near-duplicate
+Thank you so much.						excluded	与 Thank you. 的强度变化可作为变体，不另占名单	Thank you.	minor-variant
+See you soon.						excluded	与 See you later. 同为近期再见；优先补入不同场景的 Good night.	See you later.	near-duplicate
+How much does this cost?						excluded	与 How much is this? 同一基础询价目的	How much is this?	near-duplicate
+Can I pay with a card?						excluded	与 Can I pay by card? 为同一付款方式问法	Can I pay by card?	minor-variant
+Can I pay by cash?						excluded	搭配不自然；应说 pay in cash 或 Do you take cash?	Do you take cash?	unnatural
+I'd like a tea, please.						excluded	仅替换已选点餐表达中的饮品名词	I'd like a coffee, please.	slot-substitution
+Could we have a table for three?						excluded	仅替换已选两人桌表达中的人数	Could we have a table for two?	slot-substitution
+Could I have the bill, please?						excluded	与已选 Can I have the bill, please? 功能重叠，礼貌差异不足以占第二名额	Can I have the bill, please?	near-duplicate
+Where is the restroom?						excluded	国际常用的地区说法；本版英式优先 Where is the toilet?	Where is the toilet?	regional-variant
+I have a question.						excluded	普通陈述句；Can I ask you something? 更能直接体现提问前的交流功能	Can I ask you something?	ordinary-statement
+I have a red apple.						excluded	普通描述句，不是具有独立交流功能的日常表达		ordinary-example
+Keep in touch.						excluded	已在封版词组教材中作为词组教授，不再机械扩写计数		phrase-overlap
+Ask for help.						excluded	已在封版词组教材中作为词组教授，不再机械扩写计数		phrase-overlap
+How do you do?						excluded	当代日常交流中偏过时、正式，基础课程不优先		dated-formal
+What's up?						excluded	强口语化、语域受限，基础英式课程已有更稳妥问候		register-limited
+May I enquire about your opening hours?						excluded	过度正式的书面式问法，不适合 A1–A2 日常口语		over-formal
+Would you be so kind as to assist me?						excluded	过度正式且结构超出目标难度		over-formal
+Could you possibly tell me where the station might be?						excluded	冗长复杂；简单问路表达已覆盖同一任务		too-complex
+I am writing to inform you that...						excluded	书面且未完成的句子，不属于本版可直接使用的口语表达		not-standalone

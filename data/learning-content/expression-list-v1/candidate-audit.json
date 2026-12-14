@@ -1,0 +1,198 @@
+{
+  "version": "a1-a2-expression-list-v1",
+  "initialCandidates": 180,
+  "mergedEquivalentVariants": 5,
+  "deduplicatedCandidates": 175,
+  "selected": 150,
+  "excludedAfterDeduplication": 25,
+  "allRejectedOrMerged": [
+    {
+      "expression": "Good morning!",
+      "code": "punctuation-variant",
+      "reasonZh": "标点变化；与已复用 Golden 的 Good morning. 同一表达",
+      "variantOf": "Good morning."
+    },
+    {
+      "expression": "I am sorry.",
+      "code": "contraction-variant",
+      "reasonZh": "普通完整式；与 I'm sorry. 为同一表达的缩写变体",
+      "variantOf": "I'm sorry."
+    },
+    {
+      "expression": "I am fine, thanks.",
+      "code": "contraction-variant",
+      "reasonZh": "完整式；与 I'm fine, thanks. 为同一回应",
+      "variantOf": "I'm fine, thanks."
+    },
+    {
+      "expression": "I would like a coffee, please.",
+      "code": "contraction-variant",
+      "reasonZh": "完整式；与 I'd like a coffee, please. 为同一点餐表达",
+      "variantOf": "I'd like a coffee, please."
+    },
+    {
+      "expression": "Where's the nearest station?",
+      "code": "contraction-variant",
+      "reasonZh": "缩写形式；与 Where is the nearest station? 为同一问路表达",
+      "variantOf": "Where is the nearest station?"
+    },
+    {
+      "expression": "Can you help me, please?",
+      "code": "near-duplicate",
+      "reasonZh": "与已选 Can you help me? 和 Could you help me, please? 处于中间礼貌形式；首版保留直接与更礼貌的对比",
+      "variantOf": "Could you help me, please?"
+    },
+    {
+      "expression": "Please say that again.",
+      "code": "near-duplicate",
+      "reasonZh": "与已选 Could you say that again? 交流目标高度重复；首版优先礼貌疑问式",
+      "variantOf": "Could you say that again?"
+    },
+    {
+      "expression": "Please speak slowly.",
+      "code": "near-duplicate",
+      "reasonZh": "与已选 Could you speak more slowly? 交流目标高度重复；首版优先礼貌疑问式",
+      "variantOf": "Could you speak more slowly?"
+    },
+    {
+      "expression": "Could you repeat that?",
+      "code": "near-duplicate",
+      "reasonZh": "与 Could you say that again? 几乎同义，无独立教学价值",
+      "variantOf": "Could you say that again?"
+    },
+    {
+      "expression": "Could you say that again, please?",
+      "code": "minor-variant",
+      "reasonZh": "仅增加 please；并入已选礼貌请求的变体",
+      "variantOf": "Could you say that again?"
+    },
+    {
+      "expression": "Please help me.",
+      "code": "near-duplicate",
+      "reasonZh": "与 Can you help me? 同一基础求助目的，未增加足以占名额的语用差异",
+      "variantOf": "Can you help me?"
+    },
+    {
+      "expression": "Thank you so much.",
+      "code": "minor-variant",
+      "reasonZh": "与 Thank you. 的强度变化可作为变体，不另占名单",
+      "variantOf": "Thank you."
+    },
+    {
+      "expression": "See you soon.",
+      "code": "near-duplicate",
+      "reasonZh": "与 See you later. 同为近期再见；优先补入不同场景的 Good night.",
+      "variantOf": "See you later."
+    },
+    {
+      "expression": "How much does this cost?",
+      "code": "near-duplicate",
+      "reasonZh": "与 How much is this? 同一基础询价目的",
+      "variantOf": "How much is this?"
+    },
+    {
+      "expression": "Can I pay with a card?",
+      "code": "minor-variant",
+      "reasonZh": "与 Can I pay by card? 为同一付款方式问法",
+      "variantOf": "Can I pay by card?"
+    },
+    {
+      "expression": "Can I pay by cash?",
+      "code": "unnatural",
+      "reasonZh": "搭配不自然；应说 pay in cash 或 Do you take cash?",
+      "variantOf": "Do you take cash?"
+    },
+    {
+      "expression": "I'd like a tea, please.",
+      "code": "slot-substitution",
+      "reasonZh": "仅替换已选点餐表达中的饮品名词",
+      "variantOf": "I'd like a coffee, please."
+    },
+    {
+      "expression": "Could we have a table for three?",
+      "code": "slot-substitution",
+      "reasonZh": "仅替换已选两人桌表达中的人数",
+      "variantOf": "Could we have a table for two?"
+    },
+    {
+      "expression": "Could I have the bill, please?",
+      "code": "near-duplicate",
+      "reasonZh": "与已选 Can I have the bill, please? 功能重叠，礼貌差异不足以占第二名额",
+      "variantOf": "Can I have the bill, please?"
+    },
+    {
+      "expression": "Where is the restroom?",
+      "code": "regional-variant",
+      "reasonZh": "国际常用的地区说法；本版英式优先 Where is the toilet?",
+      "variantOf": "Where is the toilet?"
+    },
+    {
+      "expression": "I have a question.",
+      "code": "ordinary-statement",
+      "reasonZh": "普通陈述句；Can I ask you something? 更能直接体现提问前的交流功能",
+      "variantOf": "Can I ask you something?"
+    },
+    {
+      "expression": "I have a red apple.",
+      "code": "ordinary-example",
+      "reasonZh": "普通描述句，不是具有独立交流功能的日常表达",
+      "variantOf": null
+    },
+    {
+      "expression": "Keep in touch.",
+      "code": "phrase-overlap",
+      "reasonZh": "已在封版词组教材中作为词组教授，不再机械扩写计数",
+      "variantOf": null
+    },
+    {
+      "expression": "Ask for help.",
+      "code": "phrase-overlap",
+      "reasonZh": "已在封版词组教材中作为词组教授，不再机械扩写计数",
+      "variantOf": null
+    },
+    {
+      "expression": "How do you do?",
+      "code": "dated-formal",
+      "reasonZh": "当代日常交流中偏过时、正式，基础课程不优先",
+      "variantOf": null
+    },
+    {
+      "expression": "What's up?",
+      "code": "register-limited",
+      "reasonZh": "强口语化、语域受限，基础英式课程已有更稳妥问候",
+      "variantOf": null
+    },
+    {
+      "expression": "May I enquire about your opening hours?",
+      "code": "over-formal",
+      "reasonZh": "过度正式的书面式问法，不适合 A1–A2 日常口语",
+      "variantOf": null
+    },
+    {
+      "expression": "Would you be so kind as to assist me?",
+      "code": "over-formal",
+      "reasonZh": "过度正式且结构超出目标难度",
+      "variantOf": null
+    },
+    {
+      "expression": "Could you possibly tell me where the station might be?",
+      "code": "too-complex",
+      "reasonZh": "冗长复杂；简单问路表达已覆盖同一任务",
+      "variantOf": null
+    },
+    {
+      "expression": "I am writing to inform you that...",
+      "code": "not-standalone",
+      "reasonZh": "书面且未完成的句子，不属于本版可直接使用的口语表达",
+      "variantOf": null
+    }
+  ],
+  "retainedPragmaticContrast": [
+    {
+      "direct": "Can you help me?",
+      "morePolite": "Could you help me, please?",
+      "reasonZh": "同一求助意图，但礼貌程度和适用对象有实际差异。"
+    }
+  ],
+  "sourceInput": "candidate-review.tsv"
+}

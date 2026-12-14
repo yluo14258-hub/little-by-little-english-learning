@@ -1,0 +1,53 @@
+{
+  "version": "core-word-finalization-v1",
+  "originalEntries": 2251,
+  "originalCore": 1980,
+  "boundaryApplied": 242,
+  "boundaryDecisions": {
+    "include": 108,
+    "defer": 118,
+    "merge-or-special-review": 16
+  },
+  "specialResolutions": {
+    "include": 6,
+    "defer": 6,
+    "merge": 4
+  },
+  "coreSlots": 2081,
+  "participatingSourceEntries": 2098,
+  "levels": {
+    "A1": 1035,
+    "A2": 1046
+  },
+  "multiPosSlots": 248,
+  "unrestrictedAliasGroups": 40,
+  "unrestrictedAliasForms": 44,
+  "curriculumGroups": {
+    "total": 17,
+    "originalCore": 13,
+    "boundary": 4,
+    "regional": 1,
+    "inflected": 15,
+    "shortForm": 1
+  },
+  "deferredEntries": 153,
+  "qa": {
+    "originalCoreFindings": 13,
+    "fixed": 13,
+    "unresolved": 0,
+    "duplicateCanonical": 0,
+    "stableIdCollisions": 0,
+    "aliasCollisions": 0,
+    "malformedPos": 0,
+    "unexpectedMultiword": 0,
+    "casingOrPunctuation": 0,
+    "abbreviationsChecked": 9,
+    "slashVariantsChecked": 34
+  },
+  "reviewDate": "2026-10-01",
+  "inputSha256": {
+    "catalog": "31f7b2179cdfdf9ae174edc4017af49761989efdaa2ea5f0ba0b1078a93328b7",
+    "boundaryReviewTsv": "8c942bee1b0999ec3befce3212ff63174d8cd4c3acf994a25e05d4fe5dd514a2",
+    "boundaryDecisions": "0242ecaf1e41957569434d091cfbb52d88140fa0903b6a53248a7f89891ec8c7"
+  }
+}
